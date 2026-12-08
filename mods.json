@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "sodi-rsx2-s8-race",
+      "name": "Sodi RSX2 S8 Race",
+      "kind": "car",
+      "author": "Claude, @krstgp",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:12:16Z",
+      "line": "Elektryczny gokart najmu Sodi RSX2 z toru S8 Race (Nadarzyn). Dane producenta: silnik ENGEC synchroniczny bezszczotkowy 6 kW, 2 baterie Li-Ion 50,4 V / 42 Ah (razem 84 Ah), 186 kg bez kierowcy, przekladnia pasowa 16 x 75, opony 450/10 przod i 710/11 tyl (Ø 262 / 291 mm), 1865 x…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sodi-rsx2-s8-race/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-sodi-rsx2-s8-race.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sodi-rsx2-s8-race/asw-sodi-rsx2-s8-race.zip",
+          "size": 64074332,
+          "sha256": "869bae67665f46d9cb6faee5cddc3d8c42ba4101f95dd4fe74d483d22be89961"
+        }
+      ],
+      "size": 198497523,
+      "inside": [
+        "s8_sodi_rsx"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bswz-toyota-corolla-sr5-zedit",
       "name": "Toyota Corolla SR5 zEdit || BSWZ ||",
       "kind": "car",
