@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fw-karting-philippe-lavilledieu-yumevent",
+      "name": "FW KARTING Philippe laVilledieu ( Yum'Event )",
+      "kind": "track",
+      "author": "Fumi",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:01:54Z",
+      "line": "Assetto Corsa track — Unknown, Unknown | N/A | 33 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fw-karting-philippe-lavilledieu-yumevent/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-_fw-karting-philippe-lavilledieu-yumevent.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fw-karting-philippe-lavilledieu-yumevent/asw-_fw-karting-philippe-lavilledieu-yumevent.rar",
+          "size": 134852806,
+          "sha256": "fe6ee000b6bc1606750a90d7cd39ee7295cf636dd38bcc603b0eaa8a6ac62de3"
+        }
+      ],
+      "size": 232130243,
+      "inside": [
+        "fw_lavilledieu"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sitinjau-lauik-traffic",
       "name": "Sitinjau Lauik - Traffic",
       "kind": "track",
