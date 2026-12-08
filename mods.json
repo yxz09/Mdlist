@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gtr-r34-v-spec-zedit",
+      "name": "Nissan Skyline GTR R34 V-Spec zEdit",
+      "kind": "car",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:27:26Z",
+      "line": "1999 has seen the introduction of the new Skyline R34 GT-R, with a wealth of history behind it and an enviable reputation to live up to. A 'super-evolution' of the model it replaced, the R34 GT-R is more advanced in every respect. Its body is stiffer and its aerodynamics…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gtr-r34-v-spec-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gtr-r34-v-spec-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gtr-r34-v-spec-zedit/asw-nissan-skyline-gtr-r34-v-spec-zedit.zip",
+          "size": 51992372,
+          "sha256": "0549348a76fb6412f759074d18ab03ba16462596a618c8687b7e57f00ef8fd98"
+        }
+      ],
+      "size": 112282700,
+      "inside": [
+        "ks_nissan_skyline_r34_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "ats-gt",
       "name": "ATS GT",
       "kind": "car",
