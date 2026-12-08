@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mexico-eprix-season5",
+      "name": "Mexico ePrix Season5",
+      "kind": "track",
+      "author": "shin956, Garitt Gibsn, Errol Prefet",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:32:28Z",
+      "line": "Autódromo Hermanos Rodríguez - Formula E Circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mexico-eprix-season5/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-mexico-eprix-season5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mexico-eprix-season5/asw-mexico-eprix-season5.zip",
+          "size": 104832042,
+          "sha256": "5a99feab2691f8504b92882922d16fa8b091a2b0e60f5ff9f7d705a21c40c324"
+        }
+      ],
+      "size": 315022513,
+      "inside": [
+        "mexico_eprix_s5"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gt4-home",
       "name": "GT4 Home",
       "kind": "track",
