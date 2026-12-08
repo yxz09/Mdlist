@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gr-yaris-rz-no-hesi-realistic-x-adro",
+      "name": "Toyota GR Yaris RZ | No Hesi Realistic x ADRO",
+      "kind": "car",
+      "author": "TimTheSpy, No Hesi, Hugo",
+      "version": "30.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:28:09Z",
+      "line": "v30.0.1 by ACTK (Decrypted and Unlocked) EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. The GR Yaris RZ feels like Toyota built a rally homologation special and accidentally gave it license plates. Its turbocharged…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-yaris-rz-no-hesi-realistic-x-adro/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr-yaris-rz-no-hesi-realistic-x-adro.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-yaris-rz-no-hesi-realistic-x-adro/asw-toyota-gr-yaris-rz-no-hesi-realistic-x-adro.zip",
+          "size": 56781508,
+          "sha256": "8d81aae74f69de8fbe9b5c6abacf773f74c5a7a3744c9a131581af4359c0bfce"
+        }
+      ],
+      "size": 164192169,
+      "inside": [
+        "nohesi_realistic_toyota_yaris_gr"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "nissan-skyline-gtr-r34-v-spec-zedit",
       "name": "Nissan Skyline GTR R34 V-Spec zEdit",
       "kind": "car",
