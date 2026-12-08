@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "port-kingsley-street-circuit",
+      "name": "Port Kingsley Street Circuit",
+      "kind": "track",
+      "author": "Tory",
+      "version": "0.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:07:31Z",
+      "line": "",
+      "description": "Winding through high-rises and financial buildings, the layout combines long, high-speed straights with heavy-braking zones, technical kerb-striking chicanes, and unforgiving 90-degree street corners. It is engineered to reward brave late-brakers and punish any slip-up against…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/port-kingsley-street-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-port-kingsley-street-circuit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/port-kingsley-street-circuit/asw-port-kingsley-street-circuit.zip",
+          "size": 138035865,
+          "sha256": "8af4e3aa019d36491c7fb21fe8fc33f94e934c8258eb505ea6065ad5a8a0a877"
+        }
+      ],
+      "size": 252397392,
+      "inside": [
+        "streetcircuit - Copy"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "the-springs-2",
       "name": "The Springs",
       "kind": "track",
