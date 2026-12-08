@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "melbourne-street-circuit",
+      "name": "Melbourne Street Circuit",
+      "kind": "track",
+      "author": "Gokuthekiller, Firemonkeys",
+      "version": "0.7",
+      "added": "2026-12-08",
+      "published": "2026-12-08T15:14:34Z",
+      "line": "Assetto Corsa track — Melbourne, Australia | 2.7 km | 22 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/melbourne-street-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-melbourne-street-circuit.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/melbourne-street-circuit/asw-melbourne-street-circuit.rar",
+          "size": 73081582,
+          "sha256": "cf9d736ce38dcca5a8ecd57df47b38954a1c9f06f1634870125b46f0e4f12378"
+        }
+      ],
+      "size": 135407387,
+      "inside": [
+        "rr3_melbourne"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "brno-circuit-remaster",
       "name": "Brno Circuit Remaster",
       "kind": "track",
