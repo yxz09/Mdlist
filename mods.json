@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "cord-812-sc-phaeton-1937",
+      "name": "Cord 812 SC Phaeton 1937",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:50:37Z",
+      "line": "1937 Cord 812 Supercharged Phaeton, Gordon Buehrig's front-wheel-drive 'coffin nose'. Lycoming V8, 288.6 cu in, Schwitzer-Cummins centrifugal supercharger: 170 bhp at 3500 rpm, 260 lb-ft at 2200. Four-speed gearbox ahead of the engine with the Bendix Electric Hand pre-selector…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cord-812-sc-phaeton-1937/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cord-812-sc-phaeton-1937.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cord-812-sc-phaeton-1937/asw-cord-812-sc-phaeton-1937.zip",
+          "size": 29803962,
+          "sha256": "a98824fb7c204c896d9197e986e817b142a27ba5d28235f8cecf024f23b6de73"
+        }
+      ],
+      "size": 46938540,
+      "inside": [
+        "cord_812_phaeton_1937"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "nissan-silvia-s15-varietta-diana",
       "name": "Nissan Silvia S15 Varietta Diana",
       "kind": "car",
