@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcourse",
+      "name": "dcourse",
+      "kind": "track",
+      "author": "Markus",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:35:07Z",
+      "line": "Meihan D course tafa",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcourse/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dcourse.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcourse/asw-dcourse.zip",
+          "size": 214183516,
+          "sha256": "7f898aad60b1888f0f16a859e8f06fcae0198646ea3b24c3da02ffe43cdb3242"
+        }
+      ],
+      "size": 235901182,
+      "inside": [
+        "dcourse"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "vdnz-pukekohe",
       "name": "VDNZ Pukekohe",
       "kind": "track",
