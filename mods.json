@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-revuelto-sv-2027",
+      "name": "Lamborghini Revuelto SV 2027",
+      "kind": "car",
+      "author": "conversion",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:52:57Z",
+      "line": "Lamborghini Revuelto SV (2027), série limitée à 1963 exemplaires présentée à Monterey 2026. V12 6,5 l atmosphérique (9500 tr/min) + trois moteurs électriques, batterie 7,3 kWh : 1065 ch et 1425 Nm combinés, boîte double embrayage 8 rapports, transmission intégrale. Aileron…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-revuelto-sv-2027/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-revuelto-sv-2027.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-revuelto-sv-2027/asw-lamborghini-revuelto-sv-2027.rar",
+          "size": 40442029,
+          "sha256": "35842b69c8c697a87cf45cf41cb421269233bd47eb7b71249c01dd132988e987"
+        }
+      ],
+      "size": 89157793,
+      "inside": [
+        "lamborghini_revuelto_sv"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "bugatti-tourbillon-3",
       "name": "Bugatti Tourbillon",
       "kind": "car",
