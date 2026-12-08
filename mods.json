@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "col-de-la-bonette-saint-etienne-de-tinee-jausiers",
+      "name": "Col de la Bonette - Saint-Etienne-de-Tinee - Jausiers",
+      "kind": "track",
+      "author": "Road2Nowhere",
+      "version": "0.9.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:44:51Z",
+      "line": "",
+      "description": "The Col de la Bonette road (D902 / M2205) between Jausiers (1,212 m) and Saint-Etienne-de-Tinee (1,195 m) over the 2,712 m Col de la Bonette-Restefond, among the highest paved passes in Europe: 46.5 km of hairpins, alpine meadows, scree and larch forest. Built from IGN LiDAR…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/col-de-la-bonette-saint-etienne-de-tinee-jausiers/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-col-de-la-bonette-saint-etienne-de-tinee-jausiers.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/col-de-la-bonette-saint-etienne-de-tinee-jausiers/asw-col-de-la-bonette-saint-etienne-de-tinee-jausiers.zip",
+          "size": 1036644073,
+          "sha256": "7c50146931d86a91b7c52e0843e5e059952b65000c3e009e8a135efc38a7beb9"
+        }
+      ],
+      "size": 1564800635,
+      "inside": [
+        "bonette"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "zalec-super-special-2026",
       "name": "Zalec Super Special 2026",
       "kind": "track",
