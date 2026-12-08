@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "technoring-circuit-v25",
+      "name": "Technoring circuit v2.5",
+      "kind": "track",
+      "author": "See NOTICES.txt",
+      "version": "2.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:33:41Z",
+      "line": "",
+      "description": "Technoring circuit v2.5. Circuit for Assetto Corsa. Replay camera sets: F3. Local and personal use; see NOTICES.txt.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/technoring-circuit-v25/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-technoring-circuit-v25.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/technoring-circuit-v25/asw-technoring-circuit-v25.zip",
+          "size": 795357224,
+          "sha256": "7ed8a048669aa12f98a99f98181c6f467ef26894c2e525aa36c55b4cc34aa546"
+        }
+      ],
+      "size": 1601925371,
+      "inside": [
+        "technoring_v2_5"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nord-norsk-trafikksenter",
       "name": "Nord-Norsk Trafikksenter",
       "kind": "track",
