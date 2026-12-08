@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "circuito-vasco-sameiro",
+      "name": "Circuito Vasco Sameiro",
+      "kind": "track",
+      "author": "AllAlongTheRacetrack",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:30:30Z",
+      "line": "Formula 1 TAP Air Portugal Portuguese Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/circuito-vasco-sameiro/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-circuito-vasco-sameiro.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/circuito-vasco-sameiro/asw-circuito-vasco-sameiro.7z",
+          "size": 238007429,
+          "sha256": "21819475814c70cf0c7489f1b34cbc88d3a6d4bf22ec879b47968180c976970a"
+        }
+      ],
+      "size": 530360483,
+      "inside": [
+        "braga_sameiro"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "londrina-kart-1",
       "name": "Londrina Kart",
       "kind": "track",
