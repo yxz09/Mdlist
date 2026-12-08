@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bluemax-kart-club-long-fwd",
+      "name": "Bluemax Kart Club",
+      "kind": "track",
+      "author": "Nukedrop",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:19:34Z",
+      "line": "Bluemax Circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bluemax-kart-club-long-fwd/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-bluemax-kart-club-long-fwd.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bluemax-kart-club-long-fwd/asw-bluemax-kart-club-long-fwd.zip",
+          "size": 571938722,
+          "sha256": "81df8b1b2575c9eb60e7ea9a81f0fb6ffcf847957241e6b260b01bd67e2b9bcf"
+        }
+      ],
+      "size": 883644330,
+      "inside": [
+        "nd_bluemax"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lubbock",
       "name": "Lubbock",
       "kind": "track",
