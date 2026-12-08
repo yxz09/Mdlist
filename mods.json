@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "maggiora-2010",
+      "name": "Maggiora 2010",
+      "kind": "car",
+      "author": "Autocross Italia, Marco Ruga",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:58:23Z",
+      "line": "Autodromo Pragiarolo, Maggiora (NO): lo storico circuito di autocross piemontese, ricostruito per Assetto Corsa nella configurazione 2010.<br><br>Tracciato in terra di circa 935 m, largo in media 12 m, con rettilineo di partenza, curve rialzate e scarpate rifinite, paddock con…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/maggiora-2010/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-maggiora-2010.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/maggiora-2010/asw-maggiora-2010.zip",
+          "size": 165409416,
+          "sha256": "58a28e9311cb3e54db8be4fec1ed192e52e8e610abee34fa685452069d1d1b7c"
+        }
+      ],
+      "size": 270488384,
+      "inside": [
+        "maggiora_2010"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "yk-open-layout",
       "name": "YK Open Layout",
       "kind": "car",
