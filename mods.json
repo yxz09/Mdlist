@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "queensland-race-way",
+      "name": "Queensland Race Way",
+      "kind": "car",
+      "author": "FrostiesUnited",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:52:00Z",
+      "line": "You Make The Rules Brother - Thank You For Supporting My Mods!",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/queensland-race-way/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-queensland-race-way.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/queensland-race-way/asw-queensland-race-way.zip",
+          "size": 555653260,
+          "sha256": "38fa7f40ffbc0e35a9239d1f9a8930ae024e5a9e6b65f760c3d8d61f5369c89d"
+        }
+      ],
+      "size": 576188021,
+      "inside": [
+        "QLD_RaceWay_FrostiesUnited"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "autodromo-santiago-yaco-guarnieri-v014",
       "name": "Autódromo Santiago Yaco Guarnieri (v0.14)",
       "kind": "car",
