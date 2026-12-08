@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "kartodromo-de-tapia-gp",
+      "name": "Kartodromo de Tapia GP",
+      "kind": "track",
+      "author": "mdejota, valdepares01",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:17:21Z",
+      "line": "Circuito de Alquiler",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kartodromo-de-tapia-gp/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kartodromo-de-tapia-gp.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kartodromo-de-tapia-gp/asw-kartodromo-de-tapia-gp.zip",
+          "size": 212149882,
+          "sha256": "23e317a822f51451ba0250ba6524d4748c6626f0e77710df2e5c2d597cd4e5a8"
+        }
+      ],
+      "size": 475028341,
+      "inside": [
+        "kartodromo_de_tapia"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nexxus-drako-autodrome",
       "name": "Nexxus Drako Autodrome",
       "kind": "track",
