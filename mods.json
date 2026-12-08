@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "olenovo-pass",
+      "name": "Olenovo Pass",
+      "kind": "track",
+      "author": "_viguro_",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:15:02Z",
+      "line": "Olenovo Pass, Zakarpattia, Ukraine",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/olenovo-pass/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-olenovo-pass.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/olenovo-pass/asw-olenovo-pass.zip",
+          "size": 125795584,
+          "sha256": "8b8ffa47e03d4189e7ecc6331787af9cbc3f0f921f8899d3b5390fd375df8aeb"
+        }
+      ],
+      "size": 235453777,
+      "inside": [
+        "olenovo_pass"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kf1-kranji",
       "name": "KF1 Kranji",
       "kind": "track",
