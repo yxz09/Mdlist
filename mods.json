@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-huracan-stj-no-hesi-spec",
+      "name": "Lamborghini Huracán STJ | No Hesi Spec",
+      "kind": "car",
+      "author": "No Hesi, TimTheSpy, Hugo",
+      "version": "20",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:51:02Z",
+      "line": "EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. The No Hesi Spec Lamborghini Huracán STJ, 3D modeled by TimTheSpy, takes the final and most focused evolution of the Huracán formula and pushes it toward the kind of…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-huracan-stj-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-huracan-stj-no-hesi-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-huracan-stj-no-hesi-spec/asw-lamborghini-huracan-stj-no-hesi-spec.7z",
+          "size": 111754358,
+          "sha256": "9c9a7c8ed97404b9817faabd4d7a020167cc5113cc0b917bd98c35762c1593ca"
+        }
+      ],
+      "size": 297120086,
+      "inside": [
+        "nohesi_lamborghini_huracan_stj"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bmw-m3-g80-lci-no-hesi-realistic-x-adro-v2",
       "name": "BMW M3 G80 LCI | No Hesi Realistic x ADRO V2",
       "kind": "car",
