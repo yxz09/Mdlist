@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "redbull-carpark",
+      "name": "REDBULL CARPARK",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:16:07Z",
+      "line": "Assetto Corsa track — LEFKOSIA, Cyprus | N/A | 30 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/redbull-carpark/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-redbull-carpark.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/redbull-carpark/asw-redbull-carpark.rar",
+          "size": 522575882,
+          "sha256": "0125dbda9ca8d46c9b430fd3df76c043f140a0f20870ab0971ff3b82d2b9b987"
+        }
+      ],
+      "size": 1056723492,
+      "inside": [
+        "REDBULL CARPARK CYPRUS 2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nuerburgring-gp-no-arena",
       "name": "Nürburgring GP",
       "kind": "track",
