@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fcl-showroom",
+      "name": "FCL SHOWROOM",
+      "kind": "track",
+      "author": "MacedoSTI",
+      "version": "photo",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:48:03Z",
+      "line": "https://www.patreon.com/MacedoSTI https://discord.gg/2N5KThWw7F",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fcl-showroom/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fcl_showroom.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fcl-showroom/asw-fcl_showroom.rar",
+          "size": 265941379,
+          "sha256": "2606d362ca1ea8c228c04aa7211949e78972b1e764b128e0b335557338921166"
+        }
+      ],
+      "size": 295129034,
+      "inside": [
+        "fcl_showroom"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "hakone-touge-pub-downhill",
       "name": "Hakone Touge PUB Downhill",
       "kind": "track",
