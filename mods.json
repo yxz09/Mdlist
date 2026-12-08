@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "wild-stallions-1968-dart-hemi-super-stock-zedit",
+      "name": "Wild Stallions 1968 Dart Hemi Super Stock zEdit",
+      "kind": "car",
+      "author": "Uncle M",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:37:14Z",
+      "line": "A limited option for 1968 only, code L023, were the Hurst-reworked Hemi Darts, using the 426 Hemi engine. These special models (only 80 were made) were created strictly for drag racing, and included a non-warranty disclaimer. On February 20, 1968, corporate headquarters in…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/wild-stallions-1968-dart-hemi-super-stock-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-wild-stallions-1968-dart-hemi-super-stock-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/wild-stallions-1968-dart-hemi-super-stock-zedit/asw-wild-stallions-1968-dart-hemi-super-stock-zedit.zip",
+          "size": 78539455,
+          "sha256": "384e8c7555444d0d60931ff015cb7462d6593b7f76bcd06e8bfabc927dbac2f8"
+        }
+      ],
+      "size": 213102268,
+      "inside": [
+        "wild_stallions_68_dodge_dart_hemi_zEdit"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "toyota-gr-yaris-rz-no-hesi-spec",
       "name": "Toyota GR Yaris RZ | No Hesi Spec",
       "kind": "car",
