@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "clapped-out-commys-sydney-mccars-creek-road",
+      "name": "Clapped Out Commys Sydney Mccars Creek Road",
+      "kind": "car",
+      "author": "DT Precision",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:54:14Z",
+      "line": "Assetto Corsa track — Sydney, Australia | 16.0 km | 22 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/clapped-out-commys-sydney-mccars-creek-road/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-clapped-out-commys-sydney-mccars-creek-road.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/clapped-out-commys-sydney-mccars-creek-road/asw-clapped-out-commys-sydney-mccars-creek-road.rar",
+          "size": 47346880,
+          "sha256": "999cbd6c4c3a4df6d30733d3d0a4094b58a1ffb301314ac71ebbd212f92bde4e"
+        }
+      ],
+      "size": 52202616,
+      "inside": [
+        "Clapped Out Commys Sydney Mccars Creek Road"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "cottercatchment-frostiesunited",
       "name": "Cotter Catchment Frosties United",
       "kind": "car",
