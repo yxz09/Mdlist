@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-ss-erdmann-rossi-1930",
+      "name": "Mercedes-Benz SS Erdmann & Rossi 1930",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:29:52Z",
+      "line": "Mercedes-Benz SS (W 06) Sport Roadster, coachwork by Erdmann & Rossi, Berlin-Halensee - after chassis 36348, built in 1930 as a two-seat works racer, rebodied by Erdmann & Rossi in 1934 and Best of Show at Pebble Beach in 2001. M 06 7.1 litre SOHC six with the Roots blower: 170…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-ss-erdmann-rossi-1930/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-ss-erdmann-rossi-1930.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-ss-erdmann-rossi-1930/asw-mercedes-benz-ss-erdmann-rossi-1930.zip",
+          "size": 52487743,
+          "sha256": "2f1fad10eb57f74a0e1bf1441738619f550ab10268d2d15968dc275c53ce7bc6"
+        }
+      ],
+      "size": 84407347,
+      "inside": [
+        "mercedes_benz_ss_er_1930"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "peugeot-905-1990",
       "name": "Peugeot 905 1990",
       "kind": "car",
