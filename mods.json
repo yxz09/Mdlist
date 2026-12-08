@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "monzaretro",
+      "name": "Monza Retro",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:54:28Z",
+      "line": "MonzaRetro",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/monzaretro/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-monzaretro.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/monzaretro/asw-monzaretro.7z",
+          "size": 61655667,
+          "sha256": "d318f6e413c07ee8687a8221eda00f289d66355a6e257fe90b3545983a211ca3"
+        }
+      ],
+      "size": 210367804,
+      "inside": [
+        "monzaretro"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "litzos",
       "name": "Litzos",
       "kind": "track",
