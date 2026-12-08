@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "traffic-test",
+      "name": "Traffic Test",
+      "kind": "track",
+      "author": "JWL",
+      "version": "dev",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:48:04Z",
+      "line": "Test track for traffic.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/traffic-test/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-traffic-test.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/traffic-test/asw-traffic-test.zip",
+          "size": 15634022,
+          "sha256": "ca6f14edbf1a9ea9edd257d090d52c5ba9b31b874d9b677c7efe301a1644d657"
+        }
+      ],
+      "size": 63522735,
+      "inside": [
+        "traffic_test"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gimli-modernized-reverse",
       "name": "Gimli Modernized",
       "kind": "track",
