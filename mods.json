@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-shelby-mustang-gt500-eleanor-2015",
+      "name": "Ford Shelby Mustang GT500 Eleanor 2015",
+      "kind": "car",
+      "author": "AssettoCorsaMods",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:42:57Z",
+      "line": "Si te gustan mis trabajos y quieres donar algo para un cafe, se agradece! Link paypal: paypal.me/assettocorsamods Link instragram https://www.instagram.com/assettocorsamods Update 1.0.1 by ModsPalace: • Decrypted .kn5 • Added AO Skins • Added COCKPIT_HR • Added LODs • Added…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-shelby-mustang-gt500-eleanor-2015/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-shelby-mustang-gt500-eleanor-2015.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-shelby-mustang-gt500-eleanor-2015/asw-ford-shelby-mustang-gt500-eleanor-2015.7z",
+          "size": 54186173,
+          "sha256": "492785a483317e350682380ecebe75bce21f91c25cbfd74063c6c1a872bbf825"
+        }
+      ],
+      "size": 164435290,
+      "inside": [
+        "ford_mustang_gt500_2015"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "mercedes-benz-amg-gtr-2017-2",
       "name": "Mercedes-Benz AMG GTR 2017",
       "kind": "car",
