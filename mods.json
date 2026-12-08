@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "vdnz-round-3-taupo",
+      "name": "VDNZ - Round 3 - TAUPO",
+      "kind": "track",
+      "author": "Bohdi Motosport, VDNZ 2026",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:55:06Z",
+      "line": "",
+      "description": "rFactor conversion\n\nThis track is made for VDNZ 2026 Virtual Championship\n\nOwner of the track Kieren Johansen Owner of VDNZ",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/vdnz-round-3-taupo/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-vdnz-round-3-taupo.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/vdnz-round-3-taupo/asw-vdnz-round-3-taupo.rar",
+          "size": 167501379,
+          "sha256": "fb6c08d57cecb01d6dfeb77d0a18bcd4943b7f297ddf14aee64a71bf07a849c4"
+        }
+      ],
+      "size": 479160778,
+      "inside": [
+        "vdnz_taupo_track3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "road-america-2000s",
       "name": "Road America 2000's",
       "kind": "track",
