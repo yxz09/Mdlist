@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "kigaliring-1",
+      "name": "KigaliRing",
+      "kind": "track",
+      "author": "AllAlongTheRacetrack",
+      "version": "2.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:22:16Z",
+      "line": "Formula 1 Terracom Rwanda Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kigaliring-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kigaliring-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kigaliring-1/asw-kigaliring-1.7z",
+          "size": 287253468,
+          "sha256": "34f5d2ab1faac2acf1fa50b227b644f38aeeca2824a1964801a83dcf1544d176"
+        }
+      ],
+      "size": 763838351,
+      "inside": [
+        "KigaliRing"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "monza-2011",
       "name": "Monza 2011",
       "kind": "track",
