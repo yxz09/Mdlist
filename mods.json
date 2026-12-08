@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "midfield-raceway",
+      "name": "Midfield Raceway",
+      "kind": "track",
+      "author": "Steel Racing­",
+      "version": "0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:22:19Z",
+      "line": "Gran Turismo 6 Track Credits: ExtConfig by Steel",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/midfield-raceway/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-midfield-raceway.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/midfield-raceway/asw-midfield-raceway.zip",
+          "size": 48035278,
+          "sha256": "e3aaf640b25ab15a99e9202ad6333c7a176d907c6b12899d4b00de46015f1d27"
+        }
+      ],
+      "size": 73676134,
+      "inside": [
+        "st_midfield"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chuckwalla-lidar-ccw",
       "name": "Chuckwalla LiDAR",
       "kind": "track",
