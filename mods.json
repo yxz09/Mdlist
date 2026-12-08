@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "gt-highlands-powered-by-scalex-digital",
+      "name": "GT Highlands Powered by ScaleX Digital",
+      "kind": "track",
+      "author": "Exodus14913",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:35:04Z",
+      "line": "Assetto Corsa track — GT Highland, Malaysia | 23.0 km | 41 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gt-highlands-powered-by-scalex-digital/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-gt-highlands-powered-by-scalex-digital.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gt-highlands-powered-by-scalex-digital/asw-gt-highlands-powered-by-scalex-digital.7z",
+          "size": 1799869783,
+          "sha256": "9fe29663fce36f89d9750208f7d2a927344346ec3bbc7b88c318f6b768733d77"
+        }
+      ],
+      "size": 2134125802,
+      "inside": [
+        "exo_gh"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "myoukousan",
       "name": "myoukousan",
       "kind": "track",
