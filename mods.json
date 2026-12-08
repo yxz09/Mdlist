@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-458-gt2-zedit",
+      "name": "Ferrari 458 GT2 zEdit",
+      "kind": "car",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:52:01Z",
+      "line": "The 458 garnered a plethora of victories in its first two racing seasons: from the 24 Hours of Le Mans to the Teams and Constructors' titles in the likes of the Le Mans Series, the International Le Mans Cup and the FIA World Endurance Championship. It also delivered Drivers'…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-458-gt2-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-458-gt2-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-458-gt2-zedit/asw-ferrari-458-gt2-zedit.zip",
+          "size": 65032583,
+          "sha256": "099898d2ed16717165e634b4f18e1cedb8c7c6bab206d334ecf0127e22555922"
+        }
+      ],
+      "size": 237881786,
+      "inside": [
+        "ferrari_458_gt2_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "lamborghini-huracan-stj-no-hesi-spec",
       "name": "Lamborghini Huracán STJ | No Hesi Spec",
       "kind": "car",
