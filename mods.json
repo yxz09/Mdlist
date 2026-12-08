@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "motopark-torun",
+      "name": "Motopark Toruń",
+      "kind": "track",
+      "author": "@krstgp, Claude",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:02:23Z",
+      "line": "",
+      "description": "Autorzy: @krstgp oraz Claude. Pomysł wziął się z jazdy po prawdziwym torze MotoPark Toruń. W symulatorze nie dało się go przejechać, więc powstał od zera z danych dostępnych w internecie i jest odwzorowany tak wiernie, jak się dało. Kształt i wysokości pochodzą ze skanowania…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/motopark-torun/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-motopark-torun.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/motopark-torun/asw-motopark-torun.zip",
+          "size": 113499771,
+          "sha256": "cc428b488232c7a563528ee7ffdaf11b483b328ac8fa056b7f35b91e6e083da4"
+        }
+      ],
+      "size": 392218161,
+      "inside": [
+        "motopark_torun"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mexico-2026",
       "name": "Mexico 2026",
       "kind": "track",
