@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "adelaide-street-circuit-1985-1993",
+      "name": "Adelaide Street Circuit 1985 - 1993",
+      "kind": "track",
+      "author": "Carrera.4, dmarques, shin956, AC",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:22:30Z",
+      "line": "1985 Australian Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/adelaide-street-circuit-1985-1993/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-adelaide-street-circuit-1985-1993.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/adelaide-street-circuit-1985-1993/asw-adelaide-street-circuit-1985-1993.zip",
+          "size": 196212307,
+          "sha256": "2b1d74b463c2b737754b807cbcbf939ec250cf2657dafd359e4aed3d275921ce"
+        }
+      ],
+      "size": 515249422,
+      "inside": [
+        "adelaide_1985"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "detroit-street-circuit-1991-1",
       "name": "Detroit Street Circuit 1991",
       "kind": "track",
