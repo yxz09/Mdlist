@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "speed-vegas-2025",
+      "name": "Speed Vegas 2025",
+      "kind": "track",
+      "author": "[email protected], Gogol",
+      "version": "17.6",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:23:40Z",
+      "line": "",
+      "description": "Replica based on the original SpeedVegas track near Las Vegas.\n\nYou can race Ferraris, Lamborghinis, McLaren, Porsche more supercars on this racetrack. Its a real great track to test your cars or to have fun in a multiplayer race (max. 10 cars).",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/speed-vegas-2025/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-speed-vegas-2025.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/speed-vegas-2025/asw-speed-vegas-2025.zip",
+          "size": 235637731,
+          "sha256": "84d87bb9a73f76a424cbf16af9d8a7436637355bc491ebd22d106979c5e9fe0c"
+        }
+      ],
+      "size": 547442070,
+      "inside": [
+        "speedvegas_2025_v17.6"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "midfield-raceway",
       "name": "Midfield Raceway",
       "kind": "track",
