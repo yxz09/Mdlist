@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "california-highway",
+      "name": "california-highway",
+      "kind": "track",
+      "author": "SMS, Reboot Team",
+      "version": "1.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:11:40Z",
+      "line": "california highway",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/california-highway/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-pack-california-highway.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/california-highway/asw-pack-california-highway.7z",
+          "size": 394150400,
+          "sha256": "cf763bdf61d4251992e78a188830f50eaaff6a44db032d2accdacb957a764cbb"
+        }
+      ],
+      "size": 1143802242,
+      "inside": [
+        "rt_california_highway"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "fdr-traffic-day",
       "name": "fdr-traffic-day",
       "kind": "track",
