@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "autodromo-santiago-yaco-guarnieri-v014",
+      "name": "Autódromo Santiago Yaco Guarnieri (v0.14)",
+      "kind": "car",
+      "author": "datos © colaboradores de OpenStreetMap, Airbits",
+      "version": "0.14",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:49:48Z",
+      "line": "Resistencia, Chaco. Basado en OpenStreetMap.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/autodromo-santiago-yaco-guarnieri-v014/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-autodromo-santiago-yaco-guarnieri-v014.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/autodromo-santiago-yaco-guarnieri-v014/asw-autodromo-santiago-yaco-guarnieri-v014.rar",
+          "size": 22247989,
+          "sha256": "e034499525df02ef73325901dca6f31402d44e02718dece11e2d2164da18beab"
+        }
+      ],
+      "size": 71369337,
+      "inside": [
+        "yaco_guarnieri"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "forest-brothers",
       "name": "Forest Brothers",
       "kind": "car",
