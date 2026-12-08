@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "circuito-porto",
+      "name": "Circuito Porto",
+      "kind": "track",
+      "author": "Nikko",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:09:58Z",
+      "line": "",
+      "description": "Fictional Janky Street Circuit in Porto Portugal. Some very fast sections with not a lot of runoff. Kerbs that unsettle the car, and not so bright lights. The flow is very fun in the right formula style car but punishing at the same time. Spent a lot of time decorating the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/circuito-porto/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-circuito-porto.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/circuito-porto/asw-circuito-porto.7z",
+          "size": 137059278,
+          "sha256": "e558e404c08e627c2de39477b31a9f1af73dfdf88de4adbd12eaff6b85016ba5"
+        }
+      ],
+      "size": 555740055,
+      "inside": [
+        "circuito_porto"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "circuito-de-madrid-short",
       "name": "Circuito de Madrid short",
       "kind": "track",
