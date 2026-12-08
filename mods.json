@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bswz-toyota-corolla-sr5-zedit",
+      "name": "Toyota Corolla SR5 zEdit || BSWZ ||",
+      "kind": "car",
+      "author": "乃丂山乙 I ᴜᴢɪ-ᴛᴏʏ",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:11:32Z",
+      "line": "██████╗ ██████╗ ██╗ ██╗ ███████╗ ██╔════██╗ ██╔══════╝ ██║ ██║ ╚═════███╔╝ ██████╔╝ ██████╗ ██║ █╗ ██║ ███╔╝ 𝐁𝐑𝐎𝐓𝐇𝐄𝐑𝐒 𝐒𝐈𝐃𝐄 𝐖𝐀𝐘𝐙 ██╔════██╗ ╚══════██║ ██║ ███╗ ██║ ███╔╝ ██████╔╝ ██████║ ╚███ ╔███╔╝ ███████╗ 𝐏𝐇𝐘𝐒𝐈𝐂 𝐁𝐘 乃丂山乙 I ᴜᴢɪ ╚══════════╝ ╚══════════╝ ╚════╝ ╚═════╝…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bswz-toyota-corolla-sr5-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bswz-toyota-corolla-sr5-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bswz-toyota-corolla-sr5-zedit/asw-bswz-toyota-corolla-sr5-zedit.zip",
+          "size": 365318778,
+          "sha256": "369e6cc69f9afca059363981e9ac92cb8782e56c01616dd19399f8d602902346"
+        }
+      ],
+      "size": 728848232,
+      "inside": [
+        "bswz_toyota_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "chevrolet-comodoro-90-turbinado-zedit",
       "name": "Chevrolet Comodoro 90 Turbinado zEdit",
       "kind": "car",
