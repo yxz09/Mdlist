@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "asuka-battle-lost-village",
+      "name": "Asuka Battle - Lost Village",
+      "kind": "track",
+      "author": "Gokuthekiller",
+      "version": "0.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:25:55Z",
+      "line": "",
+      "description": "The racetrack begins at a forested area with the finish line located there. The first right turn is towards a rural village and is rather sharp. At the village, the racers will pass through another sharp turn but to the left this time and is also covered by dirt instead of…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/asuka-battle-lost-village/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-asuka-battle-lost-village.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/asuka-battle-lost-village/asw-asuka-battle-lost-village.rar",
+          "size": 13077664,
+          "sha256": "d126d5ba309472d9ec8c098b57780362c9b87eff3777d26f7fdf90485418f759"
+        }
+      ],
+      "size": 35277534,
+      "inside": [
+        "asuka_battle"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "stage",
       "name": "Stage",
       "kind": "track",
