@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "crequy-stmichel-sous-bois",
+      "name": "Crequy-StMichel sous bois",
+      "kind": "track",
+      "author": "JCRR",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:59:27Z",
+      "line": "Created by JCRR",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/crequy-stmichel-sous-bois/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-crequy-stmichel-sous-bois.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/crequy-stmichel-sous-bois/asw-crequy-stmichel-sous-bois.7z",
+          "size": 1151824072,
+          "sha256": "a216ac859b48baf16d47a2102157f44e5a509e66a99986aab15ee398416cce56"
+        }
+      ],
+      "size": 2910943723,
+      "inside": [
+        "crequy"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nord-norsk-trafikksenter-as",
       "name": "Nord-Norsk Trafikksenter AS",
       "kind": "track",
