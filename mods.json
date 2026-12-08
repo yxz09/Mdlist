@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "odessariviera-by-kamikaze-design",
+      "name": "OdessaRiviera By Kamikaze design",
+      "kind": "track",
+      "author": "Kamikaze_design",
+      "version": "beta 0.8",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:46:00Z",
+      "line": "",
+      "description": "OdessaRiviera_By_Kamikaze_design\nТРЦ «Рів'єра» 3-й раунд Всеукраїнської серії з дрифту Open DRIFT.UA",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/odessariviera-by-kamikaze-design/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-odessariviera_by_kamikaze_design.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/odessariviera-by-kamikaze-design/asw-odessariviera_by_kamikaze_design.rar",
+          "size": 144975753,
+          "sha256": "1c4fc9ac9227a14e75ea158d948b204c12d245ec7d715d8c306f52630af7c895"
+        }
+      ],
+      "size": 434869341,
+      "inside": [
+        "OdessaRiviera_By_Kamikaze_design"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "col-de-la-bonette-saint-etienne-de-tinee-jausiers",
       "name": "Col de la Bonette - Saint-Etienne-de-Tinee - Jausiers",
       "kind": "track",
