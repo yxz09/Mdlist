@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bernring",
+      "name": "BernRing",
+      "kind": "track",
+      "author": "greasedpretzel",
+      "version": "5.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:23:17Z",
+      "line": "Mountain Grand Prix circuit in the Canton of Bern",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bernring/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-bernring.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bernring/asw-bernring.zip",
+          "size": 378292384,
+          "sha256": "13a88c9240702628378169d45a3cd60b42d675a14facafc255a3c9e34ddeb95a"
+        }
+      ],
+      "size": 748470422,
+      "inside": [
+        "BernRing"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fergdrifts-jackson-speedwaymid-michigan-drift",
       "name": "FergDrifts Jackson SpeedwayMid MIchigan Drift",
       "kind": "track",
