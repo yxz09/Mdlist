@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "circuit-of-the-americas-nascar",
+      "name": "Circuit of The Americas - Nascar",
+      "kind": "track",
+      "author": "Fenryr",
+      "version": "1.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:16:34Z",
+      "line": "Assetto Corsa track — Austin, United States | 3.9 km | 36 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/circuit-of-the-americas-nascar/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-circuit-of-the-americas-nascar.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/circuit-of-the-americas-nascar/asw-circuit-of-the-americas-nascar.zip",
+          "size": 692434827,
+          "sha256": "87c0145f0dce222289235f4fa1b802836ab01579d65372e5a357f86456261efc"
+        }
+      ],
+      "size": 1697002947,
+      "inside": [
+        "fn_cota"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mk-inano-city",
       "name": "mk inano city",
       "kind": "track",
