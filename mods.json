@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-400-hrp-2",
+      "name": "Chevrolet 400 (HRP)",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "6",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:25:30Z",
+      "line": "El Hot Rod Patagónico es una de las categorías más tradicionales y espectaculares del automovilismo zonal en el sur de Argentina, con un fuerte arraigo en ciudades como Comodoro Rivadavia. En este caso me base en una epoca mas actual de la categoria, donde se mezclan las…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-400-hrp-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-400-hrp-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-400-hrp-2/asw-chevrolet-400-hrp-2.rar",
+          "size": 56677767,
+          "sha256": "7c05c693360501c57c6337b4ff4c7a45c2177e7f3fe82e098d9023329ef5773e"
+        }
+      ],
+      "size": 158139753,
+      "inside": [
+        "Stock_Chevy_400"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "maserati-quattroporte-gts-zedit",
       "name": "Maserati Quattroporte GTS zEdit",
       "kind": "car",
