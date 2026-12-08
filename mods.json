@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "backrooms",
+      "name": "Backrooms",
+      "kind": "track",
+      "author": "MacedoSTI",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:26:23Z",
+      "line": "run from a png dude",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/backrooms/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-backrooms.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/backrooms/asw-backrooms.zip",
+          "size": 64015926,
+          "sha256": "457c804c96e977c5cf335a8f681b709ed4343ec17d5243987424fed0cb5339ce"
+        }
+      ],
+      "size": 67530863,
+      "inside": [
+        "lm_backrooms"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "asuka-battle-lost-village",
       "name": "Asuka Battle - Lost Village",
       "kind": "track",
