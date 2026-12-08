@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bdc-street-v4-r32-zedit",
+      "name": "R32 zEdit - BDC - Street v4",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:53:58Z",
+      "line": "- BDC - Street v4 - R32 *Equipped with Android Auto* Extra Options Hazards = Hazards Pop Hood = A Removable Front Bumper = B Strobes = C Engine Maps: Stock = 268HP Tuned = 307HP Race Fuel = 402HP Trvblcoast base model Credits: Degen Drift Co. G-Works TBZ_STYLE GravyGarage DWG…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bdc-street-v4-r32-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bdc-street-v4-r32-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bdc-street-v4-r32-zedit/asw-bdc-street-v4-r32-zedit.zip",
+          "size": 264899482,
+          "sha256": "faef30507dfcf7a13e583ca5793200cdb67f7f4ff8705b4192a0a562d6510408"
+        }
+      ],
+      "size": 1187729326,
+      "inside": [
+        "bdc_streetspec_r32_v4_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "toyota-gt-86-rocket-bunny-2013-red-demon",
       "name": "Toyota GT 86 Rocket Bunny 2013 Red Demon",
       "kind": "car",
