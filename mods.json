@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "imsa-nissan-300zx-gto-1989",
+      "name": "Nissan 300ZX GTO IMSA 1989",
+      "kind": "car",
+      "author": "F302",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:13:37Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/imsa-nissan-300zx-gto-1989/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-imsa-nissan-300zx-gto-1989.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/imsa-nissan-300zx-gto-1989/asw-imsa-nissan-300zx-gto-1989.zip",
+          "size": 133185421,
+          "sha256": "b12ebb45451f31102ab26ea31ba4071c802fd6417906bac4949efaa5e5a60879"
+        }
+      ],
+      "size": 218386259,
+      "inside": [
+        "f302_nissan_300zx_imsa_gto"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "mazda-rx-7-enchanter-1996",
       "name": "Mazda RX-7 Enchanter 1996",
       "kind": "car",
