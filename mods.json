@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "valencia-street-circuit-2",
+      "name": "Valencia Street Circuit",
+      "kind": "track",
+      "author": "unknown",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:46:32Z",
+      "line": "Circuit Urba de Valencia",
+      "files": [
+        {
+          "name": "asw-valencia-street-circuit-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/valencia-street-circuit-2/asw-valencia-street-circuit-2.rar",
+          "size": 92062404,
+          "sha256": "246f51791e4041f83f65d6215f6bb60d46cf06de5eeec8db5e4bd6d855517e87"
+        }
+      ],
+      "size": 230282211,
+      "inside": [
+        "valencia"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "jurby-club-acw",
       "name": "Jurby-Club-ACW",
       "kind": "track",
