@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-corvette-c8-zr1-no-hesi-realistic-1",
+      "name": "Chevrolet Corvette C8 ZR1 | No Hesi Realistic",
+      "kind": "car",
+      "author": "TimTheSpy, Hugo, No Hesi",
+      "version": "20.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:31:41Z",
+      "line": "v20.0.1 by ACTK (Decrypted and Unlocked) Mid-engine balance, American power, and European composure. The C8 ZR1 takes everything the standard Stingray got right and turns it up to eleven. Ini-F’s Realistic Physics give the car a razor-sharp response through the front end and…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c8-zr1-no-hesi-realistic-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-corvette-c8-zr1-no-hesi-realistic-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c8-zr1-no-hesi-realistic-1/asw-chevrolet-corvette-c8-zr1-no-hesi-realistic-1.zip",
+          "size": 100904060,
+          "sha256": "dd6877f1bfb64f2d6694dd4fcdfacfd7a8a9b165e34e743cb2ff0b158f1f99ba"
+        }
+      ],
+      "size": 250243085,
+      "inside": [
+        "nohesi_realistic_chevrolet_c8_zr1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "zc-90s-nissan-sileighty-rps13",
       "name": "Nissan Sileighty (RPS13) #ZC",
       "kind": "car",
