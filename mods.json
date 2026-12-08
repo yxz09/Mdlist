@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "interlagos-national-1",
+      "name": "Interlagos - National",
+      "kind": "track",
+      "author": "VheEth",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:50:41Z",
+      "line": "Autódromo José Carlos Pace",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/interlagos-national-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-interlagos-national-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/interlagos-national-1/asw-interlagos-national-1.rar",
+          "size": 374574963,
+          "sha256": "e29b30a06d0b9cf9b8fbabd6bde7c71fd8ea0d22fe5fae5d746afdc77ce9fc7e"
+        }
+      ],
+      "size": 1031646559,
+      "inside": [
+        "vhe_interlagos"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gpk-sepang",
       "name": "Sepang GPK",
       "kind": "track",
