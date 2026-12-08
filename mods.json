@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1",
+      "name": "Sayrx Bugatti Chiron Mansory | Blacked-out Specs V2",
+      "kind": "car",
+      "author": "Sayrx Performance",
+      "version": "5.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:36:03Z",
+      "line": "---Information-- ☑ RainFX Support. ☑ Mapping Inside/Out. ☑ Refractive Headlights. ☑ LODs for Low-End PC's. ☑ Working Turn Signals. ☑ Wipers Animation. ☑ PBR Materials In/Out. ☑ Ambient Lighting. ☑ Full CSP Showroom Paint Support. ☑ Brake Disk FX.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1/asw-sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1.rar",
+          "size": 51942980,
+          "sha256": "98ce90cc9faec1f700e5beff79b6ff87d3bdfc9aa7bce747e50a7aa6cbc1a275"
+        }
+      ],
+      "size": 189947360,
+      "inside": [
+        "sayrx_bugatti_chiron_mansory"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "cupecita-chevrolet-de-tarducci-2",
       "name": "Cupecita Chevrolet de Tarducci",
       "kind": "car",
