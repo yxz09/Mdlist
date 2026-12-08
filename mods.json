@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "rapla-kardirada",
+      "name": "Rapla Kardirada",
+      "kind": "track",
+      "author": "Hans-Kristen Leet",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:44:28Z",
+      "line": "Rapla Kardirada created with TreCorsa",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rapla-kardirada/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-rapla-kardirada.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rapla-kardirada/asw-rapla-kardirada.zip",
+          "size": 349909045,
+          "sha256": "cdae15c6b1eddedb95c5b8ba6aa416c775d9bb11d1c50fe2dec1de808a287551"
+        }
+      ],
+      "size": 349905607,
+      "inside": [
+        "rapla_kardirada"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "shanghai",
       "name": "Shanghai",
       "kind": "track",
