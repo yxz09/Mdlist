@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "speedvegas-kart-v46",
+      "name": "SpeedVegas Kart v4.6",
+      "kind": "track",
+      "author": "Gogol",
+      "version": "1.0.4.6",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:13:07Z",
+      "line": "",
+      "description": "Kart Track at SpeedVegas in Las Vegas, USA. Please see also my other track \"SpeedVegas\" for cars.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/speedvegas-kart-v46/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-speedvegas-kart-v46.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/speedvegas-kart-v46/asw-speedvegas-kart-v46.zip",
+          "size": 392613689,
+          "sha256": "0b6699862a6a8be395138e28ab9366d0b1e4f0c1c35b642be5a5d6243aa2e24f"
+        }
+      ],
+      "size": 829118633,
+      "inside": [
+        "speedvegas_kart_v4_6"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ledenon-cfd-2026-france-drift-track",
       "name": "Ledenon CFD 2026 (France Drift Track)",
       "kind": "track",
