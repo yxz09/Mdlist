@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "formula-drift-road-atlanta-2026",
+      "name": "Formula Drift Road Atlanta 2026",
+      "kind": "track",
+      "author": "JohnR, Drake Drifts",
+      "version": "0.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:14:26Z",
+      "line": "",
+      "description": "Michelin Raceway Road Atlanta - Round 2 of the 2026 Formula Drift Pro Championship\n\nAll credits for the track model and animations to JohnR777\n- Link to his Ko-Fi Page: https://ko-fi.com/johnr777\n\nCredits to Drake Drifts for the Updated FD 2026 Layout.\n- Find…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/formula-drift-road-atlanta-2026/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-formula-drift-road-atlanta-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/formula-drift-road-atlanta-2026/asw-formula-drift-road-atlanta-2026.zip",
+          "size": 452182843,
+          "sha256": "7c96bbb90c2b8ee06d8ac620ccc0362e2ed00c48fa8d962d24650a6af92732c7"
+        }
+      ],
+      "size": 829007521,
+      "inside": [
+        "fd_road_atlanta_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pace-park-1",
       "name": "Pace Park",
       "kind": "track",
