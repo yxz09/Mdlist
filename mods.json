@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "detroit-street-circuit-1991-1",
+      "name": "Detroit Street Circuit 1991",
+      "kind": "track",
+      "author": "AC, shin956, dmarques, Gulag_Express, Carrera.4",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:19:36Z",
+      "line": "1991 Valvoline Detroit Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1991-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-detroit-street-circuit-1991-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1991-1/asw-detroit-street-circuit-1991-1.zip",
+          "size": 52034878,
+          "sha256": "3eb0192fc1f98cb9787f84edb3700f2fc32488277cdfdad7265cd25fa0b2d9f8"
+        }
+      ],
+      "size": 158813985,
+      "inside": [
+        "detroit_1991"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "detroit-street-circuit-1984-1",
       "name": "Detroit Street Circuit 1984",
       "kind": "track",
