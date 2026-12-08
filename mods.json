@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "zhejiang-ruisu-international-karting-circuit",
+      "name": "Zhejiang Ruisu International Karting Circuit",
+      "kind": "track",
+      "author": "Need, Spin",
+      "version": "0.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:23:49Z",
+      "line": "",
+      "description": "杭州锐速国际卡丁车场 作者: Need For Spin (Jonas Xiao) 杭州锐速国际卡丁车场（室外）坐落于杭州钱塘江南岸水博园东侧 （浙江省杭州市萧山区耕文路1111号） 场地占地40亩，全长约 1.2 km，宽约 10 m，设有高、中、低速共12个弯角，3个重刹点 场馆设有娱乐车、四冲程卡丁车（Honda GX200）、专业二冲程车型（Rotax/GP Max）多种车型, 还配备了专业赛事计时中心、电子旗语灯牌以及专业安全缓存区域。 同时，锐速具备强大的赛事承接能力，周赛、俱乐部杯、耐力赛等真实比赛将在这里常态化上演。 场馆公众号…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zhejiang-ruisu-international-karting-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-zhejiang-ruisu-international-karting-circuit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zhejiang-ruisu-international-karting-circuit/asw-zhejiang-ruisu-international-karting-circuit.zip",
+          "size": 32398165,
+          "sha256": "1d9f8bbaa65729a1af691918492dac8faeaa99153a23935638e9470bb759636d"
+        }
+      ],
+      "size": 55329383,
+      "inside": [
+        "ac_Ruisu"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "suzuka-circuit-west",
       "name": "Suzuka Circuit (West)",
       "kind": "track",
