@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ats-gt",
+      "name": "ATS GT",
+      "kind": "car",
+      "author": "manico, ChatGPT",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:26:43Z",
+      "line": "The ATS GT is an Italian mid-engined grand tourer. Its twin-turbo V8 drives the rear wheels through a seven-speed gearbox. From the driver’s seat, the digital cluster follows engine speed and gear changes. The active rear wing deploys at speed and under braking. This edition…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ats-gt/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ats-gt.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ats-gt/asw-ats-gt.zip",
+          "size": 103725931,
+          "sha256": "fae335ded08a5fa38f3fc8c2584a1fad829cb7e6ba6f1a9c6c7bda63428d21d0"
+        }
+      ],
+      "size": 636980461,
+      "inside": [
+        "manico_ats_gt"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "chevrolet-400-hrp-2",
       "name": "Chevrolet 400 (HRP)",
       "kind": "car",
