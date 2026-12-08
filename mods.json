@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "the-twisted-canyon",
+      "name": "The Twisted Canyon",
+      "kind": "track",
+      "author": "Larry_37",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:11:45Z",
+      "line": "The Twisted Canyon. Designed in Lapwerks: 23 turns, 5.33 km.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/the-twisted-canyon/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-the-twisted-canyon.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/the-twisted-canyon/asw-the-twisted-canyon.zip",
+          "size": 16457811,
+          "sha256": "8269b53aae812b18c562d7b3f0244fb619f7e00defb2dd070345204e34725f71"
+        }
+      ],
+      "size": 56096659,
+      "inside": [
+        "td_the_twisted_canyon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cividale-castelmonte-official-hill-climb",
       "name": "Cividale-Castelmonte Hill Climb",
       "kind": "track",
