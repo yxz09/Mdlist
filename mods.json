@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs7-sportback-1",
+      "name": "Audi RS7 Sportback",
+      "kind": "car",
+      "author": "Aijiyizhihua",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:20:43Z",
+      "line": "The 2022 Audi RS7 is a super-high-performance hatchback that's as audacious as it is luxurious. Puzzled how something so sexy and powerful shares a body style with something as dorky and feeble as a Chevy Spark? Well, as with the A7 and S7 variants that the RS7 is based on…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs7-sportback-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "eca769395a271806d892f0380b443ffb.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs7-sportback-1/eca769395a271806d892f0380b443ffb.7z",
+          "size": 492728671,
+          "sha256": "56fcc8b5a1bb9dc1b8e962f4972d02a841f4c36b0b9774989e95e2d114ea1b1e"
+        }
+      ],
+      "size": 1278811065,
+      "inside": [
+        "aj_audi_rs7_2020"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bmw-m4-gt3-5",
       "name": "BMW M4 GT3",
       "kind": "car",
