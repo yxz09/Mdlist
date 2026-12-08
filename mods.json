@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "i5",
+      "name": "Chehalis-Longview I5",
+      "kind": "track",
+      "author": "Gingy",
+      "version": "1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:42:01Z",
+      "line": "Created By Gingy",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/i5/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-i5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/i5/asw-i5.zip",
+          "size": 1319501203,
+          "sha256": "5f3399f89ce8d0d944505bf598e74c2a3d05cc3de4edaf25bcbb2d242d660955"
+        }
+      ],
+      "size": 1747340015,
+      "inside": [
+        "I5"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "edmonton-city-centre-airport",
       "name": "Edmonton City Centre Airport",
       "kind": "track",
