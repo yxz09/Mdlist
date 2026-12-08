@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "saint-p",
+      "name": "Saint-P",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:19:35Z",
+      "line": "Street Map from CarX! vk.com/unnry_w",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/saint-p/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-saint-p.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/saint-p/asw-saint-p.zip",
+          "size": 114606685,
+          "sha256": "daa34474e43dba24645f2c93c171c13d316830129959b6ef27b3467395de8643"
+        }
+      ],
+      "size": 201582353,
+      "inside": [
+        "SaintP"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "formula-drift-road-atlanta-2025",
       "name": "Formula Drift Road Atlanta 2025",
       "kind": "track",
