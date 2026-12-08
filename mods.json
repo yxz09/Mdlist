@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "grand-prix-2000-ap03",
+      "name": "Prost AP03",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.00",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:51:57Z",
+      "line": "The 2000 FIA Formula One World Championship was the 54th season of FIA Formula One motor racing. It commenced on 12 March and ended on 22 October after seventeen races. Michael Schumacher became Ferrari's first World Drivers' Champion in 21 years, having clinched the Drivers'…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-2000-ap03/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-grand-prix-2000-ap03.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-2000-ap03/asw-grand-prix-2000-ap03.7z",
+          "size": 86362971,
+          "sha256": "43222a20460e723114219114a9b0f39e719b978d55742f97cdf16e391c9c7f4e"
+        }
+      ],
+      "size": 1050948324,
+      "inside": [
+        "gp_2000_ap03"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "honda-civic-si-group-a-1987",
       "name": "Honda Civic Si Group A 1987",
       "kind": "car",
