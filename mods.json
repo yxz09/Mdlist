@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-gt-r-nismo-4",
+      "name": "Nissan GT-R NISMO",
+      "kind": "car",
+      "author": "101 Creative",
+      "version": "1.01",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:26:02Z",
+      "line": "The 2014 Nissan GT-R NISMO is the ultimate high-performance expression of the iconic R35 lineup, engineered by Nissan’s motorsport division to deliver track-tested capability to the street. -Engine & Performance: Under the hood, it features an upgraded 3.8-liter twin-turbo V6…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-nismo-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-gt-r-nismo-4.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-nismo-4/asw-nissan-gt-r-nismo-4.zip",
+          "size": 92264179,
+          "sha256": "bb38d6f2517a9c698ffc693726de124cd8cf06de727f92cfab7f5cd6d33ca55a"
+        }
+      ],
+      "size": 137866592,
+      "inside": [
+        "14_nismo_nissan_gtr"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "grand-prix-1998-tyrrell-026",
       "name": "Tyrrell 026 1998",
       "kind": "car",
