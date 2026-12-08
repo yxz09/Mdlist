@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-competition-kyrex-no-hesi-realistic-1",
+      "name": "BMW M2 Competition Kyrex | No Hesi Realistic",
+      "kind": "car",
+      "author": "No Hesi, Hugo",
+      "version": "5.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:19:59Z",
+      "line": "v5.0.1 by ACTK (Decrypted and Unlocked) This M2 Competition owned by Kyrex and operating within the No Hesi Servers is an automotive masterpiece that combines raw power with precision engineering. This high-performance sports car is a true testament to the art of German…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-competition-kyrex-no-hesi-realistic-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-competition-kyrex-no-hesi-realistic-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-competition-kyrex-no-hesi-realistic-1/asw-bmw-m2-competition-kyrex-no-hesi-realistic-1.zip",
+          "size": 126872356,
+          "sha256": "f51e2328b9e853553895d01ea738ecdbc3ef6ae6d6faec75664c929c23799096"
+        }
+      ],
+      "size": 184593816,
+      "inside": [
+        "nohesi_realistic_bmw_m2_f87_comp_kyrex"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "zc-nissan-silvia-s14",
       "name": "Nissan Silvia S14 #ZC",
       "kind": "car",
