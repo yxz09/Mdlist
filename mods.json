@@ -4,6 +4,51 @@
   "featured": [],
   "mods": [
     {
+      "id": "r3b3ld3-project",
+      "name": "Principaute de Monaco",
+      "kind": "car",
+      "author": "r3b3ld3",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:56:48Z",
+      "line": "Principaute de Monaco",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/r3b3ld3-project/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-r3b3ld3_project.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/r3b3ld3-project/asw-r3b3ld3_project.zip",
+          "size": 439729397,
+          "sha256": "f1a1aca84e794c65364cc52fc8f193edf190e956ac4eeae1a47d6bcddebb19a5"
+        }
+      ],
+      "size": 606276436,
+      "inside": [
+        "abarth500",
+        "bmw_1m",
+        "ferrari_458",
+        "ferrari_laferrari",
+        "ks_alfa_giulia_qv",
+        "ks_audi_r8_plus",
+        "ks_bmw_m4",
+        "ks_ferrari_812_superfast",
+        "ks_lamborghini_aventador_sv",
+        "ks_lamborghini_gallardo_sl",
+        "ks_lamborghini_huracan_performante",
+        "ks_lamborghini_sesto_elemento",
+        "ks_maserati_alfieri",
+        "ks_mclaren_p1",
+        "ks_nissan_gtr",
+        "ks_porsche_911_gt3_rs",
+        "ks_porsche_cayenne",
+        "ks_porsche_panamera",
+        "lotus_exige_s_roadster",
+        "mercedes_sls"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "d4u-garage",
       "name": "D4U Garage",
       "kind": "track",
