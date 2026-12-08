@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-7-enchanter-1996",
+      "name": "Mazda RX-7 Enchanter 1996",
+      "kind": "car",
+      "author": "Clare",
+      "version": "1.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:13:03Z",
+      "line": "v1.4 New Version",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-enchanter-1996/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-enchanter-1996.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-enchanter-1996/asw-mazda-rx-7-enchanter-1996.7z",
+          "size": 69173743,
+          "sha256": "8db6cd7e741aa99795495f461a2afac384afa80e34954839f04cdf06c57bf19f"
+        }
+      ],
+      "size": 374087281,
+      "inside": [
+        "mazda_rx7_enchanter_sgt"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "sodi-rsx2-s8-race",
       "name": "Sodi RSX2 S8 Race",
       "kind": "car",
