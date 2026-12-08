@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "switchback-ridge-compact-forest-lite",
+      "name": "Switchback Ridge — Compact Forest (Lite)",
+      "kind": "track",
+      "author": "Switchback Ridge project; texture credits included",
+      "version": "0.6.4-lite",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:25:17Z",
+      "line": "",
+      "description": "Smaller edition with raised forest undergrowth. Heavy native grass blade geometry removed; grassy terrain textures and optional CSP GrassFX retained. Same road, collision, trees, buildings, 24 pits, 42 lamps and 14 replay cameras. In-game testing pending.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/switchback-ridge-compact-forest-lite/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-switchback-ridge-compact-forest-lite.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/switchback-ridge-compact-forest-lite/asw-switchback-ridge-compact-forest-lite.zip",
+          "size": 507124220,
+          "sha256": "79c4462a3cc39353f1f23fbb90f958bc8089ee63d92126b89b79994543a07945"
+        }
+      ],
+      "size": 1222965160,
+      "inside": [
+        "switchback_ridge"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "esda-autosport-summer-major-2026",
       "name": "ESDA Autosport Summer Major 2026",
       "kind": "track",
