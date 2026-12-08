@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "indianapolis-1988-2",
+      "name": "Indianapolis 1988",
+      "kind": "track",
+      "author": "HSO, shin956, jpalesi",
+      "version": "1.03",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:40:44Z",
+      "line": "rFactor conversion",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/indianapolis-1988-2/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-indianapolis-1988-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/indianapolis-1988-2/asw-indianapolis-1988-2.zip",
+          "size": 179439525,
+          "sha256": "a610567cef34774ffcdfa0a40501b151cbabd5ef3ee63eefe5a6aac8e0b81fdc"
+        }
+      ],
+      "size": 337614901,
+      "inside": [
+        "indianapolis_1988"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sepang-2026-chiquifreaky",
       "name": "Sepang 2026",
       "kind": "track",
