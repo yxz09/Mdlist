@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "neon-oasis",
+      "name": "Neon Oasis",
+      "kind": "track",
+      "author": "4mgarage",
+      "version": "1.0.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:37:11Z",
+      "line": "",
+      "description": "Neon Oasis v1.0.0 - a fictional Gulf city-state built for free roam, cruising, drifting and AI traffic, day and night. - Oasis Ring Expressway: 27 km, at least 4 lanes each way, interchanges with signalised terminals - Oasis City: 110 streets, 86 km of boulevards and side…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/neon-oasis/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-neon-oasis.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/neon-oasis/asw-neon-oasis.zip",
+          "size": 570907945,
+          "sha256": "317075c2f214263d8763fee302b483f247deaa6a64db9ead98ef5c1d4c72d352"
+        }
+      ],
+      "size": 1960647058,
+      "inside": [
+        "neon_oasis"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kartodromo-aldeia-da-serra-by-vinicius-mota",
       "name": "Kartódromo Aldeia da Serra – by Vinícius Mota",
       "kind": "track",
