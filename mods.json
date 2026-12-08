@@ -31,33 +31,6 @@
       "classified": 2
     },
     {
-      "id": "fb-backrooms",
-      "name": "FB Backrooms",
-      "kind": "track",
-      "author": "FB Studio",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T23:09:42Z",
-      "line": "",
-      "description": "Backroom Photo Map\n\nCredits: https://sketchfab.com/3d-models/original-backrooms-e5c6b30995ff442d9852a1dd697aaef1\n\nMap by sl#9866",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-backrooms/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-fb-backrooms.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-backrooms/asw-fb-backrooms.rar",
-          "size": 7395000,
-          "sha256": "b35bd5eff186cd2a0eddd9ec1c1f0a401d815738b559329cf476e44393d105b4"
-        }
-      ],
-      "size": 8826352,
-      "inside": [
-        "fb_backroom"
-      ],
-      "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "lumphini-park-bangkok",
       "name": "Lumphini Park Bangkok",
       "kind": "track",
@@ -5781,6 +5754,33 @@
       "size": 167599799,
       "inside": [
         "bp_zheleznitsa"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "rc-hobby-shop-arena-open-drift",
+      "name": "RC Hobby Shop Arena - Open Drift",
+      "kind": "track",
+      "author": "Certi EK",
+      "version": "7.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:45:14Z",
+      "line": "",
+      "description": "Open tandem drift setup with no extra cones. Both the 1F ground circuit and the 2F Sky Deck are open. Indoor 1:10 scale RC hobby shop arena dressed as a kart venue, with drive-through cones and standard Assetto Corsa road grip.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rc-hobby-shop-arena-open-drift/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-rc-hobby-shop-arena-open-drift.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rc-hobby-shop-arena-open-drift/asw-rc-hobby-shop-arena-open-drift.zip",
+          "size": 30477696,
+          "sha256": "e735ee3aa140899deab72c3ce35c91e9e9e7b3248f5142d595614ac8285bb7ed"
+        }
+      ],
+      "size": 118060096,
+      "inside": [
+        "rc_hobby_drift"
       ],
       "needs_csp": true,
       "permission": "Yes",
