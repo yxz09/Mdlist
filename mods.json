@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "kartodrom-tirana",
+      "name": "KARTODROM Tirana",
+      "kind": "track",
+      "author": "Mikel",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:58:50Z",
+      "line": "Te Mandi",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kartodrom-tirana/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kartodrom-tirana.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kartodrom-tirana/asw-kartodrom-tirana.zip",
+          "size": 236983826,
+          "sha256": "57d973b3a54e84d8f17985591901fca49b40db3e418cd6e086cdafa74e92e8b6"
+        }
+      ],
+      "size": 236981104,
+      "inside": [
+        "kartodrom_tirana"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dirt-track",
       "name": "Dirt Track",
       "kind": "track",
