@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "monza-2011",
+      "name": "Monza 2011",
+      "kind": "track",
+      "author": "Kiros",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:20:39Z",
+      "line": "Monza 2011 — Standalone",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/monza-2011/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-monza-2011.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/monza-2011/asw-monza-2011.rar",
+          "size": 343660195,
+          "sha256": "603fd293edad4e7e6960fccfbfae0dc35fefcc1bacdb07123dbe4647ea57e95c"
+        }
+      ],
+      "size": 755001394,
+      "inside": [
+        "kiros_monza2011"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "speedvegas-2025-v172",
       "name": "SpeedVegas 2025 v17.2",
       "kind": "track",
