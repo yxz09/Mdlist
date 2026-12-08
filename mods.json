@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "indianapolis-1960s-1961",
+      "name": "Indianapolis 1960s - 1961",
+      "kind": "track",
+      "author": "shin956, HSO, jpalesi",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:11:58Z",
+      "line": "rFactor conversion",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/indianapolis-1960s-1961/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-indianapolis-1960s-1961.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/indianapolis-1960s-1961/asw-indianapolis-1960s-1961.zip",
+          "size": 102968768,
+          "sha256": "8eccaac781d15354be697043a0aaaf013445f3e3072cd4aba33f4c68c716c064"
+        }
+      ],
+      "size": 228308629,
+      "inside": [
+        "Indianapolis_60s"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sierra-de-cadiz-drift",
       "name": "Sierra de Cadiz - Drift",
       "kind": "track",
