@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "alfa-romeo-se-048sp",
+      "name": "Alfa Romeo SE 048SP",
+      "kind": "car",
+      "author": "conversion Claude, Forza Horizon 6",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:37:17Z",
+      "line": "Prototype Groupe C / SWC 3,5 L developpe par Alfa Romeo (Abarth) en 1990-91, jamais engage en course. V10 Tipo 1035 3,5 L atmospherique, 620 ch a 13 300 tr/min, boite manuelle 6 rapports. Le modele d'origine n'a pas de retroviseurs exterieurs.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeo-se-048sp/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-alfa-romeo-se-048sp.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeo-se-048sp/asw-alfa-romeo-se-048sp.rar",
+          "size": 63537334,
+          "sha256": "9294c08bfdb11ff62be62754f0c1c3eeda8e81b4875bda8e183e8596f3582641"
+        }
+      ],
+      "size": 141324559,
+      "inside": [
+        "alfa_romeo_se048sp"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "bmw-m3-g80-no-hesi-x-adro-2",
       "name": "BMW M3 G80 | No Hesi x ADRO",
       "kind": "car",
