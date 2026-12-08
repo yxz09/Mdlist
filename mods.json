@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "scape-petronas-towers",
+      "name": "Scape Petronas Towers",
+      "kind": "track",
+      "author": "MxjorZ",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:02:18Z",
+      "line": "",
+      "description": "Scape Paintbooth\nReplicating Gran Turismo scapes, this is where it all shines.\nMalaysian Petronas Towers scape (#566) ported from Gran Turismo 7\n\n- Map by Polyphony Digital (Gran Turismo 7)\n- Work by MxjorZ\n- Light Config by MxjorZ\n\nAll rights reserved…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/scape-petronas-towers/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-scape-petronas-towers.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/scape-petronas-towers/asw-scape-petronas-towers.rar",
+          "size": 17434322,
+          "sha256": "327b772b7715983eeb291dcd31f335c03a0de1903337ebe7f0a5005ea26f8d57"
+        }
+      ],
+      "size": 17596050,
+      "inside": [
+        "mxz_scape_petronas_twin_towers"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "night-runners-garage",
       "name": "Night Runners Garage",
       "kind": "track",
