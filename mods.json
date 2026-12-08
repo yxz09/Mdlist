@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-si-group-a-1987",
+      "name": "Honda Civic Si Group A 1987",
+      "kind": "car",
+      "author": "101Creative",
+      "version": "0.99",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:51:27Z",
+      "line": "Race cars involved in exciting battles make for truly captivating stories. One such example is the Mugen MOTUL Civic, a car that really embodies excitement and exhilaration. The base model is a 1.6L twin-cam 'S', introduced for the third-generation Civic. Honda sent this hot…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-si-group-a-1987/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-si-group-a-1987.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-si-group-a-1987/asw-honda-civic-si-group-a-1987.rar",
+          "size": 95873234,
+          "sha256": "a117fdbcfd0d47aaa92864d4152994c9e8d4b39f404747ece71f263b97936b69"
+        }
+      ],
+      "size": 237164638,
+      "inside": [
+        "si_civic_gra87"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "cord-812-sc-phaeton-1937",
       "name": "Cord 812 SC Phaeton 1937",
       "kind": "car",
