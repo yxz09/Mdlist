@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ac-georgia-iusticia",
+      "name": "AC_GEORGIA (Iusticia)",
+      "kind": "track",
+      "author": "Beso Gociridze",
+      "version": "v6.47",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:22:58Z",
+      "line": "",
+      "description": "Map made by Beso Gociridze\nPlease respect the copyright and do not change anything on the map without the authors permission\nhttps://www.patreon.com/besogociridze",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ac-georgia-iusticia/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-ac_georgia-iusticia.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ac-georgia-iusticia/asw-ac_georgia-iusticia.zip",
+          "size": 916130477,
+          "sha256": "8b914d43e93f9d3b056c42d0656ca6527a5251f73f14e716fdb476589e150055"
+        }
+      ],
+      "size": 1986077188,
+      "inside": [
+        "AC_GEORGIA_AI"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bluemax-kart-club-long-fwd",
       "name": "Bluemax Kart Club",
       "kind": "track",
