@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "monza-2025",
+      "name": "Monza 2025",
+      "kind": "track",
+      "author": "racinjoe013, Kunos",
+      "version": "0.99",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:22:41Z",
+      "line": "Autodromo di Monza",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/monza-2025/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-monza-2025.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/monza-2025/asw-monza-2025.7z",
+          "size": 611598873,
+          "sha256": "c2702b3fd8b0675da2a1a3cbd3067045d9c883ab233e6b8ed666b45031784f03"
+        }
+      ],
+      "size": 1865003929,
+      "inside": [
+        "rj_monza"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "la-plata-autodromo-roberto-mouras-chicana",
       "name": "Autodromo Roberto Mouras",
       "kind": "track",
