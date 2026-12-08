@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "gt4-home",
+      "name": "GT4 Home",
+      "kind": "track",
+      "author": "shin956",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:31:40Z",
+      "line": "Showroom",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gt4-home/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-gt4-home.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gt4-home/asw-gt4-home.zip",
+          "size": 5369562,
+          "sha256": "3f5f2b5ff22b6b2b72d3383114a07203afd0e980c40ec38d9e1276d511cfef3c"
+        }
+      ],
+      "size": 14134032,
+      "inside": [
+        "sh_gt4_home"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "showroom-place-des-jacobins-1995",
       "name": "Showroom -Place des Jacobins- 1995",
       "kind": "track",
