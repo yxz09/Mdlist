@@ -26,12 +26,13 @@
         "provo_canyon_preconstruction_charleston_workshop"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "grilla-mar-del-plata-2026",
       "name": "Grilla | Mar del Plata 2026",
-      "kind": "car",
+      "kind": "track",
       "author": "grilla",
       "version": "1.0",
       "added": "2026-12-08",
@@ -51,12 +52,13 @@
         "grilla_mar_del_plata_2026"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ipercoop-circuit-montecatini-italy",
       "name": "IperCoop Circuit - Montecatini Italy.",
-      "kind": "car",
+      "kind": "track",
       "author": "Trecorsa",
       "version": "1.0",
       "added": "2026-12-08",
@@ -76,12 +78,13 @@
         "ipercoop_circuit_montecatini_italy"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "fullsend-drift-park",
       "name": "fullsend drift park",
-      "kind": "car",
+      "kind": "track",
       "author": "CToretto",
       "version": "1.0",
       "added": "2026-12-08",
@@ -101,12 +104,13 @@
         "fs_driftpark"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "maggiora-2010",
       "name": "Maggiora 2010",
-      "kind": "car",
+      "kind": "track",
       "author": "Autocross Italia, Marco Ruga",
       "version": "1.0.1",
       "added": "2026-12-08",
@@ -126,12 +130,13 @@
         "maggiora_2010"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "yk-open-layout",
       "name": "YK Open Layout",
-      "kind": "car",
+      "kind": "track",
       "author": "SMILE factory, Drake Creations",
       "version": "",
       "added": "2026-12-08",
@@ -151,12 +156,13 @@
         "richmond_raceway_skidpad"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "simgonk-x-novation-drift-series-magione-welcome-round",
       "name": "SimGonk x Novation Drift Series Magione Welcome Round",
-      "kind": "car",
+      "kind": "track",
       "author": "DxnKor",
       "version": "1.0",
       "added": "2026-12-08",
@@ -176,12 +182,13 @@
         "welcome_round_magione"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "clapped-out-commys-sydney-mccars-creek-road",
       "name": "Clapped Out Commys Sydney Mccars Creek Road",
-      "kind": "car",
+      "kind": "track",
       "author": "DT Precision",
       "version": "",
       "added": "2026-12-08",
@@ -201,12 +208,13 @@
         "Clapped Out Commys Sydney Mccars Creek Road"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "cottercatchment-frostiesunited",
       "name": "Cotter Catchment Frosties United",
-      "kind": "car",
+      "kind": "track",
       "author": "FrostiesUnited",
       "version": "1.0",
       "added": "2026-12-08",
@@ -226,7 +234,8 @@
         "CotterCatchment_FrostiesUnited"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "sydney-motorsport-park-easterncreek",
@@ -251,12 +260,13 @@
         "sydney_motorsport_park_easterncreek"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "queensland-race-way",
       "name": "Queensland Race Way",
-      "kind": "car",
+      "kind": "track",
       "author": "FrostiesUnited",
       "version": "",
       "added": "2026-12-08",
@@ -276,12 +286,13 @@
         "QLD_RaceWay_FrostiesUnited"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "autodromo-santiago-yaco-guarnieri-v014",
       "name": "Autódromo Santiago Yaco Guarnieri (v0.14)",
-      "kind": "car",
+      "kind": "track",
       "author": "datos © colaboradores de OpenStreetMap, Airbits",
       "version": "0.14",
       "added": "2026-12-08",
@@ -301,12 +312,13 @@
         "yaco_guarnieri"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "forest-brothers",
       "name": "Forest Brothers",
-      "kind": "car",
+      "kind": "track",
       "author": "unknown",
       "version": "",
       "added": "2026-12-08",
@@ -326,7 +338,8 @@
         "gg_forest_brothers"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "baciunu-kartodromas-paddock-link-outer-le-mans",
@@ -351,12 +364,13 @@
         "baciunu_kartodromas"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "jordan-valley-road",
       "name": "Jordan Valley Road",
-      "kind": "car",
+      "kind": "track",
       "author": "GDOG",
       "version": "V1",
       "added": "2026-12-08",
@@ -376,7 +390,8 @@
         "Jordan_Valley"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "techspeed-taruma-rental-with-final-s",
@@ -401,12 +416,13 @@
         "techspeed_taruma"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "florianopolis-street-track",
       "name": "Florianópolis Street Track",
-      "kind": "car",
+      "kind": "track",
       "author": "nulla",
       "version": "1.0",
       "added": "2026-12-08",
@@ -426,7 +442,8 @@
         "nulla_florianopolis"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ford-f100-56-2",
@@ -451,7 +468,8 @@
         "ford_f100_1956"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "cupecita-ford-de-casa-2",
@@ -476,7 +494,8 @@
         "Cupecita_Ford_Casa"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ats-rr-turbo",
@@ -501,7 +520,8 @@
         "ats_rr_turbo"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "artega-scalo-superelletra",
@@ -526,7 +546,8 @@
         "artega_scalo_superelletra"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "cupecita-ford-de-menditeguy-1",
@@ -551,7 +572,8 @@
         "Cupecita_Ford_Menditeguy"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "renault-megane-v6-endurance",
@@ -576,7 +598,8 @@
         "megane_trophy_endurance"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "cadillac-v-16-roadster-1930",
@@ -601,7 +624,8 @@
         "cadillac_v16_roadster_1930"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "grand-prix-1998-fw20",
@@ -626,7 +650,8 @@
         "gp_1998_fw20"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1",
@@ -651,7 +676,8 @@
         "sayrx_bugatti_chiron_mansory"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "cupecita-chevrolet-de-tarducci-2",
@@ -676,7 +702,8 @@
         "Cupecita_Chevrolet_Tarducci"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "cupecita-chevrolet-de-malnatti-1",
@@ -701,7 +728,8 @@
         "Cupecita_Chevrolet_Malnatti"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "cupecita-chevrolet-de-pairetti-1",
@@ -726,7 +754,8 @@
         "Cupecita_Chevrolet_Pairetti"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bmw-m4-gr4-1",
@@ -751,7 +780,8 @@
         "bmw_m4_gr4"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "pagani-zonda-riviera",
@@ -776,7 +806,8 @@
         "LJ_Zonda_Riviera"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "grand-prix-1998-c17",
@@ -801,7 +832,8 @@
         "gp_1998_c17"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ferrari-812-superfast-v12-aperta-2022",
@@ -826,7 +858,8 @@
         "Ferrari_812_Competizione_Aperta_2022"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "lamborghini-revuelto-zacoe",
@@ -851,7 +884,8 @@
         "lamborghini_revuelto_zacoe"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mercedes-benz-ss-erdmann-rossi-1930",
@@ -876,7 +910,8 @@
         "mercedes_benz_ss_er_1930"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "peugeot-905-1990",
@@ -901,7 +936,8 @@
         "peugeot_905_1990"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bmw-m3-csl-e46-sayrx-spec-1",
@@ -926,7 +962,8 @@
         "sayrx_bmw_2004_m3_csl"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-350z-egcu-spec-1",
@@ -951,7 +988,8 @@
         "nissan_350z_egcu_spec"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bugatti-veyron-mansory-vivere",
@@ -976,7 +1014,8 @@
         "bugatti_veyron_mansory_vivere"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-gt-r-nismo-4",
@@ -1001,7 +1040,8 @@
         "14_nismo_nissan_gtr"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "grand-prix-1998-tyrrell-026",
@@ -1026,7 +1066,8 @@
         "gp_1998_026"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bxr-bailey-blade-gt1",
@@ -1051,7 +1092,8 @@
         "bxr_bailey_blade_gt1"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "george-russel-2023-mercedes-w14-f1",
@@ -1076,7 +1118,8 @@
         "Mercedes_W14_George_Russel_2023"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "lamborghini-aventador-s-duke-dynamics",
@@ -1101,7 +1144,8 @@
         "lamborghini_aventador_duke_dynamics"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "renault-megane-v6-trophy-2005",
@@ -1126,7 +1170,8 @@
         "megane_trophy_2005"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-370z-nismo-hhrc-tuned",
@@ -1151,7 +1196,8 @@
         "hhrc_spits_370_nismo"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mclaren-720s-lb-works",
@@ -1176,7 +1222,8 @@
         "mclaren_720s_lb_works"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bmw-m3-e92-varis-personal",
@@ -1201,7 +1248,8 @@
         "eb_bmw_e92_m3_varis"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mtgt-ktm-x-bow-r",
@@ -1226,7 +1274,8 @@
         "mtgt_ktm_xbow_r"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-silvia-s14-1998-street-drift",
@@ -1251,7 +1300,8 @@
         "nissan_silvia_S14_1998_street_Drift"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "rolls-royce-spectre",
@@ -1276,7 +1326,8 @@
         "spectre"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "honda-civic-eg6-tuned-egcu-spec",
@@ -1301,7 +1352,8 @@
         "honda_civic_eg6_tuned_egcu_spec"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mercedes-amg-gt-black-series-renntech-2020",
@@ -1326,7 +1378,8 @@
         "Mercedes_AMG_GT_2020_Renntech"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "golf-7-r-egcu-spec",
@@ -1351,7 +1404,8 @@
         "golf_7_r_vw_egcu_spec"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "toyota-supra-mk4-1999-fast-furious-drift",
@@ -1376,7 +1430,8 @@
         "toyota_supra_MK4_Fast_Furious_1999"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "porsche-911-991ii-rsr-gte-2018",
@@ -1401,7 +1456,8 @@
         "2018_Porsche_911_RSR_GTE"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "grand-prix-1998-jordan-198",
@@ -1426,7 +1482,8 @@
         "gp_1998_j198"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bmw-m4-competition-g82-4",
@@ -1451,7 +1508,8 @@
         "swerv_bmw_m4_competition_2021_track_build"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mclaren-720s-zacoe-galaxy",
@@ -1476,7 +1534,8 @@
         "mclaren_720s_zacoe_galaxy"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "cizeta-moroder-v16t-1991",
@@ -1501,7 +1560,8 @@
         "cizeta_moroder_gtr2"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "fiat-pulse-tc2000-2025-full-carbon",
@@ -1526,7 +1586,8 @@
         "Fiat_Pulse_2025_Full_Carbon"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "arash-af8-falcon-edition",
@@ -1551,7 +1612,8 @@
         "arash_af8_falcon"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bugatti-mistral-4",
@@ -1576,7 +1638,8 @@
         "mistral"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "lamborghini-revuelto-duke-dynamics-1",
@@ -1601,7 +1664,8 @@
         "lamborghini_revuelto_duke_dynamics"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "chevrolet-bel-air-57-hrp-2",
@@ -1626,7 +1690,8 @@
         "Stock_Bel_Air_57"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "grand-prix-1998-ap01",
@@ -1651,7 +1716,8 @@
         "gp_1998_ap01"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "arash-af10-hybrid",
@@ -1676,7 +1742,8 @@
         "arash_af10"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "arrinera-hussarya-gt",
@@ -1701,7 +1768,8 @@
         "arrinera_hussarya_gt"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "renault-megane-v6-trophy-2008",
@@ -1726,7 +1794,8 @@
         "megane_trophy_2008"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-sleighty-s13-pickup-1992",
@@ -1751,7 +1820,8 @@
         "Nissan_sileighty_s13_pickup_1992"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "proton-s70-cup-2023",
@@ -1776,7 +1846,8 @@
         "Proton_S70_Cup_2023"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "grand-prix-1998-a19",
@@ -1801,7 +1872,8 @@
         "gp_1998_a19"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "aston-martin-dbs-vantage",
@@ -1826,7 +1898,8 @@
         "manico_aston_martin_dbs_vantage_69"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mercedes-amg-s55-w220-onvisu-mafia-spec",
@@ -1851,7 +1924,8 @@
         "onvisu_s55_w220_mafia"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "hyundai-tucson-lci-2026-egcu-spec",
@@ -1876,7 +1950,8 @@
         "hyundai_tucson_face_lift_2026_egcu_spec"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "alfa-romeu-se48",
@@ -1901,7 +1976,8 @@
         "alfa_romeu_se048"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-silvia-s14-origin-labo-1996",
@@ -1926,7 +2002,8 @@
         "nissan_silvia_s14_origin_1996"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bmw-m3-csl-e46-2004-cup",
@@ -1951,7 +2028,8 @@
         "track_e46_m3_csl"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ford-mustang-nascar-cup-series",
@@ -1976,7 +2054,8 @@
         "2026_nascar_mustang"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "chevrolet-camaro-nascar-cup-series",
@@ -2001,7 +2080,8 @@
         "2026_nascar_camaro"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "polestar-1-2",
@@ -2026,7 +2106,8 @@
         "akatsuki_polestar_one"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "chevrolet-3100-pickup-1950",
@@ -2051,7 +2132,8 @@
         "chevrolet_3100_pickup_1950"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "radical-sr3-sl",
@@ -2076,7 +2158,8 @@
         "ksk_radical_sr3_sl_13"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "lamborghini-revuelto-sv-2027",
@@ -2101,7 +2184,8 @@
         "lamborghini_revuelto_sv"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bugatti-tourbillon-3",
@@ -2126,7 +2210,8 @@
         "rcktourbillonpublic"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "grand-prix-2000-ap03",
@@ -2151,7 +2236,8 @@
         "gp_2000_ap03"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "honda-civic-si-group-a-1987",
@@ -2176,7 +2262,8 @@
         "si_civic_gra87"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "cord-812-sc-phaeton-1937",
@@ -2201,7 +2288,8 @@
         "cord_812_phaeton_1937"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-silvia-s15-varietta-diana",
@@ -2226,7 +2314,8 @@
         "Nissan_silvia_s15_Diana"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "alpina-b7-bi-turbo-xdrive-g12-1",
@@ -2251,7 +2340,8 @@
         "akatsuki_alpina_b7"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-r90ck-1990-le-mans-spec",
@@ -2276,7 +2366,8 @@
         "nissan_f302_r90ck_1990"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "lamborghini-murcielago-gt-evo-lbwk-kit-2007",
@@ -2301,7 +2392,8 @@
         "Lamborghini_Murcielago_EVO_LBWK_2007"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "spyker-c8-diamond-black",
@@ -2326,7 +2418,8 @@
         "spyker_c8_2009_diamond_black"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bentley-speed-six-blue-train-1930",
@@ -2351,7 +2444,8 @@
         "bentley_speed_six_blue_train_1930"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "volvo-s90-d5-awd-2017",
@@ -2376,7 +2470,8 @@
         "volvo_s90_d5_2017"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "grand-prix-2000-m02",
@@ -2401,7 +2496,8 @@
         "gp_2000_m02"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ferrari-daytona-sp3-rhd-2023",
@@ -2426,7 +2522,8 @@
         "Ferrari_Daytona_SP3_RHD_2023"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "lexus-is500-f-sport-1",
@@ -2451,7 +2548,8 @@
         "onvisu_is500_fsport_21"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mtgt-mtracing-leggero-trofeo",
@@ -2476,7 +2574,8 @@
         "mtgt_leggero"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ferrari-296-gt3-2023-rts",
@@ -2501,7 +2600,8 @@
         "RTS_Ferrari_296_GT3_2023"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "toyota-hilux-superute-zedit",
@@ -2526,7 +2626,8 @@
         "superutes_hilux_ak_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ferrari-dino-308-gt4",
@@ -2551,7 +2652,8 @@
         "ferrari_dino_308_gt4"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mitsubishi-lancer-evolution-scorpio-need-for-speed-carbon-2",
@@ -2576,7 +2678,8 @@
         "mitsubishi_evo_scorpio_nfscarbon_2006"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "chevrolet-corvette-c7-stingray-zedit-drag",
@@ -2601,7 +2704,8 @@
         "ks_corvette_c7_stingray_zEdit_Drag"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "honda-nsx-2005-black-demon",
@@ -2626,7 +2730,8 @@
         "Honda_NSX_2005_Black_Demon"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ferrari-365-p2-white-elephant",
@@ -2651,7 +2756,8 @@
         "ferrari_365_p2_white_elephant"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "alfa-romeo-se-048sp",
@@ -2676,7 +2782,8 @@
         "alfa_romeo_se048sp"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bmw-m3-g80-no-hesi-x-adro-2",
@@ -2701,7 +2808,8 @@
         "nohesi_bmw_m3_g80_adro"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "holden-hdt-commodore-vk-burnout-zedit-1",
@@ -2726,7 +2834,8 @@
         "bk_holden_hdt_commodore_vk_85_burnout_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ford-falcon-ba-xr6-turbo-zeditt",
@@ -2751,7 +2860,8 @@
         "ford_falcon_ba_xr6_turbo_zEditt"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "peugeot-l45-1914",
@@ -2776,7 +2886,8 @@
         "zb_peugeot_l45_1914"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-silvia-s15-japan-sim-drift-championship-zedit",
@@ -2801,7 +2912,8 @@
         "nissan_silvia_s15_jdc_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ferrari-dino-308-gt4-lm-nart",
@@ -2826,7 +2938,8 @@
         "ferrari_308_imsa_gt3"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "vac-mini-cooper-cup-zedit",
@@ -2851,7 +2964,8 @@
         "vac_mini_cooper_cup_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-skyline-er34-sedan-zedit",
@@ -2876,7 +2990,8 @@
         "rbms_er34_hanjeon_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bmw-m4-varis-2018",
@@ -2901,7 +3016,8 @@
         "2018_bmw_m4_varis"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mazda-rx7-veilside-fast-and-furious-tokyo-drift",
@@ -2926,7 +3042,8 @@
         "mazda_rx7_veilside_1991_fnf"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "pagani-zonda-760-rs-2015",
@@ -2951,7 +3068,8 @@
         "pagani_zonda_760_rs"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "2023-porsche-992-gt3-r-fsr",
@@ -2976,7 +3094,8 @@
         "2023_Porsche_992_GT3R_FSR"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "skoda-octavia-protoheritage",
@@ -3001,7 +3120,8 @@
         "acra_skoda_octavia_proto"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "toyota-gr-yaris-rz-no-hesi-realistic-x-adro",
@@ -3026,7 +3146,8 @@
         "nohesi_realistic_toyota_yaris_gr"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-skyline-gtr-r34-v-spec-zedit",
@@ -3051,7 +3172,8 @@
         "ks_nissan_skyline_r34_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ats-gt",
@@ -3076,7 +3198,8 @@
         "manico_ats_gt"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "chevrolet-400-hrp-2",
@@ -3101,7 +3224,8 @@
         "Stock_Chevy_400"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "maserati-quattroporte-gts-zedit",
@@ -3126,7 +3250,8 @@
         "ks_maserati_quattroporte_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "pontiac-solstice-gxp-coupe-2009",
@@ -3151,7 +3276,8 @@
         "pontiac_solstice_gxp_coupe_2009"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ford-f-150-shelby-super-snake-no-hesi-realistic",
@@ -3176,7 +3302,8 @@
         "nohesi_realistic_ford_f150_super_shelby"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "subaru-brz-widebody-2021-vell",
@@ -3201,7 +3328,8 @@
         "subaru_brz_widebody_rhd_2021"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "toyota-supra-gr-mk5-egcu-spec-1",
@@ -3226,7 +3354,8 @@
         "toyota_supra_gr_mk5_egcu_spec"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bmw-m2-competition-kyrex-no-hesi-realistic-1",
@@ -3251,7 +3380,8 @@
         "nohesi_realistic_bmw_m2_f87_comp_kyrex"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "zc-nissan-silvia-s14",
@@ -3276,7 +3406,8 @@
         "mutiny_zc_nissan_silvia_s14_street"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ac-starlet-zedit",
@@ -3301,7 +3432,8 @@
         "ac_starlet_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mazda-roadster-mt-racing-team-2022",
@@ -3326,7 +3458,8 @@
         "mazda_roadster_MT_Racing_Team_2022"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "f1-2004-mclaren-mp4-19",
@@ -3351,7 +3484,8 @@
         "F1_2004_McLaren_MP4-19"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "f1-ferrari-sf26-lewis-hamilton",
@@ -3376,7 +3510,8 @@
         "Ferrari_sf26_2026"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "scg-004cs-2020",
@@ -3401,7 +3536,8 @@
         "scg_004cs_2020"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "imsa-nissan-300zx-gto-1989",
@@ -3426,7 +3562,8 @@
         "f302_nissan_300zx_imsa_gto"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mazda-rx-7-enchanter-1996",
@@ -3451,7 +3588,8 @@
         "mazda_rx7_enchanter_sgt"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "sodi-rsx2-s8-race",
@@ -3476,7 +3614,8 @@
         "s8_sodi_rsx"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bswz-toyota-corolla-sr5-zedit",
@@ -3501,7 +3640,8 @@
         "bswz_toyota_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "chevrolet-comodoro-90-turbinado-zedit",
@@ -3526,7 +3666,8 @@
         "vf_comodoro_90_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "cg-simstreetz-nissan-s134-zedit",
@@ -3551,7 +3692,8 @@
         "cg_simstreetz_nissan_s13.4_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mini-cooper-cbr-wideboy-zedit",
@@ -3576,7 +3718,8 @@
         "acmc_mini_wideboy_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "holden-commodore-vl-turbo-zedit",
@@ -3601,7 +3744,8 @@
         "holden_vl_turbo_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ferrari-mondial-quattrovalvole-1983",
@@ -3626,7 +3770,8 @@
         "ferrari_mondial_qv_1983"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "jd-drifts-jzx100-zedit",
@@ -3651,7 +3796,8 @@
         "JD-JZX100_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ford-fairlane-57-hrp-2",
@@ -3676,7 +3822,8 @@
         "Stock_Fairlane_1957"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "cefiro-a31-uncle-shah-zedit",
@@ -3701,7 +3848,8 @@
         "swarm_mitty_cefiro_beta_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "pontiac-bonneville-fuel-injection-1958",
@@ -3726,7 +3874,8 @@
         "pontiac_bonneville_1958"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "honda-fit-rs-2010-trackday-spec",
@@ -3751,7 +3900,8 @@
         "2010_honda_fit_rs_race"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-versa-sl-xvr-2009",
@@ -3776,7 +3926,8 @@
         "nissan_versa_2009_XvR_tuned"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "2026-bugatti-destrier",
@@ -3801,7 +3952,8 @@
         "2026_Bugatti_Destrier"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "lamborghini-murcielago-lp-640s-zigspecc",
@@ -3826,7 +3978,8 @@
         "lamborghini_murcielago_lp640s_ZigSpecc"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "grand-prix-2000-bar-02",
@@ -3851,7 +4004,8 @@
         "gp_2000_bar_02"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "1977-chevrolet-corvette-greenwood",
@@ -3876,7 +4030,8 @@
         "Chevrolet_Corvette_1977"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "volkswagen-golf-8-gti-clubsport-2025",
@@ -3901,7 +4056,8 @@
         "vw_golf_gti_2025"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "chevrolet-opala-jose-valentini",
@@ -3927,7 +4083,8 @@
         "d62_opala_valentini"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "volkswagen-scirocco-r-egcu-spec",
@@ -3952,7 +4109,8 @@
         "scirocco_r_vw_egcu_spec"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "zc-nissan-silvia-s13",
@@ -3977,7 +4135,8 @@
         "mutiny_zc_nissan_ps13_street"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bdc-street-v4-r32-zedit",
@@ -4002,7 +4161,8 @@
         "bdc_streetspec_r32_v4_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "toyota-gt-86-rocket-bunny-2013-red-demon",
@@ -4027,7 +4187,8 @@
         "toyota_gt86_2013_red_demon"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ferrari-458-gt2-zedit",
@@ -4052,7 +4213,8 @@
         "ferrari_458_gt2_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "lamborghini-huracan-stj-no-hesi-spec",
@@ -4077,7 +4239,8 @@
         "nohesi_lamborghini_huracan_stj"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bmw-m3-g80-lci-no-hesi-realistic-x-adro-v2",
@@ -4102,7 +4265,8 @@
         "nohesi_realistic_bmw_m3_g80_adro"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "holden-hq-racing-group-3h-72-zedit",
@@ -4127,7 +4291,8 @@
         "holden_hq_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bswz-nissan-370z-zedit",
@@ -4152,7 +4317,8 @@
         "bswz_nissan_370z_street_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "goodnight-lab-d1-toyota-mark-ii-jzx90-zedit",
@@ -4177,7 +4343,8 @@
         "Goodnight_Lab_Q_D1_Toyota_JZX90_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "plymouth-roadrunner-1970-doms-fast-and-furious",
@@ -4202,7 +4369,8 @@
         "Plymouth_Roadronner_1970"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "aston-martin-db5-1964",
@@ -4227,7 +4395,8 @@
         "manico_aston_martin_db5_64"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "lotus-elise-2022-mt-racing-team",
@@ -4252,7 +4421,8 @@
         "lotus_elise_2022_mtracing_team"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "porsche-919-2017-street-demon",
@@ -4277,7 +4447,8 @@
         "porsche_919_2017_street_demon"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "audi-r8-gt-no-hesi-realistic",
@@ -4302,7 +4473,8 @@
         "nohesi_realistic_audi_r8_gt"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ford-shelby-mustang-gt500-eleanor-2015",
@@ -4327,7 +4499,8 @@
         "ford_mustang_gt500_2015"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mercedes-benz-amg-gtr-2017-2",
@@ -4352,7 +4525,8 @@
         "mercedes_benzz_amg_gtr_2017"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "pagani-zonda-ps-2009",
@@ -4377,7 +4551,8 @@
         "pagani_zonda_ps_2009"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "gaz-volga-31105-3",
@@ -4402,7 +4577,8 @@
         "31105_s1x"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "f1-2004-sauber-c23",
@@ -4427,7 +4603,8 @@
         "F1_2004_Sauber_C23"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "holden-hsv-vy-clubsport-r8-zedit",
@@ -4452,7 +4629,8 @@
         "holden_vy_clubsport_r8_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "audi-r8-gt-no-hesi-spec",
@@ -4477,7 +4655,8 @@
         "nohesi_audi_r8_gt"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mitsubishi-lancer-evolution-2015-wild-racing-team",
@@ -4502,7 +4681,8 @@
         "Mitsubishi_EVOX_2015"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "lamborghini-countach-lp5000-qv-lb-works",
@@ -4527,7 +4707,8 @@
         "lamborghini_countach_lp5000qv_lbworks"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "wild-stallions-1968-dart-hemi-super-stock-zedit",
@@ -4552,7 +4733,8 @@
         "wild_stallions_68_dodge_dart_hemi_zEdit"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "toyota-gr-yaris-rz-no-hesi-spec",
@@ -4577,7 +4759,8 @@
         "nohesi_toyota_yaris_gr"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "techspeed-rental-v1-13hp",
@@ -4607,7 +4790,8 @@
         "techspeed_rental_v1_9hp"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ferrari-f12-2025-drift-beast",
@@ -4632,7 +4816,8 @@
         "Ferrari_F12_2025_DRIFT_MASTER"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "plymouth-barracuda-1970",
@@ -4657,7 +4842,8 @@
         "Plymouth_Barracuda_1970"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-gtr-r34-nismo-z-tune-egcu-spec",
@@ -4682,7 +4868,8 @@
         "nissan_gtr_r34_nismo_z_tune_egcu_spec"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "hyundai-n-2025-vision-gran-turismo-gr1",
@@ -4707,7 +4894,8 @@
         "ga_vgt_hyundai_n_2025"
       ],
       "needs_csp": false,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "honda-civic-sir-ii-dohc-fog-lights",
@@ -4732,7 +4920,8 @@
         "honda_eg6_SIR_DOHC_1994 FOG LIGHTS"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "chevrolet-corvette-c8-zr1-no-hesi-realistic-1",
@@ -4757,7 +4946,8 @@
         "nohesi_realistic_chevrolet_c8_zr1"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "zc-90s-nissan-sileighty-rps13",
@@ -4782,7 +4972,8 @@
         "mutiny_zc_nissan_sileighty"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "mazda-rx-7-spirit-type-a-vertex-2002",
@@ -4807,7 +4998,8 @@
         "mazda_rx7_spirit_vertex_2002"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "porsche-911-gt3-rs-992",
@@ -4832,7 +5024,8 @@
         "cky_porsche992_gt3rs_2023"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bmw-m340i-g20-stage-3-tgn-x-prvvy",
@@ -4857,7 +5050,8 @@
         "tgn_x_prvvy_bmw_m340i_g20"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "toyota-supra-zesty-tuned-street",
@@ -4882,7 +5076,8 @@
         "zesty_toyota_supra_mk4_shuto_street"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "ferrari-499p-lmh-2023",
@@ -4907,7 +5102,8 @@
         "ac_friends_ferrari_499p_lmh"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "nissan-gt-r-r34-hell-spec",
@@ -4932,7 +5128,8 @@
         "Nissan_r34_hellspec"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "audi-rs7-sportback-1",
@@ -4957,7 +5154,8 @@
         "aj_audi_rs7_2020"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bmw-m4-gt3-5",
@@ -4982,7 +5180,8 @@
         "bmw_m4_gt3_acc"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "f1-2025-ferrari-sf-25",
@@ -5007,7 +5206,8 @@
         "ferrari_sf25"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "volkswagen-golf-r-75-prvvy-x-tayboost",
@@ -5032,7 +5232,8 @@
         "tgn_ford_focus_rs"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "bmw-x5m-2020-stage-3-tgn-x-prvvy",
@@ -5057,7 +5258,8 @@
         "tgn_x_prvvy_bmw_x5m_2020"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "california-highway",
@@ -5082,7 +5284,8 @@
         "rt_california_highway"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     },
     {
       "id": "fdr-traffic-day",
@@ -5107,7 +5310,8 @@
         "FDR"
       ],
       "needs_csp": true,
-      "permission": "Yes"
+      "permission": "Yes",
+      "classified": 2
     }
   ]
 }
