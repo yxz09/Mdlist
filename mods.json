@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "mitsubishi-lancer-evolution-scorpio-need-for-speed-carbon-2",
+      "name": "Mitsubishi Lancer Evolution Scorpio Need for Speed Carbon",
+      "kind": "car",
+      "author": "MTX",
+      "version": "1.2.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:39:28Z",
+      "line": "Mitsubishi Lancer Evolution Scorpio Need for Speed Carbon EXTRA A= Front fog light EXTRA B = Hood EXTRA C = Right Front Door EXTRA D = Left Front Door EXTRA E = Left Rear Door EXTRA F = Right Rear Door EXTRA G = Open Trunk EXTRA H = Neon • Added AO Skins • Added COCKPIT_HR •…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution-scorpio-need-for-speed-carbon-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mitsubishi-lancer-evolution-scorpio-need-for-speed-carbon-2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution-scorpio-need-for-speed-carbon-2/asw-mitsubishi-lancer-evolution-scorpio-need-for-speed-carbon-2.7z",
+          "size": 68975384,
+          "sha256": "3243d6890840bcc1a1a7e2126f651ce32b431299247666b1037de41d3532b17e"
+        }
+      ],
+      "size": 208763931,
+      "inside": [
+        "mitsubishi_evo_scorpio_nfscarbon_2006"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "chevrolet-corvette-c7-stingray-zedit-drag",
       "name": "Chevrolet Corvette C7 Stingray zEdit Drag",
       "kind": "car",
