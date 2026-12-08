@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "rolls-royce-spectre",
+      "name": "Rolls-Royce Spectre",
+      "kind": "car",
+      "author": "RocketCarbon",
+      "version": "1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:18:35Z",
+      "line": "The Rolls-Royce Spectre is the world's first ultra-luxury electric super coupé. blending a fastback silhouette with an all-electric powertrain that delivers 577 horsepower and 664 lb-ft of torque. It features a handcrafted interior, advanced technology, and the marque's…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rolls-royce-spectre/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rolls-royce-spectre.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rolls-royce-spectre/asw-rolls-royce-spectre.zip",
+          "size": 101521115,
+          "sha256": "a976efabf20d239a5222d7aebfb40cd909b032e03f4ce1f549ce189ea0e41d2b"
+        }
+      ],
+      "size": 118280330,
+      "inside": [
+        "spectre"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "honda-civic-eg6-tuned-egcu-spec",
       "name": "Honda Civic EG6 Tuned | EGCU Spec",
       "kind": "car",
