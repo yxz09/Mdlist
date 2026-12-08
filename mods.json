@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-er34-sedan-zedit",
+      "name": "Nissan Skyline ER34 sedan zEdit",
+      "kind": "car",
+      "author": "World Drift Tour",
+      "version": "1.1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:32:08Z",
+      "line": "v1.1.1 by ACTK Add COCKPIT_HR Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-er34-sedan-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-er34-sedan-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-er34-sedan-zedit/asw-nissan-skyline-er34-sedan-zedit.zip",
+          "size": 83868105,
+          "sha256": "58b0dacabdeb26873d327fbf79edb506eb83bb9487db81c5451cf46bacd12d1a"
+        }
+      ],
+      "size": 262374788,
+      "inside": [
+        "rbms_er34_hanjeon_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bmw-m4-varis-2018",
       "name": "BMW M4 Varis 2018",
       "kind": "car",
