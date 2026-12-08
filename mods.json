@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "arash-af10-hybrid",
+      "name": "Arash AF10 Hybrid",
+      "kind": "car",
+      "author": "CC, Sketchfab, conversion Claude, 4.0, amogusstrikesback2",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:06:56Z",
+      "line": "Arash AF10 Hybrid (2016, salon de Genève) : hypercar britannique hybride rechargeable (batterie 32 kWh), 4645 mm de long, empattement 2730 mm, à conduite à droite et châssis carbone en 13 pièces. V8 6,2 l à compresseur (900 bhp) + quatre moteurs électriques Compact Dynamics de…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/arash-af10-hybrid/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-arash-af10-hybrid.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/arash-af10-hybrid/asw-arash-af10-hybrid.rar",
+          "size": 69374274,
+          "sha256": "6d6195aaa55e3ffd4819eeef7f9c43cebeb006aa7592a1a13a2eb25197b85f1f"
+        }
+      ],
+      "size": 80753147,
+      "inside": [
+        "arash_af10"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "arrinera-hussarya-gt",
       "name": "Arrinera Hussarya GT",
       "kind": "car",
