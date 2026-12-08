@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "plymouth-barracuda-1970",
+      "name": "Plymouth Barracuda 1970",
+      "kind": "car",
+      "author": "Aghanim",
+      "version": "2.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:33:53Z",
+      "line": "The Plymouth Barracuda started life as a youth oriented compact car. Although the earlier Barracudas competed in SCCA racing, it wasn't until 1970 that Chrysler dove in head first with the AAR Cuda version of it's all-new body style. Named after Dan Gurney's famous All American…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/plymouth-barracuda-1970/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-plymouth-barracuda-1970.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/plymouth-barracuda-1970/asw-plymouth-barracuda-1970.7z",
+          "size": 61029100,
+          "sha256": "9c41188eba657b1eaee5d137cee0cb209a9666e8f755052eaf7148e630adf189"
+        }
+      ],
+      "size": 270119479,
+      "inside": [
+        "Plymouth_Barracuda_1970"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "nissan-gtr-r34-nismo-z-tune-egcu-spec",
       "name": "Nissan GTR R34 Nismo Z-Tune | EGCU Spec",
       "kind": "car",
