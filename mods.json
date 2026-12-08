@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nord-norsk-trafikksenter-as",
+      "name": "Nord-Norsk Trafikksenter AS",
+      "kind": "track",
+      "author": "AizixS",
+      "version": "0.10",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:51:28Z",
+      "line": "v0.10",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nord-norsk-trafikksenter-as/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nord-norsk-trafikksenter-as.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nord-norsk-trafikksenter-as/asw-nord-norsk-trafikksenter-as.rar",
+          "size": 272015588,
+          "sha256": "fed1ee8b29f665a27f34ea38615282d01dace0962cc63f8de357092aa5ef3a46"
+        }
+      ],
+      "size": 473865724,
+      "inside": [
+        "Nord-Norsk Trafikksenter AS"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "speedisy-track",
       "name": "Speedisy track",
       "kind": "track",
