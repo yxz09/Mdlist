@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "cupecita-ford-de-menditeguy-1",
+      "name": "Cupecita Ford de Menditeguy",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:38:28Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cupecita-ford-de-menditeguy-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cupecita-ford-de-menditeguy-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cupecita-ford-de-menditeguy-1/asw-cupecita-ford-de-menditeguy-1.rar",
+          "size": 26891546,
+          "sha256": "cf3de4fb14985fee49c52fac0eb10f0b74b4e8a3905ff6e1a9eb2ed80fa1ee4a"
+        }
+      ],
+      "size": 79136554,
+      "inside": [
+        "Cupecita_Ford_Menditeguy"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "renault-megane-v6-endurance",
       "name": "Renault Megane V6 Endurance",
       "kind": "car",
