@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "sanair-super-speedway",
+      "name": "Sanair Super Speedway",
+      "kind": "track",
+      "author": "FerrariFanatic9",
+      "version": ".8",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:36:19Z",
+      "line": "It hosted the Molson Indy Montreal from 1984 to 1986.<br><br>Winners of the Molson Indy<br>1984 Danny Sullivan Lola Cosworth<br>1985 Johnny Rutherford March Cosworth<br>1986 Bobby Rahal March Cosworth<br><br><br>Track Record<br>Rick Mears 20.074 Penske PC-15 1986",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sanair-super-speedway/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-sanair-super-speedway.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sanair-super-speedway/asw-sanair-super-speedway.zip",
+          "size": 51171007,
+          "sha256": "60b0b71dbabe37b72e225494dd8ef7c4ec3b76c36aabc6d680cbb11fd26cd438"
+        }
+      ],
+      "size": 142710793,
+      "inside": [
+        "SanairSuperSpeedway"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nowon-jump-indoor-kart-v10",
       "name": "Nowon JUMP Indoor Kart v1.0",
       "kind": "track",
