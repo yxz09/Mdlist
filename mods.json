@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "wanneroo-raceway-2026",
+      "name": "Wanneroo Raceway 2026",
+      "kind": "track",
+      "author": "AK RACING",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:00:03Z",
+      "line": "",
+      "description": "Wanneroo Raceway Raceway v1.5, by Darren Blythe, Extension by CrisT86 & Pugsang,\nTurn 4, run off, Motormall and pit entry By R15KY",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/wanneroo-raceway-2026/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-wanneroo-raceway-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/wanneroo-raceway-2026/asw-wanneroo-raceway-2026.zip",
+          "size": 121448878,
+          "sha256": "60a7e04e51e23378de92a1a5f9896cba189eab5343d1b4e690aa699f88e883d2"
+        }
+      ],
+      "size": 226362861,
+      "inside": [
+        "wanneroo_raceway_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "crequy-stmichel-sous-bois",
       "name": "Crequy-StMichel sous bois",
       "kind": "track",
