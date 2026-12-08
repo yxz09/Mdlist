@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fw-sologne-karting-salbis-v226",
+      "name": "FW Sologne Karting Salbis V2.2.6",
+      "kind": "track",
+      "author": "Fumi",
+      "version": "2.2.6",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:34:45Z",
+      "line": "Generated with TreCorsa By Fumi",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fw-sologne-karting-salbis-v226/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fw-sologne-karting-salbis-v226.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fw-sologne-karting-salbis-v226/asw-fw-sologne-karting-salbis-v226.rar",
+          "size": 117497666,
+          "sha256": "c0e055cbebcd17fa318a6cd68ef678b269f520617a10328d70a1e8abcb6f8caf"
+        }
+      ],
+      "size": 250401447,
+      "inside": [
+        "fw_salbris_v2_2_6"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lviv-by-canechkka",
       "name": "Lviv by Canechkka",
       "kind": "track",
