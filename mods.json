@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "acrp-sss-klodzko",
+      "name": "ACRP SSS Klodzko",
+      "kind": "track",
+      "author": "AssettoCorsa RallyPoland",
+      "version": "0.7",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:29:56Z",
+      "line": "ACRP SSS Klodzko",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/acrp-sss-klodzko/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-acrp-sss-klodzko.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/acrp-sss-klodzko/asw-acrp-sss-klodzko.rar",
+          "size": 993925094,
+          "sha256": "19f873b644cd948bc82f76749ea2a37aa76d21f1d099a2ca64a02c1f7481263f"
+        }
+      ],
+      "size": 2605857331,
+      "inside": [
+        "acrp_sss_klodzko"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "new-barn-hill-motor-racing-circuit",
       "name": "New Barn Hill Motor Racing Circuit",
       "kind": "track",
