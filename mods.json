@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "techspeed-taruma-rental-with-final-s",
+      "name": "Techspeed Tarumã Rental with final S",
+      "kind": "track",
+      "author": "Alberto Wollmann Dietrich",
+      "version": "0.1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:42:58Z",
+      "line": "The short circuit: across by the middle link, no hairpin. The kart track at the Autódromo Internacional de Tarumã.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/techspeed-taruma-rental-with-final-s/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-techspeed-taruma-rental-with-final-s.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/techspeed-taruma-rental-with-final-s/asw-techspeed-taruma-rental-with-final-s.7z",
+          "size": 75802872,
+          "sha256": "ef76c29cc91d4ea57d2e53c4438b41af211d61547b6ea0700c43555ec8d0c3d5"
+        }
+      ],
+      "size": 213413301,
+      "inside": [
+        "techspeed_taruma"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "florianopolis-street-track",
       "name": "Florianópolis Street Track",
       "kind": "car",
