@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-sleighty-s13-pickup-1992",
+      "name": "Nissan Sleighty S13 Pickup 1992",
+      "kind": "car",
+      "author": "DynoMeal",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:05:40Z",
+      "line": "NISSAN SILEIGHTY PICKUP CSP 0.1.79 or newer is required Base model - Polyphony Digital GTS Physics - Custom????",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-sleighty-s13-pickup-1992/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-sleighty-s13-pickup-1992.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-sleighty-s13-pickup-1992/asw-nissan-sleighty-s13-pickup-1992.7z",
+          "size": 75505295,
+          "sha256": "89c6653f78bbd818334f69bf5f7cd20c745260e037b1764dfcf9288d6ecd3049"
+        }
+      ],
+      "size": 293129993,
+      "inside": [
+        "Nissan_sileighty_s13_pickup_1992"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "proton-s70-cup-2023",
       "name": "Proton S70 CUP 2023",
       "kind": "car",
