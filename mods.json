@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "sitinjau-lauik-traffic",
+      "name": "Sitinjau Lauik - Traffic",
+      "kind": "track",
+      "author": "Branzzz",
+      "version": "1.11",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:01:05Z",
+      "line": "Indonesian Track,This is my first track",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sitinjau-lauik-traffic/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-sitinjau-lauik-traffic.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sitinjau-lauik-traffic/asw-sitinjau-lauik-traffic.7z",
+          "size": 254492775,
+          "sha256": "8bcd33918e4caee7d9e6659068c276e59a0f392a9bd62a22f63e7b802c4fd03b"
+        }
+      ],
+      "size": 418498698,
+      "inside": [
+        "Sitinjau_Lauik_BP"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "exodus14913-kl-base-ndsd-comp-s3r3",
       "name": "KL Base NDSD Comp S3R3",
       "kind": "track",
@@ -9301,33 +9327,6 @@
       "size": 1070038274,
       "inside": [
         "gp_2000_bar_02"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "1977-chevrolet-corvette-greenwood",
-      "name": "Chevrolet Corvette Greenwood 1977",
-      "kind": "car",
-      "author": "KingS",
-      "version": "2.3.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:57:03Z",
-      "line": "",
-      "description": "The 1977 Chevrolet Corvette Greenwood refers to widebody C3 endurance race cars and custom conversions built or inspired by John and Burt Greenwood for IMSA competition and road use",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/1977-chevrolet-corvette-greenwood/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-1977-chevrolet-corvette-greenwood.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/1977-chevrolet-corvette-greenwood/asw-1977-chevrolet-corvette-greenwood.7z",
-          "size": 111241852,
-          "sha256": "71476598b84b27696f86683b8c6e3569cdc04c2e2e9ab55fac684dd70dd1d3ca"
-        }
-      ],
-      "size": 228047904,
-      "inside": [
-        "Chevrolet_Corvette_1977"
       ],
       "needs_csp": true,
       "permission": "Yes",
