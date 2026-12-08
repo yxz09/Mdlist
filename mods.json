@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "free-version-killarney-racetrack",
+      "name": "Killarney RaceTrack FREE VERSION",
+      "kind": "track",
+      "author": "JRV Racing",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:01:36Z",
+      "line": "Created by JRV Racing, software: Trecorsa",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/free-version-killarney-racetrack/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-free_version_killarney_racetrack.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/free-version-killarney-racetrack/asw-free_version_killarney_racetrack.zip",
+          "size": 171656759,
+          "sha256": "1444cf33a85db23531ef2e1d6a8cdc9f8855fa5b4340797323fab105877b2794"
+        }
+      ],
+      "size": 326554539,
+      "inside": [
+        "FREE_VERSION_Killarney_RaceTrack"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "barcelona-fa-2026",
       "name": "Barcelona - FA 2026",
       "kind": "car",
