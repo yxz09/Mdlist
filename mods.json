@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-812-superfast-v12-aperta-2022",
+      "name": "Ferrari 812 Superfast V12 Aperta 2022",
+      "kind": "car",
+      "author": "Unkownt",
+      "version": "1.2.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:31:54Z",
+      "line": "The 2022 Ferrari 812 Competizione Aperta is a limited-edition, open-top V12 flagship limited to 599 units worldwide. Built as the Targa-style drop-top companion to the 812 Competizione coupe, it pairs track-focused engineering with a naturally aspirated V12",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-812-superfast-v12-aperta-2022/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-812-superfast-v12-aperta-2022.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-812-superfast-v12-aperta-2022/asw-ferrari-812-superfast-v12-aperta-2022.7z",
+          "size": 216088128,
+          "sha256": "02192f2cd4b362b920da933962a2f26afaca434b1bfffc60bd10533e65c98ab2"
+        }
+      ],
+      "size": 361684434,
+      "inside": [
+        "Ferrari_812_Competizione_Aperta_2022"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "lamborghini-revuelto-zacoe",
       "name": "Lamborghini Revuelto ZACOE",
       "kind": "car",
