@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "autocross-consuegra",
+      "name": "Autocross Consuegra",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:41:41Z",
+      "line": "",
+      "description": "Creado por Xpectro99 Circuito de autocross de Consuegra (Toledo), lugar famoso por sus molinos de viento, en plena Castilla La-Mancha (España), la tierra de Don Quijote. Trazado de tierra compactada de 1,19 km y 12 m de ancho, en sentido horario, con 10 boxes y parrilla para 10…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/autocross-consuegra/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-autocross-consuegra.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/autocross-consuegra/asw-autocross-consuegra.zip",
+          "size": 119027113,
+          "sha256": "73d8e76d7d446bc1683508201489691569008e74371cac9c30808793d0d69b12"
+        }
+      ],
+      "size": 222864681,
+      "inside": [
+        "autocross_consuegra"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "clear-lake-road",
       "name": "Clear Lake Road",
       "kind": "track",
