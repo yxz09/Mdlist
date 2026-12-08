@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "road-america-2000s",
+      "name": "Road America 2000's",
+      "kind": "track",
+      "author": "Patrick Giranthon, RMi",
+      "version": "1.01",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:39:13Z",
+      "line": "",
+      "description": "This mod represents the track as it was circa 2003-2009\n\nRoad America converted from Automobilsta/GSC\n\nBase Track:\nhttps://www.overtake.gg/downloads/road-america-3-seasons.11455/\nby Patrick Giranthon\n\nAssetto Conversion\n@RMi - main…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/road-america-2000s/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-road-america-2000s.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/road-america-2000s/asw-road-america-2000s.7z",
+          "size": 127692734,
+          "sha256": "c44f57622db1d1c508449d18652b6a4c17f28d7fbaf1e78a2e88e1aa960139de"
+        }
+      ],
+      "size": 305637118,
+      "inside": [
+        "rmi_road_america_ams"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "circuit-zandvoort-f1-2026",
       "name": "Circuit Zandvoort f1_2026",
       "kind": "track",
