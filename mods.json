@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "aston-martin-db5-1964",
+      "name": "Aston Martin DB5 1964",
+      "kind": "car",
+      "author": "ChatGPT, manico",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:44:40Z",
+      "line": "1964 Silver Birch DB5, based on the Goldfinger road car. Triple-SU 3,995 cc straight-six, ZF five-speed manual and 3.77:1 rear axle. The period saloon specification gives a 19 Imperial gallon (86.4 litre) tank. Includes sound from the Aston Martin DB4 Zagato 1960 mod by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-db5-1964/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aston-martin-db5-1964.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-db5-1964/asw-aston-martin-db5-1964.zip",
+          "size": 41852526,
+          "sha256": "b74251bdba45942fe830d107656c5578e67aae6f9ab59896d8ab9481070b7089"
+        }
+      ],
+      "size": 128252439,
+      "inside": [
+        "manico_aston_martin_db5_64"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "lotus-elise-2022-mt-racing-team",
       "name": "Lotus Elise 2022 MT Racing Team",
       "kind": "car",
