@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "calaveras-road-northbound",
+      "name": "Calaveras Road",
+      "kind": "track",
+      "author": "sgtfiesta",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:04:14Z",
+      "line": "",
+      "description": "Drive Calaveras Road northbound through California's oak-covered hills beside Calaveras Reservoir. A 10.644 km point-to-point route for solo Practice, with eight start/pit slots. Public beta: CSP is required for the intended trees and grass effects; 0.2.11 is the compatibility…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/calaveras-road-northbound/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-calaveras-road-northbound.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/calaveras-road-northbound/asw-calaveras-road-northbound.zip",
+          "size": 488421434,
+          "sha256": "6f8aa6303b827b49a355664daabee81ce1a441a876f9afbd19f394c3dc405479"
+        }
+      ],
+      "size": 1043714555,
+      "inside": [
+        "milpitas_calaveras"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "motopark-torun",
       "name": "Motopark Toruń",
       "kind": "track",
