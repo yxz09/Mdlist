@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "pudsey-20-snow",
+      "name": "Pudsey 2.0 Snow",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "2.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:26:07Z",
+      "line": "Pudsey 2.0 version 0.2",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pudsey-20-snow/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-pudsey_20_snow.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pudsey-20-snow/asw-pudsey_20_snow.rar",
+          "size": 199448419,
+          "sha256": "095d4a157e8093fa6ce2e71f11389302a1d8f7a5eb12a584b514e76d0bbbe221"
+        }
+      ],
+      "size": 418128733,
+      "inside": [
+        "pudsey_2.0_snow"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "switchback-ridge-compact-forest-lite",
       "name": "Switchback Ridge — Compact Forest (Lite)",
       "kind": "track",
