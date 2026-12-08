@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-296-gt3-2023-rts",
+      "name": "Ferrari 296 GT3 2023 RTS",
+      "kind": "car",
+      "author": "RTF",
+      "version": "2.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:41:40Z",
+      "line": "The Ferrari 296 GT3 is a purpose-built GT3 race car developed by Ferrari Competizioni GT as the successor to the 488 GT3. Based on the 296 GTB, it debuted in 2023 and uses a non-hybrid, race-tuned 3.0-liter twin-turbo V6 engine.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-296-gt3-2023-rts/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-296-gt3-2023-rts.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-296-gt3-2023-rts/asw-ferrari-296-gt3-2023-rts.7z",
+          "size": 191643895,
+          "sha256": "d3bc4ee1666c2354fc728341e05052ac2e14fa8d04d110341e437abf608f58d3"
+        }
+      ],
+      "size": 2622472017,
+      "inside": [
+        "RTS_Ferrari_296_GT3_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "toyota-hilux-superute-zedit",
       "name": "Toyota Hilux Superute zEdit",
       "kind": "car",
