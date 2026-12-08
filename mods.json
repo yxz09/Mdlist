@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-gr-mk5-egcu-spec-1",
+      "name": "Toyota Supra GR MK5 | EGCU Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "4.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:20:49Z",
+      "line": "v4.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add new LODs (all lights work) Add CSP wipers Realistic Animations & Driving Experience: 🚗 Fully animated features, including fully functional wipers, doors, trunk, and paddle shifters, immersing you fully in the driving…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-gr-mk5-egcu-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-gr-mk5-egcu-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-gr-mk5-egcu-spec-1/asw-toyota-supra-gr-mk5-egcu-spec-1.zip",
+          "size": 194081368,
+          "sha256": "77ff9cca9fd46f934ffebcb46b0a8462053066cf8e0d351e3d3d5ff6fde2bb32"
+        }
+      ],
+      "size": 382616408,
+      "inside": [
+        "toyota_supra_gr_mk5_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bmw-m2-competition-kyrex-no-hesi-realistic-1",
       "name": "BMW M2 Competition Kyrex | No Hesi Realistic",
       "kind": "car",
