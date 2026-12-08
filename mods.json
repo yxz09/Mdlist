@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "ridge-road-nz",
+      "name": "Ridge_Road_NZ",
+      "kind": "track",
+      "author": "AizixS",
+      "version": "0.7",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:20:24Z",
+      "line": "Short public road from New Zealand.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ridge-road-nz/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-ridge_road_nz.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ridge-road-nz/asw-ridge_road_nz.rar",
+          "size": 99288938,
+          "sha256": "a12cf31a582d163c4bbd92b3e70855a0543b5a9139fcdc33efbf36d5ca11d8ce"
+        }
+      ],
+      "size": 297844976,
+      "inside": [
+        "Ridge_Road_NZ"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "arenalviv-v02",
       "name": "ArenaLviv (v0.2)",
       "kind": "track",
