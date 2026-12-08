@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "grid-autosport-washington-dc",
+      "name": "Washington DC - GRiD Autosport",
+      "kind": "track",
+      "author": "RMi, Codemasters",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:35:43Z",
+      "line": "GP Washington DC Converted by RMi",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/grid-autosport-washington-dc/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-grid-autosport-washington-dc.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/grid-autosport-washington-dc/asw-grid-autosport-washington-dc.zip",
+          "size": 228267505,
+          "sha256": "6c6a22afe5302c9345e7ef5c7d61ce11886e8583719be097d04123d2d5f01daf"
+        }
+      ],
+      "size": 473730772,
+      "inside": [
+        "rmi_gridas_washington"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fw-sologne-karting-salbis-v226",
       "name": "FW Sologne Karting Salbis V2.2.6",
       "kind": "track",
