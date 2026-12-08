@@ -1,0 +1,236 @@
+name: Mod list
+
+on:
+  release:
+    types: [published, edited, deleted, unpublished]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/mod-list.yml]
+
+permissions:
+  contents: write
+
+concurrency: mod-list
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install 7-Zip
+        run: command -v 7z || (sudo apt-get update && sudo apt-get install -y 7zip)
+
+      - name: Update mods.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'EOF'
+          import datetime, hashlib, json, os, re, shutil, subprocess, sys, tempfile, urllib.request, zipfile
+
+          LIST = "mods.json"
+          ARCHIVES = (".zip", ".7z", ".rar")
+          PICTURES = (".jpg", ".jpeg", ".png", ".webp")
+          PART = re.compile(r"\.(zip|7z|rar)\.(\d{3})$", re.I)
+
+
+          class Refused(Exception):
+              pass
+
+
+          def fields(body):
+              out = {}
+              for line in (body or "").splitlines():
+                  m = re.match(r"\s*([A-Za-z][A-Za-z _-]*?)\s*:\s*(.*?)\s*$", line)
+                  if m:
+                      out[re.sub(r"[ -]", "_", m[1].lower())] = m[2]
+              return out
+
+
+          def yes(v):
+              return (v or "").strip().lower() in ("yes", "y", "true", "1")
+
+
+          def fetch(asset, folder):
+              dest = os.path.join(folder, asset["name"])
+              req = urllib.request.Request(asset["browser_download_url"], headers={"User-Agent": "mod-list"})
+              with urllib.request.urlopen(req, timeout=600) as r, open(dest, "wb") as f:
+                  shutil.copyfileobj(r, f, 1 << 20)
+              return dest
+
+
+          def sha256(path):
+              h = hashlib.sha256()
+              with open(path, "rb") as f:
+                  for block in iter(lambda: f.read(1 << 20), b""):
+                      h.update(block)
+              return h.hexdigest()
+
+
+          def listing(path):
+              if path.lower().endswith(".zip") and zipfile.is_zipfile(path):
+                  with zipfile.ZipFile(path) as z:
+                      return [(i.filename.replace("\\", "/"), i.file_size) for i in z.infolist() if not i.is_dir()]
+              exe = os.environ.get("SEVENZIP") or shutil.which("7zz") or shutil.which("7z") or "7z"
+              out = subprocess.run([exe, "l", "-slt", "-ba", path], capture_output=True, text=True, encoding="utf-8", errors="replace")
+              if out.returncode:
+                  raise Refused("can't read the archive: " + (out.stderr or out.stdout).strip()[:300])
+              files, cur = [], {}
+              for line in out.stdout.splitlines() + [""]:
+                  if " = " in line:
+                      k, v = line.split(" = ", 1)
+                      cur[k.strip()] = v
+                  elif cur:
+                      if cur.get("Path") and cur.get("Folder") != "+" and "D" not in cur.get("Attributes", ""):
+                          files.append((cur["Path"].replace("\\", "/"), int(cur.get("Size") or 0)))
+                      cur = {}
+              return files
+
+
+          def classify(files):
+              kids, real, dwrite, ext = {}, {}, False, False
+              for path, _ in files:
+                  low = path.lower()
+                  dwrite |= low.split("/")[-1] == "dwrite.dll"
+                  ext |= low.startswith("extension/")
+                  parts, at = path.split("/"), ""
+                  for i, p in enumerate(parts):
+                      leaf = i == len(parts) - 1
+                      kids.setdefault(at.lower(), set()).add(p.lower() + ("" if leaf else "/"))
+                      at = f"{at}/{p}" if at else p
+                      if not leaf:
+                          real.setdefault(at.lower(), at)
+
+              def skip(f, found):
+                  return "/extension/" in f"/{f}/" or any(f.startswith(x + "/") for x in found)
+
+              cars, tracks, skins = [], [], []
+              for f in sorted(kids):
+                  if not f or skip(f, cars + tracks):
+                      continue
+                  k = kids[f]
+                  if "data.acd" in k or "data/" in k:
+                      cars.append(f)
+                  elif "ui/" in k and any(c.endswith(".kn5") or (c.startswith("models") and c.endswith(".ini")) for c in k):
+                      tracks.append(f)
+              for f in sorted(kids):
+                  p = f.split("/")
+                  if len(p) >= 3 and p[-2] == "skins" and not skip(f, cars + tracks):
+                      skins.append(f)
+
+              name = lambda f: real.get(f, f).split("/")[-1]
+              if cars:
+                  return "car", [name(f) for f in cars], None
+              if tracks:
+                  return "track", [name(f) for f in tracks], None
+              if skins:
+                  return "skin", [name(f) for f in skins], real[skins[0]].split("/")[-3]
+              if dwrite and ext:
+                  raise Refused("that's Custom Shaders Patch, it comes with app updates")
+              raise Refused("no car, track or skin in the archive")
+
+
+          def entry(rel, folder, old=None):
+              tag = rel["tag_name"]
+              if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", tag):
+                  raise Refused("the tag must be lower-case letters, digits and dashes")
+              f = fields(rel.get("body"))
+              for need in ("author", "permission"):
+                  if not f.get(need):
+                      raise Refused(f"the description needs a '{need}:' line")
+
+              assets = rel.get("assets", [])
+              parts = sorted((a for a in assets if PART.search(a["name"])), key=lambda a: a["name"])
+              archives = [a for a in assets if a["name"].lower().endswith(ARCHIVES)]
+              pics = [a for a in assets if a["name"].lower().endswith(PICTURES)]
+              if parts and archives:
+                  raise Refused("attach the archive or its parts, not both")
+              if not parts and len(archives) != 1:
+                  raise Refused("attach one zip, 7z or rar (or its .001, .002 ... parts)")
+              use = parts or archives
+
+              if old and [(x["name"], x["size"]) for x in old["files"]] == [(a["name"], a.get("size")) for a in use]:
+                  kind, inside, car, size = old["kind"], old["inside"], old.get("for"), old["size"]
+                  files = [dict(x, url=a["browser_download_url"]) for x, a in zip(old["files"], use)]
+              else:
+                  paths = [fetch(a, folder) for a in use]
+                  listed = listing(paths[0])
+                  kind, inside, car = classify(listed)
+                  files = [{"name": a["name"], "url": a["browser_download_url"], "size": os.path.getsize(p), "sha256": sha256(p)}
+                           for a, p in zip(use, paths)]
+                  size = sum(s for _, s in listed)
+
+              published = rel.get("published_at") or datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+              e = {"id": tag, "name": (rel.get("name") or tag).strip(), "kind": kind, "author": f["author"],
+                   "version": f.get("version", ""), "added": published[:10], "published": published, "line": f.get("line", "")}
+              if car:
+                  e["for"] = car
+              if pics:
+                  e["picture"] = pics[0]["browser_download_url"]
+              e.update(files=files, size=size, inside=inside, needs_csp=yes(f.get("csp")), permission=f["permission"])
+              return e, yes(f.get("featured"))
+
+
+          def releases():
+              if len(sys.argv) > 1:
+                  with open(sys.argv[1], encoding="utf-8") as f:
+                      return json.load(f)
+              out, page = [], 1
+              while True:
+                  url = f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/releases?per_page=100&page={page}"
+                  req = urllib.request.Request(url, headers={"User-Agent": "mod-list", "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"})
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      batch = json.load(r)
+                  out += batch
+                  if len(batch) < 100:
+                      return out
+                  page += 1
+
+
+          def main():
+              old = {}
+              if os.path.exists(LIST):
+                  with open(LIST, encoding="utf-8") as f:
+                      old = {m["id"]: m for m in json.load(f)["mods"]}
+
+              mods, featured, failed = [], [], 0
+              for rel in releases():
+                  if rel.get("draft") or rel.get("prerelease"):
+                      continue
+                  with tempfile.TemporaryDirectory() as folder:
+                      try:
+                          e, feat = entry(rel, folder, old.get(rel["tag_name"]))
+                      except Refused as why:
+                          print(f"::error title={rel['tag_name']}::{why}")
+                          failed += 1
+                          continue
+                  mods.append(e)
+                  if feat:
+                      featured.append(e["id"])
+
+              mods.sort(key=lambda m: m["published"], reverse=True)
+              featured.sort(key=lambda i: next(m["published"] for m in mods if m["id"] == i), reverse=True)
+              data = {"format": 1, "updated": datetime.date.today().isoformat(), "featured": featured, "mods": mods}
+              with open(LIST, "w", encoding="utf-8", newline="\n") as f:
+                  json.dump(data, f, indent=2, ensure_ascii=False)
+                  f.write("\n")
+              print(f"{len(mods)} mods listed" + (f", {failed} refused" if failed else ""))
+              sys.exit(1 if failed else 0)
+
+
+          main()
+          EOF
+
+      - name: Commit
+        if: always()
+        run: |
+          [ -f mods.json ] || exit 0
+          git config user.name github-actions
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mods.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update mods.json"
+          git pull --rebase origin main && git push origin HEAD:main
