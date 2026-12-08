@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-ps-2009",
+      "name": "Pagani Zonda PS 2009",
+      "kind": "car",
+      "author": "Claudio et Nico63",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:41:38Z",
+      "line": "Pagani Zonda PS (2009), exemplaire unique dérivé de la Zonda F : carrosserie bleue avec V carbone sur le capot, aileron, écope de toit et ailettes latérales de la Cinque, échappement ovale à 4 sorties en ligne, feux allongés sous les optiques. V12 AMG 7.3 l, mêmes performances…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-ps-2009/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-ps-2009.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-ps-2009/asw-pagani-zonda-ps-2009.rar",
+          "size": 53435996,
+          "sha256": "64467f16ee5c408157a65d03970c5c15e618a94b271fdbb2b1f7f32b63cd4a4d"
+        }
+      ],
+      "size": 194421763,
+      "inside": [
+        "pagani_zonda_ps_2009"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "gaz-volga-31105-3",
       "name": "GAZ VOLGA 31105",
       "kind": "car",
