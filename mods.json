@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "shanghai",
+      "name": "Shanghai",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:42:42Z",
+      "line": "Shanghai International Circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/shanghai/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-shanghai.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/shanghai/asw-shanghai.rar",
+          "size": 456678452,
+          "sha256": "ad40a29367cd924b3e7e5f85ebd1a08b3ac1254388d641abf4884ed18e2daa7b"
+        }
+      ],
+      "size": 1062138308,
+      "inside": [
+        "shanghai_v2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "indianapolis-1988-2",
       "name": "Indianapolis 1988",
       "kind": "track",
