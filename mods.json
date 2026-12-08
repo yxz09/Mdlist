@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "detroit-street-circuit-1982-3",
+      "name": "Detroit Street Circuit 1982",
+      "kind": "track",
+      "author": "AC, dmarques, Carrera.4, shin956",
+      "version": "1.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:33:56Z",
+      "line": "1982 Detroit Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1982-3/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-detroit-street-circuit-1982-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1982-3/asw-detroit-street-circuit-1982-3.zip",
+          "size": 51621370,
+          "sha256": "dc085bf74706f23277a523bdabafaba7720f94a845dd62cb64969a4193ad29ec"
+        }
+      ],
+      "size": 152399606,
+      "inside": [
+        "detroit_1982"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nord-norsk",
       "name": "Nord_Norsk",
       "kind": "track",
