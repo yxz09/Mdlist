@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "hockenheimring-1981",
+      "name": "Hockenheimring 1981",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T15:09:33Z",
+      "line": "Hockenheim 1981 6.79 km",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hockenheimring-1981/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-hockenheimring-1981.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hockenheimring-1981/asw-hockenheimring-1981.zip",
+          "size": 260683768,
+          "sha256": "2e10c1603204e54bcc4a0a0fe5d7fb985457b8beaf423bb422cc1c0ac3b6ba19"
+        }
+      ],
+      "size": 696671617,
+      "inside": [
+        "asrl_hockenheim_78"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bergrennen-wittlich-pichterberg",
       "name": "Bergrennen Wittlich – Pichterberg",
       "kind": "track",
