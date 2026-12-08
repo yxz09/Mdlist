@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bishopscourtshort",
+      "name": "Bishopscourt",
+      "kind": "track",
+      "author": "Cool Studios",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:50:28Z",
+      "line": "Bishopscourt 2011",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bishopscourtshort/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-bishopscourtshort.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bishopscourtshort/asw-bishopscourtshort.zip",
+          "size": 1018167932,
+          "sha256": "afe6db6c572be6e6a85d9384145b12caa65fb014ed9f9e52a1e69770dd19fe6a"
+        }
+      ],
+      "size": 3072426666,
+      "inside": [
+        "bishopscourt"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ss-park-circuit",
       "name": "SS Park Circuit",
       "kind": "track",
