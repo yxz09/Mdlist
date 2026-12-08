@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ef26-jeddah",
+      "name": "eF26_Jeddah",
+      "kind": "track",
+      "author": "shin956, Garitt Gibsn, Errol Prefet, eF",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:06:09Z",
+      "line": "",
+      "description": "Drift layout added by eF for the 2026 season round 7, to original track Jeddah Corniche Circuit.\nrFactor2 Original Track by Garitt Gibsn and Errol Prefet\nAC Converted by shin956\nCrowds texture by Kniker97",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ef26-jeddah/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-ef26_jeddah.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ef26-jeddah/asw-ef26_jeddah.rar",
+          "size": 279149725,
+          "sha256": "ba87d80d8d0671ddc44500293bab6b6161a3e4d4358ecdb55fb0d6fa63a8b67e"
+        }
+      ],
+      "size": 582587498,
+      "inside": [
+        "eF26_Jeddah"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "virag-garage-edition",
       "name": "Virag Garage Edition",
       "kind": "track",
