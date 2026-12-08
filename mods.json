@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx7-veilside-fast-and-furious-tokyo-drift",
+      "name": "Mazda Rx7 Veilside Fast and Furious Tokyo Drift",
+      "kind": "car",
+      "author": "Throne",
+      "version": "1.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:30:33Z",
+      "line": "Mazda Rx7 Fast and Furious Tokyo Drift Han's EXTRA OPTION A : Door EXTRA OPTION B : Hood EXTRA OPTION C : Trunk EXTRA OPTION D : Nos button",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx7-veilside-fast-and-furious-tokyo-drift/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx7-veilside-fast-and-furious-tokyo-drift.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx7-veilside-fast-and-furious-tokyo-drift/asw-mazda-rx7-veilside-fast-and-furious-tokyo-drift.7z",
+          "size": 48625234,
+          "sha256": "2de88bd8b53a642f8ed79d827789766c2db9f846f460b6d0ef554593efd1f317"
+        }
+      ],
+      "size": 488555111,
+      "inside": [
+        "mazda_rx7_veilside_1991_fnf"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "pagani-zonda-760-rs-2015",
       "name": "Pagani Zonda 760 RS 2015",
       "kind": "car",
