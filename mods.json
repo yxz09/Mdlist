@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "pace-park-1",
+      "name": "Pace Park",
+      "kind": "track",
+      "author": "MonSum, derDumeklemmer, shin956",
+      "version": "1.51",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:12:27Z",
+      "line": "Fictional circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pace-park-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-pace-park-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pace-park-1/asw-pace-park-1.zip",
+          "size": 59546214,
+          "sha256": "3c466a623fdc2feae2d0e7863074559a02170103262b644c51af47ee22121e53"
+        }
+      ],
+      "size": 161824373,
+      "inside": [
+        "pace_park"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "indianapolis-1960s-1961",
       "name": "Indianapolis 1960s - 1961",
       "kind": "track",
