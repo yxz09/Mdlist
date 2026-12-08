@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "pontiac-bonneville-fuel-injection-1958",
+      "name": "Pontiac Bonneville Fuel Injection 1958",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:01:48Z",
+      "line": "1958 Pontiac Bonneville Custom Sport Coupe with the rare Rochester fuel injection (about 200 Bonnevilles): 370 cu in Tempest V8, 310 hp gross at 4800 rpm and 400 lb-ft at 3400; four-speed Super Hydra-Matic with a fluid coupling, 3.23 axle; Quadra-Poise suspension (SLA front…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pontiac-bonneville-fuel-injection-1958/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pontiac-bonneville-fuel-injection-1958.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pontiac-bonneville-fuel-injection-1958/asw-pontiac-bonneville-fuel-injection-1958.zip",
+          "size": 44347055,
+          "sha256": "88ebd27d25583f415697abd731f244412368b3ec9670414a62dbc3db53c86e47"
+        }
+      ],
+      "size": 89020040,
+      "inside": [
+        "pontiac_bonneville_1958"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "honda-fit-rs-2010-trackday-spec",
       "name": "Honda Fit RS 2010 Trackday Spec",
       "kind": "car",
