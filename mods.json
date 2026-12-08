@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "korea-2024-national-circuit",
+      "name": "Korea 2024 - National Circuit",
+      "kind": "track",
+      "author": "macci dESIGN, chilenaoexiste",
+      "version": "1.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:56:13Z",
+      "line": "Korea International Circuit by macci dESIGN and chilenaoexiste",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/korea-2024-national-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-korea-2024-national-circuit.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/korea-2024-national-circuit/asw-korea-2024-national-circuit.rar",
+          "size": 96984203,
+          "sha256": "16d54c7cccd442bad2019185a04b21af8448b28b464d2ad3c1dc0bc70471b25c"
+        }
+      ],
+      "size": 308459754,
+      "inside": [
+        "korea23"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "flowpoint-valley",
       "name": "Flowpoint Valley",
       "kind": "track",
