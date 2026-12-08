@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-r90ck-1990-le-mans-spec",
+      "name": "Nissan R90CK 1990 Le Mans Spec",
+      "kind": "car",
+      "author": "Mochi",
+      "version": "1.1.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:47:39Z",
+      "line": "Le Mans Nissan R90CK – Le Mans 1990 NME / WSPC · Group C European-spec version of the R90C family: VRH35Z 3.5-liter V8 twin-turbo (IHI), 800 hp at 7,600 rpm, 784 Nm at 5,600 rpm. Five-speed Hewland VGC gearbox, mid-engine, RWD. Dry weight over 900 kg; 995 kg in the simulator…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-r90ck-1990-le-mans-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-r90ck-1990-le-mans-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-r90ck-1990-le-mans-spec/asw-nissan-r90ck-1990-le-mans-spec.7z",
+          "size": 73307692,
+          "sha256": "a1192ea3d4ca96d36b870dfb3e2ff180aa2c1f0045ce4377c230ed413d746297"
+        }
+      ],
+      "size": 152061949,
+      "inside": [
+        "nissan_f302_r90ck_1990"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "lamborghini-murcielago-gt-evo-lbwk-kit-2007",
       "name": "Lamborghini Murciélago GT Evo LBWK Kit 2007",
       "kind": "car",
