@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "gpk-madrid",
+      "name": "GPK Madrid",
+      "kind": "track",
+      "author": "GPK, RMi",
+      "version": "v0.97",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:53:30Z",
+      "line": "Assetto Corsa track — Spain, Spain | 2.0 km | 26 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gpk-madrid/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-gpk-madrid.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gpk-madrid/asw-gpk-madrid.zip",
+          "size": 37204828,
+          "sha256": "1616cb26ee70f49b3eb132ba8ba60f0e40f5802c689afcfcf38e52d286ee1cda"
+        }
+      ],
+      "size": 109173224,
+      "inside": [
+        "rmi_gpk_madrid"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "a8-heimsheim-ra-no-barriers",
       "name": "A8 Heimsheim (RA no barriers)",
       "kind": "track",
