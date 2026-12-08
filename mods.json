@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "lotus-elise-2022-mt-racing-team",
+      "name": "Lotus Elise 2022 MT Racing Team",
+      "kind": "car",
+      "author": "Vell",
+      "version": "1.35",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:44:21Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lotus-elise-2022-mt-racing-team/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lotus-elise-2022-mt-racing-team.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lotus-elise-2022-mt-racing-team/asw-lotus-elise-2022-mt-racing-team.7z",
+          "size": 40303823,
+          "sha256": "95d482bcfbdf7255eb93da1648287a92289fb9a4abd3d6563545afe7d6343f4d"
+        }
+      ],
+      "size": 194746699,
+      "inside": [
+        "lotus_elise_2022_mtracing_team"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "porsche-919-2017-street-demon",
       "name": "Porsche 919 2017 Street Demon",
       "kind": "car",
