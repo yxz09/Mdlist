@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dmvc-hope-racetrack-2022",
+      "name": "DMVC Hope RaceTrack 2022",
+      "kind": "track",
+      "author": "lemax",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T14:53:15Z",
+      "line": "fictional racetrack",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dmvc-hope-racetrack-2022/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dmvc-hope-racetrack-2022.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dmvc-hope-racetrack-2022/asw-dmvc-hope-racetrack-2022.rar",
+          "size": 245498331,
+          "sha256": "ba279b223e0642cebec9651051bee4b6c685f047ce1b868aa862f6cd4038a7a5"
+        }
+      ],
+      "size": 475983307,
+      "inside": [
+        "dmvc_hope_2022"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "magny-cours-club-ecole-feed-racing",
       "name": "Magny Cours - Club Ecole Feed Racing",
       "kind": "track",
