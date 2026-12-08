@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-comodoro-90-turbinado-zedit",
+      "name": "Chevrolet Comodoro 90 Turbinado zEdit",
+      "kind": "car",
+      "author": "1ST Racing Studio",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:08:45Z",
+      "line": "Stock",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-comodoro-90-turbinado-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-comodoro-90-turbinado-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-comodoro-90-turbinado-zedit/asw-chevrolet-comodoro-90-turbinado-zedit.zip",
+          "size": 204976852,
+          "sha256": "ff3ff1dfd9fb17ade99cf9e543dde3af60ff335876db44719b15cb318883c819"
+        }
+      ],
+      "size": 351467047,
+      "inside": [
+        "vf_comodoro_90_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "cg-simstreetz-nissan-s134-zedit",
       "name": "Nissan S13.4 zEdit CG SimStreetz",
       "kind": "car",
