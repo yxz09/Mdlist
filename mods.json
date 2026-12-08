@@ -4,6 +4,58 @@
   "featured": [],
   "mods": [
     {
+      "id": "sydney-motorsport-park-brabham-41-pits",
+      "name": "Sydney Motorsport Park - Brabham 41 Pits",
+      "kind": "track",
+      "author": "RMi",
+      "version": "1.10",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:17:02Z",
+      "line": "Eastern Creek",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sydney-motorsport-park-brabham-41-pits/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-sydney-motorsport-park-brabham-41-pits.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sydney-motorsport-park-brabham-41-pits/asw-sydney-motorsport-park-brabham-41-pits.zip",
+          "size": 14977610,
+          "sha256": "b88740c14cf0152dd21c3864dfb4dcf3deb6914c0876fc238694cd4055e0eccf"
+        }
+      ],
+      "size": 22363030,
+      "inside": [
+        "rmi_sydney_motorsport_park"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "vilnius-raceway",
+      "name": "Vilnius Raceway",
+      "kind": "track",
+      "author": "pegin",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:16:45Z",
+      "line": "vilnus race. Designed in Lapwerks: 20 turns, 5.19 km.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/vilnius-raceway/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-vilnius-raceway.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/vilnius-raceway/asw-vilnius-raceway.rar",
+          "size": 8247741,
+          "sha256": "7cd1006a26bd4ce545bf364080c31cc7614b93c00f1f3d1edd2669d87e4800fd"
+        }
+      ],
+      "size": 19949603,
+      "inside": [
+        "td_vilnus_race"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "the-streets",
       "name": "The Streets",
       "kind": "track",
