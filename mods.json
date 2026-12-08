@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "arrinera-hussarya-gt",
+      "name": "Arrinera Hussarya GT",
+      "kind": "car",
+      "author": "Conversion Sketchfab",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:06:24Z",
+      "line": "Arrinera Hussarya GT (2016) : voiture de course polonaise aux normes GT de la FIA, première voiture polonaise engagée en GT au niveau international et au Goodwood Festival of Speed. Châssis tubulaire acier T45, carrosserie carbone/Kevlar, aéro développée avec le Pr Janusz…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/arrinera-hussarya-gt/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-arrinera-hussarya-gt.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/arrinera-hussarya-gt/asw-arrinera-hussarya-gt.rar",
+          "size": 22386774,
+          "sha256": "3a5ab6f67b7ab2c2be38d93a7f9bde6cbd9ca6fa87a2d8b006fa11d18cea6e50"
+        }
+      ],
+      "size": 38726188,
+      "inside": [
+        "arrinera_hussarya_gt"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "renault-megane-v6-trophy-2008",
       "name": "Renault Megane V6 Trophy 2008",
       "kind": "car",
