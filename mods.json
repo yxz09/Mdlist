@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-991ii-rsr-gte-2018",
+      "name": "Porsche 911 (991.II) RSR GTE 2018",
+      "kind": "car",
+      "author": "YezRua",
+      "version": "1.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:15:02Z",
+      "line": "The time has now come for the 911 RSR to put its completely redesigned architecture to the ultimate test: competitive racing..",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-991ii-rsr-gte-2018/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-991ii-rsr-gte-2018.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-991ii-rsr-gte-2018/asw-porsche-911-991ii-rsr-gte-2018.7z",
+          "size": 76317712,
+          "sha256": "592d9208a17be493f1117b8f1b0eb88121627f5cf3527d6a52ca80de94b77760"
+        }
+      ],
+      "size": 646465254,
+      "inside": [
+        "2018_Porsche_911_RSR_GTE"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "grand-prix-1998-jordan-198",
       "name": "Grand Prix 1998 Jordan 198",
       "kind": "car",
