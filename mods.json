@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-350z-egcu-spec-1",
+      "name": "Nissan 350Z | EGCU Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "3.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:28:10Z",
+      "line": "v3.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add LODs Take the wheel of the Nissan 350Z 2008, a timeless icon of Japanese performance engineering, reimagined in Assetto Corsa by Egypt Cut Up (EGCU). This mod elevates the 350Z’s legendary status, blending its sleek…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-egcu-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "nissan_350z_egcu_spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-egcu-spec-1/nissan_350z_egcu_spec.zip",
+          "size": 331128906,
+          "sha256": "a542367736b40dd527aecb54ac613e029bd1fe34c31d1a4f9e8ce89cf9abd8d1"
+        }
+      ],
+      "size": 1314921146,
+      "inside": [
+        "nissan_350z_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bugatti-veyron-mansory-vivere",
       "name": "Bugatti Veyron Mansory Vivere",
       "kind": "car",
