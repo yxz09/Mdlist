@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-sir-ii-dohc-fog-lights",
+      "name": "Honda Civic SiR-II DOHC FOG LIGHTS",
+      "kind": "car",
+      "author": "evadelsol",
+      "version": "REV29",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:32:21Z",
+      "line": "Backed by Yokai Features: Extra A - Interior dome lights Extra B - Fold rear seats Credits: Plates - RiZe/C13/Drifty Joe Physics - Raptor Jeezus Base model - GT7 Sound - JakubP Lua - Yokai Newest CSP recommended",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-sir-ii-dohc-fog-lights/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-sir-ii-dohc-fog-lights.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-sir-ii-dohc-fog-lights/asw-honda-civic-sir-ii-dohc-fog-lights.rar",
+          "size": 134198246,
+          "sha256": "f4432d2441a938a17266bfc8dc126319357a44489bcddc570faa6b27bff31ef6"
+        }
+      ],
+      "size": 630763361,
+      "inside": [
+        "honda_eg6_SIR_DOHC_1994 FOG LIGHTS"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "chevrolet-corvette-c8-zr1-no-hesi-realistic-1",
       "name": "Chevrolet Corvette C8 ZR1 | No Hesi Realistic",
       "kind": "car",
