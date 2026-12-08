@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-riviera",
+      "name": "Pagani Zonda Riviera",
+      "kind": "car",
+      "author": "LaJiao",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:33:56Z",
+      "line": "Riviera的故事，始于一辆普通的Zonda F，却在2017年经历了一场脱胎换骨的蜕变。这次改造并非简单升级，而是受到了帕加尼760 RS这一经典车型的深刻启发。在那个时期，帕加尼工厂内，数十辆Zonda被召回，经历了一场前所未有的彻底改造计划，它们最终都以One-off（独一无二）定制版760车型的身份重生。Riviera，便是这一系列杰作中的璀璨明珠，尽管岁月流转，几度易主，但它依旧保持着近乎出厂般的新鲜与活力，仿佛时间在其身上静止。",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-riviera/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-riviera.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-riviera/asw-pagani-zonda-riviera.rar",
+          "size": 133650004,
+          "sha256": "e2fdba190315cdcca255949c24b9236683660a07848eca680e9c27862fb0a931"
+        }
+      ],
+      "size": 547518733,
+      "inside": [
+        "LJ_Zonda_Riviera"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "grand-prix-1998-c17",
       "name": "Sauber C17",
       "kind": "car",
