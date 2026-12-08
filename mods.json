@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-g80-lci-no-hesi-realistic-x-adro-v2",
+      "name": "BMW M3 G80 LCI | No Hesi Realistic x ADRO V2",
+      "kind": "car",
+      "author": "No Hesi, TimTheSpy, Hugo",
+      "version": "20",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:50:26Z",
+      "line": "EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. The G80 M3 marks a new chapter for BMW's performance sedan. Wider tracks, increased chassis rigidity, and the S58 twin-turbo inline-six give it a level of confidence that…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-g80-lci-no-hesi-realistic-x-adro-v2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-g80-lci-no-hesi-realistic-x-adro-v2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-g80-lci-no-hesi-realistic-x-adro-v2/asw-bmw-m3-g80-lci-no-hesi-realistic-x-adro-v2.7z",
+          "size": 100909853,
+          "sha256": "716a00136929e92e66fa2fa3380776fea1a49af265123f07bf3c339939b17f47"
+        }
+      ],
+      "size": 249867373,
+      "inside": [
+        "nohesi_realistic_bmw_m3_g80_adro"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "holden-hq-racing-group-3h-72-zedit",
       "name": "Holden HQ Racing Group 3H '72 zEdit",
       "kind": "car",
