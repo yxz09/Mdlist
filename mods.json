@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "vac-mini-cooper-cup-zedit",
+      "name": "VAC Mini Cooper Cup zEdit",
+      "kind": "car",
+      "author": "Pessio, Bazza",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:33:05Z",
+      "line": "Full Race Spec, 141Nm of torque. A more powerful Mini Cooper, dubbed the \"S\", was developed in tandem and released in 1963. Featuring a 1071 cc engine with a 70.61 mm bore and nitrided steel crankshaft and strengthened bottom end to allow further tuning; and larger…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/vac-mini-cooper-cup-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-vac-mini-cooper-cup-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/vac-mini-cooper-cup-zedit/asw-vac-mini-cooper-cup-zedit.zip",
+          "size": 185482636,
+          "sha256": "f3eb04778053f507ac45c0abb4efa8d7cbb9db0647bda6ffe780519c7ff7bfb5"
+        }
+      ],
+      "size": 465054030,
+      "inside": [
+        "vac_mini_cooper_cup_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "nissan-skyline-er34-sedan-zedit",
       "name": "Nissan Skyline ER34 sedan zEdit",
       "kind": "car",
