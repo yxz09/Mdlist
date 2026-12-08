@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "jurby-club-acw",
+      "name": "Jurby-Club-ACW",
+      "kind": "track",
+      "author": "Cool Studios",
+      "version": "1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:46:02Z",
+      "line": "Jurby Racetrack",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/jurby-club-acw/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-jurby-club-acw.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/jurby-club-acw/asw-jurby-club-acw.zip",
+          "size": 421120005,
+          "sha256": "2f10d122e606a80f8705969793163f6685007d904cb8ceed493e1fef73cf553f"
+        }
+      ],
+      "size": 926456537,
+      "inside": [
+        "kolglenparkandreas"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rapla-kardirada",
       "name": "Rapla Kardirada",
       "kind": "track",
