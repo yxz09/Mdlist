@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "fiat-pulse-tc2000-2025-full-carbon",
+      "name": "Fiat Pulse TC2000 2025 Full Carbon",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:10:38Z",
+      "line": "The Fiat Pulse is a B-segment crossover vehicle developed on Stellantis Group’s MLA platform. It was unveiled in 2021 and is manufactured in Brazil. It shares several components with the Argo and Cronos models. Its main competitors include the Peugeot 2008, Chevrolet Tracker…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fiat-pulse-tc2000-2025-full-carbon/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-fiat-pulse-tc2000-2025-full-carbon.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fiat-pulse-tc2000-2025-full-carbon/asw-fiat-pulse-tc2000-2025-full-carbon.7z",
+          "size": 78276545,
+          "sha256": "b41adb14c606ecf03371826ba5f5ec024db0a882643416a89fc8ecefca0d186e"
+        }
+      ],
+      "size": 214175085,
+      "inside": [
+        "Fiat_Pulse_2025_Full_Carbon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "arash-af8-falcon-edition",
       "name": "Arash AF8 Falcon Edition",
       "kind": "car",
