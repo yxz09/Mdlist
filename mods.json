@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "furka-pass-gletsch-realp",
+      "name": "Furka Pass - Gletsch - Realp",
+      "kind": "track",
+      "author": "Road2Nowhere",
+      "version": "0.9.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:31:23Z",
+      "line": "",
+      "description": "Furkastrasse from Gletsch (1757 m) to Realp (1539 m), highest point 2429 m. Built from swisstopo swissALTI3D, swissTLM3D, SWISSIMAGE and swissALTIRegio, the LFI vegetation height model (WSL/BAFU) and OpenStreetMap data. Early-access solo-driving release. In-game driving, timing…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/furka-pass-gletsch-realp/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-furka-pass-gletsch-realp.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/furka-pass-gletsch-realp/asw-furka-pass-gletsch-realp.zip",
+          "size": 276142111,
+          "sha256": "dd633640c408861ef50e61748588098700ecd2c5bf6cb133a5b87e1824ba4f00"
+        }
+      ],
+      "size": 387446942,
+      "inside": [
+        "furka"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "montee-impossible",
       "name": "montee impossible",
       "kind": "track",
