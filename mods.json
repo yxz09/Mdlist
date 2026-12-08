@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-nsx-2005-black-demon",
+      "name": "Honda Nsx 2005 Black Demon",
+      "kind": "car",
+      "author": "Lucifer",
+      "version": "2.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:38:10Z",
+      "line": "-Honda Nsx Black Demon",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-nsx-2005-black-demon/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-nsx-2005-black-demon.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-nsx-2005-black-demon/asw-honda-nsx-2005-black-demon.7z",
+          "size": 103970270,
+          "sha256": "dec26ba7ec2125b3ddb32fe4632b7ce1a3a9bc8a51c6c0737945aff92965b236"
+        }
+      ],
+      "size": 402479079,
+      "inside": [
+        "Honda_NSX_2005_Black_Demon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "ferrari-365-p2-white-elephant",
       "name": "Ferrari 365 P2 \"White Elephant\"",
       "kind": "car",
