@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "kazincbarcika-1",
+      "name": "Kazincbarcika",
+      "kind": "track",
+      "author": "RMi, Barcika, shin956",
+      "version": "1.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T15:17:54Z",
+      "line": "Kazincbarcika",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kazincbarcika-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kazincbarcika-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kazincbarcika-1/asw-kazincbarcika-1.zip",
+          "size": 136782076,
+          "sha256": "576e440a0118942f79a1bbbfdaf7dcca0d1c7b42d24a47f9135a24eb3fd25ef0"
+        }
+      ],
+      "size": 324865169,
+      "inside": [
+        "rmi_kazincbarcika"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ltava-v01",
       "name": "Ltava",
       "kind": "track",
