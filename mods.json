@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "grand-prix-2000-bar-02",
+      "name": "BAR 02",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.00",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:58:13Z",
+      "line": "The 2000 FIA Formula One World Championship was the 54th season of FIA Formula One motor racing. It commenced on 12 March and ended on 22 October after seventeen races. Michael Schumacher became Ferrari's first World Drivers' Champion in 21 years, having clinched the Drivers'…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-2000-bar-02/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-grand-prix-2000-bar-02.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-2000-bar-02/asw-grand-prix-2000-bar-02.7z",
+          "size": 110026047,
+          "sha256": "bf3a34c69271772aac076deb2799bcf7fa37d56dd1d940ab156857cbac9e19a0"
+        }
+      ],
+      "size": 1070038274,
+      "inside": [
+        "gp_2000_bar_02"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "1977-chevrolet-corvette-greenwood",
       "name": "Chevrolet Corvette Greenwood 1977",
       "kind": "car",
