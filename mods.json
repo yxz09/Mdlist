@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "northern-passage-classic",
+      "name": "Northern Passage Classic",
+      "kind": "track",
+      "author": "Baltic Race Works",
+      "version": "1.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:29:19Z",
+      "line": "",
+      "description": "Northen Passage Classic\n\nThis is the free version of Northern Passage. Featuring:\n\n- Towns\n- B-roads\n- 4 lane county roads.\n- Full on race circuit\n- 2 dirt circuits\n- Rally trails\n- And many other places to explore.\n\nCredits:\nBendors…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/northern-passage-classic/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-northern-passage-classic.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/northern-passage-classic/asw-northern-passage-classic.zip",
+          "size": 799446325,
+          "sha256": "4ab5b936ac64509d6f30219be8b30da79925f90b17f88fffb04010843b7208ee"
+        }
+      ],
+      "size": 1176890454,
+      "inside": [
+        "brw_asphalt_northenpassage"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "backrooms",
       "name": "Backrooms",
       "kind": "track",
