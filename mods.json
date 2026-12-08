@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bugatti-tourbillon-3",
+      "name": "Bugatti Tourbillon",
+      "kind": "car",
+      "author": "RocketCarbon",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:52:34Z",
+      "line": "Conceived from a blank canvas, the TOURBILLON converges the immediate torque and flexibility of electric motors with the spine-tingling emotion of a naturally aspirated V16 engine. Instantly recognizable. The TOURBILLON draws upon 115 years of BUGATTI design DNA to evolve the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bugatti-tourbillon-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bugatti-tourbillon-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bugatti-tourbillon-3/asw-bugatti-tourbillon-3.zip",
+          "size": 100684335,
+          "sha256": "dfe8ec2fa44da29896f604824def6e4c3fb8cdd9082dfaa3aea702c6bd34a175"
+        }
+      ],
+      "size": 136366958,
+      "inside": [
+        "rcktourbillonpublic"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "grand-prix-2000-ap03",
       "name": "Prost AP03",
       "kind": "car",
