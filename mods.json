@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chuckwalla-lidar-ccw",
+      "name": "Chuckwalla LiDAR",
+      "kind": "track",
+      "author": "Nukedrop",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:21:52Z",
+      "line": "Clockwise layout",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chuckwalla-lidar-ccw/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-chuckwalla-lidar-ccw.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chuckwalla-lidar-ccw/asw-chuckwalla-lidar-ccw.zip",
+          "size": 1502921628,
+          "sha256": "2d65515092d929f5dd6b86d40ec0db417699d36bf7080da835d64b324b817dfc"
+        }
+      ],
+      "size": 4783960394,
+      "inside": [
+        "nd_chuckwalla_lidar_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "circuit-of-the-americas-nascar",
       "name": "Circuit of The Americas - Nascar",
       "kind": "track",
