@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp13-tosfed-istanbul-park",
+      "name": "DCGP13 TOSFED Istanbul Park",
+      "kind": "track",
+      "author": "OSRW, Ömer Bağdatlı @rahvanr1, ACU, AC Reboot Team, Enver Bozkaya, SRTR",
+      "version": "v1.8.7",
+      "added": "2026-12-08",
+      "published": "2026-12-08T14:37:09Z",
+      "line": "DCGP Season 13 Round 1<br>TOSFED Istanbul Park",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp13-tosfed-istanbul-park/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dcgp13-tosfed-istanbul-park.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp13-tosfed-istanbul-park/asw-dcgp13-tosfed-istanbul-park.7z",
+          "size": 208919535,
+          "sha256": "454545daa6943a3146fbbfa4a05d952f81c34d4908a3f99fdf3fc2bcc7d1a1b8"
+        }
+      ],
+      "size": 616676391,
+      "inside": [
+        "dcgp13_tosfed_istanbul_park"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "vizovice-stage-iii4932",
       "name": "Vizovice Stage (III/4932)",
       "kind": "track",
