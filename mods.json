@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "furka-pass-gletsch-realp-1",
+      "name": "Furka Pass - Gletsch - Realp",
+      "kind": "track",
+      "author": "Road2Nowhere",
+      "version": "0.9.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:00:02Z",
+      "line": "",
+      "description": "Furka Pass, Switzerland. 22.643 km. Includes both driving directions. Provided as is. Credits: CREDITS.md.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/furka-pass-gletsch-realp-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-furka-pass-gletsch-realp-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/furka-pass-gletsch-realp-1/asw-furka-pass-gletsch-realp-1.zip",
+          "size": 1289673010,
+          "sha256": "7839fbe4dca75dbfadf98e444c6d67c4e77a4b884076dd6bfcef1d9de52c85cb"
+        }
+      ],
+      "size": 2495691761,
+      "inside": [
+        "furka"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dczsandstorm",
       "name": "DCZSandStorm",
       "kind": "track",
