@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-murcielago-gt-evo-lbwk-kit-2007",
+      "name": "Lamborghini Murciélago GT Evo LBWK Kit 2007",
+      "kind": "car",
+      "author": "KingSTR",
+      "version": "1.0.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:47:09Z",
+      "line": "Features: Extra A - Start car Extra B - Open vents Extra C - Front fog lights Extra E - Interior dome lights Credits: Plates - RiZe/C13/Drifty Joe Base model - Gran Turismo 6 Base mod - Opperslang Bodykit - Grandpa (CSR2 / 3) Wheels - L1aNG3C Lights - Ryu.A Newest CSP recommended",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-murcielago-gt-evo-lbwk-kit-2007/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-murcielago-gt-evo-lbwk-kit-2007.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-murcielago-gt-evo-lbwk-kit-2007/asw-lamborghini-murcielago-gt-evo-lbwk-kit-2007.7z",
+          "size": 98798220,
+          "sha256": "137075d089f2dd6fe420c76964b0ee8b936a12491a0bf514c2a8a7491b425358"
+        }
+      ],
+      "size": 198153030,
+      "inside": [
+        "Lamborghini_Murcielago_EVO_LBWK_2007"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "spyker-c8-diamond-black",
       "name": "Spyker C8 Diamond Black",
       "kind": "car",
