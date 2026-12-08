@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "exodus14913-kl-base-ndsd-comp-s3r3",
+      "name": "KL Base NDSD Comp S3R3",
+      "kind": "track",
+      "author": "Exodus14913",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:00:04Z",
+      "line": "",
+      "description": "Runway KL Base NDSD Comp Layout GP\n\nMade By Exodus14913 for National Drift Series Digital Competition use\n\nFollow my FB page https://tinyurl.com/Exodus14913FB to for more exciting updates.\n\nDo consider to be my patron to support my journey to make more fun…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/exodus14913-kl-base-ndsd-comp-s3r3/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-exodus14913-kl-base-ndsd-comp-s3r3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/exodus14913-kl-base-ndsd-comp-s3r3/asw-exodus14913-kl-base-ndsd-comp-s3r3.zip",
+          "size": 220676251,
+          "sha256": "bf41f740e064ac33552ec1a38560929656dce249db2019d3679abe58c4119240"
+        }
+      ],
+      "size": 323517982,
+      "inside": [
+        "exo_kl_base_ndsd_S3R3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kartodrom-tirana",
       "name": "KARTODROM Tirana",
       "kind": "track",
