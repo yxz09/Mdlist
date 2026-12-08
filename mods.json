@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "new-barn-hill-motor-racing-circuit",
+      "name": "New Barn Hill Motor Racing Circuit",
+      "kind": "track",
+      "author": "Sonny",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:24:50Z",
+      "line": "",
+      "description": "Fictional track I created for RTD Challenge using TreCorsa. The challenge was: Goodwood Circuit is a time capsule. Unchanged since 1952, it stands as one of the few untainted specimens of mid-century track design. With the FOS being such a major event showcasing cars from all…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/new-barn-hill-motor-racing-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-new-barn-hill-motor-racing-circuit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/new-barn-hill-motor-racing-circuit/asw-new-barn-hill-motor-racing-circuit.zip",
+          "size": 402618598,
+          "sha256": "11b697b945df168dfc498baa30a58cc61ba70158e46177889089902a677b3468"
+        }
+      ],
+      "size": 910698587,
+      "inside": [
+        "rtd_challenge_67_goodier_and_woodier"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bernring",
       "name": "BernRing",
       "kind": "track",
