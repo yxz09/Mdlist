@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "donington-park-2026-gp",
+      "name": "Donington Park 2026 GP",
+      "kind": "track",
+      "author": "Fenryr",
+      "version": "0.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:08:37Z",
+      "line": "",
+      "description": "Donington Park claims a sizeable portion of Britain's motor racing heritage, being the country's first true road circuit to be built and the oldest still in current usage. From the classic Grands Prix of the 1930s through to the modern era, the East Midlands venue has posed a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/donington-park-2026-gp/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-donington-park-2026-gp.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/donington-park-2026-gp/asw-donington-park-2026-gp.7z",
+          "size": 235624625,
+          "sha256": "ae9476e98f7cc72031196c87143b6725a8c0881169cad7dc74bcded026d59945"
+        }
+      ],
+      "size": 1202651963,
+      "inside": [
+        "fn_donington"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rise-motordrome-grand-prix-layout",
       "name": "RISE Motordrome",
       "kind": "track",
