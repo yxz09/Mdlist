@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "gt4-garage",
+      "name": "GT4 Garage",
+      "kind": "track",
+      "author": "shin956",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:30:47Z",
+      "line": "Showroom",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gt4-garage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-gt4-garage.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gt4-garage/asw-gt4-garage.zip",
+          "size": 16990067,
+          "sha256": "8648f516581b7a8230f1c7b2adbb3f512835ffed440790e2939e74c8d34f68d1"
+        }
+      ],
+      "size": 38723960,
+      "inside": [
+        "sh_gt4_garage"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-1998-round-12-hungaroring",
       "name": "Hungaroring F1 1998",
       "kind": "track",
