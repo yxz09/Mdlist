@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "wixhausen-grand-prix",
+      "name": "Wixhausen Grand Prix",
+      "kind": "track",
+      "author": "Nekso",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:43:35Z",
+      "line": "With DRS, Track Info and a Map",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/wixhausen-grand-prix/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-wixhausen-grand-prix.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/wixhausen-grand-prix/asw-wixhausen-grand-prix.zip",
+          "size": 76921931,
+          "sha256": "d8ef92b7317a771a399a39dfc79d4d1835ee628586f59e4c74f9f031731fb375"
+        }
+      ],
+      "size": 161000264,
+      "inside": [
+        "wixitown"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "autocross-consuegra",
       "name": "Autocross Consuegra",
       "kind": "track",
