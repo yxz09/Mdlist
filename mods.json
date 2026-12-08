@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "akr-gold-coast-2026-v11",
+      "name": "AKR Gold Coast 2026 v1.1",
+      "kind": "track",
+      "author": "Terra21, Pearco, AK Racing",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:57:28Z",
+      "line": "AKV8 Gold Coast",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/akr-gold-coast-2026-v11/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-akr-gold-coast-2026-v11.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/akr-gold-coast-2026-v11/asw-akr-gold-coast-2026-v11.zip",
+          "size": 388532029,
+          "sha256": "b80bd8d0868b8c245f73c3ccf3daa587bcd509a1b31f114bc3640ca4723a0b1e"
+        }
+      ],
+      "size": 1069386323,
+      "inside": [
+        "akv8_goldcoast_2026"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sueirov10-bajada",
       "name": "SueiroV1.0 BAJADA",
       "kind": "track",
