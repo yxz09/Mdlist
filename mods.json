@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "cielo-vista",
+      "name": "Cielo Vista",
+      "kind": "track",
+      "author": "TrackBound",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:27:26Z",
+      "line": "Best touge SA has to offer",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cielo-vista/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-cielo-vista.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cielo-vista/asw-cielo-vista.zip",
+          "size": 756887627,
+          "sha256": "a878f729fe0dce7809df1104ee1fa265f57d06ee9e7c5760549fa2550c513016"
+        }
+      ],
+      "size": 756883749,
+      "inside": [
+        "cielo_vista"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "detroit-street-circuit-1985-1",
       "name": "Detroit Street Circuit 1985",
       "kind": "track",
