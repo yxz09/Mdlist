@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "zc-nissan-silvia-s14",
+      "name": "Nissan Silvia S14 #ZC",
+      "kind": "car",
+      "author": "MUTINY, Winters",
+      "version": "2.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:19:13Z",
+      "line": "Nissan Silvia S14 Aero for MUTINY | Touge and Drifting community - https://discord.gg/hTvVF9TEGG We have Assetto Corsa servers! Custom Shader Patch 0.2.0+ Required! EXTRAS: EXTRA_A = Fog lights EXTRA_B = Corner light EXTRA_D = Interior lights Driver Model Download —…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s14/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-zc-nissan-silvia-s14.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s14/asw-zc-nissan-silvia-s14.7z",
+          "size": 52481576,
+          "sha256": "d3673377e069e1a3e5a1c27fe6923a13259803010b954c2d1e36456c6ed1b975"
+        }
+      ],
+      "size": 181777996,
+      "inside": [
+        "mutiny_zc_nissan_silvia_s14_street"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "ac-starlet-zedit",
       "name": "AC Starlet zEdit",
       "kind": "car",
