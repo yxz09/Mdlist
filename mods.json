@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mijen-international-circuit-v2",
+      "name": "Mijen International Circuit V2",
+      "kind": "track",
+      "author": "OKDrive, Rio Dzaki",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:57:11Z",
+      "line": "",
+      "description": "Designed by Team OKDrive / Rio Dzaki\n\nBased on the Mijen International Circuit in Semarang, Indonesia.\nTrack Surface & Kerbs adjusted to most recent in Indonesian Drift Series 2024\n\nKerbs - Raira Bhaskara & Rio Dzaki\nExtensions - Naufal Yudanar",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mijen-international-circuit-v2/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-mijen-international-circuit-v2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mijen-international-circuit-v2/asw-mijen-international-circuit-v2.7z",
+          "size": 77267965,
+          "sha256": "a974e38bbeaaf186ca06028b786c20a62ba60b06e7d124dc104dd1375b105726"
+        }
+      ],
+      "size": 99105085,
+      "inside": [
+        "okdrive_mijen_v2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "garuda-wisnu-kencana-drift-circuit",
       "name": "Garuda Wisnu Kencana Drift Circuit",
       "kind": "track",
