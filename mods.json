@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-revuelto-zacoe",
+      "name": "Lamborghini Revuelto ZACOE",
+      "kind": "car",
+      "author": "conversion, ZACOE",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:30:44Z",
+      "line": "Lamborghini Revuelto 2024 avec le programme aérodynamique ZACOE en carbone sec pré-imprégné (inspiré du prototype SC63) : lame avant, capot, inserts de portes, bas de caisse, écopes de toit, diffuseur et aileron fixe col de cygne. Mécanique d'origine : V12 6,5 l atmosphérique…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-revuelto-zacoe/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-revuelto-zacoe.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-revuelto-zacoe/asw-lamborghini-revuelto-zacoe.rar",
+          "size": 42271432,
+          "sha256": "70aa66786709d95d137f83b61aead732366412fcfaf63d1c03a6d57fa793db50"
+        }
+      ],
+      "size": 99744085,
+      "inside": [
+        "lamborghini_revuelto_zacoe"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "mercedes-benz-ss-erdmann-rossi-1930",
       "name": "Mercedes-Benz SS Erdmann & Rossi 1930",
       "kind": "car",
