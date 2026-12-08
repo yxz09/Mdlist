@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "speedvegas-2025-v172",
+      "name": "SpeedVegas 2025 v17.2",
+      "kind": "track",
+      "author": "Gogol, [email protected], Made",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:19:17Z",
+      "line": "",
+      "description": "A great Track to have fun, test your cars or to race with three other SimRacingNerds.... :-)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/speedvegas-2025-v172/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-speedvegas-2025-v172.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/speedvegas-2025-v172/asw-speedvegas-2025-v172.zip",
+          "size": 238403686,
+          "sha256": "0fb1fc0165be71ce96432121019957bcc8c223047e1388e1fc8fd99e57e4c687"
+        }
+      ],
+      "size": 554021267,
+      "inside": [
+        "speedvegas_2025_v17.21"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chicago-pier-raceway",
       "name": "Chicago Pier Raceway",
       "kind": "track",
