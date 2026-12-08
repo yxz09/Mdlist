@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "subida-a-santa-maria-de-la-alameda",
+      "name": "Subida a Santa Maria de la Alameda",
+      "kind": "track",
+      "author": "cadillac1 PSRL",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:21:44Z",
+      "line": "",
+      "description": "Creado por Cadillac1 para la comunidad de Pacific Storm Racing League.\n\nEmblemática prueba de montaña que se celebra en la Sierra de Guadarrama, en la Comunidad de Madrid. Se disputa en la carretera M-535, la salida habitual se sitúa en el kilómetro 5,28 y la línea de…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/subida-a-santa-maria-de-la-alameda/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-subida-a-santa-maria-de-la-alameda.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/subida-a-santa-maria-de-la-alameda/asw-subida-a-santa-maria-de-la-alameda.rar",
+          "size": 203128133,
+          "sha256": "2236ee814cf5ffa1844b36007a2ea59da4b105898871b3d6d0ed78bbdedaf634"
+        }
+      ],
+      "size": 427787841,
+      "inside": [
+        "subida_a_santa_maria_de_la_alameda"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "shomaru-ac",
       "name": "Shomaru AC",
       "kind": "track",
