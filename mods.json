@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bridge",
+      "name": "タンポポ [Dandelion] Bridge",
+      "kind": "track",
+      "author": "Kier.",
+      "version": "Preview 1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:22:00Z",
+      "line": "Assetto Corsa track — Virtual, Japan | N/A | 4 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bridge/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-bridge.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bridge/asw-bridge.rar",
+          "size": 289537312,
+          "sha256": "0311f8eed43856e1819043fe080bafb2bec13549c426e9652dca4dd869f9c3e4"
+        }
+      ],
+      "size": 292179004,
+      "inside": [
+        "js_bridge_jp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nukedrop-zombies",
       "name": "Nukedrop Zombies",
       "kind": "track",
