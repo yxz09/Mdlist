@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "grilla-mar-del-plata-2026",
+      "name": "Grilla | Mar del Plata 2026",
+      "kind": "car",
+      "author": "grilla",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T11:03:46Z",
+      "line": "Autódromo Ciudad de Mar del Plata. Edición Grilla 2026 con grilla de largada pintada, calle de boxes actualizada y cámaras de repetición. Una realización de https://grilla.site",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/grilla-mar-del-plata-2026/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-grilla-mar-del-plata-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/grilla-mar-del-plata-2026/asw-grilla-mar-del-plata-2026.zip",
+          "size": 234304866,
+          "sha256": "2edd18e598c4f5a2bf67c16d5b74ed109fc6d0b4b84f30dbd18e94319b5abcba"
+        }
+      ],
+      "size": 443735870,
+      "inside": [
+        "grilla_mar_del_plata_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "ipercoop-circuit-montecatini-italy",
       "name": "IperCoop Circuit - Montecatini Italy.",
       "kind": "car",
