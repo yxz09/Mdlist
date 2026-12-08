@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "autodromo-parque-dos-pinheiros-gp",
+      "name": "Autódromo Parque dos Pinheiros GP",
+      "kind": "track",
+      "author": "Paulo Taveira, shin956",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:23:02Z",
+      "line": "rFactor conversion",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/autodromo-parque-dos-pinheiros-gp/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-autodromo-parque-dos-pinheiros-gp.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/autodromo-parque-dos-pinheiros-gp/asw-autodromo-parque-dos-pinheiros-gp.zip",
+          "size": 105788744,
+          "sha256": "c0bc0f44fee69c32e0d495a7959583af8e223f90ed4e7ea09c352aa50eeb4a9e"
+        }
+      ],
+      "size": 247208905,
+      "inside": [
+        "parque_dos_pinheiros"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tsukuba-circuit-full-1994-jtcc",
       "name": "Tsukuba Circuit Full - 1994 JTCC",
       "kind": "track",
