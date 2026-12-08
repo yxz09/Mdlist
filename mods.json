@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "grand-prix-1998-c17",
+      "name": "Sauber C17",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.00",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:32:35Z",
+      "line": "The 1998 FIA Formula One World Championship was the 52nd season of FIA Formula One motor racing. It featured the 1998 Formula One World Championship for Drivers and the 1998 Formula One World Championship for Constructors, which were contested concurrently over a sixteen-race…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-c17/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-grand-prix-1998-c17.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-c17/asw-grand-prix-1998-c17.7z",
+          "size": 98185921,
+          "sha256": "9812ca00a55a9490b38fb88d55ce35c1b8c7daf709fd8b97fba2144b425a624f"
+        }
+      ],
+      "size": 847137291,
+      "inside": [
+        "gp_1998_c17"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "ferrari-812-superfast-v12-aperta-2022",
       "name": "Ferrari 812 Superfast V12 Aperta 2022",
       "kind": "car",
