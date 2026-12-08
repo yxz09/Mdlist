@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s15-japan-sim-drift-championship-zedit",
+      "name": "Nissan Silvia S15 Japan Sim Drift Championship zEdit",
+      "kind": "car",
+      "author": "JSDC",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:34:13Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-japan-sim-drift-championship-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s15-japan-sim-drift-championship-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-japan-sim-drift-championship-zedit/asw-nissan-silvia-s15-japan-sim-drift-championship-zedit.zip",
+          "size": 89719264,
+          "sha256": "911ede8b9037802fdb9b8e919597957c47b800243b170c623daa78d09ac650f6"
+        }
+      ],
+      "size": 297834897,
+      "inside": [
+        "nissan_silvia_s15_jdc_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "ferrari-dino-308-gt4-lm-nart",
       "name": "Ferrari Dino 308 GT4 LM N.A.R.T.",
       "kind": "car",
