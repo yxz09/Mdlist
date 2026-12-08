@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fb-hdri-6",
+      "name": "FB HDRI 6",
+      "kind": "track",
+      "author": "FB Studio",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:29:19Z",
+      "line": "HDRI Munich Photoscape",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-6/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fb-hdri-6.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-6/asw-fb-hdri-6.7z",
+          "size": 14606511,
+          "sha256": "74213e10eb21250ab05a69d816d9b3df6111437c5bf7f48bb1810d83adb81bf5"
+        }
+      ],
+      "size": 46218730,
+      "inside": [
+        "fb_hdri6"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "office",
       "name": "Office",
       "kind": "track",
