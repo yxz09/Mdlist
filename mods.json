@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-720s-lb-works",
+      "name": "McLaren 720S LB-WORKS",
+      "kind": "car",
+      "author": "conversion, Liberty Walk",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:22:08Z",
+      "line": "McLaren 720S 2017 préparée par Liberty Walk (LB★WORKS) : kit carrosserie large (lame avant, canards, capot ventilé, ailes avant élargies, extensions d'ailes arrière, bas de caisse, diffuseur et aileron fixe col de cygne). Mécanique d'origine : V8 4,0 l biturbo M840T, 720 ch à…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-lb-works/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-720s-lb-works.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-lb-works/asw-mclaren-720s-lb-works.rar",
+          "size": 41701136,
+          "sha256": "d1d6dfb963814694eaddf0b5e3cea1844428d28b7a5952b805a13befdf97b512"
+        }
+      ],
+      "size": 69659163,
+      "inside": [
+        "mclaren_720s_lb_works"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "bmw-m3-e92-varis-personal",
       "name": "BMW M3 E92 Varis Personal",
       "kind": "car",
