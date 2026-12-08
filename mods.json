@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "drift-masters-ferropolis-2025",
+      "name": "Drift Masters Ferropolis 2025",
+      "kind": "track",
+      "author": "Metapro",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:10:48Z",
+      "line": "",
+      "description": "The epic Ferropolis, a city of iron, makes an epic return to Drift Masters alongside Iron Drift King. This iconic venue will play host to Round 6 in a spectacular three-day event. Surrounded by towering industrial structures, this unique venue creates an awe-inspiring backdrop…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/drift-masters-ferropolis-2025/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-drift-masters-ferropolis-2025.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/drift-masters-ferropolis-2025/asw-drift-masters-ferropolis-2025.7z",
+          "size": 45314051,
+          "sha256": "0ffc7116b0ea75307e7866e373f416cb763d0e0f1d94e7ddd83a82e16964ec66"
+        }
+      ],
+      "size": 143361961,
+      "inside": [
+        "vdm_ferropolis_2025"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "drift-only-course",
       "name": "愛好家Drift-only course",
       "kind": "track",
