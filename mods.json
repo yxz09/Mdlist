@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "iiboshi-touge-wide-vr46kazu",
+      "name": "Iiboshi_touge_wide_VR46kazu",
+      "kind": "track",
+      "author": "vr46kazu",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:28:48Z",
+      "line": "Downhill only. Drifting and time attack.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/iiboshi-touge-wide-vr46kazu/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-iiboshi_touge_wide_vr46kazu.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/iiboshi-touge-wide-vr46kazu/asw-iiboshi_touge_wide_vr46kazu.zip",
+          "size": 105424279,
+          "sha256": "b09d79c329f2d8dde8ef40299596bacb2a3e1cd15574d946f894cb9466e80eec"
+        }
+      ],
+      "size": 266746571,
+      "inside": [
+        "Iiboshi_touge_wide_VR46kazu"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cielo-vista",
       "name": "Cielo Vista",
       "kind": "track",
