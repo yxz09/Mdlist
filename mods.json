@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bugatti-veyron-mansory-vivere",
+      "name": "Bugatti Veyron Mansory Vivere",
+      "kind": "car",
+      "author": "conversion, Mansory",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:26:34Z",
+      "line": "2014 Bugatti Veyron Mansory Vivere. Préparation Mansory sur base Veyron : carrosserie carbone et blanc nacré, calandre en V, capot carbone à jonc chrome, arrière tout carbone à feux fumés et six sorties d'échappement. W16 8.0 quadriturbo, 1001 ch, 1250 Nm.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bugatti-veyron-mansory-vivere/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bugatti-veyron-mansory-vivere.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bugatti-veyron-mansory-vivere/asw-bugatti-veyron-mansory-vivere.rar",
+          "size": 51244708,
+          "sha256": "049604ccbf28e8d53306cf00efe4ed53e34e3ea5241e3f7ef92d1bbd7afe7ef1"
+        }
+      ],
+      "size": 151372346,
+      "inside": [
+        "bugatti_veyron_mansory_vivere"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "nissan-gt-r-nismo-4",
       "name": "Nissan GT-R NISMO",
       "kind": "car",
