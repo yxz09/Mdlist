@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "cupecita-chevrolet-de-tarducci-2",
+      "name": "Cupecita Chevrolet de Tarducci",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:35:39Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cupecita-chevrolet-de-tarducci-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cupecita-chevrolet-de-tarducci-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cupecita-chevrolet-de-tarducci-2/asw-cupecita-chevrolet-de-tarducci-2.rar",
+          "size": 42304779,
+          "sha256": "f07d4e1edfdd2555dc5a1c22f7bad9e78055084b715e3bdadebd1fd789c5a87d"
+        }
+      ],
+      "size": 110784153,
+      "inside": [
+        "Cupecita_Chevrolet_Tarducci"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "cupecita-chevrolet-de-malnatti-1",
       "name": "Cupecita Chevrolet de Malnatti",
       "kind": "car",
