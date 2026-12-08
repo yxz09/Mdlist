@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "speedvegas2025",
+      "name": "Speed Vegas 2025",
+      "kind": "track",
+      "author": "Gogol, [email protected], Made",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:54:29Z",
+      "line": "",
+      "description": "A great Track to have fun, test your cars or to race with three other SimRacingNerds.... :-)\n\nThanks to my sons Mario and Pascal for testing the track!",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/speedvegas2025/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-speedvegas2025.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/speedvegas2025/asw-speedvegas2025.rar",
+          "size": 214829419,
+          "sha256": "df41536665da60fb4e0e2ea29d7313aa277342abc3cbfdebecb5459d2b77d983"
+        }
+      ],
+      "size": 551194457,
+      "inside": [
+        "speedvegas2025"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "palmetto-ridge",
       "name": "Palmetto Ridge",
       "kind": "track",
