@@ -2,5 +2,31 @@
   "format": 1,
   "updated": "2026-12-08",
   "featured": [],
-  "mods": []
+  "mods": [
+    {
+      "id": "bmw-m4-gr4",
+      "name": "bmw m4 gr4 2021 trackday spec",
+      "kind": "car",
+      "author": "MaveR",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T06:35:06Z",
+      "line": "the BMW M4 Gr.4 is a race car produced by BMW, based on the BMW M4 Coupé '14. It appears in Gran Turismo Sport and Gran Turismo 7",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-gr4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-gr-4-2021-trackday-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-gr4/asw-bmw-m4-gr-4-2021-trackday-spec.7z",
+          "size": 41121295,
+          "sha256": "044d840d32ad1eafd36027493c2c2ba6325fbe07e8a37ee04951aad6fa7fd78f"
+        }
+      ],
+      "size": 109903577,
+      "inside": [
+        "bmw_m4_2021_rs3"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    }
+  ]
 }
