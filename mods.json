@@ -4,6 +4,35 @@
   "featured": [],
   "mods": [
     {
+      "id": "circuito-de-madrid-short",
+      "name": "Circuito de Madrid short",
+      "kind": "track",
+      "author": "meeeeek",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:09:15Z",
+      "line": "Madrid Street Circuit 20 turns, 3.22 km.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/circuito-de-madrid-short/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-circuito-de-madrid-short.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/circuito-de-madrid-short/asw-circuito-de-madrid-short.zip",
+          "size": 34693161,
+          "sha256": "62e6fdbeff00876e45d1028f09b5ce171ac1f79eeee5dc805a92ac2fe08a06c1"
+        }
+      ],
+      "size": 67625020,
+      "inside": [
+        "madrid_street_circuit",
+        "madrid_street_circuit_reverse",
+        "madrid_street_circuit_short",
+        "madrid_street_circuit_short_reverse"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "layout3",
       "name": "Okinawa Motorsports Multifield",
       "kind": "track",
