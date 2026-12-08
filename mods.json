@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "new-forest-30",
+      "name": "New Forest 3.0",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:25:06Z",
+      "line": "Made by AntD",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/new-forest-30/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-new-forest-30.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/new-forest-30/asw-new-forest-30.zip",
+          "size": 598078485,
+          "sha256": "9c7a840c2b10421de3122eb448fb0ea6c7512a6739b0b97b21b4d419324f47a9"
+        }
+      ],
+      "size": 598157188,
+      "inside": [
+        "new_forest_3_0"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ac-georgia-iusticia",
       "name": "AC_GEORGIA (Iusticia)",
       "kind": "track",
