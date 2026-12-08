@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "palmetto-ridge",
+      "name": "Palmetto Ridge",
+      "kind": "track",
+      "author": "UrlSlides",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:53:38Z",
+      "line": "Assetto Corsa track — BFE, United States | N/A | 26 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/palmetto-ridge/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-palmetto-ridge.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/palmetto-ridge/asw-palmetto-ridge.zip",
+          "size": 110310208,
+          "sha256": "ccf4a523d2adc8f112892663fcd807e9f97eadb671346ea3ad0ec0d95edc157d"
+        }
+      ],
+      "size": 181303333,
+      "inside": [
+        "palmetto_ridge"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rochester-raceway-v4-kart",
       "name": "Rochester Raceway V4 - Kart",
       "kind": "track",
