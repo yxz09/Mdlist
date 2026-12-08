@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s14-1998-street-drift",
+      "name": "Nissan Silvia S14 1998 Street Drift",
+      "kind": "car",
+      "author": "WaKe",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:19:07Z",
+      "line": "The Nissan Silvia (S14) is a rear-wheel-drive sports coupe produced from 1993 to 1999. It was sold as the Silvia in Japan, the 200SX in Europe and Oceania, and the 240SX.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-1998-street-drift/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s14-1998-street-drift.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-1998-street-drift/asw-nissan-silvia-s14-1998-street-drift.7z",
+          "size": 39561963,
+          "sha256": "d8994a1df1137c8a2f669717966ff5760ba93bfacbc087106173ad62c46a6a5d"
+        }
+      ],
+      "size": 159270571,
+      "inside": [
+        "nissan_silvia_S14_1998_street_Drift"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "rolls-royce-spectre",
       "name": "Rolls-Royce Spectre",
       "kind": "car",
