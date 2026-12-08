@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "kunming-madness-kartdrome",
+      "name": "Kunming Madness Kartdrome",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:17:39Z",
+      "line": "Assetto Corsa track — Kunming, China | 1.5 km | 20 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kunming-madness-kartdrome/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kunming-madness-kartdrome.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kunming-madness-kartdrome/asw-kunming-madness-kartdrome.rar",
+          "size": 105580803,
+          "sha256": "aebbd8495ab2888802c99f642c0b46fd80715e2a3c3d4062e5dd6642efd287ec"
+        }
+      ],
+      "size": 164043762,
+      "inside": [
+        "kunming_madness_kartdrome"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sydney-motorsport-park-brabham-41-pits",
       "name": "Sydney Motorsport Park - Brabham 41 Pits",
       "kind": "track",
