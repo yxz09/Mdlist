@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "suzuka-circuit-west",
+      "name": "Suzuka Circuit (West)",
+      "kind": "track",
+      "author": "AVR, Reboot Team",
+      "version": "2.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:23:26Z",
+      "line": "",
+      "description": "2025 new layout patch. based on Reboot team (thank you!)\nspecial thanks: @TheNuvolar",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/suzuka-circuit-west/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-suzuka-circuit-west.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/suzuka-circuit-west/asw-suzuka-circuit-west.rar",
+          "size": 295771287,
+          "sha256": "233d7670904d890c799a258edf1955c554ad6089e60227c73a9d636ece3f51e8"
+        }
+      ],
+      "size": 891825314,
+      "inside": [
+        "rt_suzuka"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kigaliring-1",
       "name": "KigaliRing",
       "kind": "track",
