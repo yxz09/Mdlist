@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-2004-sauber-c23",
+      "name": "F1 2004 - Sauber C23",
+      "kind": "car",
+      "author": "The Race Project",
+      "version": "6.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:40:27Z",
+      "line": "The Sauber C23 was a Formula One racing car designed by Sauber for the 2004 Formula One season. It was driven that season by Giancarlo Fisichella, who had swapped from Jordan with Nick Heidfeld, Felipe Massa and (in testing only) test driver Neel Jani. It had a 3.0 litre 90…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-sauber-c23/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2004-sauber-c23.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-sauber-c23/asw-f1-2004-sauber-c23.7z",
+          "size": 130926613,
+          "sha256": "318a29746076baa3bd885fa7c0cc2b82e1674650192a8996c6f64789ff2f97e3"
+        }
+      ],
+      "size": 718650323,
+      "inside": [
+        "F1_2004_Sauber_C23"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "holden-hsv-vy-clubsport-r8-zedit",
       "name": "Holden HSV VY Clubsport R8 zEdit",
       "kind": "car",
