@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "golf-7-r-egcu-spec",
+      "name": "Golf 7 R | EGCU Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:16:09Z",
+      "line": "v1.0.1 by ACTK (Decrypted) Fix tyres.ini (.lut broken) Add new LODs (all lights work) //==============================================// VOLKSWAGEN GOLF 7 R [2014-2019] //==============================================// BY: EGCU REQUIRED: CSP 0.2.6+ //--- POWERTRAIN & COMFORT…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/golf-7-r-egcu-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-golf-7-r-egcu-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/golf-7-r-egcu-spec/asw-golf-7-r-egcu-spec.zip",
+          "size": 107721286,
+          "sha256": "523b3c03bcec06b7386feed2bc2d29b2a6db64f6f46ff10bda9408d8bed04df2"
+        }
+      ],
+      "size": 271514380,
+      "inside": [
+        "golf_7_r_vw_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "toyota-supra-mk4-1999-fast-furious-drift",
       "name": "Toyota Supra MK4 1999 Fast Furious Drift",
       "kind": "car",
