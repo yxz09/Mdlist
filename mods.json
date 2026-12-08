@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "gpk-sepang",
+      "name": "Sepang GPK",
+      "kind": "track",
+      "author": "RMi, GPK",
+      "version": "v1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:49:21Z",
+      "line": "Assetto Corsa track — Sepang, Malaysia | 1.3 km | 26 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gpk-sepang/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-gpk-sepang.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gpk-sepang/asw-gpk-sepang.zip",
+          "size": 36821809,
+          "sha256": "f9dca8445397e1746220ceff5271f64f99a03788b7f82779c4a4e94fd2cdecff"
+        }
+      ],
+      "size": 101340165,
+      "inside": [
+        "rmi_gpk_sepang"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "detroit-belle-isle-1992-1",
       "name": "Detroit Belle Isle 1992",
       "kind": "track",
@@ -4020,32 +4046,6 @@
         "vhe_londrina"
       ],
       "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "iiboshi-touge-wide-vr46kazu",
-      "name": "Iiboshi_touge_wide_VR46kazu",
-      "kind": "track",
-      "author": "vr46kazu",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T13:28:48Z",
-      "line": "Downhill only. Drifting and time attack.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/iiboshi-touge-wide-vr46kazu/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-iiboshi_touge_wide_vr46kazu.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/iiboshi-touge-wide-vr46kazu/asw-iiboshi_touge_wide_vr46kazu.zip",
-          "size": 105424279,
-          "sha256": "b09d79c329f2d8dde8ef40299596bacb2a3e1cd15574d946f894cb9466e80eec"
-        }
-      ],
-      "size": 266746571,
-      "inside": [
-        "Iiboshi_touge_wide_VR46kazu"
-      ],
-      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
