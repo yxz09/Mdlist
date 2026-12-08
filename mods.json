@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "magny-cours-club-ecole-feed-racing",
+      "name": "Magny Cours - Club Ecole Feed Racing",
+      "kind": "track",
+      "author": "J3DMODDING",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T14:50:36Z",
+      "line": "Circuit de Nevers Magny Cours",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/magny-cours-club-ecole-feed-racing/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-magny-cours-club-ecole-feed-racing.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/magny-cours-club-ecole-feed-racing/asw-magny-cours-club-ecole-feed-racing.zip",
+          "size": 325958034,
+          "sha256": "9ce5d5d84e92b272c5f7fc7704e297d2c08aeaa9611e3f9adf42ac9ac438de6d"
+        }
+      ],
+      "size": 325948206,
+      "inside": [
+        "j3d_magny_cours_club_ecole2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sauerlandring",
       "name": "Sauerlandring",
       "kind": "car",
