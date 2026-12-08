@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "detroit-belle-isle-1992-1",
+      "name": "Detroit Belle Isle 1992",
+      "kind": "track",
+      "author": "jpalesi, shin956",
+      "version": "1.01",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:48:49Z",
+      "line": "1992 ITT Automotive Detroit Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/detroit-belle-isle-1992-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-detroit-belle-isle-1992-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/detroit-belle-isle-1992-1/asw-detroit-belle-isle-1992-1.zip",
+          "size": 144893542,
+          "sha256": "62203fdba0f83a5f5cd211ef1daf77667e49784ee2ea39d713626e1b06f1511b"
+        }
+      ],
+      "size": 406400220,
+      "inside": [
+        "detroit_belle_isle_1992"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "valencia-street-circuit-2",
       "name": "Valencia Street Circuit",
       "kind": "track",
