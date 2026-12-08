@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "alva-delivery-bay",
+      "name": "Alva Delivery Bay",
+      "kind": "track",
+      "author": "Danzy",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:35:38Z",
+      "line": "first Photo Showroom test.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/alva-delivery-bay/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-alva-delivery-bay.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/alva-delivery-bay/asw-alva-delivery-bay.zip",
+          "size": 104366061,
+          "sha256": "a88335a8922ffc474d23fa2edcb11395ccaf0cd69ea8f08369e3d83720c1b7cf"
+        }
+      ],
+      "size": 129591193,
+      "inside": [
+        "danzy_alva"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gt-highlands-powered-by-scalex-digital",
       "name": "GT Highlands Powered by ScaleX Digital",
       "kind": "track",
