@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-mk4-1999-fast-furious-drift",
+      "name": "Toyota Supra MK4 1999 Fast Furious Drift",
+      "kind": "car",
+      "author": "Daycare Drifter",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:15:33Z",
+      "line": "REQUIREMENTS Custom Shaders Patch 0.2.11 Public or Higher Assetto Corsa : Ultimate Edition Reqiured Base Tune (Apply For Best Result) 3rd Gear = 80MPH / 128KPH (This Will Be Your Main Gear) Tires = 29 PSI Front 20 PSI Rear (These Values Are Optimal For Grip) Brake Bias = 65%…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mk4-1999-fast-furious-drift/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-mk4-1999-fast-furious-drift.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mk4-1999-fast-furious-drift/asw-toyota-supra-mk4-1999-fast-furious-drift.7z",
+          "size": 96365124,
+          "sha256": "95d7f2eb6d13d5de165cce8975e4738213b2812da5ef1e22efa803b381f0736f"
+        }
+      ],
+      "size": 514969920,
+      "inside": [
+        "toyota_supra_MK4_Fast_Furious_1999"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "porsche-911-991ii-rsr-gte-2018",
       "name": "Porsche 911 (991.II) RSR GTE 2018",
       "kind": "car",
