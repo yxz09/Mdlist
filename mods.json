@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "flow-circuit-short",
+      "name": "Flow Circuit Short",
+      "kind": "track",
+      "author": "Gamus96, shin956",
+      "version": "1.01",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:38:27Z",
+      "line": "GTR2 conversion",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/flow-circuit-short/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-flow-circuit-short.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/flow-circuit-short/asw-flow-circuit-short.zip",
+          "size": 79254709,
+          "sha256": "94a211d504c31556a74bc27eb35d044d8c9e9191a2bf4f25ac140747cf622096"
+        }
+      ],
+      "size": 158657994,
+      "inside": [
+        "flow_circuit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "atlantic-motorsport-park-3",
       "name": "Atlantic Motorsport Park",
       "kind": "track",
