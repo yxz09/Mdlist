@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "spirit-peaks-raceway-2026",
+      "name": "Spirit Peaks Raceway 2026",
+      "kind": "track",
+      "author": "Mitchell Rosaaen",
+      "version": "3.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:24:16Z",
+      "line": "",
+      "description": "By Mitchell Rosaaen. Updated layout + short course 2026. Spirit Peaks Raceway is a highly acclaimed drifting track that has greatly facilitated grassroots drifting in the Pacific Northwest.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/spirit-peaks-raceway-2026/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-spirit-peaks-raceway-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/spirit-peaks-raceway-2026/asw-spirit-peaks-raceway-2026.zip",
+          "size": 117327061,
+          "sha256": "cf38cfe6aba1671729a43a8b929ac6655ec1edb6a0c88083162878f0fc4a80d0"
+        }
+      ],
+      "size": 275033499,
+      "inside": [
+        "spiritpeaksraceway2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "speed-vegas-2025",
       "name": "Speed Vegas 2025",
       "kind": "track",
