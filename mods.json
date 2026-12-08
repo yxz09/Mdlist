@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cividale-castelmonte-official-hill-climb",
+      "name": "Cividale-Castelmonte Hill Climb",
+      "kind": "track",
+      "author": "Road2Nowhere",
+      "version": "0.9.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:11:25Z",
+      "line": "",
+      "description": "Official hill-climb layout with lower and Mezzomonte tyre chicanes (red and white painted stacks, a stretch-wrapped stack), the km 2.995 curved plastic-barrier diversion through the paved cut-out, with a red tyre stack and round bales, coloured tyre towers at exposed poles…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cividale-castelmonte-official-hill-climb/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-cividale-castelmonte-official-hill-climb.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cividale-castelmonte-official-hill-climb/asw-cividale-castelmonte-official-hill-climb.zip",
+          "size": 1868258107,
+          "sha256": "33c805a8a5aa8682643f14d727bc54aa05322fc37fb614e60f0ed14f3ed124e1"
+        }
+      ],
+      "size": 3074187102,
+      "inside": [
+        "cividale_castelmonte"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "wanneroo-raceway-2026",
       "name": "Wanneroo Raceway 2026",
       "kind": "track",
