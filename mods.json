@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-zesty-tuned-street",
+      "name": "Toyota Supra Zesty Tuned street",
+      "kind": "car",
+      "author": "Dennis Plinke",
+      "version": "edited by Zesty",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:21:55Z",
+      "line": "HOLD KERS FOR ROLLING ANTI LAG FOR LAUNCH CONTROL HOLD IN CLUTCH FOR 3-4 SECONDS WHILE REVING THEN DUMP THE CLUTCH In 1979 the Supra's 2.6-liter inline-6 engine was the first Toyota production engine to be equipped with electronic fuel injection. The Supra was available with…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-zesty-tuned-street/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-zesty-tuned-street.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-zesty-tuned-street/asw-toyota-supra-zesty-tuned-street.rar",
+          "size": 82910085,
+          "sha256": "e4095ac7a2eff9bb3c9e2e2510573553a9ca71745e85bfefe6fc12e2016e0d25"
+        }
+      ],
+      "size": 346295603,
+      "inside": [
+        "zesty_toyota_supra_mk4_shuto_street"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "ferrari-499p-lmh-2023",
       "name": "Ferrari 499P LMH 2023",
       "kind": "car",
