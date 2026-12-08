@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lake-afton",
+      "name": "Lake Afton",
+      "kind": "track",
+      "author": "Greg Renfro, original authors, NS2003 track, Converted from rFactor version",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:24:52Z",
+      "line": "Lake Afton temporary road course, Goddard, Kansas. Clockwise layout. Converted to Assetto Corsa from the rFactor 1 release. Lake outline: (c) OpenStreetMap contributors, ODbL.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lake-afton/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-lake-afton.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lake-afton/asw-lake-afton.zip",
+          "size": 14021068,
+          "sha256": "70a862c81882cf63a76180aab1ba6bee725ef87a99680a63257fc9d85ce2653a"
+        }
+      ],
+      "size": 32229103,
+      "inside": [
+        "lake_afton"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lake-como-reverse",
       "name": "Lake Como Reverse",
       "kind": "track",
