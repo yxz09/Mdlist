@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chicago-pier-raceway",
+      "name": "Chicago Pier Raceway",
+      "kind": "track",
+      "author": "SanokMaynik",
+      "version": "0.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:18:22Z",
+      "line": "",
+      "description": "Chicago Pier Raceway is a fictional track from EA Sports 'NASCAR 09' located at the famous Navy Pier.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chicago-pier-raceway/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-chicago-pier-raceway.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chicago-pier-raceway/asw-chicago-pier-raceway.zip",
+          "size": 156769802,
+          "sha256": "11d3b6bc1a0e02d0df5330bfc328fb137233ded84a1a4847228c8448ce7fb49c"
+        }
+      ],
+      "size": 373382226,
+      "inside": [
+        "ascc_chicago_pier"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kunming-madness-kartdrome",
       "name": "Kunming Madness Kartdrome",
       "kind": "track",
