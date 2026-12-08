@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "yk-open-layout",
+      "name": "YK Open Layout",
+      "kind": "car",
+      "author": "SMILE factory, Drake Creations",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:57:25Z",
+      "line": "Replica of the Yokai Kaizen drift track in Richmond, VA<br> <br>Credits to the Orignal creator SMILE Factory for building the Skidpad/parking lot area of Richmond Raceway<br><br>Credits to Drake Creations for Creating the replica layout of the Yokai Kaizen Drift Layout<br>My…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/yk-open-layout/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-yk-open-layout.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/yk-open-layout/asw-yk-open-layout.zip",
+          "size": 284937299,
+          "sha256": "2e5060e9df7723c20be7504cda0bb268bb6b212188b72531b869f88464719958"
+        }
+      ],
+      "size": 418413243,
+      "inside": [
+        "richmond_raceway_skidpad"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "simgonk-x-novation-drift-series-magione-welcome-round",
       "name": "SimGonk x Novation Drift Series Magione Welcome Round",
       "kind": "car",
