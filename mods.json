@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-revuelto-duke-dynamics-1",
+      "name": "Lamborghini Revuelto Duke Dynamics",
+      "kind": "car",
+      "author": "conversion, Duke Dynamics",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:08:53Z",
+      "line": "Lamborghini Revuelto 2024 avec le kit Duke Dynamics en carbone sec T700 : lame avant (+95 mm), capot ventilé, bas de caisse, rétroviseurs aéro, capot moteur avec aileron fixe et diffuseur à 4 ailettes LED rouges. Jusqu'à +287 kg d'appui à 250 km/h. Mécanique d'origine : V12 6,5…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-revuelto-duke-dynamics-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-revuelto-duke-dynamics-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-revuelto-duke-dynamics-1/asw-lamborghini-revuelto-duke-dynamics-1.rar",
+          "size": 41838966,
+          "sha256": "a68736a7d5ce6cc191c2ee3d65c96f5c233d8fd2006ba52eb52772b319e54fae"
+        }
+      ],
+      "size": 100157629,
+      "inside": [
+        "lamborghini_revuelto_duke_dynamics"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "chevrolet-bel-air-57-hrp-2",
       "name": "Chevrolet Bel Air 57 (HRP)",
       "kind": "car",
