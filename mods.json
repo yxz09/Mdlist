@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "monza-2026",
+      "name": "Monza 2026",
+      "kind": "track",
+      "author": "Fenryr",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:32:43Z",
+      "line": "Autodromo di Monza",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/monza-2026/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-monza-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/monza-2026/asw-monza-2026.zip",
+          "size": 977827753,
+          "sha256": "394e71f6b2041a0b9d42d5e3cd538463349c5c9a448e66487804f18461d1631f"
+        }
+      ],
+      "size": 2086638417,
+      "inside": [
+        "fn_monza",
+        "fn_monza"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "northern-passage-classic",
       "name": "Northern Passage Classic",
       "kind": "track",
