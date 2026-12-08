@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "sauerlandring",
+      "name": "Sauerlandring",
+      "kind": "car",
+      "author": "Olaf Huelse",
+      "version": "20230910",
+      "added": "2026-12-08",
+      "published": "2026-12-08T14:40:28Z",
+      "line": "Between 1962 and 1972, serial number 0718TR had a Chev' V8 installed for racing in America.<br><br>Update by FrustratedUse:<br>- Added LODs (Didn't have it so i just added it cause it was needed)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sauerlandring/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-sauerlandring.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sauerlandring/asw-sauerlandring.7z",
+          "size": 33165778,
+          "sha256": "c827a95177e4157463b38b0bd987c5c1bcdee4b93b225c05f7871839926570f5"
+        }
+      ],
+      "size": 71125089,
+      "inside": [
+        "ferrari_250_testarossa_v8"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "esda-fall-open-goria-thun-2026",
       "name": "ESDA Fall Open Goria Thun 2026",
       "kind": "track",
