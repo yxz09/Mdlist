@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "viking-motor-park-f1-layout",
+      "name": "Viking Motor Park - F1 layout",
+      "kind": "track",
+      "author": "AllAlongTheRacetrack",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:35:38Z",
+      "line": "Formula 1 Nordea Bank Swedish Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/viking-motor-park-f1-layout/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-viking-motor-park-f1-layout.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/viking-motor-park-f1-layout/asw-viking-motor-park-f1-layout.7z",
+          "size": 304429827,
+          "sha256": "2b1e1d9713fec108f40d0aec4e4d9fd837058f9969c1ca995a677cb5a9e75ea8"
+        }
+      ],
+      "size": 754361532,
+      "inside": [
+        "viking"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "detroit-street-circuit-1982-3",
       "name": "Detroit Street Circuit 1982",
       "kind": "track",
