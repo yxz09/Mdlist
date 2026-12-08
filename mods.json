@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "mtgt-ktm-x-bow-r",
+      "name": "MTGT KTM X-Bow R",
+      "kind": "car",
+      "author": "munyuturbo",
+      "version": "2025EVO",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:19:43Z",
+      "line": "KTM X-Bowのレーシングモディファイ仕様。2.0L直列4気筒ターボ(2.0TFSI)をチューニング。最大出力253ps/7700rpm、最大トルク27.7kgm/6100rpmを発生。超軽量ボディによる運動性能は、扱えれば高い戦闘力を発揮することができる。 Racing-modified version of the “KTM X-Bow” with a tuned 2.0L inline 4-cylinder turbo (2.0TFSI). Maximum output of 253ps/7700rpm and maximum torque…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mtgt-ktm-x-bow-r/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mtgt-ktm-x-bow-r.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mtgt-ktm-x-bow-r/asw-mtgt-ktm-x-bow-r.7z",
+          "size": 75739144,
+          "sha256": "ee13417f79047c745239ce54d5a89151ed88a7e1697cfa904525e3fc4136ae64"
+        }
+      ],
+      "size": 531293516,
+      "inside": [
+        "mtgt_ktm_xbow_r"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "nissan-silvia-s14-1998-street-drift",
       "name": "Nissan Silvia S14 1998 Street Drift",
       "kind": "car",
