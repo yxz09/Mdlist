@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-r8-gt-no-hesi-spec",
+      "name": "Audi R8 GT | No Hesi Spec",
+      "kind": "car",
+      "author": "No Hesi, TimTheSpy, Hugo",
+      "version": "2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:39:09Z",
+      "line": "EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. The No Hesi Spec Audi R8 GT, 3D modeled by TimTheSpy, brings one of Audi’s most special V10 send-offs into the No Hesi lineup with the restraint turned way down. Tuned by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-gt-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-r8-gt-no-hesi-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-gt-no-hesi-spec/asw-audi-r8-gt-no-hesi-spec.7z",
+          "size": 65889116,
+          "sha256": "266e7c383b3cde4ed74a5fa0726abb2f35bdac6139deffa68e5f24dde7a19711"
+        }
+      ],
+      "size": 284997774,
+      "inside": [
+        "nohesi_audi_r8_gt"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "mitsubishi-lancer-evolution-2015-wild-racing-team",
       "name": "Mitsubishi Lancer Evolution 2015 Wild Racing Team",
       "kind": "car",
