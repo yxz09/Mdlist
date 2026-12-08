@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lviv-by-canechkka",
+      "name": "Lviv by Canechkka",
+      "kind": "track",
+      "author": "Canechkka",
+      "version": "1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:34:04Z",
+      "line": "",
+      "description": "The name of the Sykhiv district comes from the name of the largest residential area in Lviv - Sykhiv, which is the basis of this administrative district of Lviv. The latter, in turn, inherited it from the name of the village of Sykhiv, which became part of Lviv, after which…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lviv-by-canechkka/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-lviv-by-canechkka.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lviv-by-canechkka/asw-lviv-by-canechkka.zip",
+          "size": 363159519,
+          "sha256": "6366ed8f639e884fc6f7a280cfea254a719cc31de066c6592f3cd90d1f7d321b"
+        }
+      ],
+      "size": 461541662,
+      "inside": [
+        "Lviv_by_Canechka"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "monza-2026",
       "name": "Monza 2026",
       "kind": "track",
