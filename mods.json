@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "2026-bugatti-destrier",
+      "name": "Bugatti Destrier",
+      "kind": "car",
+      "author": "Claree",
+      "version": "1.4.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:00:15Z",
+      "line": "The Bugatti Destrier is a one-of-one hypercar created through Bugatti Programme Solitaire that reimagines the track-focused Bolide with clean, sculptural bodywork and a quad-turbocharged 8.0-liter W16 engine producing 1,600 PS (1,578 bhp). Unveiled in August 2026 during…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/2026-bugatti-destrier/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-2026-bugatti-destrier.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/2026-bugatti-destrier/asw-2026-bugatti-destrier.7z",
+          "size": 70829866,
+          "sha256": "303600d18f7e60c0b35285c5d103b7418093fa1a1874ad734128aaf5f171631e"
+        }
+      ],
+      "size": 147084352,
+      "inside": [
+        "2026_Bugatti_Destrier"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "lamborghini-murcielago-lp-640s-zigspecc",
       "name": "Lamborghini Murcielago LP-640S ZigSpecc",
       "kind": "car",
