@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "mini-cooper-cbr-wideboy-zedit",
+      "name": "Mini Cooper CBR Wideboy zEdit",
+      "kind": "car",
+      "author": "ACMC",
+      "version": "V1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:06:45Z",
+      "line": "Z Cars’ Mini CBR1000 Specification Weight: circa 698kgs. This is subject to levels of refinement which add weight. Conversion components : Full roll cage pre-assembled with customer engine and gearbox, chain sprockets and adjusting bar, rose jointed and adjustable rear…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mini-cooper-cbr-wideboy-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mini-cooper-cbr-wideboy-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mini-cooper-cbr-wideboy-zedit/asw-mini-cooper-cbr-wideboy-zedit.zip",
+          "size": 89792961,
+          "sha256": "b79b7164d666eb8e38f95dc16aa50e7af522a666764f038adcf7757c80fb93ce"
+        }
+      ],
+      "size": 550083592,
+      "inside": [
+        "acmc_mini_wideboy_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "holden-commodore-vl-turbo-zedit",
       "name": "Holden Commodore VL Turbo zEdit",
       "kind": "car",
