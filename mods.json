@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "carmona-racing-track",
+      "name": "Carmona Racing Track",
+      "kind": "track",
+      "author": "InfantEater91",
+      "version": "1.3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:03:53Z",
+      "line": "Made for asianricardo",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/carmona-racing-track/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-carmona-racing-track.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/carmona-racing-track/asw-carmona-racing-track.zip",
+          "size": 230959446,
+          "sha256": "b4ae2e621d9816cee41b18e7146ee9f26204775293b402684b2b938f327a9bec"
+        }
+      ],
+      "size": 447518788,
+      "inside": [
+        "carmona_racing_track_optimized"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "furka-pass-gletsch-realp-1",
       "name": "Furka Pass - Gletsch - Realp",
       "kind": "track",
