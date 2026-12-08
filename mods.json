@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m340i-g20-stage-3-tgn-x-prvvy",
+      "name": "BMW M340i G20 Stage 3 | TGN x Prvvy",
+      "kind": "car",
+      "author": "Prvvy, TGN Modding™",
+      "version": "2.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:22:13Z",
+      "line": "Prvyy Release Notes: - Rain FX + Wipers ;) - Interior Lighting - G80 Mirror Caps - Custom 3 Peice Lip - Custom Diffuser + Side Skirts - Front Mount Air Intakes - Big Ass Intercooler - Lean Cup - HRE Wheels - Custom Duck Tail Spoiler - Andriod Auto - Stars OFC - Custom Carbon…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340i-g20-stage-3-tgn-x-prvvy/screenshot.jpg",
+      "files": [
+        {
+          "name": "f2afc79e1441fd2f62a450f032916acc.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340i-g20-stage-3-tgn-x-prvvy/f2afc79e1441fd2f62a450f032916acc.7z",
+          "size": 113256134,
+          "sha256": "10ba7619267064d2fb5d316e9d3e1bca4051bcfdd21f811c235c80e581f1b3f7"
+        }
+      ],
+      "size": 180533257,
+      "inside": [
+        "tgn_x_prvvy_bmw_m340i_g20"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "toyota-supra-zesty-tuned-street",
       "name": "Toyota Supra Zesty Tuned street",
       "kind": "car",
