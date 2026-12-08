@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-f-150-shelby-super-snake-no-hesi-realistic",
+      "name": "Ford F-150 Shelby Super Snake | No Hesi Realistic",
+      "kind": "car",
+      "author": "Hugo, No Hesi, TimTheSpy",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:22:54Z",
+      "line": "v1.0.1 by ACTK (Decrypted and unlocked) EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. The Shelby F-150 takes a full-size pickup and gives it the kind of hardware normally reserved for something much lower and lighter. A…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-f-150-shelby-super-snake-no-hesi-realistic/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-f-150-shelby-super-snake-no-hesi-realistic.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-f-150-shelby-super-snake-no-hesi-realistic/asw-ford-f-150-shelby-super-snake-no-hesi-realistic.zip",
+          "size": 185566870,
+          "sha256": "7b1eb62cad9de9fbde3a01ecc612a782a0a3bef303f3f3dc9eba49043be2057e"
+        }
+      ],
+      "size": 314734209,
+      "inside": [
+        "nohesi_realistic_ford_f150_super_shelby"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "subaru-brz-widebody-2021-vell",
       "name": "Subaru BRZ Widebody 2021 Vell",
       "kind": "car",
