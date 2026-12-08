@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-countach-lp5000-qv-lb-works",
+      "name": "Lamborghini Countach LP5000 QV LB-Works",
+      "kind": "car",
+      "author": "Claudio et Nico63",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:37:35Z",
+      "line": "Countach LP5000 Quattrovalvole (1985-1988) avec le kit carrosserie large Liberty Walk LB-Works. Mecanique d'origine : V12 5.2 48 soupapes, 455 ch a 7000 tr/min, 500 Nm, boite manuelle 5 rapports, propulsion. Modele DRIVER-FIRE (Sketchfab, CC-BY 4.0).",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-countach-lp5000-qv-lb-works/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-countach-lp5000-qv-lb-works.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-countach-lp5000-qv-lb-works/asw-lamborghini-countach-lp5000-qv-lb-works.rar",
+          "size": 41355830,
+          "sha256": "534f93d126da822877eca08213d36a5a78ec1e5b705c6f9d08cc653455385f5e"
+        }
+      ],
+      "size": 98882050,
+      "inside": [
+        "lamborghini_countach_lp5000qv_lbworks"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "wild-stallions-1968-dart-hemi-super-stock-zedit",
       "name": "Wild Stallions 1968 Dart Hemi Super Stock zEdit",
       "kind": "car",
