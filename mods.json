@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "esda-autosport-summer-major-2026",
+      "name": "ESDA Autosport Summer Major 2026",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:23:14Z",
+      "line": "Assetto Corsa track — Somewhere, United States | N/A | 50 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/esda-autosport-summer-major-2026/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-esda-autosport-summer-major-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/esda-autosport-summer-major-2026/asw-esda-autosport-summer-major-2026.zip",
+          "size": 390641558,
+          "sha256": "9da1104ce4ba9e4f99ce9058f095a471d49d6977350aa5b1b61f6958dbcad3fa"
+        }
+      ],
+      "size": 730079122,
+      "inside": [
+        "ESDA Autosport Summer Major 2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "subida-a-santa-maria-de-la-alameda",
       "name": "Subida a Santa Maria de la Alameda",
       "kind": "track",
