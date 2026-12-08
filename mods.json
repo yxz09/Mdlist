@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "scape-black-void",
+      "name": "Scape Black Void",
+      "kind": "track",
+      "author": "MxjorZ",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:01:21Z",
+      "line": "",
+      "description": "Scape Black Void\nReplicating Gran Turismo scapes, this is where it all ends.\nThe Black Void is last path to take into the unknown.\nSo now it's your chance to survive...\n\n- Map by MxjorZ\n- Light Config by MxjorZ\n\nAll rights reserved to MxjorZ",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/scape-black-void/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-scape-black-void.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/scape-black-void/asw-scape-black-void.rar",
+          "size": 16498334,
+          "sha256": "feb904a874f839b811ce20e0b67d0e7546266a2839d8866273b25d1adeeffc2f"
+        }
+      ],
+      "size": 49628932,
+      "inside": [
+        "mxz_scape_black_void"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "drift-masters-latvia-bikernieku-trase-2025",
       "name": "Drift Masters Latvia Bikernieku Trase 2025",
       "kind": "track",
