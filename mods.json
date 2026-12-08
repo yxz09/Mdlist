@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-gt-r-r34-hell-spec",
+      "name": "Nissan GT-R R34 Hell-spec",
+      "kind": "car",
+      "author": "D1ablO",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:21:03Z",
+      "line": "Base :Kunos physics engine : D1ablO new tires : D1ablO new texture improvement or change new engine sound, (gaya factory) Some new 3d parts Domo :Horukomesu android car integrated adjustable turbo",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-r34-hell-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-gt-r-r34-hell-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-r34-hell-spec/asw-nissan-gt-r-r34-hell-spec.7z",
+          "size": 62986607,
+          "sha256": "78654b33aecf58e72f150ef1240dd0e01219705c6794144738af59f30c87fd32"
+        }
+      ],
+      "size": 222237106,
+      "inside": [
+        "Nissan_r34_hellspec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "audi-rs7-sportback-1",
       "name": "Audi RS7 Sportback",
       "kind": "car",
