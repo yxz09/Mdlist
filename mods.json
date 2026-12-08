@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "george-russel-2023-mercedes-w14-f1",
+      "name": "George Russel 2023 Mercedes W14 F1",
+      "kind": "car",
+      "author": "Shawty",
+      "version": "1.8",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:24:10Z",
+      "line": "The Mercedes W14, officially Mercedes-AMG F1 W14 E Performance, is a Formula One racing car designed and constructed by the Mercedes-AMG Petronas Formula One Team competing in the 2023 Formula One World Championship.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/george-russel-2023-mercedes-w14-f1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-george-russel-2023-mercedes-w14-f1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/george-russel-2023-mercedes-w14-f1/asw-george-russel-2023-mercedes-w14-f1.7z",
+          "size": 37794847,
+          "sha256": "062eb1baec53b29b23e7f4707e2bef13bf2ebaf01313fa24bd1be0038ec81ea1"
+        }
+      ],
+      "size": 207408505,
+      "inside": [
+        "Mercedes_W14_George_Russel_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "lamborghini-aventador-s-duke-dynamics",
       "name": "Lamborghini Aventador S Duke Dynamics",
       "kind": "car",
@@ -1649,6 +1674,31 @@
       "size": 385456669,
       "inside": [
         "bk_holden_hdt_commodore_vk_85_burnout_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
+      "id": "ford-falcon-ba-xr6-turbo-zeditt",
+      "name": "Ford Falcon BA XR6 Turbo zEditt",
+      "kind": "car",
+      "author": "RJE",
+      "version": "v1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:35:24Z",
+      "line": "AC Content Manager / CSP Features: (assign buttons for features to work) - working wipers - blinkers - hazard lights - number plate light - Sat Nav GPS",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-falcon-ba-xr6-turbo-zeditt/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-falcon-ba-xr6-turbo-zeditt.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-falcon-ba-xr6-turbo-zeditt/asw-ford-falcon-ba-xr6-turbo-zeditt.zip",
+          "size": 100213666,
+          "sha256": "d6f79a7d6c04bcdf209af6ad1ef6619dbbc65a2f537c62f6e957cd2f854796b6"
+        }
+      ],
+      "size": 442254189,
+      "inside": [
+        "ford_falcon_ba_xr6_turbo_zEditt"
       ],
       "needs_csp": true,
       "permission": "Yes"
