@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "showroom-place-des-jacobins-1995",
+      "name": "Showroom -Place des Jacobins- 1995",
+      "kind": "track",
+      "author": "shin956",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:31:23Z",
+      "line": "Scrutineering at the 1995 Le Mans 24 Hours.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/showroom-place-des-jacobins-1995/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-showroom-place-des-jacobins-1995.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/showroom-place-des-jacobins-1995/asw-showroom-place-des-jacobins-1995.zip",
+          "size": 25808068,
+          "sha256": "2d7282315342d56444398193a2e781cc126c694f888845353d0d7d049832da80"
+        }
+      ],
+      "size": 74310111,
+      "inside": [
+        "place_des_jacobins"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gt4-garage",
       "name": "GT4 Garage",
       "kind": "track",
