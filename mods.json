@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "autocross-gravel-benja16v",
+      "name": "Autocross Gravel Benja16v",
+      "kind": "track",
+      "author": "Benja16v",
+      "version": "v0.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:38:16Z",
+      "line": "Autocross",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/autocross-gravel-benja16v/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-autocross-gravel-benja16v.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/autocross-gravel-benja16v/asw-autocross-gravel-benja16v.zip",
+          "size": 120318704,
+          "sha256": "bfe28c59ae2c9e8223d14ccad05e2a196a1fa293b4c461810073cbaa18f9db09"
+        }
+      ],
+      "size": 130922220,
+      "inside": [
+        "b16v_autocross_benja16v"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "hungaroring-5",
       "name": "Hungaroring",
       "kind": "track",
