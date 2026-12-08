@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "atlantic-motorsport-park-3",
+      "name": "Atlantic Motorsport Park",
+      "kind": "track",
+      "author": "maeckie, shin956",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:37:58Z",
+      "line": "GTL conversion",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/atlantic-motorsport-park-3/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-atlantic-motorsport-park-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/atlantic-motorsport-park-3/asw-atlantic-motorsport-park-3.zip",
+          "size": 57405243,
+          "sha256": "9238d124398369a4932c07cac919031b0aefb22cb1b37ebf95986b6cb92b5770"
+        }
+      ],
+      "size": 143121367,
+      "inside": [
+        "atlantic_motorsport_park"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pacific-motorsports-parc-f1-layout",
       "name": "Pacific Motorsports Parc - F1 layout",
       "kind": "track",
