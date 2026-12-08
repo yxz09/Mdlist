@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "stage",
+      "name": "Stage",
+      "kind": "track",
+      "author": "Beast",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:25:36Z",
+      "line": "Update 1.0.1 by ModsPalace: • Decrypted .kn5",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/stage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-stage.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/stage/asw-stage.zip",
+          "size": 6954831,
+          "sha256": "61bacbb1c11174ef354dcc837eba8002378b240ffbc3d53a76794ec0d06e3632"
+        }
+      ],
+      "size": 32448942,
+      "inside": [
+        "bst_stage"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nfs-edge-garage",
       "name": "NFS Edge Garage",
       "kind": "track",
