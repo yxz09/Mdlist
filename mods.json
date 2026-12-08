@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "sydney-motorsport-park-easterncreek",
+      "name": "Sydney Motorsport Park Easterncreek",
+      "kind": "track",
+      "author": "psijunkies, RMi re",
+      "version": "2.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:53:04Z",
+      "line": "Eastern Creek",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sydney-motorsport-park-easterncreek/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-sydney_motorsport_park_easterncreek.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sydney-motorsport-park-easterncreek/asw-sydney_motorsport_park_easterncreek.zip",
+          "size": 270063582,
+          "sha256": "63445f1d7990fa87e81d49274e4e63053cd6f5ec47f99d287aac016237ee85a8"
+        }
+      ],
+      "size": 537192421,
+      "inside": [
+        "sydney_motorsport_park_easterncreek"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "queensland-race-way",
       "name": "Queensland Race Way",
       "kind": "car",
