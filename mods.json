@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "gapyeong-speedzone-kart",
+      "name": "Gapyeong Speedzone Kart",
+      "kind": "track",
+      "author": "racer",
+      "version": "r3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:37:35Z",
+      "line": "Gapyeong Speedzone Kart. Circuit for Assetto Corsa. Replay camera sets: F3.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gapyeong-speedzone-kart/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-gapyeong-speedzone-kart.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gapyeong-speedzone-kart/asw-gapyeong-speedzone-kart.zip",
+          "size": 50403720,
+          "sha256": "fc2688a23edc9392eeedb97c73058825211b113c1685a1aa23e73d55d664e1c5"
+        }
+      ],
+      "size": 109736428,
+      "inside": [
+        "speedzone_kart"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "neon-oasis",
       "name": "Neon Oasis",
       "kind": "track",
