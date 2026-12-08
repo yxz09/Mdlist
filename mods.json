@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "tuzla-karting-park",
+      "name": "Tuzla Karting Park",
+      "kind": "track",
+      "author": "Unadamlar",
+      "version": "1.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:05:45Z",
+      "line": "Tuzla Karting Park, in the Tuzla Belediyesi Şelale Eğitim Parkı on the Asian side of Istanbul. Outdoor karting circuit opened in 2017, host of Türkiye Karting Şampiyonası rounds. Scratch-built from aerial imagery and photo reference; run clockwise.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tuzla-karting-park/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-tuzla-karting-park.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tuzla-karting-park/asw-tuzla-karting-park.zip",
+          "size": 81342912,
+          "sha256": "25149276c16b7b11a14f5ff3eb50507bf11cbd2c842f2974ebd33d22d5c52763"
+        }
+      ],
+      "size": 120142641,
+      "inside": [
+        "tuzla_karting_park"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "6h-pelotas-street-circuit",
       "name": "6h Pelotas street circuit",
       "kind": "track",
