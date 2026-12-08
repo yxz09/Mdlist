@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "litzos",
+      "name": "Litzos",
+      "kind": "track",
+      "author": "Seppe Vuylsteke",
+      "version": "0.98",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:54:00Z",
+      "line": "Litzos",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/litzos/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-litzos.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/litzos/asw-litzos.zip",
+          "size": 67064143,
+          "sha256": "ab11cdd28e6b7049e09440bf1ea72d532f7666e8405c45d5bd142a6cea7ca8fe"
+        }
+      ],
+      "size": 126290355,
+      "inside": [
+        "Litzos"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gpk-madrid",
       "name": "GPK Madrid",
       "kind": "track",
