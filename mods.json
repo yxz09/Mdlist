@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "efvd-barcelona",
+      "name": "Barcelona EFVD",
+      "kind": "track",
+      "author": "eF, From KUNOS",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:23:33Z",
+      "line": "Round 8 - Final - for the eF26 drift season. Remastered from Kunos original",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/efvd-barcelona/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-efvd-barcelona.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/efvd-barcelona/asw-efvd-barcelona.rar",
+          "size": 447743677,
+          "sha256": "bfc383b2233c7b79d58e2797de318a32b1e87d9aedff67cddc5863395672f50d"
+        }
+      ],
+      "size": 889642036,
+      "inside": [
+        "eF26_Barcelona"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bridge",
       "name": "タンポポ [Dandelion] Bridge",
       "kind": "track",
