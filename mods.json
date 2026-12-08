@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s15-varietta-diana",
+      "name": "Nissan Silvia S15 Varietta Diana",
+      "kind": "car",
+      "author": "dickxxxnasty",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:48:59Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-varietta-diana/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s15-varietta-diana.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-varietta-diana/asw-nissan-silvia-s15-varietta-diana.7z",
+          "size": 123803539,
+          "sha256": "bca79e3b86c444cf372042a63bfda9bc1376f98807a7d59422836cf5e9a843b5"
+        }
+      ],
+      "size": 510639776,
+      "inside": [
+        "Nissan_silvia_s15_Diana"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "alpina-b7-bi-turbo-xdrive-g12-1",
       "name": "Alpina B7 Bi-Turbo xDrive G12",
       "kind": "car",
