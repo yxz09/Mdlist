@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bswz-nissan-370z-zedit",
+      "name": "Nissan 370z zEdit || BSWZ ||",
+      "kind": "car",
+      "author": "乃丂山乙 I ᴜᴢɪ-ᴛᴏʏ",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:48:28Z",
+      "line": "██████╗ ██████╗ ██╗ ██╗ ███████╗ ██╔════██╗ ██╔══════╝ ██║ ██║ ╚═════███╔╝ ██████╔╝ ██████╗ ██║ █╗ ██║ ███╔╝ 𝐁𝐑𝐎𝐓𝐇𝐄𝐑𝐒 𝐒𝐈𝐃𝐄 𝐖𝐀𝐘𝐙 ██╔════██╗ ╚══════██║ ██║ ███╗ ██║ ███╔╝ ██████╔╝ ██████║ ╚███ ╔███╔╝ ███████╗ 𝐏𝐇𝐘𝐒𝐈𝐂 𝐁𝐘 乃丂山乙 I ᴜᴢɪ ╚══════════╝ ╚══════════╝ ╚════╝ ╚═════╝…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bswz-nissan-370z-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bswz-nissan-370z-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bswz-nissan-370z-zedit/asw-bswz-nissan-370z-zedit.zip",
+          "size": 102207826,
+          "sha256": "8563006ae70aa01316af7842fb3a2112f303bf27cbaa267c963eb06ad80df5ec"
+        }
+      ],
+      "size": 363744543,
+      "inside": [
+        "bswz_nissan_370z_street_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "goodnight-lab-d1-toyota-mark-ii-jzx90-zedit",
       "name": "Goodnight Lab D1 - Toyota Mark II JZX90 zEdit",
       "kind": "car",
