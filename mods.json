@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "san-francisco-alley",
+      "name": "San Francisco Alley",
+      "kind": "track",
+      "author": "MxjorZ",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:35:32Z",
+      "line": "San Francisco, CA",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/san-francisco-alley/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-san-francisco-alley.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/san-francisco-alley/asw-san-francisco-alley.rar",
+          "size": 20972900,
+          "sha256": "aca0ff1465465430d1a1a3b7a9def5a3d1791b6c0f65196bea567d3e90951144"
+        }
+      ],
+      "size": 22193994,
+      "inside": [
+        "mxz_sanfrancisco_alley"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcourse",
       "name": "dcourse",
       "kind": "track",
