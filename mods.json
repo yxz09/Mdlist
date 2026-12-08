@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "holden-hq-racing-group-3h-72-zedit",
+      "name": "Holden HQ Racing Group 3H '72 zEdit",
+      "kind": "car",
+      "author": "Legion",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:49:53Z",
+      "line": "v1.1 by ACTK Add LODs Add data to data.acd The HQ class of racing, is a one make series based on the HQ Holden, 202, 3 speed, 4 door sedan with front disc brakes as produced by GMH between 1971 and 1974. The class has been designed to produce close racing at a minimum cost.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/holden-hq-racing-group-3h-72-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-holden-hq-racing-group-3h-72-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/holden-hq-racing-group-3h-72-zedit/asw-holden-hq-racing-group-3h-72-zedit.zip",
+          "size": 116180748,
+          "sha256": "dfd7fd0489c8a106c64815bd9ba57bfcbc82ff9398c412ef67e90355892c7110"
+        }
+      ],
+      "size": 361340790,
+      "inside": [
+        "holden_hq_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bswz-nissan-370z-zedit",
       "name": "Nissan 370z zEdit || BSWZ ||",
       "kind": "car",
