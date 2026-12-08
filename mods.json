@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lubbock",
+      "name": "Lubbock",
+      "kind": "track",
+      "author": "Gingy",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:17:36Z",
+      "line": "Description",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lubbock/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-lubbock.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lubbock/asw-lubbock.zip",
+          "size": 353126939,
+          "sha256": "ae86953461116778be1801ab2f082da62a890543fc015319b01de3297c75d8b8"
+        }
+      ],
+      "size": 600239522,
+      "inside": [
+        "Lubbock"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "redbull-carpark",
       "name": "REDBULL CARPARK",
       "kind": "track",
