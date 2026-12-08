@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "pontiac-solstice-gxp-coupe-2009",
+      "name": "Pontiac Solstice GXP Coupe 2009",
+      "kind": "car",
+      "author": "Claudio et Nico63",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:23:29Z",
+      "line": "Modèle 3D : Modele GLB. Pontiac Solstice GXP Coupe (2009) : version targa de la Solstice sur la plateforme GM Kappa. Moteur Ecotec LNF 2,0 L turbo a injection directe, 260 ch a 5 300 tr/min et 353 Nm, boite manuelle 5 rapports, propulsion. Environ 1 360 kg, 0-100 km/h en 5,5 s…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pontiac-solstice-gxp-coupe-2009/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pontiac-solstice-gxp-coupe-2009.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pontiac-solstice-gxp-coupe-2009/asw-pontiac-solstice-gxp-coupe-2009.rar",
+          "size": 33105771,
+          "sha256": "4da597295585b96749001a072bc73df7d9119a2262e6d6c477bd32f35e678c2c"
+        }
+      ],
+      "size": 52321587,
+      "inside": [
+        "pontiac_solstice_gxp_coupe_2009"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "ford-f-150-shelby-super-snake-no-hesi-realistic",
       "name": "Ford F-150 Shelby Super Snake | No Hesi Realistic",
       "kind": "car",
