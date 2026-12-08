@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "kg-akina-scan-uphill",
+      "name": "KG Akina Scan - Uphill",
+      "kind": "track",
+      "author": "unnry_works, tech_time_b, procrastimon, wilhelmdrift",
+      "version": "1.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:42:23Z",
+      "line": "",
+      "description": "KG Akina Scan v1.5 — real mountain touge near Bishkek, Kyrgyzstan, built from a drone photogrammetry scan. Uphill A→B: 2.3 km, +211 m, 3 hairpins, 16 pits. Authors (Instagram): @procrastimon @wilhelmdrift @unnry_works. Drone scan: @tech_time_b. Credits & terms: README.txt…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kg-akina-scan-uphill/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kg-akina-scan-uphill.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kg-akina-scan-uphill/asw-kg-akina-scan-uphill.zip",
+          "size": 308019646,
+          "sha256": "915f3ae351635b267ebeef1e5981d85a050a714369cb416a51a0325a01770b64"
+        }
+      ],
+      "size": 523157233,
+      "inside": [
+        "kg_akina_scan"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "vilafranca-de-penedes",
       "name": "Vilafranca de Penedes",
       "kind": "track",
