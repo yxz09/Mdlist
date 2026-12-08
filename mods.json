@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "gaz-volga-31105-3",
+      "name": "GAZ VOLGA 31105",
+      "kind": "car",
+      "author": "six111xxx",
+      "version": "2.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:40:52Z",
+      "line": "~Made by: S1X Mods AC~ Contact: t.me/six111xxx ----------------------------------------------------------------- EXTRA A - START ENGINE EXTRA B - FOG LIGHT EXTRA C - HIDE NUMBER PLATE EXTRA D - FOOTWELL LIGHTS (CLICK TO CHANGE COLOR)…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gaz-volga-31105-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-gaz-volga-31105-3.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gaz-volga-31105-3/asw-gaz-volga-31105-3.rar",
+          "size": 66868238,
+          "sha256": "c789e0ed668b82c69d1b8a871e74b0ec7ee02169d22345eceb26e9e7fc416d01"
+        }
+      ],
+      "size": 126502691,
+      "inside": [
+        "31105_s1x"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "f1-2004-sauber-c23",
       "name": "F1 2004 - Sauber C23",
       "kind": "car",
