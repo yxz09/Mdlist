@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "yas-marina-corkscrew-circuit-2",
+      "name": "Yas Marina Corkscrew Circuit",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:51:37Z",
+      "line": "Yas Marina Grand Prix Circuit v.1.05_acu",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/yas-marina-corkscrew-circuit-2/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-yas-marina-corkscrew-circuit-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/yas-marina-corkscrew-circuit-2/asw-yas-marina-corkscrew-circuit-2.rar",
+          "size": 240869869,
+          "sha256": "aaab3a81730b2444cfa0f95f1390c4fc98f58c82f0ac114c3f887167c1b119dc"
+        }
+      ],
+      "size": 696836426,
+      "inside": [
+        "acu_yasmarina"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "interlagos-national-1",
       "name": "Interlagos - National",
       "kind": "track",
