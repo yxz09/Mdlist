@@ -6922,6 +6922,33 @@
       "classified": 2
     },
     {
+      "id": "mazda-rx-7-spirit-type-a-vertex-2002",
+      "name": "Mazda RX-7 Spirit Type A VERTEX 2002",
+      "kind": "car",
+      "author": "Vertex",
+      "version": "1.4.3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:30:00Z",
+      "line": "",
+      "description": "Features: Extra A - Flip headlights Extra B - Bumper lights Extra C - Interior dome light Newest CSP recommended",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-type-a-vertex-2002/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-spirit-type-a-vertex-2002.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-type-a-vertex-2002/asw-mazda-rx-7-spirit-type-a-vertex-2002.7z",
+          "size": 90361861,
+          "sha256": "dc92d031f8f509fa61c4db24b8f34fc5d8e0119060379880e6783c734a285583"
+        }
+      ],
+      "size": 308177259,
+      "inside": [
+        "mazda_rx7_spirit_vertex_2002"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-gt3-rs-992",
       "name": "Porsche 911 GT3 RS (992)",
       "kind": "car",
