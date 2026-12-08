@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "flowpoint-valley",
+      "name": "Flowpoint Valley",
+      "kind": "track",
+      "author": "BlueRoosterUK",
+      "version": "0.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:55:02Z",
+      "line": "",
+      "description": "This flowy track invites sweeping and flowing tandems with elevation changes and sharp ditches to fall down",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/flowpoint-valley/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-flowpoint-valley.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/flowpoint-valley/asw-flowpoint-valley.zip",
+          "size": 121573848,
+          "sha256": "d57504d85abb777558b99c73b23996b3f498ab5d8deb020ca3f938ce774aadde"
+        }
+      ],
+      "size": 157224037,
+      "inside": [
+        "Flowpoint Valley"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "speedvegas2025",
       "name": "Speed Vegas 2025",
       "kind": "track",
