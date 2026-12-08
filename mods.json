@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-720s-zacoe-galaxy",
+      "name": "McLaren 720S ZACOE Galaxy",
+      "kind": "car",
+      "author": "ZACOE, conversion",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:11:21Z",
+      "line": "McLaren 720S préparée par ZACOE Performance : kit carrosserie large « Galaxy » en carbone sec sergé 2x2 (lame avant 3 pièces, ailes élargies, bas de caisse, diffuseur 2 pièces, aileron 2 pièces), échappement central quadruple façon 765LT (Fi EXHAUST). V8 4,0 l biturbo M840T de…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-zacoe-galaxy/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-720s-zacoe-galaxy.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-zacoe-galaxy/asw-mclaren-720s-zacoe-galaxy.rar",
+          "size": 41803714,
+          "sha256": "5d1d5646293e56167707b97cc0407a10fde394b83ab7628e3e0f731a32942929"
+        }
+      ],
+      "size": 70485391,
+      "inside": [
+        "mclaren_720s_zacoe_galaxy"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "cizeta-moroder-v16t-1991",
       "name": "Cizeta Moroder V16T 1991",
       "kind": "car",
