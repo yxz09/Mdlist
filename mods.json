@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "cg-simstreetz-nissan-s134-zedit",
+      "name": "Nissan S13.4 zEdit CG SimStreetz",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:07:51Z",
+      "line": "- C L U T C H G A N G - - CAR OWNER PROFILE - NAME- DIEGO LOPEZ NICKNAME- PELON AGE-26 SEX-MALE LOCATION-LOS ANGELES CA *BIO* Heavily influenced by Hellaflush and Camber Gang car culture. Loves to keep his ride looking fly while keeping it low to the floor. Pelon is very family…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cg-simstreetz-nissan-s134-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cg-simstreetz-nissan-s134-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cg-simstreetz-nissan-s134-zedit/asw-cg-simstreetz-nissan-s134-zedit.zip",
+          "size": 108962678,
+          "sha256": "3637f587dfb3592df60e33481a57822fe2edbe50ba1eeb61851c7a1e4ff80daf"
+        }
+      ],
+      "size": 545561166,
+      "inside": [
+        "cg_simstreetz_nissan_s13.4_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "mini-cooper-cbr-wideboy-zedit",
       "name": "Mini Cooper CBR Wideboy zEdit",
       "kind": "car",
