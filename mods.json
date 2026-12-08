@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "interlagos-1999",
+      "name": "Interlagos 1999",
+      "kind": "track",
+      "author": "F1-S-R, ASR, AC, MMG, shin956",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:24:01Z",
+      "line": "1999 Brazilian Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/interlagos-1999/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-interlagos-1999.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/interlagos-1999/asw-interlagos-1999.zip",
+          "size": 59927328,
+          "sha256": "cf09afd9c8bd6ed04d28998d4452745c3bf2eeb2e6b51ceeffd21e8f206408fa"
+        }
+      ],
+      "size": 160877826,
+      "inside": [
+        "interlagos_1999"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sanya-eprix-season5",
       "name": "Sanya ePrix Season5",
       "kind": "track",
