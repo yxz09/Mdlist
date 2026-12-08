@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-gt3-rs-992",
+      "name": "Porsche 911 GT3 RS (992)",
+      "kind": "car",
+      "author": "Binary Motors, Ceky Performance",
+      "version": "3.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:22:34Z",
+      "line": "The stripped-out, track-focussed Porsche 911 GT3 RS is back. This new 992-generation model packs a plethora of motorsport-inspired upgrades, including aerodynamic tweaks borrowed from Formula 1, new suspension components, chassis mods and a more powerful naturally aspirated…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-992/screenshot.jpg",
+      "files": [
+        {
+          "name": "fa669727eb3e28297d9e9fd60b8e185f.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-992/fa669727eb3e28297d9e9fd60b8e185f.rar",
+          "size": 137791317,
+          "sha256": "9fbb9cff2d6e6f0b2accea705a0501a9f2d55535050c2504bd90ca077596f122"
+        }
+      ],
+      "size": 821496549,
+      "inside": [
+        "cky_porsche992_gt3rs_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bmw-m340i-g20-stage-3-tgn-x-prvvy",
       "name": "BMW M340i G20 Stage 3 | TGN x Prvvy",
       "kind": "car",
