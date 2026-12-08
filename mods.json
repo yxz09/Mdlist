@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ac-starlet-zedit",
+      "name": "AC Starlet zEdit",
+      "kind": "car",
+      "author": "Lucas Macedo",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:18:48Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ac-starlet-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ac_starlet-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ac-starlet-zedit/asw-ac_starlet-zedit.zip",
+          "size": 175501696,
+          "sha256": "f78b1a648c9e734d6b46deea1a2d19c488206cc35c00093c65aa5f2c4f4e99fa"
+        }
+      ],
+      "size": 353341013,
+      "inside": [
+        "ac_starlet_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "mazda-roadster-mt-racing-team-2022",
       "name": "Mazda Roadster MT Racing Team 2022",
       "kind": "car",
