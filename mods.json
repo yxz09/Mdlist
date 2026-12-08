@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nowon-jump-indoor-kart-v10",
+      "name": "Nowon JUMP Indoor Kart v1.0",
+      "kind": "track",
+      "author": "racer",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:35:00Z",
+      "line": "Seoul, South Korea.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nowon-jump-indoor-kart-v10/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nowon-jump-indoor-kart-v10.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nowon-jump-indoor-kart-v10/asw-nowon-jump-indoor-kart-v10.zip",
+          "size": 21853240,
+          "sha256": "61f2251b0c97b4ed857641c82119f5cb557c9a30d8d12ba75b2b1e10a86d377f"
+        }
+      ],
+      "size": 79567451,
+      "inside": [
+        "nowon_jump_indoor_kart"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "playcity-fast",
       "name": "PlayCity Fast",
       "kind": "track",
