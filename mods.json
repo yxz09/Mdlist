@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gt-86-rocket-bunny-2013-red-demon",
+      "name": "Toyota GT 86 Rocket Bunny 2013 Red Demon",
+      "kind": "car",
+      "author": "Athena",
+      "version": "1.7",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:52:48Z",
+      "line": "TOYOTA GT86 Rocket Bunny Red Demon",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gt-86-rocket-bunny-2013-red-demon/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gt-86-rocket-bunny-2013-red-demon.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gt-86-rocket-bunny-2013-red-demon/asw-toyota-gt-86-rocket-bunny-2013-red-demon.7z",
+          "size": 179739821,
+          "sha256": "fbb4067a578176bbf0b03545c39e58eb49174e90cd9eb9e0700047536cc106f8"
+        }
+      ],
+      "size": 453891199,
+      "inside": [
+        "toyota_gt86_2013_red_demon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "ferrari-458-gt2-zedit",
       "name": "Ferrari 458 GT2 zEdit",
       "kind": "car",
