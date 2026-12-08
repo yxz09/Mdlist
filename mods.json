@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "technoring-circuit-v30",
+      "name": "Technoring circuit v3.0",
+      "kind": "track",
+      "author": "NekoFetish, YantraBrahma",
+      "version": "3.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:37:51Z",
+      "line": "Taean, South Korea.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/technoring-circuit-v30/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-technoring-circuit-v30.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/technoring-circuit-v30/asw-technoring-circuit-v30.zip",
+          "size": 931026356,
+          "sha256": "bbac6033348d1bfee18fe367a5a4388a6f4c198a7af968e75eff7d6675345af8"
+        }
+      ],
+      "size": 1927651399,
+      "inside": [
+        "technoring_v2_5"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "belle-foret-moto-arena-v15",
       "name": "Belle Foret Moto Arena v1.5",
       "kind": "track",
