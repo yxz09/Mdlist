@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-x5m-2020-stage-3-tgn-x-prvvy",
+      "name": "BMW X5M 2020 Stage 3 | TGN x Prvvy",
+      "kind": "car",
+      "author": "Prvvy, TGN Modding™",
+      "version": "2.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:18:02Z",
+      "line": ";;;;;;;;; BMW X5M LCI By TGN Modding ;;;;;;;;; Conversion: TGN Modding / Origin: Ambient Occlusion: Mr. Suzuki Interior Details: Mr. Suzuzi Physics: Mr. Suzuki Custom Shaders Patch: Mr. Suzuki Encrypted: YES Facebook: https://www.facebook.com/groups/tgnmodding Patreon…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-2020-stage-3-tgn-x-prvvy/screenshot.jpg",
+      "files": [
+        {
+          "name": "695acc5829f1976000de947b0aefb550.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-2020-stage-3-tgn-x-prvvy/695acc5829f1976000de947b0aefb550.7z",
+          "size": 141258936,
+          "sha256": "2a7932132e705128e05544e8a2509abbabcab758e6a0150af8528d3c7f890836"
+        }
+      ],
+      "size": 361283823,
+      "inside": [
+        "tgn_x_prvvy_bmw_x5m_2020"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "california-highway",
       "name": "california-highway",
       "kind": "track",
