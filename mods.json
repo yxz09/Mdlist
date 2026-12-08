@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-dino-308-gt4-lm-nart",
+      "name": "Ferrari Dino 308 GT4 LM N.A.R.T.",
+      "kind": "car",
+      "author": "Mod GTR2, conversion Claude",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:33:42Z",
+      "line": "Ferrari 308 de course aux couleurs du North American Racing Team de Luigi Chinetti. Performances calquees sur la 308 GT4 LM du NART (1974) : V8 2,9 L prepare, environ 300 ch a 8200 tr/min, 1065 kg, boite 5 rapports, autobloquant, environ 283 km/h. Couple 315 Nm a 6500 tr/min…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-dino-308-gt4-lm-nart/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-dino-308-gt4-lm-nart.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-dino-308-gt4-lm-nart/asw-ferrari-dino-308-gt4-lm-nart.rar",
+          "size": 40862803,
+          "sha256": "68bf73045bb8a48961d0dfe83b7ab1fc1367ad00c1b860b0bf8925c201de25f7"
+        }
+      ],
+      "size": 60875684,
+      "inside": [
+        "ferrari_308_imsa_gt3"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "vac-mini-cooper-cup-zedit",
       "name": "VAC Mini Cooper Cup zEdit",
       "kind": "car",
