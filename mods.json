@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "myoukousan",
+      "name": "myoukousan",
+      "kind": "track",
+      "author": "shinshu_an",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:26:33Z",
+      "line": "myoukousan",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/myoukousan/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-myoukousan.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/myoukousan/asw-myoukousan.zip",
+          "size": 61192954,
+          "sha256": "14fd2306bf0249168050ef38c66e5fcefad447ee1ce6ad4da9a4d1b2b2f81550"
+        }
+      ],
+      "size": 81146914,
+      "inside": [
+        "mk_shinshu_myoukousan"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pudsey-20-snow",
       "name": "Pudsey 2.0 Snow",
       "kind": "track",
