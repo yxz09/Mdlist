@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ats-rr-turbo",
+      "name": "ATS RR Turbo",
+      "kind": "car",
+      "author": "Conversion GTR2",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:39:27Z",
+      "line": "ATS Automobili RR Turbo, voiture de piste italienne. 4 cylindres 2.0 turbo d'origine Honda, 592 bhp (600 ch), 529 Nm, 780 kg a sec, boite sequentielle 6 rapports, propulsion. Volant a droite. Conversion depuis GTR2.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ats-rr-turbo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ats-rr-turbo.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ats-rr-turbo/asw-ats-rr-turbo.rar",
+          "size": 30320824,
+          "sha256": "8ca095d1fd856859b3942bd72cd3d43f76f36d154203f3b046f542f51457b718"
+        }
+      ],
+      "size": 70322614,
+      "inside": [
+        "ats_rr_turbo"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "artega-scalo-superelletra",
       "name": "Artega Scalo Superelletra",
       "kind": "car",
