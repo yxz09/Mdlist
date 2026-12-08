@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nfs-edge-garage",
+      "name": "NFS Edge Garage",
+      "kind": "track",
+      "author": "Puchy",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:25:20Z",
+      "line": "",
+      "description": "3d model: https://sketchfab.com/3d-models/nfs-edge-mobile-garage-ce33af5164ad426bb31db454377c118b Lighting by BielM",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nfs-edge-garage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nfs-edge-garage.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nfs-edge-garage/asw-nfs-edge-garage.rar",
+          "size": 7613062,
+          "sha256": "56f48733d2c2130f71ab621219d2037149a815853f5a234464d3b74ce3e5c97a"
+        }
+      ],
+      "size": 9416699,
+      "inside": [
+        "puchy_warehouse"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "new-forest-30",
       "name": "New Forest 3.0",
       "kind": "track",
