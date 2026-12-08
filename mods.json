@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "simgonk-x-novation-drift-series-magione-welcome-round",
+      "name": "SimGonk x Novation Drift Series Magione Welcome Round",
+      "kind": "car",
+      "author": "DxnKor",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:55:10Z",
+      "line": "SimGonki × NDS · Welcome Round<br><br>Приветственный этап перед началом нового сезона Sim Gonki × Novation Drift Series!<br><br>Отличная возможность познакомиться с новым карпаком, проверить свои навыки и побороться с соперниками перед началом…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/simgonk-x-novation-drift-series-magione-welcome-round/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-simgonk-x-novation-drift-series-magione-welcome-round.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/simgonk-x-novation-drift-series-magione-welcome-round/asw-simgonk-x-novation-drift-series-magione-welcome-round.rar",
+          "size": 209888720,
+          "sha256": "ed7a101a2400d2d2d2dc6182e464c4a429594a11835721f51466f566161066cc"
+        }
+      ],
+      "size": 289368673,
+      "inside": [
+        "welcome_round_magione"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "clapped-out-commys-sydney-mccars-creek-road",
       "name": "Clapped Out Commys Sydney Mccars Creek Road",
       "kind": "car",
