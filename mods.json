@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "rise-motordrome-grand-prix-layout",
+      "name": "RISE Motordrome",
+      "kind": "track",
+      "author": "Alp Yalay",
+      "version": "0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:04:31Z",
+      "line": "",
+      "description": "Anticlockwise 5.89 km circuit with 17 corners beside Lake Kidogo at Bugesera, the Grand Prix lap: the outer line through Turn 1, the loop over the ridge and the outer hairpin at Turn 8. My reading of the official design from its published renders and figures, set on the site's…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rise-motordrome-grand-prix-layout/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-rise-motordrome-grand-prix-layout.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rise-motordrome-grand-prix-layout/asw-rise-motordrome-grand-prix-layout.zip",
+          "size": 133695552,
+          "sha256": "0bf351eea1850cbc10f0140ba5896db0799bffbf630391aadd9405e7c1f8d938"
+        }
+      ],
+      "size": 242662242,
+      "inside": [
+        "rwanda_official"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "east-bay-hills-redwood-rd-skyline-grizzly-peak",
       "name": "East Bay Hills - Redwood Rd, Skyline & Grizzly Peak",
       "kind": "track",
