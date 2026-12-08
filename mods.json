@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "renault-megane-v6-endurance",
+      "name": "Renault Megane V6 Endurance",
+      "kind": "car",
+      "author": "Conversion GTR2",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:38:09Z",
+      "line": "Renault Megane V6 Endurance (2005-2007) : silhouette carbone, V6 3.5 L Nissan en position centrale arriere, boite sequentielle Sadev 6 rapports. Conversion depuis le mod GTR2 de speedster63 / SiGi.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/renault-megane-v6-endurance/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-renault-megane-v6-endurance.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/renault-megane-v6-endurance/asw-renault-megane-v6-endurance.rar",
+          "size": 19865845,
+          "sha256": "3f086c8f35aaeff95f0ec40a285705ff57faddb3c5468863716489ea4ba4e236"
+        }
+      ],
+      "size": 49418643,
+      "inside": [
+        "megane_trophy_endurance"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "cadillac-v-16-roadster-1930",
       "name": "Cadillac V-16 Roadster 1930",
       "kind": "car",
