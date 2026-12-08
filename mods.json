@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "skoda-octavia-protoheritage",
+      "name": "Skoda Octavia ProtoHeritage",
+      "kind": "car",
+      "author": "Assetto Rally Andalucía",
+      "version": "v1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:28:54Z",
+      "line": "PROPIEDAD de @ASSETTORALLY.ANDALUCIA MODIFICACIONES ESTETICAS DISPONIBLES DESDE EL ARCHIVO ext_config.ini : - COPILOTO / CODRIVER - FARADA Y CUNETEROS COMO ACTIVAR LAS PIEZAS ALTERNATIVAS / HOW TO ACTIVATE ALTERNATIVE PARTS 1º - Abre la carpeta del coche / Open car folder 2º…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/skoda-octavia-protoheritage/screenshot.jpg",
+      "files": [
+        {
+          "name": "18e305d0c6beb5cb9b8b6c93515ccee6.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/skoda-octavia-protoheritage/18e305d0c6beb5cb9b8b6c93515ccee6.rar",
+          "size": 142104052,
+          "sha256": "47fe0f8ae63575be9777a554b2f2c05861609ddc25ac37a2c9e71af66fdedfae"
+        }
+      ],
+      "size": 320104271,
+      "inside": [
+        "acra_skoda_octavia_proto"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "toyota-gr-yaris-rz-no-hesi-realistic-x-adro",
       "name": "Toyota GR Yaris RZ | No Hesi Realistic x ADRO",
       "kind": "car",
