@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-dino-308-gt4",
+      "name": "Ferrari Dino 308 GT4",
+      "kind": "car",
+      "author": "GTR2, conversion Claude, Freeracer, SCGT44EVER",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:39:49Z",
+      "line": "2+2 a moteur central dessinee par Bertone (1973-1980). V8 2,9 L transversal a 4 carburateurs Weber 40 DCNF, 255 ch a 7700 tr/min, 284 Nm a 5000 tr/min, boite 5 rapports a premiere en baionnette, autobloquant ZF. 0-100 km/h en 6,4 s, 250 km/h.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-dino-308-gt4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-dino-308-gt4.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-dino-308-gt4/asw-ferrari-dino-308-gt4.rar",
+          "size": 39315129,
+          "sha256": "96562b83a6fcb5df3823d9fa5247f19e792feb74654444f3ad7316ef98eb15ef"
+        }
+      ],
+      "size": 55420839,
+      "inside": [
+        "ferrari_dino_308_gt4"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "mitsubishi-lancer-evolution-scorpio-need-for-speed-carbon-2",
       "name": "Mitsubishi Lancer Evolution Scorpio Need for Speed Carbon",
       "kind": "car",
