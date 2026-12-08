@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bugatti-mistral-4",
+      "name": "Bugatti Mistral",
+      "kind": "car",
+      "author": "RocketCarbon",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:09:39Z",
+      "line": "The final road-going model with the iconic W16 engine. An open-air masterpiece to celebrate design and engineering at its best..",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bugatti-mistral-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bugatti-mistral-4.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bugatti-mistral-4/asw-bugatti-mistral-4.zip",
+          "size": 154592288,
+          "sha256": "88a874d6916de06f313eebff5991c0790e21aa0b46ce8b78584746fec52c91da"
+        }
+      ],
+      "size": 201613699,
+      "inside": [
+        "mistral"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "lamborghini-revuelto-duke-dynamics-1",
       "name": "Lamborghini Revuelto Duke Dynamics",
       "kind": "car",
