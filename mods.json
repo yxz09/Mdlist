@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "2026-kcrscca-solo-event-4",
+      "name": "KCRSCCA Solo Event 4 2026",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:56:38Z",
+      "line": "Autocross Course",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/2026-kcrscca-solo-event-4/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-2026-kcrscca-solo-event-4.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/2026-kcrscca-solo-event-4/asw-2026-kcrscca-solo-event-4.zip",
+          "size": 228450812,
+          "sha256": "be6bb3cd748266ffbe7d538a0aaed4b1d1cbdd101d85f42dbcaeb7f458889c09"
+        }
+      ],
+      "size": 235174755,
+      "inside": [
+        "2026-kcrscca-autocross-event-4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rd41-la-montagne-depart-village-route-des-eucalyptus",
       "name": "RD41 La Montagne – Départ village, route des Eucalyptus",
       "kind": "track",
@@ -6889,33 +6915,6 @@
       "size": 177951124,
       "inside": [
         "mutiny_zc_nissan_sileighty"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "mazda-rx-7-spirit-type-a-vertex-2002",
-      "name": "Mazda RX-7 Spirit Type A VERTEX 2002",
-      "kind": "car",
-      "author": "Vertex",
-      "version": "1.4.3",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:30:00Z",
-      "line": "",
-      "description": "Features: Extra A - Flip headlights Extra B - Bumper lights Extra C - Interior dome light Newest CSP recommended",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-type-a-vertex-2002/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-mazda-rx-7-spirit-type-a-vertex-2002.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-type-a-vertex-2002/asw-mazda-rx-7-spirit-type-a-vertex-2002.7z",
-          "size": 90361861,
-          "sha256": "dc92d031f8f509fa61c4db24b8f34fc5d8e0119060379880e6783c734a285583"
-        }
-      ],
-      "size": 308177259,
-      "inside": [
-        "mazda_rx7_spirit_vertex_2002"
       ],
       "needs_csp": true,
       "permission": "Yes",
