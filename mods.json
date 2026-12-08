@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "arash-af8-falcon-edition",
+      "name": "Arash AF8 Falcon Edition",
+      "kind": "car",
+      "author": "Conversion Sketchfab",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:10:00Z",
+      "line": "Arash AF8 Falcon Edition : supercar britannique orientée piste d'Arash Motor Company. Châssis tubulaire acier haute résistance avec renforts carbone, panneaux de carrosserie en carbone apparent (70 kg de moins que l'AF8), splitter avant allongé et aileron plus haut. V8…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/arash-af8-falcon-edition/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-arash-af8-falcon-edition.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/arash-af8-falcon-edition/asw-arash-af8-falcon-edition.rar",
+          "size": 25013373,
+          "sha256": "f40039f0bb50435eb6b5e299b06e97ae4680dfcacf594b79ef231c33dbbf8c1e"
+        }
+      ],
+      "size": 42452598,
+      "inside": [
+        "arash_af8_falcon"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "bugatti-mistral-4",
       "name": "Bugatti Mistral",
       "kind": "car",
