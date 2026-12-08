@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "uosves-liezuvis-snow",
+      "name": "Uosves liezuvis - Snow",
+      "kind": "track",
+      "author": "Edvard5",
+      "version": "0.75",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:49:20Z",
+      "line": "",
+      "description": "Uosves liezuvis, Kaunas, Lithuania. A 953 m touge road with sharp bends, elevation changes, riverside scenery and two parking areas with Ichiban signs. 16 pit spaces; practice layout. Summer and Snow are included as selectable layouts in one installation. Snow: snow-covered…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/uosves-liezuvis-snow/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-uosves-liezuvis-snow.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/uosves-liezuvis-snow/asw-uosves-liezuvis-snow.zip",
+          "size": 135576799,
+          "sha256": "565c986fc26eb54d09ba84eb5a37ac75f96daff9689835a7a173de28bb494716"
+        }
+      ],
+      "size": 278128485,
+      "inside": [
+        "et_Uosves_liezuvis"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "vallelunga-figure-eight-layout-2",
       "name": "Vallelunga Figure Eight",
       "kind": "track",
