@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "east-bay-hills-redwood-rd-skyline-grizzly-peak",
+      "name": "East Bay Hills - Redwood Rd, Skyline & Grizzly Peak",
+      "kind": "track",
+      "author": "HalenJohnson",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:03:21Z",
+      "line": "",
+      "description": "Real East Bay hill roads measured from USGS lidar, all connected in one map: start parked in the Proctor Staging Area on Redwood Road in Castro Valley and drive Redwood Road up through Anthony Chabot past Bort Meadow. At the Pinehurst Road junction go right down the canyon to…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/east-bay-hills-redwood-rd-skyline-grizzly-peak/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-east-bay-hills-redwood-rd-skyline-grizzly-peak.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/east-bay-hills-redwood-rd-skyline-grizzly-peak/asw-east-bay-hills-redwood-rd-skyline-grizzly-peak.zip",
+          "size": 1562122228,
+          "sha256": "e108f0693d786b7c21cbf1b738cfb1a2dbe0818aceb836778c2521eff2d164a9"
+        }
+      ],
+      "size": 2194974564,
+      "inside": [
+        "redwood_rd_castro_valley"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kazincbarcika-1",
       "name": "Kazincbarcika",
       "kind": "track",
