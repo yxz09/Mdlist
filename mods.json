@@ -9334,6 +9334,33 @@
       "classified": 2
     },
     {
+      "id": "1977-chevrolet-corvette-greenwood",
+      "name": "Chevrolet Corvette Greenwood 1977",
+      "kind": "car",
+      "author": "KingS",
+      "version": "2.3.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:57:03Z",
+      "line": "",
+      "description": "The 1977 Chevrolet Corvette Greenwood refers to widebody C3 endurance race cars and custom conversions built or inspired by John and Burt Greenwood for IMSA competition and road use",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/1977-chevrolet-corvette-greenwood/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-1977-chevrolet-corvette-greenwood.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/1977-chevrolet-corvette-greenwood/asw-1977-chevrolet-corvette-greenwood.7z",
+          "size": 111241852,
+          "sha256": "71476598b84b27696f86683b8c6e3569cdc04c2e2e9ab55fac684dd70dd1d3ca"
+        }
+      ],
+      "size": 228047904,
+      "inside": [
+        "Chevrolet_Corvette_1977"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "volkswagen-golf-8-gti-clubsport-2025",
       "name": "Volkswagen Golf 8 GTi Clubsport 2025",
       "kind": "car",
