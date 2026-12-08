@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bxr-bailey-blade-gt1",
+      "name": "BXR Bailey Blade GT1",
+      "kind": "car",
+      "author": "Sketchfab, 4.0, amogusstrikesback2, CC, conversion Claude",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:24:29Z",
+      "line": "BXR Bailey Blade GT1 (2015) : supercar américaine du Colorado, V8 Ford Coyote 5,0 l biturbo à l'avant (architecture FR), 760 ch (750 hp), 773 Nm (570 lb-ft), boîte manuelle 6 rapports, propulsion, châssis à arceau intégré, carrosserie composite, environ 1090 à 1180 kg selon…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bxr-bailey-blade-gt1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bxr-bailey-blade-gt1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bxr-bailey-blade-gt1/asw-bxr-bailey-blade-gt1.rar",
+          "size": 20502011,
+          "sha256": "99f0a9a8e8a1ab573f1847644894024e3ec1e9e4a9f05a6f45100ae92043a3f3"
+        }
+      ],
+      "size": 33786339,
+      "inside": [
+        "bxr_bailey_blade_gt1"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "george-russel-2023-mercedes-w14-f1",
       "name": "George Russel 2023 Mercedes W14 F1",
       "kind": "car",
@@ -1674,31 +1699,6 @@
       "size": 385456669,
       "inside": [
         "bk_holden_hdt_commodore_vk_85_burnout_zEdit"
-      ],
-      "needs_csp": true,
-      "permission": "Yes"
-    },
-    {
-      "id": "ford-falcon-ba-xr6-turbo-zeditt",
-      "name": "Ford Falcon BA XR6 Turbo zEditt",
-      "kind": "car",
-      "author": "RJE",
-      "version": "v1.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:35:24Z",
-      "line": "AC Content Manager / CSP Features: (assign buttons for features to work) - working wipers - blinkers - hazard lights - number plate light - Sat Nav GPS",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-falcon-ba-xr6-turbo-zeditt/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-ford-falcon-ba-xr6-turbo-zeditt.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-falcon-ba-xr6-turbo-zeditt/asw-ford-falcon-ba-xr6-turbo-zeditt.zip",
-          "size": 100213666,
-          "sha256": "d6f79a7d6c04bcdf209af6ad1ef6619dbbc65a2f537c62f6e957cd2f854796b6"
-        }
-      ],
-      "size": 442254189,
-      "inside": [
-        "ford_falcon_ba_xr6_turbo_zEditt"
       ],
       "needs_csp": true,
       "permission": "Yes"
