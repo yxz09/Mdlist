@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "cholrain-ext",
+      "name": "Cholrain EXT",
+      "kind": "track",
+      "author": "MALVUM",
+      "version": "2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:27:54Z",
+      "line": "Assetto Corsa track — MALVM, Switzerland | N/A | 6 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cholrain-ext/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-cholrain-ext.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cholrain-ext/asw-cholrain-ext.rar",
+          "size": 196247664,
+          "sha256": "4918b258cce6a1aac3b941f67d530bc6738701877f83169fddf39a85fa104e88"
+        }
+      ],
+      "size": 245438491,
+      "inside": [
+        "Cholrain EXT"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "zhejiang-ruisu-international-karting-circuit",
       "name": "Zhejiang Ruisu International Karting Circuit",
       "kind": "track",
