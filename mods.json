@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "formula-drift-road-atlanta-2025",
+      "name": "Formula Drift Road Atlanta 2025",
+      "kind": "track",
+      "author": "JohnR, Drake Drifts",
+      "version": "0.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:19:03Z",
+      "line": "",
+      "description": "Michelin Raceway Road Atlanta - Round 2 of the 2025 Formula Drift Pro Championship\n\nAll credits for the track model and animations to JohnR777\n- Link to his Ko-Fi Page: https://ko-fi.com/johnr777\n\nCredits to Drake Drifts for the FD 2025 Layout.\n- Find more…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/formula-drift-road-atlanta-2025/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-formula-drift-road-atlanta-2025.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/formula-drift-road-atlanta-2025/asw-formula-drift-road-atlanta-2025.zip",
+          "size": 439920183,
+          "sha256": "9f870f085909c7e49073657df8271f515786b67ebbda61abd1d6a877ba112416"
+        }
+      ],
+      "size": 817347656,
+      "inside": [
+        "fd_road_atlanta_2025"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cys-karting-complex",
       "name": "CYS-Karting Complex",
       "kind": "track",
