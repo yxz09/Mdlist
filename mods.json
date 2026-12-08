@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "pacific-motorsports-parc-f1-layout",
+      "name": "Pacific Motorsports Parc - F1 layout",
+      "kind": "track",
+      "author": "AllAlongTheRacetrack",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:37:15Z",
+      "line": "Formula 1 ENGIE New Caledonian Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pacific-motorsports-parc-f1-layout/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-pacific-motorsports-parc-f1-layout.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pacific-motorsports-parc-f1-layout/asw-pacific-motorsports-parc-f1-layout.7z",
+          "size": 329210099,
+          "sha256": "af8b7af6712c33236c6f4480cdb5144b21a0bb8bfe67d54bc36bf60c541efb9c"
+        }
+      ],
+      "size": 783756816,
+      "inside": [
+        "dumbea"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "viking-motor-park-f1-layout",
       "name": "Viking Motor Park - F1 layout",
       "kind": "track",
