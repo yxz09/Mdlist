@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "goodnight-lab-d1-toyota-mark-ii-jzx90-zedit",
+      "name": "Goodnight Lab D1 - Toyota Mark II JZX90 zEdit",
+      "kind": "car",
+      "author": "Goodnight Lab",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:47:10Z",
+      "line": "Toyota Mark II JZX90 The Goodnight Lab D1 Pack takes influence from real-life D1 cars to bring more grip and aggressive vehicle response to Assetto. No more lazy, slow or heavy flicks/transitions. These cars are tuned for aggressive initiations but smooth and responsive through…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/goodnight-lab-d1-toyota-mark-ii-jzx90-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-goodnight-lab-d1-toyota-mark-ii-jzx90-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/goodnight-lab-d1-toyota-mark-ii-jzx90-zedit/asw-goodnight-lab-d1-toyota-mark-ii-jzx90-zedit.zip",
+          "size": 215679844,
+          "sha256": "6accd70202616182c9e1590c5b35dc8f4a8cddac4b5e0d2698195382e538930c"
+        }
+      ],
+      "size": 823141832,
+      "inside": [
+        "Goodnight_Lab_Q_D1_Toyota_JZX90_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "plymouth-roadrunner-1970-doms-fast-and-furious",
       "name": "Plymouth Roadrunner 1970 Dom's Fast and Furious",
       "kind": "car",
