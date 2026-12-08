@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gr-yaris-rz-no-hesi-spec",
+      "name": "Toyota GR Yaris RZ | No Hesi Spec",
+      "kind": "car",
+      "author": "Hugo, No Hesi, TimTheSpy",
+      "version": "30.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:36:45Z",
+      "line": "v30.0.1 by ACTK (Decrypted and Unlocked) Update engine.ini (damage) EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. The No Hesi Spec Toyota GR Yaris RZ, 3D modeled by TimTheSpy, is proof that you do not need displacement…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-yaris-rz-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr-yaris-rz-no-hesi-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-yaris-rz-no-hesi-spec/asw-toyota-gr-yaris-rz-no-hesi-spec.zip",
+          "size": 56770785,
+          "sha256": "bf89717f9fe6a6f065986ca449ed8b34391f9ad35dffd9d4f02c6291d86f3e88"
+        }
+      ],
+      "size": 164116727,
+      "inside": [
+        "nohesi_toyota_yaris_gr"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "techspeed-rental-v1-13hp",
       "name": "Techspeed Rental v1 13hp",
       "kind": "car",
