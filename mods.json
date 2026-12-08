@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "cupecita-ford-de-casa-2",
+      "name": "Cupecita Ford de Casa",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:39:50Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cupecita-ford-de-casa-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cupecita-ford-de-casa-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cupecita-ford-de-casa-2/asw-cupecita-ford-de-casa-2.rar",
+          "size": 36127952,
+          "sha256": "bad54f758352d187ed9e48f243d7bc5f21a9e533f6086c919fa2f3ddb3827ef2"
+        }
+      ],
+      "size": 78578204,
+      "inside": [
+        "Cupecita_Ford_Casa"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "ats-rr-turbo",
       "name": "ATS RR Turbo",
       "kind": "car",
