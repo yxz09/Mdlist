@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "ltava-v01",
+      "name": "Ltava",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T15:16:29Z",
+      "line": "Assetto Corsa track — Poltava, Ukraine | 1.0 km | 24 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ltava-v01/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-ltava-v01.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ltava-v01/asw-ltava-v01.zip",
+          "size": 445997123,
+          "sha256": "1427b46d018486574d92cfb5089d491c7f54303f161129f3be07dbeba2e712e2"
+        }
+      ],
+      "size": 730981987,
+      "inside": [
+        "Ltava"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "melbourne-street-circuit",
       "name": "Melbourne Street Circuit",
       "kind": "track",
