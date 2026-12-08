@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "forest-brothers",
+      "name": "Forest Brothers",
+      "kind": "car",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:49:10Z",
+      "line": "Fictional forest road with depressive small town. Made for low powered cars. 2 Pits, Battle-style road racing where cutting is allowed",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/forest-brothers/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-forest-brothers.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/forest-brothers/asw-forest-brothers.7z",
+          "size": 82648140,
+          "sha256": "eab61f203d73fb2d6cb133ee0911f33919dd933ca7e61e0e16bb995548c3f980"
+        }
+      ],
+      "size": 194784056,
+      "inside": [
+        "gg_forest_brothers"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "baciunu-kartodromas-paddock-link-outer-le-mans",
       "name": "Bačiūnų kartodromas – Paddock Link Outer · Le Mans",
       "kind": "track",
