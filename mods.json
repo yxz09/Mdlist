@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "zc-90s-nissan-sileighty-rps13",
+      "name": "Nissan Sileighty (RPS13) #ZC",
+      "kind": "car",
+      "author": "Winters, MUTINY",
+      "version": "2.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:30:22Z",
+      "line": "Nissan Sileighty for MUTINY | Touge and Drifting community - https://discord.gg/hTvVF9TEGG We have Assetto Corsa servers! Custom Shader Patch 0.2.0+ Required! NOTES: - Set steering degrees (steer lock) to 1116° - Enable \"More physically accurate gyro implementation\" in Settings…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zc-90s-nissan-sileighty-rps13/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-zc-90s-nissan-sileighty-rps13.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zc-90s-nissan-sileighty-rps13/asw-zc-90s-nissan-sileighty-rps13.7z",
+          "size": 44010590,
+          "sha256": "0b8ec8f8edd84cc786ccedf8e21df9745e45489ed3c7a5da5f46001b616b61eb"
+        }
+      ],
+      "size": 177951124,
+      "inside": [
+        "mutiny_zc_nissan_sileighty"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "mazda-rx-7-spirit-type-a-vertex-2002",
       "name": "Mazda RX-7 Spirit Type A VERTEX 2002",
       "kind": "car",
