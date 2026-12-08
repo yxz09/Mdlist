@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "detroit-street-circuit-1984-1",
+      "name": "Detroit Street Circuit 1984",
+      "kind": "track",
+      "author": "Carrera.4, shin956, AC, dmarques",
+      "version": "1.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:19:10Z",
+      "line": "1984 Detroit Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1984-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-detroit-street-circuit-1984-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1984-1/asw-detroit-street-circuit-1984-1.zip",
+          "size": 52874890,
+          "sha256": "3896142b6d14d27568446993964b6651e4c9ff81c37a40b54317452996f2d006"
+        }
+      ],
+      "size": 155818329,
+      "inside": [
+        "detroit_1984"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "attia-stadt-grand-prix-1",
       "name": "Attia Stadt Grand Prix",
       "kind": "track",
