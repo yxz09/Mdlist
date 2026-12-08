@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "radical-sr3-sl",
+      "name": "Radical SR3 SL",
+      "kind": "car",
+      "author": "KingStriker",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:54:01Z",
+      "line": "Detail Base 3D : Gran Turismo 7 All work By KingStriker Misc : Extension, Wipers, VAO Car found in : https://www.patreon.com/KingStriker Thanks You For Support. ♥ Not many car makers in the world can compete with Radical Sportscars Ltd. when it comes to creating pure unbridled…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/radical-sr3-sl/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-radical-sr3-sl.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/radical-sr3-sl/asw-radical-sr3-sl.rar",
+          "size": 208552035,
+          "sha256": "d974f94d42de1fd0228d053cf008fa8f25187989eb5df509a91b38e6f0c5d2d0"
+        }
+      ],
+      "size": 554878505,
+      "inside": [
+        "ksk_radical_sr3_sl_13"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "lamborghini-revuelto-sv-2027",
       "name": "Lamborghini Revuelto SV 2027",
       "kind": "car",
