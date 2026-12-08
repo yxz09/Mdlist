@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "vdnz-pukekohe",
+      "name": "VDNZ Pukekohe",
+      "kind": "track",
+      "author": "Bohdi Motorsport",
+      "version": "beta",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:34:17Z",
+      "line": "D1NZ Pukekohe 2026 BETA",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/vdnz-pukekohe/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-vdnz-pukekohe.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/vdnz-pukekohe/asw-vdnz-pukekohe.rar",
+          "size": 321561059,
+          "sha256": "c4668b94751693033ec8c17836da3c2d9569a475a1a4323951ed3faefe8cc889"
+        }
+      ],
+      "size": 879252759,
+      "inside": [
+        "vdnz_pukekohe"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "crown-circuit",
       "name": "Crown Circuit",
       "kind": "track",
