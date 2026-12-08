@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-fit-rs-2010-trackday-spec",
+      "name": "Honda Fit RS 2010 Trackday Spec",
+      "kind": "car",
+      "author": "CrT",
+      "version": "1.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:01:25Z",
+      "line": "The Honda FIT RS '10 is a Japanese compact hatchback with a transverse mounted 1.5L engine at the front, combined with a fuel injection technology dubbed as the \"VTEC\", where the power is delivered to the front wheels. Honda's best selling Jazz model (available as the FIT in…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-fit-rs-2010-trackday-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-fit-rs-2010-trackday-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-fit-rs-2010-trackday-spec/asw-honda-fit-rs-2010-trackday-spec.7z",
+          "size": 66454069,
+          "sha256": "ecb296f45557fc3876b195ff9156750d1c569dc1b2acf51fc5581c1dc6c80505"
+        }
+      ],
+      "size": 134301476,
+      "inside": [
+        "2010_honda_fit_rs_race"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "nissan-versa-sl-xvr-2009",
       "name": "Nissan Versa SL XvR 2009 Tuned",
       "kind": "car",
