@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "belle-foret-moto-arena-v15",
+      "name": "Belle Foret Moto Arena v1.5",
+      "kind": "track",
+      "author": "racer",
+      "version": "1.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:33:46Z",
+      "line": "Jeungpyeong, South Korea.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/belle-foret-moto-arena-v15/screenshot.webp",
+      "files": [
+        {
+          "name": "a945e8ab2a5954d2da89c1ab2a36cde2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/belle-foret-moto-arena-v15/a945e8ab2a5954d2da89c1ab2a36cde2.zip",
+          "size": 250212178,
+          "sha256": "e98cd18061f469538110b4c0bfaac5de8afaee24054afdfb6a119caf6608c444"
+        }
+      ],
+      "size": 625655487,
+      "inside": [
+        "belleforet_moto_arena"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gapyeong-speedzone-kart-v10",
       "name": "Gapyeong Speedzone Kart v1.0",
       "kind": "track",
