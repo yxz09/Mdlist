@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "akr-adelaide-street-circuit-vailo",
+      "name": "AKR Adelaide Street Circuit VAILO",
+      "kind": "track",
+      "author": "Fries, Terra21., AK Racing",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:44:47Z",
+      "line": "Adelaide Street Circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/akr-adelaide-street-circuit-vailo/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-akr-adelaide-street-circuit-vailo.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/akr-adelaide-street-circuit-vailo/asw-akr-adelaide-street-circuit-vailo.zip",
+          "size": 380634739,
+          "sha256": "0319aadaf761fff10be10dbf75fca035fa24d74c676a7f20632f129fa6c1de77"
+        }
+      ],
+      "size": 1098996495,
+      "inside": [
+        "akr_adelaide500_P64v2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "2026-d1nz-teretonga-park",
       "name": "2026 D1NZ Teretonga Park",
       "kind": "track",
