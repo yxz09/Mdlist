@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nuerburgring-gp-no-arena",
+      "name": "Nürburgring GP",
+      "kind": "track",
+      "author": "Fenryr",
+      "version": "1.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:14:14Z",
+      "line": "",
+      "description": "The Nürburgring is a legendary racing complex in Germany, renowned for its variety of track layouts that cater to a wide range of motorsport disciplines. From the iconic Nordschleife with its 20.8 km of challenging corners and dramatic elevation changes, to the modern Grand…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nuerburgring-gp-no-arena/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nuerburgring-gp-no-arena.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nuerburgring-gp-no-arena/asw-nuerburgring-gp-no-arena.rar",
+          "size": 1270766337,
+          "sha256": "93c76ead533cd23d478928309a7ac3a9ea68f255a05886010fb8f2cb80db5afd"
+        }
+      ],
+      "size": 3637518898,
+      "inside": [
+        "fn_nurburgring"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "alto-del-leon-offline",
       "name": "Alto del León - Offline",
       "kind": "track",
