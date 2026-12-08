@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "silverstone-2024-national",
+      "name": "Silverstone 2024 National",
+      "kind": "track",
+      "author": "O21 Modelling",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:41:47Z",
+      "line": "Silverstone Circuit 2024",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/silverstone-2024-national/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-silverstone-2024-national.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/silverstone-2024-national/asw-silverstone-2024-national.zip",
+          "size": 283949110,
+          "sha256": "1f076e2a5c0218632e1f580d4222d2fb715d995a165fefaf2a119d7dc45ac4eb"
+        }
+      ],
+      "size": 540119303,
+      "inside": [
+        "ks_silverstone"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "forza-horizon-5-showroom",
       "name": "Forza Horizon 5 Showroom",
       "kind": "track",
