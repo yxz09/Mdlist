@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "night-runners-garage",
+      "name": "Night Runners Garage",
+      "kind": "track",
+      "author": "Whats",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:01:51Z",
+      "line": "Night Runners Garage ONLY NIGHT ONLY NIGHT ONLY NIGHT",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/night-runners-garage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-night_runners_garage.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/night-runners-garage/asw-night_runners_garage.rar",
+          "size": 19893943,
+          "sha256": "af40ac127658545a49e81fff4fe9b6e63d3ac359d0f7ab0c9370fbbd8e61c7a6"
+        }
+      ],
+      "size": 23000549,
+      "inside": [
+        "whats_Night_Runners_Garage_C1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "scape-black-void",
       "name": "Scape Black Void",
       "kind": "track",
