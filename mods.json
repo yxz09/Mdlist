@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nord-norsk",
+      "name": "Nord_Norsk",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:32:19Z",
+      "line": "v0.7.6",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nord-norsk/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nord_norsk.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nord-norsk/asw-nord_norsk.rar",
+          "size": 157123636,
+          "sha256": "323032791a5e7b339b555208d5180a9d85c5e7721c74be1693e96181a13c201c"
+        }
+      ],
+      "size": 321664447,
+      "inside": [
+        "Nord_Norsk_v0.7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "furka-pass-gletsch-realp",
       "name": "Furka Pass - Gletsch - Realp",
       "kind": "track",
