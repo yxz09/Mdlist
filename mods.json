@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "plymouth-roadrunner-1970-doms-fast-and-furious",
+      "name": "Plymouth Roadrunner 1970 Dom's Fast and Furious",
+      "kind": "car",
+      "author": "Vintage",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:45:17Z",
+      "line": "Plymouth Roadrunner Dom's Fast and Furious Tokyo Drift EXTRA OPTION A =DOOR EXTRA OPTION B = HOOD EXTRA OPTION C = TRUNK",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/plymouth-roadrunner-1970-doms-fast-and-furious/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-plymouth-roadrunner-1970-doms-fast-and-furious.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/plymouth-roadrunner-1970-doms-fast-and-furious/asw-plymouth-roadrunner-1970-doms-fast-and-furious.7z",
+          "size": 117548658,
+          "sha256": "78891c6b97d546c98952b464d9505619f87e7d1e7fa749ffa43618be01f14400"
+        }
+      ],
+      "size": 438595148,
+      "inside": [
+        "Plymouth_Roadronner_1970"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "aston-martin-db5-1964",
       "name": "Aston Martin DB5 1964",
       "kind": "car",
