@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "spyker-c8-diamond-black",
+      "name": "Spyker C8 Diamond Black",
+      "kind": "car",
+      "author": "Afgn",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:46:13Z",
+      "line": "Extra A = Fog Light Extra B = Left Door Extra C = Right Door Selflight used, please check extra fx if lights not working Before the 2008 Geneva Motor Show, the company announced the C8 Laviolette LWB, but the car unveiled was called the C8 Aileron. It had the long wheelbase of…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/spyker-c8-diamond-black/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-spyker-c8-diamond-black.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/spyker-c8-diamond-black/asw-spyker-c8-diamond-black.7z",
+          "size": 49992208,
+          "sha256": "0cd3a38a6b06dd53d82b751076f0969699e474881aaec2a5e3cd69d30a76e249"
+        }
+      ],
+      "size": 213301165,
+      "inside": [
+        "spyker_c8_2009_diamond_black"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bentley-speed-six-blue-train-1930",
       "name": "Bentley Speed Six Blue Train 1930",
       "kind": "car",
