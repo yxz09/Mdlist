@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-scirocco-r-egcu-spec",
+      "name": "Volkswagen Scirocco R | EGCU Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "5.1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:55:08Z",
+      "line": "v5.1.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add new LODs (All lights works) Add CSP wipers //==============================================// Volkswagen Scirocco R [2016] //==============================================// BY: EGCU REQUIRED: CSP 0.2.6+ //--- ENGINE & DRIVE…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-scirocco-r-egcu-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-scirocco-r-egcu-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-scirocco-r-egcu-spec/asw-volkswagen-scirocco-r-egcu-spec.zip",
+          "size": 75993772,
+          "sha256": "5aeb0e9289fb26e7aabdaa904f616918b3cd82e77d9ecd01cedc0147b5c83abf"
+        }
+      ],
+      "size": 162560210,
+      "inside": [
+        "scirocco_r_vw_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "zc-nissan-silvia-s13",
       "name": "#ZC Nissan Silvia S13",
       "kind": "car",
