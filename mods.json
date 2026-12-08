@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "renault-megane-v6-trophy-2005",
+      "name": "Renault Megane V6 Trophy 2005",
+      "kind": "car",
+      "author": "Conversion GTR2",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:23:16Z",
+      "line": "Renault Megane V6 Trophy (World Series by Renault 2005-2007) : silhouette carbone, V6 3.5 L Nissan en position centrale arriere, boite sequentielle Sadev 6 rapports. Conversion depuis le mod GTR2 de speedster63 / SiGi.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/renault-megane-v6-trophy-2005/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-renault-megane-v6-trophy-2005.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/renault-megane-v6-trophy-2005/asw-renault-megane-v6-trophy-2005.rar",
+          "size": 19744208,
+          "sha256": "1cf63660a1d95c2fd7544027161ec5f69e84e1fe5f02b055cd622635c571c99e"
+        }
+      ],
+      "size": 49293460,
+      "inside": [
+        "megane_trophy_2005"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "nissan-370z-nismo-hhrc-tuned",
       "name": "Nissan 370z Nismo HHRC Tuned",
       "kind": "car",
