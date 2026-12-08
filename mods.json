@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "peugeot-l45-1914",
+      "name": "Peugeot L45 1914",
+      "kind": "car",
+      "author": "ZB94",
+      "version": "0.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:34:38Z",
+      "line": "Peugeot's 1914 Grand Prix car (EX5, often called L45), built for the new 4.5-litre / 1100 kg formula. Twin-cam four-valve 4.5-litre four (112 bhp), four-wheel brakes and a streamlined pointed tail that carries the spare wheels. Georges Boillot led the Grand Prix de l'ACF at…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/peugeot-l45-1914/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-peugeot-l45-1914.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/peugeot-l45-1914/asw-peugeot-l45-1914.zip",
+          "size": 50170065,
+          "sha256": "4a378a69df6f971dfc95d29935bb9d100ba39f6fdcea48bfb6e233b267868240"
+        }
+      ],
+      "size": 69792527,
+      "inside": [
+        "zb_peugeot_l45_1914"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "nissan-silvia-s15-japan-sim-drift-championship-zedit",
       "name": "Nissan Silvia S15 Japan Sim Drift Championship zEdit",
       "kind": "car",
