@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-csl-e46-sayrx-spec-1",
+      "name": "BMW M3 CSL E46 | Sayrx Spec",
+      "kind": "car",
+      "author": "Sayrx Performance",
+      "version": "5.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:28:35Z",
+      "line": "The renowned, high-performance, limited-edition BMW M3 CSL (E46) coupe was manufactured by BMW M GmbH in 2003 and 2004. CSL, which stands for Coupé Sport Leichtbau (Coupe Sport Lightweight), was a simplified, track-oriented variant of the already hugely popular E46 M3. Many…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-csl-e46-sayrx-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-csl-e46-sayrx-spec-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-csl-e46-sayrx-spec-1/asw-bmw-m3-csl-e46-sayrx-spec-1.rar",
+          "size": 58749305,
+          "sha256": "a63a7bfd698939571a8fda86c2c19007d78d177457fa6611bacde5e50d5fc40e"
+        }
+      ],
+      "size": 228533166,
+      "inside": [
+        "sayrx_bmw_2004_m3_csl"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "nissan-350z-egcu-spec-1",
       "name": "Nissan 350Z | EGCU Spec",
       "kind": "car",
