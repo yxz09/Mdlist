@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "brno-circuit-remaster",
+      "name": "Brno Circuit Remaster",
+      "kind": "track",
+      "author": "I just played around with it a bit., It's the same old Brno that's been around since gtr2",
+      "version": "0.8 beta",
+      "added": "2026-12-08",
+      "published": "2026-12-08T15:12:04Z",
+      "line": "Masaryk Circuit - BRNO",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/brno-circuit-remaster/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-brno-circuit-remaster.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/brno-circuit-remaster/asw-brno-circuit-remaster.7z",
+          "size": 172882610,
+          "sha256": "d5d9d5d1528b88da3581fadd027c3d1d41edf7968bc30ef921eff63b658d290a"
+        }
+      ],
+      "size": 489984816,
+      "inside": [
+        "brno_remaster"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "hockenheimring-1981",
       "name": "Hockenheimring 1981",
       "kind": "track",
