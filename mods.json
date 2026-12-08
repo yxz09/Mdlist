@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "kf1-kranji",
+      "name": "KF1 Kranji",
+      "kind": "track",
+      "author": "Iota Crystalline",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:12:17Z",
+      "line": "KF1 Kranji Singapore",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kf1-kranji/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kf1-kranji.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kf1-kranji/asw-kf1-kranji.zip",
+          "size": 80390089,
+          "sha256": "8def190854529ac45754b79bef95949a40148ae38337d7fc20856a217f79ef7b"
+        }
+      ],
+      "size": 113059651,
+      "inside": [
+        "kf1_kranji"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "the-twisted-canyon",
       "name": "The Twisted Canyon",
       "kind": "track",
