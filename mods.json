@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mexico-2026",
+      "name": "Mexico 2026",
+      "kind": "track",
+      "author": "Fenryr, GDU",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:01:49Z",
+      "line": "Mexico 2026",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mexico-2026/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-mexico-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mexico-2026/asw-mexico-2026.zip",
+          "size": 271412650,
+          "sha256": "2b7da572d5388f47073be7988315f27e99d02510e022609d4fc8e5fe3365f500"
+        }
+      ],
+      "size": 1067479694,
+      "inside": [
+        "fn_mexico"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "naval-base-coronado-nascar-26",
       "name": "Naval Base Coronado (NASCAR 26)",
       "kind": "track",
