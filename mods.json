@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dirt-track",
+      "name": "Dirt Track",
+      "kind": "track",
+      "author": "Canechkka",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:57:37Z",
+      "line": "Dirt Track",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dirt-track/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dirt-track.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dirt-track/asw-dirt-track.rar",
+          "size": 68026864,
+          "sha256": "26011f4105b706219f60b6d151a635cd418f0b4e05bf4d8f0ebf62364e60b58b"
+        }
+      ],
+      "size": 78174634,
+      "inside": [
+        "DirtTrack_Canechkka"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mijen-international-circuit-v2",
       "name": "Mijen International Circuit V2",
       "kind": "track",
