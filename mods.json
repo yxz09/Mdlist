@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "6h-pelotas-street-circuit",
+      "name": "6h Pelotas street circuit",
+      "kind": "track",
+      "author": "Rodrigo Nascimento",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:38:33Z",
+      "line": "6h Pelotas Race Circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/6h-pelotas-street-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-6h-pelotas-street-circuit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/6h-pelotas-street-circuit/asw-6h-pelotas-street-circuit.zip",
+          "size": 253321143,
+          "sha256": "9aee5ef5e7602442704154974841bdb9c9e5a2f1dc1cde35a7329959378d016a"
+        }
+      ],
+      "size": 253316625,
+      "inside": [
+        "6h_pelotas_street_circuit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sanair-super-speedway",
       "name": "Sanair Super Speedway",
       "kind": "track",
