@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "2023-porsche-992-gt3-r-fsr",
+      "name": "Porsche 992 GT3 R FSR 2023",
+      "kind": "car",
+      "author": "RSR",
+      "version": "1.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:29:28Z",
+      "line": "The Porsche 911 GT3 R (992) is a customer racing car built on the 992-generation 911 platform for global GT3 sprint and endurance series, powered by a 4.2-liter naturally aspirated flat-six engine producing up to about 416 kW (565 hp).",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/2023-porsche-992-gt3-r-fsr/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-2023-porsche-992-gt3-r-fsr.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/2023-porsche-992-gt3-r-fsr/asw-2023-porsche-992-gt3-r-fsr.7z",
+          "size": 114879896,
+          "sha256": "da468ceecc21cf42538590da44f80aa4466bed0403c570195a72f2f376ca39ae"
+        }
+      ],
+      "size": 1707518520,
+      "inside": [
+        "2023_Porsche_992_GT3R_FSR"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "skoda-octavia-protoheritage",
       "name": "Skoda Octavia ProtoHeritage",
       "kind": "car",
