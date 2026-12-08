@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-daytona-sp3-rhd-2023",
+      "name": "Ferrari Daytona SP3 RHD 2023",
+      "kind": "car",
+      "author": "Bart",
+      "version": "1.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:43:41Z",
+      "line": "The Ferrari Daytona SP3 0–60 time clocks in at 2.85 seconds—and with the ability to go from 0 to 124 mph in 7.4 seconds flat, it’s safe to say that this model is truly exceptional. The Prancing Horse’s Icona Series combines classic Ferrari styling elements with the very latest…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-daytona-sp3-rhd-2023/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-daytona-sp3-rhd-2023.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-daytona-sp3-rhd-2023/asw-ferrari-daytona-sp3-rhd-2023.7z",
+          "size": 149466916,
+          "sha256": "b9d07141e3ed5705561c4d8f8f0dd90bf598e85348a69c15a319fe5aa9742f68"
+        }
+      ],
+      "size": 325788890,
+      "inside": [
+        "Ferrari_Daytona_SP3_RHD_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "lexus-is500-f-sport-1",
       "name": "Lexus IS500 F Sport",
       "kind": "car",
