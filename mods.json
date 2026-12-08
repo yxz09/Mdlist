@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-e92-varis-personal",
+      "name": "BMW M3 E92 Varis Personal",
+      "kind": "car",
+      "author": "ebissou",
+      "version": "1.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:21:42Z",
+      "line": "v1.2.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add LODs Add data to data.acd CSP 0.2.2 is required / idk if u have a poop pc... we are in 2024 and not 2015 but i added a cock-pit LR ※This car is meant to be private and will stay private for the foreseeable future. Please do…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e92-varis-personal/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-e92-varis-personal.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e92-varis-personal/asw-bmw-m3-e92-varis-personal.zip",
+          "size": 321031595,
+          "sha256": "14bb417b4d4d4d79ee0572838aa96cd813227765b6fd6b973f9cdbe34e4280e4"
+        }
+      ],
+      "size": 2119959602,
+      "inside": [
+        "eb_bmw_e92_m3_varis"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "mtgt-ktm-x-bow-r",
       "name": "MTGT KTM X-Bow R",
       "kind": "car",
