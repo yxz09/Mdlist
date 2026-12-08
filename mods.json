@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "zalec-super-special-2026",
+      "name": "Zalec Super Special 2026",
+      "kind": "track",
+      "author": "Ziga Jelen, Aljaz Jelen",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:39:07Z",
+      "line": "",
+      "description": "Powered by Immersion Dynamics. Huge thanks to AMD Vili Rally Club, as well as Slo-Racing and Fluffy's Garage",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zalec-super-special-2026/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-zalec-super-special-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zalec-super-special-2026/asw-zalec-super-special-2026.zip",
+          "size": 1152226868,
+          "sha256": "0bce201cd36f8ca960e8f2fa2c6c03072dd12efab708a689452191fd08a2dddc"
+        }
+      ],
+      "size": 2136952919,
+      "inside": [
+        "ac_zalec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "marvele-summer",
       "name": "Marvele - Summer",
       "kind": "track",
