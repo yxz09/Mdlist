@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "gta-san-andreas-full-map",
+      "name": "GTA SAN ANDREAS FULL MAP",
+      "kind": "track",
+      "author": "motanix",
+      "version": "v0.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:07:56Z",
+      "line": "GTA SAN ANDREAS FULL MAP 1 PITS",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gta-san-andreas-full-map/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-gta-san-andreas-full-map.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gta-san-andreas-full-map/asw-gta-san-andreas-full-map.rar",
+          "size": 656627990,
+          "sha256": "8db0dcc8437ac702932654e890b2250e56e097ed450d6c39912e246493868427"
+        }
+      ],
+      "size": 1030493769,
+      "inside": [
+        "gta_sa_map"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "2026-kcrscca-solo-event-4",
       "name": "KCRSCCA Solo Event 4 2026",
       "kind": "track",
