@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "scape-forest",
+      "name": "Scape Forest",
+      "kind": "track",
+      "author": "MxjorZ",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:03:51Z",
+      "line": "",
+      "description": "MxjorZ Forest Scape\n\nInspired by Gran Turismo showroom maps / scapes.\nTextures - Polyphony Digital (Gran Turismo Sport) from Tsukuba Circuit\nSupports Rain FX and Grass FX!\n5 Pits for more cars.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/scape-forest/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-scape-forest.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/scape-forest/asw-scape-forest.rar",
+          "size": 41759171,
+          "sha256": "7fcb8b8ab5277ee267d40d54826b40bd51b0762540575ce97add9bdb57dc1b8e"
+        }
+      ],
+      "size": 50859739,
+      "inside": [
+        "mxz_scape_forest"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "top-garage-night-runners",
       "name": "Top Garage Night Runners",
       "kind": "track",
