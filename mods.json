@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-amg-gtr-2017-2",
+      "name": "Mercedes-Benz AMG GTR 2017",
+      "kind": "car",
+      "author": "Flixs",
+      "version": "v1.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:42:19Z",
+      "line": "AMG GTR",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-amg-gtr-2017-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-amg-gtr-2017-2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-amg-gtr-2017-2/asw-mercedes-benz-amg-gtr-2017-2.7z",
+          "size": 85592394,
+          "sha256": "b6bfffdc49458c95d18312d90ae87b9b62bc0bc6ddd30d3d4c9210ed77f06b43"
+        }
+      ],
+      "size": 349356730,
+      "inside": [
+        "mercedes_benzz_amg_gtr_2017"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "pagani-zonda-ps-2009",
       "name": "Pagani Zonda PS 2009",
       "kind": "car",
