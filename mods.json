@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-roadster-mt-racing-team-2022",
+      "name": "Mazda Roadster MT Racing Team 2022",
+      "kind": "car",
+      "author": "Vell",
+      "version": "1.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:17:22Z",
+      "line": "Racing-modified version of the Mazda Roadster, featuring a 1.5L inline 4-cylinder direct injection DOHC engine (SKYACTIV) turbo-tuned to the limit to deliver maximum output of 302ps/7800rpm and maximum torque of 30kgm/5500rpm. The engine is mounted in the front-mid position…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-roadster-mt-racing-team-2022/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-roadster-mt-racing-team-2022.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-roadster-mt-racing-team-2022/asw-mazda-roadster-mt-racing-team-2022.7z",
+          "size": 156280240,
+          "sha256": "7c24372ec3bb07aeb5dd637a0a1112ef330be50b94d2240a00cc77208492531e"
+        }
+      ],
+      "size": 953986346,
+      "inside": [
+        "mazda_roadster_MT_Racing_Team_2022"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "f1-2004-mclaren-mp4-19",
       "name": "McLaren MP4-19",
       "kind": "car",
