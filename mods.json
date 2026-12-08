@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "gimli-modernized-reverse",
+      "name": "Gimli Modernized",
+      "kind": "track",
+      "author": "harry townson",
+      "version": "2.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:47:48Z",
+      "line": "2026 update to newly paved track moddern textures",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gimli-modernized-reverse/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-gimli-modernized-reverse.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gimli-modernized-reverse/asw-gimli-modernized-reverse.zip",
+          "size": 189507944,
+          "sha256": "8e631d0bc9c59fe13f1842f9a6884e4832a5d5b52c70abb029cc5679ed3dade0"
+        }
+      ],
+      "size": 269268005,
+      "inside": [
+        "gimli_modernized"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "solo-nationals-2016-east",
       "name": "Solo Nationals 2016 - East",
       "kind": "track",
