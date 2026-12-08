@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "circuito-de-jerez",
+      "name": "Circuito de Jerez",
+      "kind": "track",
+      "author": "Fenryr",
+      "version": "0.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:55:19Z",
+      "line": "Circuito de Jerez",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/circuito-de-jerez/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-circuito-de-jerez.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/circuito-de-jerez/asw-circuito-de-jerez.rar",
+          "size": 212007356,
+          "sha256": "420897cb3ffcfea644bdcdabd4206aee69b27076e330d36a1e79d00b197726e8"
+        }
+      ],
+      "size": 466121813,
+      "inside": [
+        "fn_jerez"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "monzaretro",
       "name": "Monza Retro",
       "kind": "track",
