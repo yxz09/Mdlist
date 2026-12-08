@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "sepang-2026-chiquifreaky",
+      "name": "Sepang 2026",
+      "kind": "track",
+      "author": "CHiQuiFReaKy",
+      "version": "1.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:39:45Z",
+      "line": "",
+      "description": "Sepang International Circuit Formula 1 Gulf Air Bahrain Grand Prix in Malaysia 2026 Pole Position 2026 : ... Fastest Lap 2026 : ... Podium 2026 : 1. ... 2. ... 3. ...",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sepang-2026-chiquifreaky/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-sepang-2026-chiquifreaky.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sepang-2026-chiquifreaky/asw-sepang-2026-chiquifreaky.zip",
+          "size": 328582661,
+          "sha256": "8535421b87c2f29aaa7df57596552d3ac4ad3b26ccc98b9ee34ee05138237853"
+        }
+      ],
+      "size": 499760092,
+      "inside": [
+        "chq_sepang"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "flow-circuit-short",
       "name": "Flow Circuit Short",
       "kind": "track",
