@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "proton-s70-cup-2023",
+      "name": "Proton S70 CUP 2023",
+      "kind": "car",
+      "author": "SSmithS",
+      "version": "v1.3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:04:30Z",
+      "line": "After years of spyshots and speculations on the name, Proton has officially announced that its newest sedan model is called the Proton S70 at a line-off ceremony at P1’s plant in Tanjung Malim. The Proton S70 (Previously S50[1]) is a compact C-segment sedan[2] produced by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/proton-s70-cup-2023/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-proton-s70-cup-2023.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/proton-s70-cup-2023/asw-proton-s70-cup-2023.7z",
+          "size": 111155930,
+          "sha256": "746c41cd815c34b9d87953f99df7124df8078484458921c9c4d868cf81c2b2a8"
+        }
+      ],
+      "size": 215033208,
+      "inside": [
+        "Proton_S70_Cup_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "grand-prix-1998-a19",
       "name": "Arrows A19",
       "kind": "car",
