@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "drift-masters-latvia-bikernieku-trase-2025",
+      "name": "Drift Masters Latvia Bikernieku Trase 2025",
+      "kind": "track",
+      "author": "Metapro",
+      "version": "0.3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:00:53Z",
+      "line": "",
+      "description": "Next up on the calendar and much to the delight of the DM fanbase, the series will once again return to the firm fan-favourite Bikernieki Circuit in the Latvian capital of Riga.\nThousands of delighted fans will descend to the Baltic country for one weekend only on the last…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/drift-masters-latvia-bikernieku-trase-2025/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-drift-masters-latvia-bikernieku-trase-2025.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/drift-masters-latvia-bikernieku-trase-2025/asw-drift-masters-latvia-bikernieku-trase-2025.7z",
+          "size": 116491861,
+          "sha256": "370641038a05b12b62b7920fde3fa206e81d69ac59298ab2944cc4b191b791eb"
+        }
+      ],
+      "size": 388658151,
+      "inside": [
+        "vdm_latvia_bikernieku_trase_2025"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "r3b3ld3-project",
       "name": "Principaute de Monaco",
       "kind": "car",
