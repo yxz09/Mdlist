@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "office",
+      "name": "Office",
+      "kind": "track",
+      "author": "Beast",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:29:03Z",
+      "line": "",
+      "description": "This content belongs to beast discords, have fun!\n\nhttps://www.patreon.com/beastyboost\n\nhttps://discord.gg/ehrAUnxVxp",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/office/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-office.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/office/asw-office.zip",
+          "size": 115886478,
+          "sha256": "bb0c5fafac6bf1e091d3c2ade07fb577be9993de6449dbdcd47b7bf64db0f9a3"
+        }
+      ],
+      "size": 134781859,
+      "inside": [
+        "bst_office"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dakar-2025-ss7",
       "name": "Dakar 2025 SS7",
       "kind": "track",
