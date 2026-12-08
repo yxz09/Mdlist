@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "cottercatchment-frostiesunited",
+      "name": "Cotter Catchment Frosties United",
+      "kind": "car",
+      "author": "FrostiesUnited",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:53:50Z",
+      "line": "Intersection - ACT",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cottercatchment-frostiesunited/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-cottercatchment_frostiesunited.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cottercatchment-frostiesunited/asw-cottercatchment_frostiesunited.zip",
+          "size": 193552118,
+          "sha256": "d26654183331beea11318bf130ecb6fd9cd4b9bd563487841247d4281840dd0b"
+        }
+      ],
+      "size": 202727276,
+      "inside": [
+        "CotterCatchment_FrostiesUnited"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "sydney-motorsport-park-easterncreek",
       "name": "Sydney Motorsport Park Easterncreek",
       "kind": "track",
