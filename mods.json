@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-falcon-ba-xr6-turbo-zeditt",
+      "name": "Ford Falcon BA XR6 Turbo zEditt",
+      "kind": "car",
+      "author": "RJE",
+      "version": "v1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:35:24Z",
+      "line": "AC Content Manager / CSP Features: (assign buttons for features to work) - working wipers - blinkers - hazard lights - number plate light - Sat Nav GPS",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-falcon-ba-xr6-turbo-zeditt/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-falcon-ba-xr6-turbo-zeditt.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-falcon-ba-xr6-turbo-zeditt/asw-ford-falcon-ba-xr6-turbo-zeditt.zip",
+          "size": 100213666,
+          "sha256": "d6f79a7d6c04bcdf209af6ad1ef6619dbbc65a2f537c62f6e957cd2f854796b6"
+        }
+      ],
+      "size": 442254189,
+      "inside": [
+        "ford_falcon_ba_xr6_turbo_zEditt"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "peugeot-l45-1914",
       "name": "Peugeot L45 1914",
       "kind": "car",
