@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "polygon",
+      "name": "Polygon",
+      "kind": "track",
+      "author": "Michal Krysa, TikToker: michalek00000",
+      "version": "0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:51:23Z",
+      "line": "",
+      "description": "Based on Drift Track Poligon located in Bulgaria https://www.patreon.com/michalek00000 Thanks for all the support! <3.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/polygon/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-polygon.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/polygon/asw-polygon.rar",
+          "size": 236161162,
+          "sha256": "689830192b35ef96f8a020787362d8a7a47c2ced87b663b5474588b270f898c9"
+        }
+      ],
+      "size": 303379059,
+      "inside": [
+        "Polygon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fcl-showroom",
       "name": "FCL SHOWROOM",
       "kind": "track",
