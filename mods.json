@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-919-2017-street-demon",
+      "name": "Porsche 919 2017 Street Demon",
+      "kind": "car",
+      "author": "Diablo",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:43:56Z",
+      "line": "Born from the sheer dominance of the Porsche 919 Hybrid in the FIA World Endurance Championship, the 919 Street was conceived as the ultimate translation of LMP1 technology to the public road. Unveiled as part of the \"Porsche Unseen\" design series, this hypercar concept asks a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-919-2017-street-demon/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-919-2017-street-demon.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-919-2017-street-demon/asw-porsche-919-2017-street-demon.7z",
+          "size": 97549838,
+          "sha256": "fab62c6bc63237ff1e2505016f021cb1a6a01dc6a809551d995b6e95baf5c52d"
+        }
+      ],
+      "size": 261360602,
+      "inside": [
+        "porsche_919_2017_street_demon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "audi-r8-gt-no-hesi-realistic",
       "name": "Audi R8 GT | No Hesi Realistic",
       "kind": "car",
