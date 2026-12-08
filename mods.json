@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bergrennen-wittlich-pichterberg",
+      "name": "Bergrennen Wittlich – Pichterberg",
+      "kind": "track",
+      "author": "Max",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T15:02:02Z",
+      "line": "Bergrennen Wittlich am Pichterberg – K 54 / L 34 zwischen Wittlich und Minderlittgen, Streckenführung nach dem Originalplan des Automobil-Club Wittlich: 3.044 m Wertungsstrecke, 158 m Höhenunterschied",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bergrennen-wittlich-pichterberg/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-bergrennen-wittlich-pichterberg.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bergrennen-wittlich-pichterberg/asw-bergrennen-wittlich-pichterberg.rar",
+          "size": 316387978,
+          "sha256": "8a090501818510bab2e2b659632ed731f97030f779603729b54a5c5ad8bc9552"
+        }
+      ],
+      "size": 796854934,
+      "inside": [
+        "pichterberg_ac"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dmvc-hope-racetrack-2022",
       "name": "DMVC Hope RaceTrack 2022",
       "kind": "track",
