@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "cupecita-chevrolet-de-malnatti-1",
+      "name": "Cupecita Chevrolet de Malnatti",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:35:05Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cupecita-chevrolet-de-malnatti-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cupecita-chevrolet-de-malnatti-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cupecita-chevrolet-de-malnatti-1/asw-cupecita-chevrolet-de-malnatti-1.rar",
+          "size": 41234727,
+          "sha256": "67e2bdaf75ce913ef0562bc14808c03881b7a0c1768b2a97f037a6adfda4b505"
+        }
+      ],
+      "size": 76608534,
+      "inside": [
+        "Cupecita_Chevrolet_Malnatti"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "cupecita-chevrolet-de-pairetti-1",
       "name": "Cupecita Chevrolet de Pairetti",
       "kind": "car",
