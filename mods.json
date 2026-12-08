@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "hyundai-tucson-lci-2026-egcu-spec",
+      "name": "Hyundai Tucson LCI 2026 | EGCU Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "1.1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:00:55Z",
+      "line": "v1.1.1 by ACTK (Decrypted) Fix tyres.ini (.lut broken) Add new LODs (all lights work) //==============================================// HYUNDAI TUCSON FACELIFT [2026] //==============================================// BY: EGCU REQUIRED: CSP 0.2.6+ //--- POWERTRAIN & COMFORT…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hyundai-tucson-lci-2026-egcu-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hyundai-tucson-lci-2026-egcu-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hyundai-tucson-lci-2026-egcu-spec/asw-hyundai-tucson-lci-2026-egcu-spec.zip",
+          "size": 120279314,
+          "sha256": "9226f6e1810e53ea44ba2bf695525eb18b551e305259e3f9936cdc6d143a2cae"
+        }
+      ],
+      "size": 360484117,
+      "inside": [
+        "hyundai_tucson_face_lift_2026_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "alfa-romeu-se48",
       "name": "Alfa Romeo SE48",
       "kind": "car",
