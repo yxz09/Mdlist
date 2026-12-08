@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "naval-base-coronado-nascar-26",
+      "name": "Naval Base Coronado (NASCAR 26)",
+      "kind": "track",
+      "author": "FIGARO",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:00:37Z",
+      "line": "Street circuit at Naval Air Station North Island, converted from NASCAR 26",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/naval-base-coronado-nascar-26/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-naval-base-coronado-nascar-26.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/naval-base-coronado-nascar-26/asw-naval-base-coronado-nascar-26.zip",
+          "size": 627521594,
+          "sha256": "bff45d3788530f8888caee22c98749a852133e4e9ee2acb46e7d59d2c33db32f"
+        }
+      ],
+      "size": 1338852988,
+      "inside": [
+        "nascar26_coronado"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "akr-gold-coast-2026-v11",
       "name": "AKR Gold Coast 2026 v1.1",
       "kind": "track",
