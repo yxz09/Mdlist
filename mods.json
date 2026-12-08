@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-f100-56-2",
+      "name": "Ford F100 ´56",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:40:12Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-f100-56-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-f100-56-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-f100-56-2/asw-ford-f100-56-2.rar",
+          "size": 46728016,
+          "sha256": "4919ee3b75f8745cc0e0242576351d670ab3ba476d54406c569a4ad4dafb8586"
+        }
+      ],
+      "size": 216703446,
+      "inside": [
+        "ford_f100_1956"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "cupecita-ford-de-casa-2",
       "name": "Cupecita Ford de Casa",
       "kind": "car",
