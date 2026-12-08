@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "spa-1",
+      "name": "Spa",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:04:40Z",
+      "line": "Spa-Francorchamps",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/spa-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-spa-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/spa-1/asw-spa-1.rar",
+          "size": 878593900,
+          "sha256": "58d81b47a6899ef8b251571f0639275153a9872a67dbc0c4c9258fd336c0c235"
+        }
+      ],
+      "size": 2074243488,
+      "inside": [
+        "spa"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "free-version-killarney-racetrack",
       "name": "Killarney RaceTrack FREE VERSION",
       "kind": "track",
