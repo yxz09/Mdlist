@@ -4,6 +4,34 @@
   "featured": [],
   "mods": [
     {
+      "id": "barcelona-fa-2026",
+      "name": "Barcelona - FA 2026",
+      "kind": "car",
+      "author": "unknown",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:00:42Z",
+      "line": "",
+      "description": "VRC proudly presents the Formula Alpha™ 2026, built specifically for maximum compatibility with vanilla Assetto Corsa. Created for sim racers who want to focus on driving without managing complex hybrid systems, this version offers an accessible entry point into modern…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/barcelona-fa-2026/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-pack-vrc-formula-alpha-2026.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/barcelona-fa-2026/asw-pack-vrc-formula-alpha-2026.7z",
+          "size": 1351930246,
+          "sha256": "b75cf68a2e21cb72159f2b7ab9c28be2d9b62486a7ec617d3ea853ab3e84a078"
+        }
+      ],
+      "size": 2383724373,
+      "inside": [
+        "vrc_formula_alpha_2026",
+        "vrc_formula_alpha_2026_csp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "circuito-de-jerez",
       "name": "Circuito de Jerez",
       "kind": "track",
