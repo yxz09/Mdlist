@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "jd-drifts-jzx100-zedit",
+      "name": "JD-Drifts - JZX100 zEdit",
+      "kind": "car",
+      "author": "JD-Drifts",
+      "version": "V.1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:05:09Z",
+      "line": "JZX100 MARK II [EXTRA_DESCRIPTION] EXTRA_A=Underglow EXTRA_B=WIP EXTRA_C=Driver Door EXTRA_D=Passenger Door EXTRA_E=Bonnet EXTRA_F=Boot Engine - 1UZ ;)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/jd-drifts-jzx100-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-jd-drifts-jzx100-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/jd-drifts-jzx100-zedit/asw-jd-drifts-jzx100-zedit.zip",
+          "size": 402151740,
+          "sha256": "2f34912f87627f600d9a037465cdda435fc73b1ecd4d201ebcf22535dd5062dd"
+        }
+      ],
+      "size": 904321964,
+      "inside": [
+        "JD-JZX100_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "ford-fairlane-57-hrp-2",
       "name": "Ford Fairlane 57 (HRP)",
       "kind": "car",
