@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "gapyeong-speedzone-kart-v10",
+      "name": "Gapyeong Speedzone Kart v1.0",
+      "kind": "track",
+      "author": "racer",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:32:14Z",
+      "line": "Chuncheon, South Korea.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gapyeong-speedzone-kart-v10/screenshot.webp",
+      "files": [
+        {
+          "name": "4474438c1b992c78cf197d3711beadc7.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gapyeong-speedzone-kart-v10/4474438c1b992c78cf197d3711beadc7.zip",
+          "size": 88178143,
+          "sha256": "36e878b4fa3da20688e0d9bf892105b0011370bb7f5d12e25bb06c928c045532"
+        }
+      ],
+      "size": 224417306,
+      "inside": [
+        "speedzone_kart"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "circuito-vasco-sameiro",
       "name": "Circuito Vasco Sameiro",
       "kind": "track",
