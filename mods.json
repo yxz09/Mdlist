@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "layout3",
+      "name": "Okinawa Motorsports Multifield",
+      "kind": "track",
+      "author": "CrzyCanuk",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:08:55Z",
+      "line": "Drift Track.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/layout3/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-layout3.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/layout3/asw-layout3.rar",
+          "size": 462275813,
+          "sha256": "91d14fbc58a44692a765189ff295b5681b878ba2053b0745f43e03982f95ae8e"
+        }
+      ],
+      "size": 696920133,
+      "inside": [
+        "OKINAWAMOTORSPORTSMULTIFIELD"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "b-track-parking",
       "name": "B-track - Parking",
       "kind": "track",
