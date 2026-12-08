@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "holden-commodore-vl-turbo-zedit",
+      "name": "Holden Commodore VL Turbo zEdit",
+      "kind": "car",
+      "author": "RJE",
+      "version": "v1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:06:14Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/holden-commodore-vl-turbo-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-holden-commodore-vl-turbo-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/holden-commodore-vl-turbo-zedit/asw-holden-commodore-vl-turbo-zedit.zip",
+          "size": 77420912,
+          "sha256": "4f12827c8782a9ee4e41b087650181aae64e2435162394d6d6b4a0337fb8d1ae"
+        }
+      ],
+      "size": 233383085,
+      "inside": [
+        "holden_vl_turbo_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "ferrari-mondial-quattrovalvole-1983",
       "name": "Ferrari Mondial Quattrovalvole 1983",
       "kind": "car",
