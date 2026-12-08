@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-f12-2025-drift-beast",
+      "name": "Ferrari F12 2025 Drift Beast",
+      "kind": "car",
+      "author": "Beast",
+      "version": "1.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:34:26Z",
+      "line": "Ferrari Drift? Why Not!",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-f12-2025-drift-beast/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-f12-2025-drift-beast.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-f12-2025-drift-beast/asw-ferrari-f12-2025-drift-beast.7z",
+          "size": 94506547,
+          "sha256": "7d55cb2bfe0ccfc95cd72b1d68836bf0764329092f141f76512b64c92247f948"
+        }
+      ],
+      "size": 186687082,
+      "inside": [
+        "Ferrari_F12_2025_DRIFT_MASTER"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "plymouth-barracuda-1970",
       "name": "Plymouth Barracuda 1970",
       "kind": "car",
