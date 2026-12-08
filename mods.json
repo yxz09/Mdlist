@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "polestar-1-2",
+      "name": "Polestar 1",
+      "kind": "car",
+      "author": "PedroBLR, Akatsuki",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:55:01Z",
+      "line": "2019 Polestar 1 Rework by Akatsuki All my mods and reworks available here: https://patreon.com/AC_Akatsuki?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink Rework changes: - New interior with much better quality and working gauges…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/polestar-1-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-polestar-1-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/polestar-1-2/asw-polestar-1-2.zip",
+          "size": 130254067,
+          "sha256": "0d37a29a134dea607fdf2a17dc6605e2b29662109a2fd00a8c81d48de51122d5"
+        }
+      ],
+      "size": 206615671,
+      "inside": [
+        "akatsuki_polestar_one"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "chevrolet-3100-pickup-1950",
       "name": "Chevrolet 3100 Pickup 1950",
       "kind": "car",
