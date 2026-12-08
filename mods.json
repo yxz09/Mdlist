@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "subaru-brz-widebody-2021-vell",
+      "name": "Subaru BRZ Widebody 2021 Vell",
+      "kind": "car",
+      "author": "Vell",
+      "version": "1.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:21:27Z",
+      "line": "Subaru BRZ Widebody。",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/subaru-brz-widebody-2021-vell/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-subaru-brz-widebody-2021-vell.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/subaru-brz-widebody-2021-vell/asw-subaru-brz-widebody-2021-vell.7z",
+          "size": 63992549,
+          "sha256": "7167c7a4b334f652b67f6e3e6d0705659b393b4afdefeae0ee2e1f11710ff610"
+        }
+      ],
+      "size": 305959626,
+      "inside": [
+        "subaru_brz_widebody_rhd_2021"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "toyota-supra-gr-mk5-egcu-spec-1",
       "name": "Toyota Supra GR MK5 | EGCU Spec",
       "kind": "car",
