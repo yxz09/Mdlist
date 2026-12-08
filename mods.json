@@ -4,6 +4,36 @@
   "featured": [],
   "mods": [
     {
+      "id": "techspeed-rental-v1-13hp",
+      "name": "Techspeed Rental v1 13hp",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:34:49Z",
+      "line": "Techspeed Rental v1 13hp (Honda GX390, 13hp), as run at Velopark. Built from photos of the real ones; physics adapted from the GoKart 0.5c mod and Honda data.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/techspeed-rental-v1-13hp/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-techspeed-rental-v2-11hp.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/techspeed-rental-v1-13hp/asw-pack-techspeed-rental-v2-11hp.7z",
+          "size": 54113317,
+          "sha256": "17691b8ac78323ea0067766328aa2da14767fbce23f427ba5ebcc82c0ccba33c"
+        }
+      ],
+      "size": 306437556,
+      "inside": [
+        "techspeed_rental_11hp",
+        "techspeed_rental_13hp",
+        "techspeed_rental_9hp",
+        "techspeed_rental_v1_11hp",
+        "techspeed_rental_v1_13hp",
+        "techspeed_rental_v1_9hp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "ferrari-f12-2025-drift-beast",
       "name": "Ferrari F12 2025 Drift Beast",
       "kind": "car",
