@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "alfa-romeu-se48",
+      "name": "Alfa Romeo SE48",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:00:00Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeu-se48/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-alfa-romeu-se48.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeu-se48/asw-alfa-romeu-se48.zip",
+          "size": 92762378,
+          "sha256": "34f3d3249493d2681ee9587ff3c48ceb673e98ac59d385c2f306d14ec5928025"
+        }
+      ],
+      "size": 217132030,
+      "inside": [
+        "alfa_romeu_se048"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "nissan-silvia-s14-origin-labo-1996",
       "name": "Nissan Silvia S14 Origin Labo 1996",
       "kind": "car",
