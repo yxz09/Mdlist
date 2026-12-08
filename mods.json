@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fuengirola",
+      "name": "Fuengirola GP 1983",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:35:32Z",
+      "line": "1983 GP Fuengirola",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fuengirola/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fuengirola.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fuengirola/asw-fuengirola.zip",
+          "size": 264990440,
+          "sha256": "0b393062c28f60b061985b2b5281fc9bc934783c9d126a8f5cba860daa585608"
+        }
+      ],
+      "size": 672742187,
+      "inside": [
+        "fuengirola"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "autodromo-valle-de-guadalupe",
       "name": "Autodromo Valle de Guadalupe",
       "kind": "track",
