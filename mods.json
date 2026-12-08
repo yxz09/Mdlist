@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "b-track-parking",
+      "name": "B-track - Parking",
+      "kind": "track",
+      "author": "Boštjan Pošebal BoskeP",
+      "version": "public 0.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:07:04Z",
+      "line": "Assetto Corsa track — Razdelna, Bulgaria | 1.0 km | 25 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/b-track-parking/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-b-track-parking.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/b-track-parking/asw-b-track-parking.rar",
+          "size": 430269046,
+          "sha256": "014b4aa9a212d76c7370a27e4a39c0abf832f310218572866f0d001dbc87434f"
+        }
+      ],
+      "size": 483230286,
+      "inside": [
+        "B-track-II"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tor-gokartowy-szczecin",
       "name": "Tor Gokartowy Szczecin",
       "kind": "track",
