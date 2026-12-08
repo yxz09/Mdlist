@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-golf-r-75-prvvy-x-tayboost",
+      "name": "Volkswagen Golf R 7.5 | Prvvy x Tayboost",
+      "kind": "car",
+      "author": "Prvvy",
+      "version": "v1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:18:56Z",
+      "line": "The Golf R 4MOTION DSG is part of Volkswagen's Golf 7 model range. The 2 litre engine is a turbocharged, double overhead camshaft, 4 cylinder that produces 306 bhp (310 PS/228 kW) of power at 5500-6500 rpm, and maximum torque of 400 N·m (295 lb·ft/40.8 kgm) at 2000-5400 rpm.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-r-75-prvvy-x-tayboost/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-golf-r-75-prvvy-x-tayboost.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-r-75-prvvy-x-tayboost/asw-volkswagen-golf-r-75-prvvy-x-tayboost.7z",
+          "size": 156353761,
+          "sha256": "f2b65ea37e683ec8b4a53bc9d67eaa414f5c229e80237c2095d3a4b5b97c18d2"
+        }
+      ],
+      "size": 259096083,
+      "inside": [
+        "tgn_ford_focus_rs"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bmw-x5m-2020-stage-3-tgn-x-prvvy",
       "name": "BMW X5M 2020 Stage 3 | TGN x Prvvy",
       "kind": "car",
