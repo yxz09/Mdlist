@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "cote-dazur-grid2-beta-04",
+      "name": "Cote d'Azur GRiD2 (Beta 0.4)",
+      "kind": "track",
+      "author": "CHiQuiFReaKy",
+      "version": "Beta 0.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:07:27Z",
+      "line": "Cote d'Azur GRiD2 (Beta 0.4) by CHiQuiFReaKy",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cote-dazur-grid2-beta-04/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-cote-dazur-grid2-beta-04.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cote-dazur-grid2-beta-04/asw-cote-dazur-grid2-beta-04.rar",
+          "size": 352028091,
+          "sha256": "8c743a65bc822664bd5e21083396cede66332d9ea2765384e17a9d64ef01745e"
+        }
+      ],
+      "size": 727614518,
+      "inside": [
+        "Cote_d'Azur_GRiD2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ef26-jeddah",
       "name": "eF26_Jeddah",
       "kind": "track",
