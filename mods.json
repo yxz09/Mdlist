@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dakar-2025-ss7",
+      "name": "Dakar 2025 SS7",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:28:25Z",
+      "line": "rallyworld pack, track creado por rallyworld",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dakar-2025-ss7/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dakar-2025-ss7.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dakar-2025-ss7/asw-dakar-2025-ss7.rar",
+          "size": 321773773,
+          "sha256": "20c2c22677c9632c32f94fce5b5435001a4f86fd3caee1a87ff1d902f410ce6c"
+        }
+      ],
+      "size": 769728736,
+      "inside": [
+        "rw_dakar25_ss7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "efvd-barcelona",
       "name": "Barcelona EFVD",
       "kind": "track",
