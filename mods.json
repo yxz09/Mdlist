@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "jotracks-galvez-2027-wip-nuevo-12",
+      "name": "Jotracks - Galvez 2027 WIP \"Nuevo 12\"",
+      "kind": "track",
+      "author": "Jotracks",
+      "version": "0.3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:40:52Z",
+      "line": "futuro autodromo de Buenos Aires",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/jotracks-galvez-2027-wip-nuevo-12/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-jotracks-galvez-2027-wip-nuevo-12.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/jotracks-galvez-2027-wip-nuevo-12/asw-jotracks-galvez-2027-wip-nuevo-12.zip",
+          "size": 172868268,
+          "sha256": "c621b2c275a394ce6e17bdad72aedab8394a567ceed4ed3e7d5a5715539a9b9f"
+        }
+      ],
+      "size": 358321228,
+      "inside": [
+        "jotracks-galvez2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "technoring-circuit-v30",
       "name": "Technoring circuit v3.0",
       "kind": "track",
