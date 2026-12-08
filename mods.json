@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mexico-eprix-season6",
+      "name": "Mexico ePrix Season6",
+      "kind": "track",
+      "author": "shin956, Errol Prefet, Garitt Gibsn",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:27:26Z",
+      "line": "Autódromo Hermanos Rodríguez - Formula E Circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mexico-eprix-season6/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-mexico-eprix-season6.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mexico-eprix-season6/asw-mexico-eprix-season6.zip",
+          "size": 95716078,
+          "sha256": "0646c668054d498dfed3c82e8dfe8794647fd319abd8e221ed53f9d47ab4092d"
+        }
+      ],
+      "size": 296471911,
+      "inside": [
+        "mexico_eprix_s6"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lake-afton",
       "name": "Lake Afton",
       "kind": "track",
