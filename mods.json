@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "tor-gokartowy-szczecin",
+      "name": "Tor Gokartowy Szczecin",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:05:11Z",
+      "line": "track",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tor-gokartowy-szczecin/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-tor-gokartowy-szczecin.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tor-gokartowy-szczecin/asw-tor-gokartowy-szczecin.zip",
+          "size": 120480393,
+          "sha256": "8b98da7ae56e60460baedb5e64fc6bc530ab3c5d114092301ca8970b19407310"
+        }
+      ],
+      "size": 140227507,
+      "inside": [
+        "tor_gokartowy_szczecin"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "thornton-park",
       "name": "Thornton Park",
       "kind": "track",
