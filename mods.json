@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "speedisy-track",
+      "name": "Speedisy track",
+      "kind": "track",
+      "author": "Gabry",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:48:40Z",
+      "line": "Speedisy track. Designed in Lapwerks: 34 turns, 7.08 km.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/speedisy-track/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-speedisy-track.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/speedisy-track/asw-speedisy-track.zip",
+          "size": 18569591,
+          "sha256": "a312b1ded510ec25ff200c71bbba05ffb4c5115653ed3c47f663c0f369a6bab0"
+        }
+      ],
+      "size": 58277518,
+      "inside": [
+        "td_speedisy_track"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "traffic-test",
       "name": "Traffic Test",
       "kind": "track",
