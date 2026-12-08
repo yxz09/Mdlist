@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dczsandstorm",
+      "name": "DCZSandStorm",
+      "kind": "track",
+      "author": "DeadEndReece",
+      "version": "1.1a",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:51:53Z",
+      "line": "",
+      "description": "Made with love for the community!\n\nStay tuned for more, I attempted some extra stuff so i hope yall enjoy!!\n\nhttps://www.twitch.tv/deadendreece\nhttps://discord.com/invite/WDeb9fxuhq",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dczsandstorm/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dczsandstorm.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dczsandstorm/asw-dczsandstorm.zip",
+          "size": 131174875,
+          "sha256": "87ddf6a6d1a237d2ff723ca1a3d05477751adb5cc090ffd853e661f75a84cbfe"
+        }
+      ],
+      "size": 236188709,
+      "inside": [
+        "dczsandstorm"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "wada-uphill",
       "name": "Wada uphill",
       "kind": "track",
