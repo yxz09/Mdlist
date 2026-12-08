@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-ferrari-sf26-lewis-hamilton",
+      "name": "Ferrari SF26 Lewis Hamilton",
+      "kind": "car",
+      "author": "Vann",
+      "version": "3.3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:15:04Z",
+      "line": "The Ferrari SF-26 is the team’s challenger for the 2026 Formula One season, built for a completely new technical era. Overseen by Technical Director Enrico Cardile, the car is driven by Charles Leclerc alongside Lewis Hamilton, marking one of the most significant driver…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-ferrari-sf26-lewis-hamilton/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-ferrari-sf26-lewis-hamilton.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-ferrari-sf26-lewis-hamilton/asw-f1-ferrari-sf26-lewis-hamilton.7z",
+          "size": 253469658,
+          "sha256": "1c0794ca60123615085acc1aef2528404cdc32c5e179dcc9b9901a87739a0ef5"
+        }
+      ],
+      "size": 1538590391,
+      "inside": [
+        "Ferrari_sf26_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "scg-004cs-2020",
       "name": "SCG 004CS 2020",
       "kind": "car",
