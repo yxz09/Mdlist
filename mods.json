@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fernandos-dream-track",
+      "name": "Fernando's Dream Track",
+      "kind": "track",
+      "author": "Rafay",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:47:19Z",
+      "line": "Fernando's Dream Track — This track was featured in a Video, i decided to make it in Assetto corsa — 5.17 KM 31 Corners",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fernandos-dream-track/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fernandos-dream-track.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fernandos-dream-track/asw-fernandos-dream-track.rar",
+          "size": 23763638,
+          "sha256": "07e1f9ceb855456fb8e2f913b28d2c8ca827f1d50945ca7ca4226186454f51ee"
+        }
+      ],
+      "size": 64137359,
+      "inside": [
+        "fernando_s_dream_track"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "zheleznitsa-business-park-sofia",
       "name": "Zheleznitsa - Business Park Sofia",
       "kind": "track",
