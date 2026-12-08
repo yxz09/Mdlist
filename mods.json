@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "fdr-traffic-day",
+      "name": "fdr-traffic-day",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:00:50Z",
+      "line": "Franklin Delano Roosevelt Drive Traffic Day",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fdr-traffic-day/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-pack-fdr-traffic-day.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fdr-traffic-day/asw-pack-fdr-traffic-day.zip",
+          "size": 756719605,
+          "sha256": "5a76442a2c7cd2748a589c1cd7c688ab670fa7036a9393ee8d088fd01b11adb3"
+        }
+      ],
+      "size": 1200288688,
+      "inside": [
+        "FDR"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bmw-m4-gr4",
       "name": "bmw m4 gr4 2021 trackday spec",
       "kind": "car",
