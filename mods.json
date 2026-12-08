@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "vallelunga-figure-eight-layout-2",
+      "name": "Vallelunga Figure Eight",
+      "kind": "track",
+      "author": "[email protected]",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:48:04Z",
+      "line": "Autodromo Piero Taruffi",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/vallelunga-figure-eight-layout-2/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-vallelunga-figure-eight-layout-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/vallelunga-figure-eight-layout-2/asw-vallelunga-figure-eight-layout-2.zip",
+          "size": 304152018,
+          "sha256": "13ecf799e3fadceea00826c2b5b4cb22713b0d3505ee7e3a3c0239f2fbedf2a9"
+        }
+      ],
+      "size": 561621511,
+      "inside": [
+        "vallelunga"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "odessariviera-by-kamikaze-design",
       "name": "OdessaRiviera By Kamikaze design",
       "kind": "track",
