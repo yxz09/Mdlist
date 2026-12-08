@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "peugeot-905-1990",
+      "name": "Peugeot 905 1990",
+      "kind": "car",
+      "author": "GTR2 mod, conversion Claude",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:29:01Z",
+      "line": "Premiere version de la 905 (1990), prototype Groupe C / Sport 3,5 L de Peugeot Talbot Sport. V10 SA35 3,5 L atmospherique a 80 degres, 650 ch a 12500 tr/min, boite sequentielle 6 rapports, chassis monocoque carbone (Dassault), moteur central arriere. Voiture #44, livree Esso.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/peugeot-905-1990/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-peugeot-905-1990.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/peugeot-905-1990/asw-peugeot-905-1990.rar",
+          "size": 27718471,
+          "sha256": "fa17af1da6616746c1e63594700c5314adcca96c881ee834caae27d9b87ebe38"
+        }
+      ],
+      "size": 52213270,
+      "inside": [
+        "peugeot_905_1990"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "bmw-m3-csl-e46-sayrx-spec-1",
       "name": "BMW M3 CSL E46 | Sayrx Spec",
       "kind": "car",
