@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mk-inano-city",
+      "name": "mk inano city",
+      "kind": "track",
+      "author": "shinshu_an",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:14:10Z",
+      "line": "周回レース 町を大きく時計回りに走るレイアウト",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mk-inano-city/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-mk-inano-city.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mk-inano-city/asw-mk-inano-city.zip",
+          "size": 246252276,
+          "sha256": "a102aceb00d4698705e7f1c69d9dbf35aeddb415ea99b9969b409fc881855fa2"
+        }
+      ],
+      "size": 433952874,
+      "inside": [
+        "mk_inano_city"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tarkov-interchange-mall-ring",
       "name": "Tarkov Interchange",
       "kind": "track",
