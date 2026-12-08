@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "barcelona-1994-3",
+      "name": "Barcelona 1994",
+      "kind": "track",
+      "author": "GTR2, shin956, F1-S-R, ASR, AC",
+      "version": "1.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:15:21Z",
+      "line": "1994 Spanish Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/barcelona-1994-3/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-barcelona-1994-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/barcelona-1994-3/asw-barcelona-1994-3.zip",
+          "size": 97386583,
+          "sha256": "6925e8b9f03f045c0606354283bca62eacbdbc7ce5bbba66d55f15f150c5ca40"
+        }
+      ],
+      "size": 240214959,
+      "inside": [
+        "barcelona_1994"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "detroit-street-circuit-1983-1",
       "name": "Detroit Street Circuit 1983",
       "kind": "track",
