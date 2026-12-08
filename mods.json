@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "grand-prix-1998-tyrrell-026",
+      "name": "Tyrrell 026 1998",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.00",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:25:19Z",
+      "line": "The 1998 FIA Formula One World Championship was the 52nd season of FIA Formula One motor racing. It featured the 1998 Formula One World Championship for Drivers and the 1998 Formula One World Championship for Constructors, which were contested concurrently over a sixteen-race…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-tyrrell-026/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-grand-prix-1998-tyrrell-026.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-tyrrell-026/asw-grand-prix-1998-tyrrell-026.7z",
+          "size": 132391753,
+          "sha256": "917562266e9cb36a880849a10e514df38235527368a5c4b9cb424d9b1280b573"
+        }
+      ],
+      "size": 1394778125,
+      "inside": [
+        "gp_1998_026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bxr-bailey-blade-gt1",
       "name": "BXR Bailey Blade GT1",
       "kind": "car",
