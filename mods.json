@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "scg-004cs-2020",
+      "name": "SCG 004CS 2020",
+      "kind": "car",
+      "author": "Claudio et Nico63",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:13:58Z",
+      "line": "Modèle 3D : Modele Forza (GLB). SCG 004CS (Competizione Stradale) : supercar homologuee pour la route, orientee circuit, entre la 004S et la 004C GT3. Monocoque carbone, poste de conduite central a trois places facon McLaren F1. V8 6,2 L a compresseur d'origine GM, jusqu'a 850…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/scg-004cs-2020/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-scg-004cs-2020.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/scg-004cs-2020/asw-scg-004cs-2020.rar",
+          "size": 29528757,
+          "sha256": "8989ac5bf8a0e69c25436b1b59d3fbdeab637aa6c10e0758ff011a9f8fb2c981"
+        }
+      ],
+      "size": 63233866,
+      "inside": [
+        "scg_004cs_2020"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "imsa-nissan-300zx-gto-1989",
       "name": "Nissan 300ZX GTO IMSA 1989",
       "kind": "car",
