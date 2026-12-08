@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "hyundai-n-2025-vision-gran-turismo-gr1",
+      "name": "Hyundai N 2025 Vision Gran Turismo GR.1",
+      "kind": "car",
+      "author": "Exzzeria",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:32:53Z",
+      "line": "v1.0.1 by ACTK Fix mirrors Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hyundai-n-2025-vision-gran-turismo-gr1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hyundai-n-2025-vision-gran-turismo-gr1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hyundai-n-2025-vision-gran-turismo-gr1/asw-hyundai-n-2025-vision-gran-turismo-gr1.zip",
+          "size": 79807004,
+          "sha256": "c5568c73780ef04beff7fd0b48dc944c989b64951186736b34999e8b6de8a189"
+        }
+      ],
+      "size": 110926307,
+      "inside": [
+        "ga_vgt_hyundai_n_2025"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "honda-civic-sir-ii-dohc-fog-lights",
       "name": "Honda Civic SiR-II DOHC FOG LIGHTS",
       "kind": "car",
