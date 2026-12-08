@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-2025-ferrari-sf-25",
+      "name": "Ferrari SF-25",
+      "kind": "car",
+      "author": "Deploy,Senna F1 mods",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:19:17Z",
+      "line": "Chassis Name: Scuderia Ferrari SF-25 Engine: Ferrari 066/12 1.6 L V6 Turbo Drivers: Charles Leclerc(16) Lewis Hamilton(44)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2025-ferrari-sf-25/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2025-ferrari-sf-25.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2025-ferrari-sf-25/asw-f1-2025-ferrari-sf-25.zip",
+          "size": 127294663,
+          "sha256": "56caa124d4778ae72924c9467fc1683261e8ec48a1725ff1f04b60ce39a3c6af"
+        }
+      ],
+      "size": 582731218,
+      "inside": [
+        "ferrari_sf25"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "volkswagen-golf-r-75-prvvy-x-tayboost",
       "name": "Volkswagen Golf R 7.5 | Prvvy x Tayboost",
       "kind": "car",
