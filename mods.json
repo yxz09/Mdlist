@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-opala-jose-valentini",
+      "name": "Chevrolet Opala José Valentini",
+      "kind": "car",
+      "author": "Henrique_Drifter",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:55:49Z",
+      "line": "The original Brazilian Stock Car was little more than a stripped down version of the street Opala; this Brazilian classic features an open differential and bias ply tires.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-opala-jose-valentini/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-chevrolet-caravan-alvaro-broilo.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-opala-jose-valentini/asw-pack-chevrolet-caravan-alvaro-broilo.7z",
+          "size": 105389720,
+          "sha256": "b0e106c135126c6941e8fdaee6d559b2dafd0f4a90c8ed03597f2777d85c44db"
+        }
+      ],
+      "size": 625869358,
+      "inside": [
+        "d62_caravan_broilo",
+        "d62_opala_valentini"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "volkswagen-scirocco-r-egcu-spec",
       "name": "Volkswagen Scirocco R | EGCU Spec",
       "kind": "car",
