@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "la-plata-autodromo-roberto-mouras-chicana",
+      "name": "Autodromo Roberto Mouras",
+      "kind": "track",
+      "author": "Elias Viejo",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:10:02Z",
+      "line": "",
+      "description": "El Autódromo Roberto Mouras, es un autódromo, creado por la Fundación Autódromo Ciudad de La Plata. Ubicado en el ejido municipal de la ciudad de La Plata, en el kilómetro 49 de la Autovía Juan Manuel Fangio (R2), a 28 km del centro de dicha ciudad, capital de la Provincia de…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/la-plata-autodromo-roberto-mouras-chicana/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-la-plata-autodromo-roberto-mouras-chicana.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/la-plata-autodromo-roberto-mouras-chicana/asw-la-plata-autodromo-roberto-mouras-chicana.rar",
+          "size": 109950040,
+          "sha256": "2d4deb6ecd96ca6b515cef43f7ac33014f03b275dffcc98ec03b351f3ee764d9"
+        }
+      ],
+      "size": 237864728,
+      "inside": [
+        "apvs_la_plata"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "donington-park-2026-gp",
       "name": "Donington Park 2026 GP",
       "kind": "track",
