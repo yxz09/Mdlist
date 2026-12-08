@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s14-origin-labo-1996",
+      "name": "Nissan Silvia S14 Origin Labo 1996",
+      "kind": "car",
+      "author": "unknown",
+      "version": "1.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:58:49Z",
+      "line": "GT7 CONVERSION Silvia S14",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-origin-labo-1996/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s14-origin-labo-1996.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-origin-labo-1996/asw-nissan-silvia-s14-origin-labo-1996.7z",
+          "size": 72340393,
+          "sha256": "810f09b43e8c616a8982997248509154cd6571251cf73859eb4bce5cbcd323e4"
+        }
+      ],
+      "size": 347802689,
+      "inside": [
+        "nissan_silvia_s14_origin_1996"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bmw-m3-csl-e46-2004-cup",
       "name": "BMW M3 CSL E46 2004 Cup",
       "kind": "car",
