@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nukedrop-zombies",
+      "name": "Nukedrop Zombies",
+      "kind": "track",
+      "author": "Nukedrop",
+      "version": "0.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:16:28Z",
+      "line": "",
+      "description": "Nukedrop Zombies!\n\nThink of it as an autocross track with no fixed route. The obstacles are chasing you, your car has guns, and your objective isn’t to set a lap time, you have to survive (and set a high score)\n\nThis is heavily inspired by games such as Vampire…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nukedrop-zombies/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nukedrop-zombies.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nukedrop-zombies/asw-nukedrop-zombies.7z",
+          "size": 916843781,
+          "sha256": "7509bfb448710f4c47ee9dc43e4a8105c83373b972ed0397b03772c8759d54bb"
+        }
+      ],
+      "size": 2267063013,
+      "inside": [
+        "nd_zombies"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fw-karting-philippe-lavilledieu-yumevent",
       "name": "FW KARTING Philippe laVilledieu ( Yum'Event )",
       "kind": "track",
