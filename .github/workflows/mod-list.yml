@@ -35,6 +35,55 @@ jobs:
           ARCHIVES = (".zip", ".7z", ".rar")
           PICTURES = (".jpg", ".jpeg", ".png", ".webp")
           PART = re.compile(r"\.(zip|7z|rar)\.(\d{3})$", re.I)
+          # The classifier's version, kept in each entry ("classified"): an entry made by an older one is read again once.
+          # 2 (2026-12-08): a folder with a data/ folder was a car, and a track has one too (surfaces.ini): most tracks
+          # were listed as cars.
+          CLASSIFIER = 2
+
+
+          class RangeFile:
+              """A file on the web read with HTTP ranges, for zipfile: a zip's list is in its last kilobytes."""
+
+              def __init__(self, url, size):
+                  self.url, self.size, self.at, self.cache = url, size, 0, (0, b"")
+
+              def seekable(self):
+                  return True
+
+              def tell(self):
+                  return self.at
+
+              def seek(self, offset, whence=0):
+                  self.at = offset if whence == 0 else self.at + offset if whence == 1 else self.size + offset
+                  return self.at
+
+              def read(self, n=-1):
+                  if n is None or n < 0:
+                      n = self.size - self.at
+                  n = max(0, min(n, self.size - self.at))
+                  start, data = self.cache
+                  if not (start <= self.at and self.at + n <= start + len(data)):
+                      first = max(0, self.at - (1 << 16) if n < (1 << 16) else self.at)
+                      last = min(self.size, max(self.at + n, first + (1 << 18))) - 1
+                      req = urllib.request.Request(self.url, headers={"User-Agent": "mod-list", "Range": f"bytes={first}-{last}"})
+                      with urllib.request.urlopen(req, timeout=120) as r:
+                          data = r.read()
+                      if len(data) != last - first + 1:
+                          raise IOError("the server ignored the range")
+                      self.cache, start = (first, data), first
+                  out = data[self.at - start:self.at - start + n]
+                  self.at += len(out)
+                  return out
+
+
+          def remote_listing(asset_url, size):
+              """A zip's files without downloading it; None when it can't be read that way."""
+              try:
+                  with zipfile.ZipFile(RangeFile(asset_url, size)) as z:
+                      return [(i.filename.replace("\\", "/"), i.file_size) for i in z.infolist() if not i.is_dir()]
+              except Exception as why:
+                  print(f"(read by ranges failed, downloading it: {why})")
+                  return None
 
 
           class Refused(Exception):
@@ -107,14 +156,22 @@ jobs:
               def skip(f, found):
                   return "/extension/" in f"/{f}/" or any(f.startswith(x + "/") for x in found)
 
+              # a car: data.acd, or a data/ folder with car.ini (a track's data/ holds surfaces.ini, cameras and the like)
+              def is_car(f, k):
+                  return "data.acd" in k or ("data/" in k and "car.ini" in kids.get(f"{f}/data", ()))
+
+              # a track: ui/ and a model (a kn5, or models.ini for layouts), or layouts' ui/<layout>/ with a model
+              def is_track(f, k):
+                  return "ui/" in k and any(c.endswith(".kn5") or (c.startswith("models") and c.endswith(".ini")) for c in k)
+
               cars, tracks, skins = [], [], []
               for f in sorted(kids):
                   if not f or skip(f, cars + tracks):
                       continue
                   k = kids[f]
-                  if "data.acd" in k or "data/" in k:
+                  if is_car(f, k):
                       cars.append(f)
-                  elif "ui/" in k and any(c.endswith(".kn5") or (c.startswith("models") and c.endswith(".ini")) for c in k):
+                  elif is_track(f, k):
                       tracks.append(f)
               for f in sorted(kids):
                   p = f.split("/")
@@ -152,9 +209,21 @@ jobs:
                   raise Refused("attach one zip, 7z or rar (or its .001, .002 ... parts)")
               use = parts or archives
 
-              if old and [(x["name"], x["size"]) for x in old["files"]] == [(a["name"], a.get("size")) for a in use]:
+              same = old and [(x["name"], x["size"]) for x in old["files"]] == [(a["name"], a.get("size")) for a in use]
+              if same and old.get("classified") == CLASSIFIER:
                   kind, inside, car, size = old["kind"], old["inside"], old.get("for"), old["size"]
                   files = [dict(x, url=a["browser_download_url"]) for x, a in zip(old["files"], use)]
+              elif same:
+                  # the same files, read again by today's classifier (a zip by ranges, else downloaded)
+                  files = [dict(x, url=a["browser_download_url"]) for x, a in zip(old["files"], use)]
+                  listed = remote_listing(use[0]["browser_download_url"], old["files"][0]["size"]) if not parts and use[0]["name"].lower().endswith(".zip") else None
+                  if listed is None:
+                      # (every part: a split archive is read from its first with the others beside it)
+                      listed = listing([fetch(a, folder) for a in use][0])
+                  kind, inside, car = classify(listed)
+                  size = old["size"]
+                  if kind != old["kind"]:
+                      print(f"{tag}: {old['kind']} -> {kind}")
               else:
                   paths = [fetch(a, folder) for a in use]
                   listed = listing(paths[0])
@@ -170,7 +239,7 @@ jobs:
                   e["for"] = car
               if pics:
                   e["picture"] = pics[0]["browser_download_url"]
-              e.update(files=files, size=size, inside=inside, needs_csp=yes(f.get("csp")), permission=f["permission"])
+              e.update(files=files, size=size, inside=inside, needs_csp=yes(f.get("csp")), permission=f["permission"], classified=CLASSIFIER)
               return e, yes(f.get("featured"))
 
 
