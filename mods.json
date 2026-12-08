@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "jaun-pass-reidenbach-broc",
+      "name": "Jaun Pass - Reidenbach - Broc",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:16:03Z",
+      "line": "",
+      "description": "Rue de Montsalvens, Route de la Jogne, Rue du Centre, Hauptstrasse, Jaunpassstrasse, Kappelboden, Bataille, Les Charrières, La Tzintre, La Bourlianda, Les Auges, Pont du Roc, Route du Pont du Javro from Broc (718 m) to Reidenbach (844 m), highest point 1508 m. Road geometry…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/jaun-pass-reidenbach-broc/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-jaun-pass-reidenbach-broc.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/jaun-pass-reidenbach-broc/asw-jaun-pass-reidenbach-broc.zip",
+          "size": 867295517,
+          "sha256": "aa9b06bccda574934210bc99e2bbf192212381fd1b75d6501b2f0152dfd81069"
+        }
+      ],
+      "size": 1295970728,
+      "inside": [
+        "jaun"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "speedvegas-kart-v46",
       "name": "SpeedVegas Kart v4.6",
       "kind": "track",
