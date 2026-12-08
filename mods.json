@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-370z-nismo-hhrc-tuned",
+      "name": "Nissan 370z Nismo HHRC Tuned",
+      "kind": "car",
+      "author": "Hell.Hound.Racing.Clan_HHRC",
+      "version": "V2.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:22:53Z",
+      "line": "2015 Nissan 370z Nismo Single Turbo Engine: -VQ37VHR (3.8 Stroked) DISCLAIMER: I do not give a flying FUCK lol how not perfect these models are done, each model has their own flaw as I'm still learning with modding, These cars are NOT resold or used for money The HHRC team does…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-370z-nismo-hhrc-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-370z-nismo-hhrc-tuned.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-370z-nismo-hhrc-tuned/asw-nissan-370z-nismo-hhrc-tuned.rar",
+          "size": 98829379,
+          "sha256": "dfbd2de08fbb6867287d44ff0a815a23184a4ab9066f3a757b76b5feb41126ce"
+        }
+      ],
+      "size": 276722895,
+      "inside": [
+        "hhrc_spits_370_nismo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "mclaren-720s-lb-works",
       "name": "McLaren 720S LB-WORKS",
       "kind": "car",
