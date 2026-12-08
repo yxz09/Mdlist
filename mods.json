@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-mondial-quattrovalvole-1983",
+      "name": "Ferrari Mondial Quattrovalvole 1983",
+      "kind": "car",
+      "author": "conversion Claude, Mod GTR2",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:05:48Z",
+      "line": "Coupe 2+2 a moteur central dessine par Pininfarina. Version Quattrovalvole (1982-1985) : V8 2,9 L a 32 soupapes en position centrale transversale, injection Bosch K-Jetronic, 240 ch a 7000 tr/min et 260 Nm a 5000 tr/min, boite 5 rapports. Pare-chocs noirs. 0-100 km/h en 6,3 s…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-mondial-quattrovalvole-1983/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-mondial-quattrovalvole-1983.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-mondial-quattrovalvole-1983/asw-ferrari-mondial-quattrovalvole-1983.rar",
+          "size": 38586380,
+          "sha256": "63850697bd49f343ffb8b2739f149d58cda78c4581c03460a57ec798f3f0a754"
+        }
+      ],
+      "size": 71075624,
+      "inside": [
+        "ferrari_mondial_qv_1983"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "jd-drifts-jzx100-zedit",
       "name": "JD-Drifts - JZX100 zEdit",
       "kind": "car",
