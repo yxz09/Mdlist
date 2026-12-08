@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "gulf-of-fonseca-international-circuit-f1-layout",
+      "name": "Gulf of Fonseca International Circuit - F1 layout",
+      "kind": "track",
+      "author": "AllAlongTheRacetrack",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:10:30Z",
+      "line": "Formula 1 Tegu Honduran Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gulf-of-fonseca-international-circuit-f1-layout/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-gulf-of-fonseca-international-circuit-f1-layout.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gulf-of-fonseca-international-circuit-f1-layout/asw-gulf-of-fonseca-international-circuit-f1-layout.7z",
+          "size": 312653539,
+          "sha256": "34951e82c80af6935a40a00738d56a9c2e4f33c826d5ca5e9ad85becfe5cf5e1"
+        }
+      ],
+      "size": 641401938,
+      "inside": [
+        "fonseca"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tuzla-karting-park",
       "name": "Tuzla Karting Park",
       "kind": "track",
