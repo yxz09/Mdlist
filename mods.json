@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "scape-beach",
+      "name": "Scape Beach",
+      "kind": "track",
+      "author": "MxjorZ",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:08:39Z",
+      "line": "",
+      "description": "Scape Peak\nReplicating Gran Turismo scapes, this is where it all shines.\nAdding some shit but keeping it lit!\n\n- Map by Polyphony Digital (Gran Turismo 7)\n- Work by MxjorZ\n- Light Config by MxjorZ\n\nAll rights reserved to MxjorZ",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/scape-beach/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-scape-beach.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/scape-beach/asw-scape-beach.rar",
+          "size": 64619698,
+          "sha256": "a4610e0e60c96ff198a4397ebf101214aaa1afc2d93da67a3ab8d7f0929a5ce5"
+        }
+      ],
+      "size": 129143990,
+      "inside": [
+        "mxz_scape_beach"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gallery-hall",
       "name": "Gallery Hall",
       "kind": "track",
