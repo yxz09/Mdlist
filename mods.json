@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "jordan-valley-road",
+      "name": "Jordan Valley Road",
+      "kind": "car",
+      "author": "GDOG",
+      "version": "V1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:43:24Z",
+      "line": "The well-known skid spot on Jordan Valley Road in the North Island, NZ, recreated for Assetto Corsa. Free download.<br><br>The Jordan Valley Rd / Rushbrook Rd intersection<br>Roadside flax, toetoe and scrub, plus wire fencing along the road edges<br>Road markers, centre line…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/jordan-valley-road/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-jordan-valley-road.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/jordan-valley-road/asw-jordan-valley-road.zip",
+          "size": 41060534,
+          "sha256": "fa5ee14364293a505b01c2405323b480697cd45ed998481d95782ff62aaf66cc"
+        }
+      ],
+      "size": 100397635,
+      "inside": [
+        "Jordan_Valley"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "techspeed-taruma-rental-with-final-s",
       "name": "Techspeed Tarumã Rental with final S",
       "kind": "track",
