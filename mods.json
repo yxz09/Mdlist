@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-corvette-c7-stingray-zedit-drag",
+      "name": "Chevrolet Corvette C7 Stingray zEdit Drag",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:38:45Z",
+      "line": "And only a Corvette with the perfect balance of technology, design and performance can wear the iconic Stingray designation. The Corvette Stingray features an estimated 450 horsepower and 610 Nm of torque, and it is able to accelerate from 0-60 in less than four seconds and…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c7-stingray-zedit-drag/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-corvette-c7-stingray-zedit-drag.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c7-stingray-zedit-drag/asw-chevrolet-corvette-c7-stingray-zedit-drag.zip",
+          "size": 97881793,
+          "sha256": "c2c3c850287519db787fa522f6ecb0125a8600f51479a80624be21398bd57cf1"
+        }
+      ],
+      "size": 249755624,
+      "inside": [
+        "ks_corvette_c7_stingray_zEdit_Drag"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "honda-nsx-2005-black-demon",
       "name": "Honda Nsx 2005 Black Demon",
       "kind": "car",
