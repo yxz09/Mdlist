@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "the-streets",
+      "name": "The Streets",
+      "kind": "track",
+      "author": "FFcar10",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:16:27Z",
+      "line": "The Streets. Designed in Lapwerks: 15 turns, 3.53 km.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/the-streets/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-the-streets.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/the-streets/asw-the-streets.zip",
+          "size": 10035678,
+          "sha256": "03dbf6dca0e30d7522f201b46503adf7c239b0545d618c8cef9bf5383cfd5ee5"
+        }
+      ],
+      "size": 20651667,
+      "inside": [
+        "td_the_streets"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "jaun-pass-reidenbach-broc",
       "name": "Jaun Pass - Reidenbach - Broc",
       "kind": "track",
