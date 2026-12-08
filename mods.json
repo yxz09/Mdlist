@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "kartodromo-aldeia-da-serra-by-vinicius-mota",
+      "name": "Kartódromo Aldeia da Serra – by Vinícius Mota",
+      "kind": "track",
+      "author": "Vinícius Mota",
+      "version": "45.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:34:50Z",
+      "line": "",
+      "description": "Kartódromo Aldeia da Serra (Barueri - SP) recriado por Vinícius Mota — versão 45, novembro de 2026. Pista reconstruída do zero a partir de fotos, vídeos e telemetria reais: asfalto, zebras, grama, areia, traçado ideal e IA, grid, barreiras de pneus 3D, árvores 3D, telhados…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kartodromo-aldeia-da-serra-by-vinicius-mota/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kartodromo-aldeia-da-serra-by-vinicius-mota.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kartodromo-aldeia-da-serra-by-vinicius-mota/asw-kartodromo-aldeia-da-serra-by-vinicius-mota.zip",
+          "size": 278219649,
+          "sha256": "5bf35d5e07c24cf1bbbe7e49ce15ad12a0ad59c765a9087cb32287e982fbdee4"
+        }
+      ],
+      "size": 633679122,
+      "inside": [
+        "kartodromo_aldeia_da_serra_vm"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "technoring-circuit-v25",
       "name": "Technoring circuit v2.5",
       "kind": "track",
