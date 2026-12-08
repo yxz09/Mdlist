@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-mustang-nascar-cup-series",
+      "name": "Ford Mustang NASCAR Cup Series",
+      "kind": "car",
+      "author": "Loganmanex",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:57:38Z",
+      "line": "v1.0.1 by ACTK Add COCKPIT_HR Add LODs Add main_geometry.vao-patch",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-nascar-cup-series/screenshot.jpg",
+      "files": [
+        {
+          "name": "2026_nascar_mustang.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-nascar-cup-series/2026_nascar_mustang.zip",
+          "size": 332486903,
+          "sha256": "62e6cd64f859c489cf90a83e8bfcffd495ffeb2b7f4e21d4faec9c6641c9b065"
+        }
+      ],
+      "size": 1646394122,
+      "inside": [
+        "2026_nascar_mustang"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "chevrolet-camaro-nascar-cup-series",
       "name": "Chevrolet Camaro NASCAR Cup Series",
       "kind": "car",
