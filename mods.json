@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-amg-s55-w220-onvisu-mafia-spec",
+      "name": "Mercedes-AMG S55 ( W220 ) | OnVisu Mafia Spec",
+      "kind": "car",
+      "author": "OnVisu! Society, Stélian",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:02:37Z",
+      "line": "v1.0.1 by ACTK Fix driver3d.ini (HIDE_OBJECT) Update steer.ksanim Update driver_base_pos.knh Add COCKPIT_HR Add LODs Add data to data.acd Add CSP wipers Add main_geometry.vao-patch Extra B = Sunroof NOTE : Interior model is dookie. Do not crash out over a virtual car in a car…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-s55-w220-onvisu-mafia-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-amg-s55-w220-onvisu-mafia-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-s55-w220-onvisu-mafia-spec/asw-mercedes-amg-s55-w220-onvisu-mafia-spec.zip",
+          "size": 216417064,
+          "sha256": "c9557315a7edb21aafdf03cebe7371116a060877b8313057a3716d1b1b737167"
+        }
+      ],
+      "size": 275882980,
+      "inside": [
+        "onvisu_s55_w220_mafia"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "hyundai-tucson-lci-2026-egcu-spec",
       "name": "Hyundai Tucson LCI 2026 | EGCU Spec",
       "kind": "car",
