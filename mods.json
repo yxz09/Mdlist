@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-2004-mclaren-mp4-19",
+      "name": "McLaren MP4-19",
+      "kind": "car",
+      "author": "The Race Project",
+      "version": "6.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:16:15Z",
+      "line": "The MCLAREN MP4/9 was F1 chassis for the 2004 F1 season. It was closely based on the previous year's mp4/18, and powered by a development of the ultra-powerful Mercedes engine from 2001. The car was aerodynamically inferior to the Ferrari and to the rival McLaren, but the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-mclaren-mp4-19/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2004-mclaren-mp4-19.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-mclaren-mp4-19/asw-f1-2004-mclaren-mp4-19.7z",
+          "size": 268492914,
+          "sha256": "4a34d6027c56e9c6090b6aec446c86cf54c5bc53f436bfdc66a5363bb09e6c80"
+        }
+      ],
+      "size": 1530287437,
+      "inside": [
+        "F1_2004_McLaren_MP4-19"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "f1-ferrari-sf26-lewis-hamilton",
       "name": "Ferrari SF26 Lewis Hamilton",
       "kind": "car",
