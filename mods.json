@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "wydes-sportsland",
+      "name": "wydes sportsland",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:50:25Z",
+      "line": "wydes sportsland",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/wydes-sportsland/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-wydes-sportsland.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/wydes-sportsland/asw-wydes-sportsland.7z",
+          "size": 83773774,
+          "sha256": "cbd0a84078f5e83382399232c18f4ff05e17d8629be9afd7499e4b46ebf70ae6"
+        }
+      ],
+      "size": 217450782,
+      "inside": [
+        "wydes_sportsland"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "eagle-peak-circuit",
       "name": "Eagle-Peak Circuit",
       "kind": "track",
