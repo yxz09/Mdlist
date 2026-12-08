@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "silverstone-1950-51",
+      "name": "Silverstone 1950-51",
+      "kind": "track",
+      "author": "Kermil",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:45:48Z",
+      "line": "",
+      "description": "The Silverstone Circuit 1950 and 1951 layout used in the first two years of Formula One. RFactor original by Gulag_Express. Conversion for AC by Kermil.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/silverstone-1950-51/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-silverstone-1950-51.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/silverstone-1950-51/asw-silverstone-1950-51.zip",
+          "size": 7785124,
+          "sha256": "cf76048145efc80aa3374e7b575b9600dca2c9d5485f673d13e00194384ef102"
+        }
+      ],
+      "size": 17659870,
+      "inside": [
+        "silverstone50-51"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "monte-erice-sicilyl2downhill-beta-v082-sim-traxx",
       "name": "Monte Erice Sicily/L2/Downhill beta v0.82 (SIM TRAXX)",
       "kind": "track",
