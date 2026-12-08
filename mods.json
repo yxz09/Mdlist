@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "drift-only-course",
+      "name": "愛好家Drift-only course",
+      "kind": "track",
+      "author": "走り屋愛好家AC",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:10:26Z",
+      "line": "走り屋愛好家AC",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/drift-only-course/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-drift-only-course.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/drift-only-course/asw-drift-only-course.zip",
+          "size": 177952532,
+          "sha256": "53069c8b64b758663ad4407b848f935de1f669360dfcc1b105345d5b4569aa71"
+        }
+      ],
+      "size": 385976687,
+      "inside": [
+        "Made in Japan Drift Only"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fb-backrooms",
       "name": "FB Backrooms",
       "kind": "track",
