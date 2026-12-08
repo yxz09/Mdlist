@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "solo-nationals-2016-east",
+      "name": "Solo Nationals 2016 - East",
+      "kind": "track",
+      "author": "Mike Ferchak",
+      "version": "2023.02.04",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:45:56Z",
+      "line": "Solo Nationals 2016 East course",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/solo-nationals-2016-east/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-solo-nationals-2016-east.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/solo-nationals-2016-east/asw-solo-nationals-2016-east.zip",
+          "size": 220963721,
+          "sha256": "599d4a8a82fbe368b17746c77b8b91c230197933ade9dbdb0bce10811428d072"
+        }
+      ],
+      "size": 600523377,
+      "inside": [
+        "lincoln"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bathurst-mount-panorama-gravel",
       "name": "Bathurst (Mount Panorama) Gravel",
       "kind": "track",
