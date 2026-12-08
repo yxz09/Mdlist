@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-1998-round-12-hungaroring",
+      "name": "Hungaroring F1 1998",
+      "kind": "track",
+      "author": "AC, macci dESIGN, shin956",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:30:21Z",
+      "line": "1998 Hungaroring",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-1998-round-12-hungaroring/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-f1-1998-round-12-hungaroring.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-1998-round-12-hungaroring/asw-f1-1998-round-12-hungaroring.zip",
+          "size": 85126609,
+          "sha256": "e9c0a2f16536854717fc198e2bb5b70d1f10ee5626a20389fb48a5b2b302f6e4"
+        }
+      ],
+      "size": 181802123,
+      "inside": [
+        "hungaroring_1998"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mexico-eprix-season9",
       "name": "Mexico ePrix Season9",
       "kind": "track",
