@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "crown-circuit",
+      "name": "Crown Circuit",
+      "kind": "track",
+      "author": "DrZepto",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:11:42Z",
+      "line": "",
+      "description": "CSP required. Fictional drift circuit track. Original track designed for CarX Drift Racing Online - Converted by DrZepto - Please visit https://DrZepto.com for other content.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/crown-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-crown-circuit.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/crown-circuit/asw-crown-circuit.7z",
+          "size": 180983327,
+          "sha256": "233f57cd477a6d3d05aa74e9fe1a20684ec5b72cc6c59f1d1e9e222165274fbb"
+        }
+      ],
+      "size": 228701834,
+      "inside": [
+        "crown_circuit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "drift-masters-ferropolis-2025",
       "name": "Drift Masters Ferropolis 2025",
       "kind": "track",
