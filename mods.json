@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "zc-nissan-silvia-s13",
+      "name": "#ZC Nissan Silvia S13",
+      "kind": "car",
+      "author": "MUTINY, Winters",
+      "version": "2.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:54:32Z",
+      "line": "Nissan Silvia S13 for MUTINY | Touge and Drifting community - https://discord.gg/hTvVF9TEGG We have Assetto Corsa servers! Custom Shader Patch 0.2.0+ Required! NOTES: - Set steering degrees (steer lock) to 1116° - Enable \"More physically accurate gyro implementation\" in…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s13/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-zc-nissan-silvia-s13.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s13/asw-zc-nissan-silvia-s13.7z",
+          "size": 103325032,
+          "sha256": "6213dc2e00d86f3bff2b48aa3236dc6937e33f94ccc76bd543e74c26b372a54f"
+        }
+      ],
+      "size": 430022393,
+      "inside": [
+        "mutiny_zc_nissan_ps13_street"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "bdc-street-v4-r32-zedit",
       "name": "R32 zEdit - BDC - Street v4",
       "kind": "car",
