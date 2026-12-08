@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "fazenda-capuava",
+      "name": "Fazenda Capuava",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:19:55Z",
+      "line": "",
+      "description": "Conversão da Fazenda Capuava do rFactor para o Assetto Corsa. Convertida, adaptada e refinada por @calvindaslasanhas. GRUPO CALVIN TRACK DAY @calvindaslasanhas",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fazenda-capuava/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fazenda-capuava.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fazenda-capuava/asw-fazenda-capuava.rar",
+          "size": 46604600,
+          "sha256": "6b0ec4c54bba9ad5b12cb06ef1356e775129c6b3f66703d10f4884940e7e56dd"
+        }
+      ],
+      "size": 153628784,
+      "inside": [
+        "fazenda_capuava"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "saint-p",
       "name": "Saint-P",
       "kind": "track",
