@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "ss-park-circuit",
+      "name": "SS Park Circuit",
+      "kind": "track",
+      "author": "Kolhoz Work4op",
+      "version": "1.0 Alpha",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:36:07Z",
+      "line": "SS Park Circuit is next to Obama and is located in Fukushima, Japan.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ss-park-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-ss-park-circuit.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ss-park-circuit/asw-ss-park-circuit.rar",
+          "size": 53817519,
+          "sha256": "e3355ae5f793c0eb10a37fadbafe8dea6a3f7c1c84771a308b7ba2f866d8e107"
+        }
+      ],
+      "size": 63484770,
+      "inside": [
+        "ss_park"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fuengirola",
       "name": "Fuengirola GP 1983",
       "kind": "track",
