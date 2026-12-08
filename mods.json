@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "fullsend-drift-park",
+      "name": "fullsend drift park",
+      "kind": "car",
+      "author": "CToretto",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:59:28Z",
+      "line": "fictional skatepark with drift circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fullsend-drift-park/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fullsend-drift-park.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fullsend-drift-park/asw-fullsend-drift-park.rar",
+          "size": 136961986,
+          "sha256": "4430df0843ff522888ac8670a8655341233397b331afe10defb5b3c630a06ff1"
+        }
+      ],
+      "size": 274064949,
+      "inside": [
+        "fs_driftpark"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "maggiora-2010",
       "name": "Maggiora 2010",
       "kind": "car",
