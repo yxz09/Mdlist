@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "area51",
+      "name": "area51",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:15:09Z",
+      "line": "Assetto Corsa track — Torre del Greco, Italy | N/A | 4 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/area51/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-area51.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/area51/asw-area51.zip",
+          "size": 32639634,
+          "sha256": "35d68aa116249b3045dca6ce97507964a103e5e11ebf6e8a6d4466fc5fa20637"
+        }
+      ],
+      "size": 52306386,
+      "inside": [
+        "Area51"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "formula-drift-road-atlanta-2026",
       "name": "Formula Drift Road Atlanta 2026",
       "kind": "track",
