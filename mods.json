@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "cizeta-moroder-v16t-1991",
+      "name": "Cizeta Moroder V16T 1991",
+      "kind": "car",
+      "author": "Conversion GTR2",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:10:59Z",
+      "line": "The Cizeta-Moroder V16T, now known as just the Cizeta V16T, is an Italian sports car (built from 1991 to 1995) created by automotive engineer Claudio Zampolli in a joint venture with music composer Giorgio Moroder and designed by the famed Marcello Gandini. It was the only…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cizeta-moroder-v16t-1991/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cizeta-moroder-v16t-1991.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cizeta-moroder-v16t-1991/asw-cizeta-moroder-v16t-1991.rar",
+          "size": 23439283,
+          "sha256": "cb3a7f22c7a3bd59d39bff552f6a47bef77a5abf201f022e38f85b6a1a7ce1d8"
+        }
+      ],
+      "size": 62848999,
+      "inside": [
+        "cizeta_moroder_gtr2"
+      ],
+      "needs_csp": false,
+      "permission": "Yes"
+    },
+    {
       "id": "fiat-pulse-tc2000-2025-full-carbon",
       "name": "Fiat Pulse TC2000 2025 Full Carbon",
       "kind": "car",
