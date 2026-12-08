@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-bel-air-57-hrp-2",
+      "name": "Chevrolet Bel Air 57 (HRP)",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:08:27Z",
+      "line": "El Hot Rod Patagónico es una de las categorías más tradicionales y espectaculares del automovilismo zonal en el sur de Argentina, con un fuerte arraigo en ciudades como Comodoro Rivadavia. En este caso me base en una epoca mas actual de la categoria, donde se mezclan las…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-bel-air-57-hrp-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-bel-air-57-hrp-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-bel-air-57-hrp-2/asw-chevrolet-bel-air-57-hrp-2.rar",
+          "size": 104591237,
+          "sha256": "d6a3878a4fc42ef096790d64006bf6ad99c5054b2c4bb2b6c100a6d3aef9b76d"
+        }
+      ],
+      "size": 217892498,
+      "inside": [
+        "Stock_Bel_Air_57"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "grand-prix-1998-ap01",
       "name": "Grand Prix 1998 AP01",
       "kind": "car",
