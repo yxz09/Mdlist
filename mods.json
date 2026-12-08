@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "a8-heimsheim-ra-no-barriers",
+      "name": "A8 Heimsheim (RA no barriers)",
+      "kind": "track",
+      "author": "Leonardo1962",
+      "version": "0.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:53:07Z",
+      "line": "small section of german autobahn A8 near Stuttgart (CSP visible barriers)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/a8-heimsheim-ra-no-barriers/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-a8-heimsheim-ra-no-barriers.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/a8-heimsheim-ra-no-barriers/asw-a8-heimsheim-ra-no-barriers.zip",
+          "size": 615640934,
+          "sha256": "0375e20c1a29416dec9cc72daa2c9e79c39df200951a42f3cd12eaaafda4f61c"
+        }
+      ],
+      "size": 1185195967,
+      "inside": [
+        "A8_Autobahn"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bishopscourtshort",
       "name": "Bishopscourt",
       "kind": "track",
