@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "mtgt-mtracing-leggero-trofeo",
+      "name": "MTGT MTRacing Leggero Trofeo",
+      "kind": "car",
+      "author": "munyuturbo",
+      "version": "2025",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:42:11Z",
+      "line": "MTRacing Leggeroのレーシングモディファイ仕様。1.6L直列4気筒DOHCエンジンをボアアップし、1723cc自然吸気で最高出力305ps/8800rpm、最大トルク25kgm/8400rpmを発生。前後重量配分50:50を実現し、安定したコーナリング、タイヤの摩耗バランスの良さが利点である。 “MTRacing Leggero” is a racing-modified version of the 1.6L inline 4-cylinder DOHC engine, bored up to 1723cc naturally…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mtgt-mtracing-leggero-trofeo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mtgt-mtracing-leggero-trofeo.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mtgt-mtracing-leggero-trofeo/asw-mtgt-mtracing-leggero-trofeo.7z",
+          "size": 77147033,
+          "sha256": "86842c00360f967b167e72e6f94461ebb8fc78d4cff1d7c7b3425e21e91f3fde"
+        }
+      ],
+      "size": 423360321,
+      "inside": [
+        "mtgt_leggero"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "ferrari-296-gt3-2023-rts",
       "name": "Ferrari 296 GT3 2023 RTS",
       "kind": "car",
