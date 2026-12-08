@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "vizovice-stage-iii4932",
+      "name": "Vizovice Stage (III/4932)",
+      "kind": "track",
+      "author": "generated",
+      "version": "0.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T14:30:57Z",
+      "line": "Point-to-point hillclimb stage on road III/4932 south of Vizovice, CZ. Centreline from OpenStreetMap (ODbL), elevation, canopy and orthophoto from CUZK (CC BY 4.0).",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/vizovice-stage-iii4932/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-vizovice-stage-iii4932.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/vizovice-stage-iii4932/asw-vizovice-stage-iii4932.zip",
+          "size": 76213374,
+          "sha256": "d891d6dc7104d5842c15cd236fe85b3ec69b0c1eb23face6c8c44accf2be12d3"
+        }
+      ],
+      "size": 176817766,
+      "inside": [
+        "barak-RZ"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "2026-legend-of-lakes-wip",
       "name": "2026 Legend of Lakes WIP",
       "kind": "track",
