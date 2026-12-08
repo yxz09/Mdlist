@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "gallery-hall",
+      "name": "Gallery Hall",
+      "kind": "track",
+      "author": "MxjorZ",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:07:56Z",
+      "line": "",
+      "description": "MxjorZ Gallery Hall\n- Supports 16 cars\n- Made for day lighting shots with sun glaring\n- Customizable (in the future)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gallery-hall/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-gallery-hall.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gallery-hall/asw-gallery-hall.rar",
+          "size": 32777009,
+          "sha256": "18b70adf219262feada2d8d133b16fea8c79abea5880a08b588506eb550e3326"
+        }
+      ],
+      "size": 135215087,
+      "inside": [
+        "mxz_gallery_hall"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cote-dazur-grid2-beta-04",
       "name": "Cote d'Azur GRiD2 (Beta 0.4)",
       "kind": "track",
