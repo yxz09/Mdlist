@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "tierra-del-sol",
+      "name": "Tierra del Sol",
+      "kind": "track",
+      "author": "Leo Alcaraz",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:22:13Z",
+      "line": "Assetto Corsa track — San Juan, Argentina | 4.3 km | 24 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tierra-del-sol/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-tierra-del-sol.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tierra-del-sol/asw-tierra-del-sol.zip",
+          "size": 210377905,
+          "sha256": "20f7203cd9c0a93a247ab23fe44bba1b06370c1c16defbd45ba344dd53536f1e"
+        }
+      ],
+      "size": 469848816,
+      "inside": [
+        "tierra_sol_gp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "argamak",
       "name": "Argamak",
       "kind": "track",
