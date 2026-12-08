@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nord-norsk-trafikksenter",
+      "name": "Nord-Norsk Trafikksenter",
+      "kind": "track",
+      "author": "AizixS",
+      "version": "1.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:30:30Z",
+      "line": "v1.4 06/11/26",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nord-norsk-trafikksenter/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nord-norsk_trafikksenter.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nord-norsk-trafikksenter/asw-nord-norsk_trafikksenter.rar",
+          "size": 238283173,
+          "sha256": "30fee4584108dc46dd37ba6f4b010b909b721b213bfaa2279b7960de45eafaf0"
+        }
+      ],
+      "size": 423956258,
+      "inside": [
+        "Nord-Norsk_Trafikksenter"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "eko-sim-racing-phoenix-f1-street-circuit",
       "name": "EKO Sim-Racing: Phoenix F1 Street Circuit",
       "kind": "track",
