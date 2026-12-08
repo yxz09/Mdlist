@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-amg-gt-black-series-renntech-2020",
+      "name": "Mercedes AMG GT Black Series Renntech 2020",
+      "kind": "car",
+      "author": "DiaPR",
+      "version": "1.5.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:16:54Z",
+      "line": "The GT Black Series is a high-performance variant of the Mercedes-AMG GT and was officially revealed on Mercedes-AMG's YouTube channel on 9 July 2020. The M178 engine in this variant is tuned to an output of 537 kW (730 PS; 720 hp) at 6,700–6,900 rpm and 800 N⋅m (590 lb⋅ft) of…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-gt-black-series-renntech-2020/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-amg-gt-black-series-renntech-2020.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-gt-black-series-renntech-2020/asw-mercedes-amg-gt-black-series-renntech-2020.7z",
+          "size": 89654900,
+          "sha256": "9aaf5913a695345cebfb6e38ce918758fdee1489e124ed906435b319f3b82c19"
+        }
+      ],
+      "size": 336285054,
+      "inside": [
+        "Mercedes_AMG_GT_2020_Renntech"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "golf-7-r-egcu-spec",
       "name": "Golf 7 R | EGCU Spec",
       "kind": "car",
