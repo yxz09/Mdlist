@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nexxus-drako-autodrome",
+      "name": "Nexxus Drako Autodrome",
+      "kind": "track",
+      "author": "Nexxus Drako",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:15:35Z",
+      "line": "",
+      "description": "A 6.51 km Grand Prix circuit in the hills outside Healesville, in Victoria's Yarra Valley. A 1.5 km main straight ends in a heavy stop into Turn 1, the best overtaking spot on the lap, before 12 fast, flowing corners rise and fall through 45 metres of elevation change. Two DRS…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nexxus-drako-autodrome/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nexxus-drako-autodrome.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nexxus-drako-autodrome/asw-nexxus-drako-autodrome.zip",
+          "size": 84933507,
+          "sha256": "b2477e72ade242500b4d93430e059e5a7ac88f5b982f8a583bf03cd136ee940c"
+        }
+      ],
+      "size": 338247342,
+      "inside": [
+        "td_nexxus_drako_autodrome"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "olenovo-pass",
       "name": "Olenovo Pass",
       "kind": "track",
