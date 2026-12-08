@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "shomaru-ac",
+      "name": "Shomaru AC",
+      "kind": "track",
+      "author": "Asti",
+      "version": "v1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:20:53Z",
+      "line": "Assetto Corsa track — Shomaru, Japan | 6.0 km | 28 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/shomaru-ac/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-shomaru-ac.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/shomaru-ac/asw-shomaru-ac.rar",
+          "size": 229342091,
+          "sha256": "499a5db1b6bff67ba17e9d05df40a31be0e31d47413141d8b168d7b3fcf1e7bc"
+        }
+      ],
+      "size": 534424549,
+      "inside": [
+        "ShomaruAC"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fazenda-capuava",
       "name": "Fazenda Capuava",
       "kind": "track",
