@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "londrina-kart-1",
+      "name": "Londrina Kart",
+      "kind": "track",
+      "author": "VheEth",
+      "version": "2.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:29:14Z",
+      "line": "Autodromo Internacional Ayrton Senna",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/londrina-kart-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-londrina-kart-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/londrina-kart-1/asw-londrina-kart-1.7z",
+          "size": 23091032,
+          "sha256": "de981b0002272c05d6bafe46c7b6ef09e0b06dabc96e3eaae24f2184d13f6410"
+        }
+      ],
+      "size": 40017957,
+      "inside": [
+        "vhe_londrina"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "iiboshi-touge-wide-vr46kazu",
       "name": "Iiboshi_touge_wide_VR46kazu",
       "kind": "track",
