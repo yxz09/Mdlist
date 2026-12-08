@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "grand-prix-2000-m02",
+      "name": "Minardi M02",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.00",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:44:51Z",
+      "line": "The 2000 FIA Formula One World Championship was the 54th season of FIA Formula One motor racing. It commenced on 12 March and ended on 22 October after seventeen races. Michael Schumacher became Ferrari's first World Drivers' Champion in 21 years, having clinched the Drivers'…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-2000-m02/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-grand-prix-2000-m02.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-2000-m02/asw-grand-prix-2000-m02.7z",
+          "size": 251277241,
+          "sha256": "928c2aa3b2f474e1be538feef025530268733ed314aab655ec13cb81ea1bbe25"
+        }
+      ],
+      "size": 2571653573,
+      "inside": [
+        "gp_2000_m02"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "ferrari-daytona-sp3-rhd-2023",
       "name": "Ferrari Daytona SP3 RHD 2023",
       "kind": "car",
