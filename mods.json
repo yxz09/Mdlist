@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "edmonton-city-centre-airport",
+      "name": "Edmonton City Centre Airport",
+      "kind": "track",
+      "author": "FerrariFanatic9, SRW",
+      "version": ".3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:37:04Z",
+      "line": "",
+      "description": "The 2.256-mile, 13-turn circuit that incorporates a section of airport runway again will challenge drivers and provide lots of action for spectators. The 90-degree first turn is augmented by a pair of hairpins at the north and south ends of the course. There also are two long…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/edmonton-city-centre-airport/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-edmonton-city-centre-airport.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/edmonton-city-centre-airport/asw-edmonton-city-centre-airport.zip",
+          "size": 115774012,
+          "sha256": "c686ea89cebfbd0e3cc05339035c6d5f35dfe165c73d7f954197428472126384"
+        }
+      ],
+      "size": 238419719,
+      "inside": [
+        "EdmontonCityCentreAirport"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "drift-baza-bobrek",
       "name": "Drift Baza Bobrek",
       "kind": "track",
