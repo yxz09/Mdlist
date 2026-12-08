@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "eko-sim-racing-phoenix-f1-street-circuit",
+      "name": "EKO Sim-Racing: Phoenix F1 Street Circuit",
+      "kind": "track",
+      "author": "EKO Sim-Racing",
+      "version": "2.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:28:34Z",
+      "line": "Phoenix 1989 GP Street Track",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/eko-sim-racing-phoenix-f1-street-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-eko-sim-racing-phoenix-f1-street-circuit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/eko-sim-racing-phoenix-f1-street-circuit/asw-eko-sim-racing-phoenix-f1-street-circuit.zip",
+          "size": 1190321353,
+          "sha256": "8dd11ed55d30a54d9e8181c647f642d3c3c5edd1cd1ed453c85b66472d5d7504"
+        }
+      ],
+      "size": 4658496571,
+      "inside": [
+        "phoenix_gp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "spirit-peaks-raceway-2026",
       "name": "Spirit Peaks Raceway 2026",
       "kind": "track",
