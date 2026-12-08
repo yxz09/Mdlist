@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "vn-akv8-gold-coast",
+      "name": "VN AKV8 Gold Coast",
+      "kind": "track",
+      "author": "Terra21",
+      "version": "0.8",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:46:43Z",
+      "line": "VNAKV8 Gold Coast",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/vn-akv8-gold-coast/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-vn-akv8-gold-coast.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/vn-akv8-gold-coast/asw-vn-akv8-gold-coast.zip",
+          "size": 498768234,
+          "sha256": "6741230c8533a5b5cfe94682120d8fcbceee14e75334de6210d0823a6584c85c"
+        }
+      ],
+      "size": 1470041009,
+      "inside": [
+        "vn_goldcoastakv888"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "akr-adelaide-street-circuit-vailo",
       "name": "AKR Adelaide Street Circuit VAILO",
       "kind": "track",
