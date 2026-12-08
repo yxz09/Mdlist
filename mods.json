@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "vulk-graffiti-alley",
+      "name": "Vulk Graffiti Alley",
+      "kind": "track",
+      "author": "VULK",
+      "version": "v1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:36:45Z",
+      "line": "",
+      "description": "Baltimore’s Graffiti Alley is the only spot in Maryland where graffiti is legal.\n\nPoly count: ~ 1,000,000+\n\nRain FX\n\nVao patch\n\nSSGI Enabled\n\nTex: (8192 x 8192) diffuse\n\nOriginal model and textures…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/vulk-graffiti-alley/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-vulk-graffiti-alley.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/vulk-graffiti-alley/asw-vulk-graffiti-alley.rar",
+          "size": 156921120,
+          "sha256": "9241d9b40fc69472a17bb500fa095aade314f06e62f5919d5898516c6da272f3"
+        }
+      ],
+      "size": 216231758,
+      "inside": [
+        "Vulk Graffiti Alley"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "alva-delivery-bay",
       "name": "Alva Delivery Bay",
       "kind": "track",
