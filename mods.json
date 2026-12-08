@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lake-como-reverse",
+      "name": "Lake Como Reverse",
+      "kind": "track",
+      "author": "shin956",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:24:28Z",
+      "line": "Fictional Street Circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lake-como-reverse/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-lake-como-reverse.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lake-como-reverse/asw-lake-como-reverse.zip",
+          "size": 70491766,
+          "sha256": "18afc160638a8cd4b4af3ebe3e10eabc4bc8fa3cc0d24df366813e23b1cd8ded"
+        }
+      ],
+      "size": 149012409,
+      "inside": [
+        "lake_como"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "interlagos-1999",
       "name": "Interlagos 1999",
       "kind": "track",
