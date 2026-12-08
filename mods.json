@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "tarkov-interchange-mall-ring",
+      "name": "Tarkov Interchange",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:13:04Z",
+      "line": "",
+      "description": "The Interchange shopping mall from Escape From Tarkov as a freeroam drift circuit. A ring road runs around the mall with a long straight on the west side and the east highway running alongside.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tarkov-interchange-mall-ring/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-tarkov-interchange-mall-ring.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tarkov-interchange-mall-ring/asw-tarkov-interchange-mall-ring.zip",
+          "size": 381000015,
+          "sha256": "b9697b11103f6924036b5436ac18017380381f31a828fd42a599b0c1e3ef4819"
+        }
+      ],
+      "size": 752509165,
+      "inside": [
+        "tarkov_interchange"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "port-kingsley-street-circuit",
       "name": "Port Kingsley Street Circuit",
       "kind": "track",
