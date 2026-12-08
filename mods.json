@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "devils-hill",
+      "name": "Devils Hill",
+      "kind": "track",
+      "author": "Trophycatcher42",
+      "version": "0.8",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:10:50Z",
+      "line": "",
+      "description": "Devil's Hill is named after an old myth which claims that the devil himself has been living on this hill from 1734 to 1737. Nowadays, the only demonic thing on the hill is this racetrack, especially the tight and very steep hill section. The track is best-suited for road cars…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/devils-hill/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-devils-hill.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/devils-hill/asw-devils-hill.zip",
+          "size": 152509381,
+          "sha256": "2773567703e5bcc8ba2f509c473b46bbd46ae1ce37635791ef112fb701ca5af1"
+        }
+      ],
+      "size": 261469293,
+      "inside": [
+        "devil_s_hill"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "circuito-porto",
       "name": "Circuito Porto",
       "kind": "track",
