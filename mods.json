@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "autodromo-valle-de-guadalupe",
+      "name": "Autodromo Valle de Guadalupe",
+      "kind": "track",
+      "author": "Nikko",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:31:45Z",
+      "line": "",
+      "description": "Circuit nestled in Valle de Guadalupe, Baja, Mexico. Winding circuit heavily inspired by Sonoma Raceway and located in another wine country to commemorate that",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/autodromo-valle-de-guadalupe/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-autodromo-valle-de-guadalupe.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/autodromo-valle-de-guadalupe/asw-autodromo-valle-de-guadalupe.7z",
+          "size": 119365952,
+          "sha256": "39dfb12e85b7ce187e6a247ff997f6ed08a81c1db1fe498775586c1b3f20bddd"
+        }
+      ],
+      "size": 331272948,
+      "inside": [
+        "Autodromo Valle de Guadalupe"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fb-hdri-6",
       "name": "FB HDRI 6",
       "kind": "track",
