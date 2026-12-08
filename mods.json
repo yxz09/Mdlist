@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "sueirov10-bajada",
+      "name": "SueiroV1.0 BAJADA",
+      "kind": "track",
+      "author": "Actrackdev",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:56:03Z",
+      "line": "TRAMO LA RODA - S JUAN",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sueirov10-bajada/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-sueirov10-bajada.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sueirov10-bajada/asw-sueirov10-bajada.zip",
+          "size": 755420330,
+          "sha256": "5469fa9bca2b3211272707b3c9c603019b31ac6f95f408afe6c93018c4246f99"
+        }
+      ],
+      "size": 2035610868,
+      "inside": [
+        "sueirov1_0"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "vn-akv8-gold-coast",
       "name": "VN AKV8 Gold Coast",
       "kind": "track",
