@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-competition-g82-4",
+      "name": "BMW M4 Competition (G82)",
+      "kind": "car",
+      "author": "M W S, myttssk.workshop",
+      "version": "1.0 LIMITED",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:13:31Z",
+      "line": "BMW M4 G82 Competition 2021 A fully reworked BMW M4 track-focused build designed to deliver a raw, aggressive driving experience while staying grounded in realism. This isn’t a full GT car — it’s a refined track weapon that sits between street and race. Built with carefully…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-competition-g82-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-competition-g82-4.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-competition-g82-4/asw-bmw-m4-competition-g82-4.zip",
+          "size": 416685740,
+          "sha256": "3e587ba477cd35de63f7ecf65bad63aae27a9985bf0f34014918ea5958a6007e"
+        }
+      ],
+      "size": 1254002621,
+      "inside": [
+        "swerv_bmw_m4_competition_2021_track_build"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "mclaren-720s-zacoe-galaxy",
       "name": "McLaren 720S ZACOE Galaxy",
       "kind": "car",
