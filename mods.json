@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-gt3-5",
+      "name": "BMW M4 GT3",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:19:48Z",
+      "line": "The portfolio in the BMW M Motorsport programme is gaining a new top-of-the-range model, in the form of the BMW M4 GT3. The new GT3 car will succeed the BMW M6 GT3. As of the 2022 season, private drivers and teams from all over the world will have the opportunity to challenge…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-gt3-5/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-gt3-5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-gt3-5/asw-bmw-m4-gt3-5.zip",
+          "size": 83596768,
+          "sha256": "57dc1a909a4ccdf47f2a2c1d9f39907699d7240e0131fa5c2448ba7fa057addb"
+        }
+      ],
+      "size": 319568681,
+      "inside": [
+        "bmw_m4_gt3_acc"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "f1-2025-ferrari-sf-25",
       "name": "Ferrari SF-25",
       "kind": "car",
