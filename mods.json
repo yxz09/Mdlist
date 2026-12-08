@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "top-garage-night-runners",
+      "name": "Top Garage Night Runners",
+      "kind": "track",
+      "author": "whats",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:02:56Z",
+      "line": "Only Night",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/top-garage-night-runners/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-top_garage_night_runners.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/top-garage-night-runners/asw-top_garage_night_runners.rar",
+          "size": 28981319,
+          "sha256": "b5bc8d3e28ee2e4d098c85b6456f33ddfc49b2e6dbd47195d04ea4a5f627ec0a"
+        }
+      ],
+      "size": 36705364,
+      "inside": [
+        "whats_topgarage_nightrunners"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "scape-petronas-towers",
       "name": "Scape Petronas Towers",
       "kind": "track",
