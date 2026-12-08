@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "monte-erice-sicilyl2downhill-beta-v082-sim-traxx",
+      "name": "Monte Erice Sicily/L2/Downhill beta v0.82 (SIM TRAXX)",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:45:23Z",
+      "line": "created by Massimo Grassa/AC enhanced edition by SIM TRAXX",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/monte-erice-sicilyl2downhill-beta-v082-sim-traxx/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-monte-erice-sicilyl2downhill-beta-v082-sim-traxx.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/monte-erice-sicilyl2downhill-beta-v082-sim-traxx/asw-monte-erice-sicilyl2downhill-beta-v082-sim-traxx.rar",
+          "size": 168185280,
+          "sha256": "4eb8dd2d1aba24a586ec373b0c3ac7b3e547a15dcb7deeb2a5da9215c2b3c050"
+        }
+      ],
+      "size": 485523105,
+      "inside": [
+        "simtraxx_monte_erice_0.82"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "wixhausen-grand-prix",
       "name": "Wixhausen Grand Prix",
       "kind": "track",
