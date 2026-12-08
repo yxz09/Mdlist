@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "kannonzaki-battery-historic-site",
+      "name": "Kannonzaki Battery Historic Site",
+      "kind": "track",
+      "author": "+ DuckbillStudio, Chill",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:53:04Z",
+      "line": "Map made by DuckbillStudio and converted to Assetto Corsa by Chillby",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kannonzaki-battery-historic-site/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kannonzaki-battery-historic-site.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kannonzaki-battery-historic-site/asw-kannonzaki-battery-historic-site.rar",
+          "size": 71658113,
+          "sha256": "86132426c00c71a023bbe713cd547106d4d2914ea1f025beb619d3f744cdbcc2"
+        }
+      ],
+      "size": 149480528,
+      "inside": [
+        "Kannonzaki"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kitami-store",
       "name": "KITAMI STORE",
       "kind": "track",
