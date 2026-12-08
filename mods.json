@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dunsfold-drift-v1",
+      "name": "Dunsfold Drift v1",
+      "kind": "track",
+      "author": "RealDrift",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:18:01Z",
+      "line": "Dunsfold M drift layout and Test & Train cones",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dunsfold-drift-v1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dunsfold-drift-v1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dunsfold-drift-v1/asw-dunsfold-drift-v1.zip",
+          "size": 174665574,
+          "sha256": "b62dac016e35b45ab1c0f8950b41b74332580962db4d307bd9485eede1c797c2"
+        }
+      ],
+      "size": 426743182,
+      "inside": [
+        "dunsfold_drift_v1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "provo-canyon-orem-to-charleston",
       "name": "Provo Canyon - Orem to Charleston",
       "kind": "track",
