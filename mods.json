@@ -4,6 +4,31 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-varis-2018",
+      "name": "BMW M4 Varis 2018",
+      "kind": "car",
+      "author": "unknown",
+      "version": "2.3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:31:14Z",
+      "line": "The Varis VRS Full Widebody Kit for the 2014–2019 BMW M4 (F82) typically costs $12,495 to $15,495 as a special-order kit.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-varis-2018/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-varis-2018.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-varis-2018/asw-bmw-m4-varis-2018.7z",
+          "size": 143148941,
+          "sha256": "f9ef11057937a77292eb214080b0f935976e53d68f9103af2bb68b1de8f4e176"
+        }
+      ],
+      "size": 391027300,
+      "inside": [
+        "2018_bmw_m4_varis"
+      ],
+      "needs_csp": true,
+      "permission": "Yes"
+    },
+    {
       "id": "mazda-rx7-veilside-fast-and-furious-tokyo-drift",
       "name": "Mazda Rx7 Veilside Fast and Furious Tokyo Drift",
       "kind": "car",
