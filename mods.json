@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "d4u-garage",
+      "name": "D4U Garage",
+      "kind": "track",
+      "author": "Dream4Up",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:55:08Z",
+      "line": "Assetto Corsa track — Unknown, Indonesia | N/A | 8 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/d4u-garage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-d4u-garage.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/d4u-garage/asw-d4u-garage.rar",
+          "size": 115792879,
+          "sha256": "24fd0e0296eb82811ce3946bda6b559d798828d7ca5f406729e4252cf25a47b7"
+        }
+      ],
+      "size": 130852592,
+      "inside": [
+        "dfu_garage"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kannonzaki-battery-historic-site",
       "name": "Kannonzaki Battery Historic Site",
       "kind": "track",
