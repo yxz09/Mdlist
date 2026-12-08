@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "vilafranca-de-penedes",
+      "name": "Vilafranca de Penedes",
+      "kind": "track",
+      "author": "cadillac1 PSRL",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:39:52Z",
+      "line": "",
+      "description": "Creado por Cadillac1 para la comunidad de Pacific Storm Racing League.\n\nUnete a PSRL para correr pruebas con nosotros\n\nInstagram de la comunidad: pacific_storm_racing_league",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/vilafranca-de-penedes/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-vilafranca-de-penedes.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/vilafranca-de-penedes/asw-vilafranca-de-penedes.rar",
+          "size": 265950184,
+          "sha256": "d497939d988e11b4f71cfc1062c2c5f57141fe862af1f78f0ff0d9caeb069d73"
+        }
+      ],
+      "size": 569476524,
+      "inside": [
+        "vilafranca_de_pened_s"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gapyeong-speedzone-kart",
       "name": "Gapyeong Speedzone Kart",
       "kind": "track",
