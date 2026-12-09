@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "subaru-impreza-wrx-sti-gdb-c",
+      "name": "Subaru Impreza WRX STi [GDB-C]",
+      "kind": "car",
+      "author": "Numiez Gang Garage",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:55:32Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Fix tyres.ini (.lut broken) Update dds to BC3/DXT5 Add LODs Numiez Gang Garage - Subaru Impreza WRX STi (GDB-C) ------------------------------------- EXTRA A : Park Lambaları - İç Aydınlatma Açılır. EXTRA B : Ön Lip Sök/Tak EXTRA C : Marşpiyel Ek…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/subaru-impreza-wrx-sti-gdb-c/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-subaru-impreza-wrx-sti-gdb-c.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/subaru-impreza-wrx-sti-gdb-c/asw-subaru-impreza-wrx-sti-gdb-c.zip",
+          "size": 123045135,
+          "sha256": "77173f196358035d4c5e47e75235433e0208ad509c485f853cba67354a78bf56"
+        }
+      ],
+      "size": 312389121,
+      "inside": [
+        "06_ygt_53_subaru_impreza_wrx_sti_gdbc"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-e92-mlz-binks-1",
       "name": "BMW M3 E92 | MLZ BINKS",
       "kind": "car",
