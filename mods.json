@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lexus-lfa-spyder",
+      "name": "Lexus LFA Spyder",
+      "kind": "car",
+      "author": "YuMeX",
+      "version": "3.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:44:10Z",
+      "line": "",
+      "description": "Features: Extra A - Swap gauges between normal and sport Extra B - Daytime running lights (DRL) Extra C - Raise wing for pictures Credits: Plates - RiZe/C13/Drifty Joe Base model - Gran Turismo 6 7, CSR3 Base mod - Opperslang & GADU Boyz Mod Spyder parts - BeamNG (thanks…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-lfa-spyder/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-lfa-spyder.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-lfa-spyder/asw-lexus-lfa-spyder.rar",
+          "size": 70036801,
+          "sha256": "333861bba097d21ad36371b733e2ebab53c56ba19d89359c8fef25785617281f"
+        }
+      ],
+      "size": 235024202,
+      "inside": [
+        "YuMeX_lexus_lfa_spyder"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gr-corolla-st2-1",
       "name": "Toyota GR Corolla St.2",
       "kind": "car",
@@ -7072,33 +7099,6 @@
       "size": 102292785,
       "inside": [
         "chevrolet_impala_sedan_1960"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "buick-roadmaster-skylark-1953-5",
-      "name": "Buick Roadmaster Skylark 1953",
-      "kind": "car",
-      "author": "Street Corsa Mods",
-      "version": "1.6",
-      "added": "2026-12-09",
-      "published": "2026-12-09T10:48:15Z",
-      "line": "",
-      "description": "1953 Buick Roadmaster Skylark (model 76X), the 50th-anniversary convertible with the chopped windscreen, notched beltline and open wheel arches: 1,690 built, $5,000 list. 322 cu in Fireball V8 (\"Nailhead\"), 8.5:1, four-barrel, 188 bhp at 4000 rpm and 300 lb-ft at 2400…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/buick-roadmaster-skylark-1953-5/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-buick-roadmaster-skylark-1953-5.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/buick-roadmaster-skylark-1953-5/asw-buick-roadmaster-skylark-1953-5.zip",
-          "size": 58154905,
-          "sha256": "8e0cbdfb6b0fb3033ec150663d2c55fd470f1c1a9dfed47756206c3aeb713baa"
-        }
-      ],
-      "size": 106826342,
-      "inside": [
-        "buick_skylark_1953"
       ],
       "needs_csp": true,
       "permission": "Yes",
