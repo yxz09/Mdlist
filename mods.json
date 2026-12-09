@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-gt2-rs-nords-trackday-spec",
+      "name": "Porsche 911 GT2 RS Nords Trackday Spec",
+      "kind": "car",
+      "author": "Peter",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:16:12Z",
+      "line": "v1.1",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt2-rs-nords-trackday-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-gt2-rs-nords-trackday-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt2-rs-nords-trackday-spec/asw-porsche-911-gt2-rs-nords-trackday-spec.7z",
+          "size": 133298466,
+          "sha256": "6e477d2c3541351de609246633cbd20e2537df6cf12c4840f1206bc28c3affc7"
+        }
+      ],
+      "size": 205021821,
+      "inside": [
+        "porsche_911_gt2_rs_2018_Nord_Spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sebastian-vettel-2019-ferrari-sf90",
       "name": "Ferrari SF90 Sebastian Vettel 2019",
       "kind": "car",
