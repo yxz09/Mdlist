@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-s6-c7",
+      "name": "Audi S6 C7",
+      "kind": "car",
+      "author": "GearMod",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:53:54Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-s6-c7/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-s6-c7.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-s6-c7/asw-audi-s6-c7.zip",
+          "size": 184967541,
+          "sha256": "a8a62f0b8196b3029c3672b0c1bdbd2cad281b0dfda760b859e4a09aebc7d9a6"
+        }
+      ],
+      "size": 266907205,
+      "inside": [
+        "Gearmod_audi_a6_tdi_s6"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-viper-srt-10-v8-2008",
       "name": "Dodge Viper SRT-10 V8 2008",
       "kind": "car",
