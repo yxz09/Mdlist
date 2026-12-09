@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-2004-williams-fw26-s2",
+      "name": "Williams FW26 S2",
+      "kind": "car",
+      "author": "The Race Project",
+      "version": "6.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:18:01Z",
+      "line": "",
+      "description": "The Williams FW26 is a Formula One racing car designed and built by Williams F1 for the 2004 Formula One season. The design team was led by Patrick Head, Gavin Fisher and Antonia Terzi. It was driven by Ralf Schumacher and Juan Pablo Montoya and proved to be one of the most…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-williams-fw26-s2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2004-williams-fw26-s2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-williams-fw26-s2/asw-f1-2004-williams-fw26-s2.7z",
+          "size": 195921342,
+          "sha256": "f48ca99c82df3e2e7f1c99d650dccab88c776ddcb44468d7d6c9a994944fcd73"
+        }
+      ],
+      "size": 798776594,
+      "inside": [
+        "F1_2004_Williams_FW26_Vers_B"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-512s-2",
       "name": "Ferrari 512S",
       "kind": "car",
