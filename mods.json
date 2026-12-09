@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ber-bog-pickup-3",
+      "name": "Ber - Bog Pickup",
+      "kind": "car",
+      "author": "Irgam",
+      "version": ".version final",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:05:54Z",
+      "line": "",
+      "description": "La Ber-BOG fue una pick-up artesanal argentina que representa el ingenio y la necesidad de vehículos utilitarios robustos en la posguerra. Fue fabricada por la empresa Ber-BOG S.R.L., liderada por Alfredo Bogliano y Mario Berti, en la provincia de Mendoza a mediados de la…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ber-bog-pickup-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ber-bog-pickup-3.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ber-bog-pickup-3/asw-ber-bog-pickup-3.rar",
+          "size": 30012814,
+          "sha256": "0919ad621d2c8294bef6628abe674c32fb66375cdc6ee7c8b4a9ffa1637ff6ad"
+        }
+      ],
+      "size": 89229442,
+      "inside": [
+        "PickUp_BerBog"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "moto-manx-500cc-proboscis",
       "name": "Moto Manx 500cc Proboscis",
       "kind": "car",
