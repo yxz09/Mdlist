@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-charger-fastlife-1",
+      "name": "Dodge Charger Fastlife",
+      "kind": "car",
+      "author": "swerv",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:53:05Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs Charger SRT Hellcat Redeye A heavily upgraded version of the Hellcat was introduced as the Hellcat Redeye for 2021. Like the Challenger Redeye, it is equipped with a supercharged 6.2L V8 rated at 797 hp (594 kW; 808 PS) and 707…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-charger-fastlife-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-charger-fastlife-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-charger-fastlife-1/asw-dodge-charger-fastlife-1.7z",
+          "size": 73823813,
+          "sha256": "4b0ba8e840c58ef5a7bfa6b8089827700b016026539aa9316ff93c55984ee4d0"
+        }
+      ],
+      "size": 207671091,
+      "inside": [
+        "swerv_fastlife_nick_dodge_charger_srt_hellcat_redeye_widebody"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fiat-pulse-tc2000-1",
       "name": "Fiat Pulse TC2000",
       "kind": "car",
@@ -17195,6 +17222,32 @@
       "size": 540119303,
       "inside": [
         "ks_silverstone"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "forza-horizon-5-showroom",
+      "name": "Forza Horizon 5 Showroom",
+      "kind": "track",
+      "author": "Whats",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:37:20Z",
+      "line": "Assetto Corsa track — Unknown, Unknown | 1.0 km | 1 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/forza-horizon-5-showroom/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-forza-horizon-5-showroom.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/forza-horizon-5-showroom/asw-forza-horizon-5-showroom.rar",
+          "size": 101496874,
+          "sha256": "e2bd1d75613dccaed3fe01e544a54702b723321b00cea68ed039460601c809da"
+        }
+      ],
+      "size": 105407305,
+      "inside": [
+        "Forza showroom"
       ],
       "needs_csp": true,
       "permission": "Yes",
