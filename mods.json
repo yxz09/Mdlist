@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "tehuelche-125-cc-fim",
+      "name": "Tehuelche 125 cc (FIM)",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:07:26Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Tehuelche — Industria argentina sobre dos ruedas Nacida en 1957, la Tehuelche fue una motocicleta de diseño y fabricación argentinos, creada por los inmigrantes italianos Giovanni Raffaldi…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tehuelche-125-cc-fim/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-tehuelche-125-cc-fim.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tehuelche-125-cc-fim/asw-tehuelche-125-cc-fim.rar",
+          "size": 57065450,
+          "sha256": "84783e3931b375d4be10fbe56b9d586f360e14eaf2ed63556e479a73e38c393d"
+        }
+      ],
+      "size": 177960552,
+      "inside": [
+        "Tehuelche_125_CMV"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gilera-super-sport-150-cc",
       "name": "Gilera Super Sport 150 cc",
       "kind": "car",
