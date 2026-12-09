@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "moto-manx-500cc-dustbin",
+      "name": "Moto Manx 500cc Dustbin",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:49:32Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/moto-manx-500cc-dustbin/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-moto-manx-500cc-dustbin.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/moto-manx-500cc-dustbin/asw-moto-manx-500cc-dustbin.rar",
+          "size": 47962502,
+          "sha256": "9d13229f402b0843d5d66c8863d0362bd6a3b45015f29a0a57c4de1696c3add2"
+        }
+      ],
+      "size": 176573390,
+      "inside": [
+        "Norton_Manx_Dustbin"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m6-f13-gran-coupe",
       "name": "BMW M6 F13 | Gran Coupe",
       "kind": "car",
