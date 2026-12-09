@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "auburn-851-sc-speedster-1935-2",
+      "name": "Auburn 851 SC Speedster 1935",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:16:38Z",
+      "line": "",
+      "description": "1935 Auburn 851 Supercharged Boattail Speedster, Gordon Buehrig's last Auburn. Lycoming GH straight-eight, 279.9 cu in, Schwitzer-Cummins centrifugal supercharger: 150 bhp at 4000 rpm, 232 lb-ft at 2800. Three-speed gearbox and the Columbia Dual-Ratio axle, Lockheed hydraulic…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/auburn-851-sc-speedster-1935-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-auburn-851-sc-speedster-1935-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/auburn-851-sc-speedster-1935-2/asw-auburn-851-sc-speedster-1935-2.zip",
+          "size": 47116216,
+          "sha256": "52818224c2d635515b05f99c611a074ff33922f7834570e47e322aca2dc738b5"
+        }
+      ],
+      "size": 86134229,
+      "inside": [
+        "auburn_851_speedster_1935"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-bmw-e36",
       "name": "BMW E36 DCGP 13",
       "kind": "car",
