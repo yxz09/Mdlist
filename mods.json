@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fb-hdri-1",
+      "name": "FB HDRI 1",
+      "kind": "track",
+      "author": "FB Studio",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T03:25:47Z",
+      "line": "HDRI Berlin Photoscape",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fb-hdri-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-1/asw-fb-hdri-1.7z",
+          "size": 11198159,
+          "sha256": "795e9fafe47cc7d980015f3c600a7a5ff6d7a523d8367057db1318faab374101"
+        }
+      ],
+      "size": 46451437,
+      "inside": [
+        "fb_hdri1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "prunieres-embrun",
       "name": "Prunières-Embrun",
       "kind": "track",
