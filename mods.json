@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chillby-alley-map",
+      "name": "Chillby Alley Map",
+      "kind": "track",
+      "author": "Chillby",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:56:08Z",
+      "line": "Map Converted to Assetto Corsa By Chillby and Photogrammetry by Matousekfoto",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chillby-alley-map/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-chillby-alley-map.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chillby-alley-map/asw-chillby-alley-map.rar",
+          "size": 90944337,
+          "sha256": "7a31f2e068f1c66a3432dfdd0269fcde642e027dc6b9ac8cee7428c5a6e89827"
+        }
+      ],
+      "size": 100034612,
+      "inside": [
+        "Chillby Photo Map"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tsubaki",
       "name": "Tsubaki",
       "kind": "track",
