@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ivdc-nissan-silvia-s15-public-20",
+      "name": "Nissan Silvia S15 Public 2.0 IVDC",
+      "kind": "car",
+      "author": "Nomernoy",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:22:52Z",
+      "line": "",
+      "description": "IVDC Nissan Silvia S15 D-Max Public credits: Car model - Nomernoy ( https://vk.com/liljzx ) Additional Reshade - Saveliev (https://vk.com/saveliev.lesha) Livery - (https://www.instagram.com/ink3y.dsgn/?utm_source=ig_web_button_share_she special Thanks: Crooked - (…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ivdc-nissan-silvia-s15-public-20/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ivdc-nissan-silvia-s15-public-20.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ivdc-nissan-silvia-s15-public-20/asw-ivdc-nissan-silvia-s15-public-20.7z",
+          "size": 91836828,
+          "sha256": "b9e366e79a4175c521f6583cfef735f007fd6e142ad3f426b7c85a3c1cf2831d"
+        }
+      ],
+      "size": 134107476,
+      "inside": [
+        "ivdc_nissan_silvia_15_public_2.0"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ivdc-nissan-skyline-r34-public-20",
       "name": "Nissan Skyline R34 Public 2.0 IVDC",
       "kind": "car",
