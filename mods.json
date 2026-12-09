@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "sayrx-mercedes-mansory-rocket-900-blacked-out-specs-v2",
+      "name": "Sayrx Mercedes Mansory Rocket 900 | Blacked-out Specs V2",
+      "kind": "car",
+      "author": "Sayrx Performance",
+      "version": "5.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:08:52Z",
+      "line": "",
+      "description": "---Information-- ☑ RainFX Support. ☑ Mapping Inside/Out. ☑ Refractive Headlights. ☑ LODs for Low-End PC's. ☑ Working Turn Signals. ☑ Launch Control: Hold Gas + Brake on Neutral ☑ Wipers Animation. ☑ PBR Materials In/Out. ☑ Ambient Lighting. ☑ Full CSP Showroom Paint Support. ☑…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sayrx-mercedes-mansory-rocket-900-blacked-out-specs-v2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-sayrx-mercedes-mansory-rocket-900-blacked-out-specs-v2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sayrx-mercedes-mansory-rocket-900-blacked-out-specs-v2/asw-sayrx-mercedes-mansory-rocket-900-blacked-out-specs-v2.rar",
+          "size": 154831153,
+          "sha256": "cd1feff4a5b65ce0afe0e75199fe3b964049d00eefe409b506eb84e47d5ad0ba"
+        }
+      ],
+      "size": 264929088,
+      "inside": [
+        "sayrx_mercedes_brabus_900_rocket"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-turbo-s-abriolet-2020",
       "name": "Porsche 911 Turbo S Сabriolet 2020",
       "kind": "car",
