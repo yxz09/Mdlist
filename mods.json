@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-countach-lpi-800-4-sv-1",
+      "name": "Lamborghini Countach LPI 800-4 SV",
+      "kind": "car",
+      "author": "Ogsmus",
+      "version": "2.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:31:39Z",
+      "line": "",
+      "description": "v2.0.1 by ACTK Fix windows Fix tyres.ini (SHORT_NAME) Add LODs Add main_geometry.vao-patch The Countach LPI 800-4 was a tribute to the original wedge. The SV takes that further. Only five were built, and each one is a more extreme version of the modern Countach. Under the rear…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-countach-lpi-800-4-sv-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-countach-lpi-800-4-sv-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-countach-lpi-800-4-sv-1/asw-lamborghini-countach-lpi-800-4-sv-1.zip",
+          "size": 87877483,
+          "sha256": "4428c3e3ee90fc43a7d967e1351c7d2ebc3de40a47f5dab63e8fe28ede984164"
+        }
+      ],
+      "size": 288485980,
+      "inside": [
+        "countach_lp_800_sv"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-mustang-shelby-gt500-track-package-redd",
       "name": "Ford Mustang Shelby GT500 Track Package | Redd",
       "kind": "car",
@@ -23811,32 +23838,6 @@
       "size": 155879780,
       "inside": [
         "detroit_1983"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "gulf-of-fonseca-international-circuit-f1-layout",
-      "name": "Gulf of Fonseca International Circuit - F1 layout",
-      "kind": "track",
-      "author": "AllAlongTheRacetrack",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T13:10:30Z",
-      "line": "Formula 1 Tegu Honduran Grand Prix",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/gulf-of-fonseca-international-circuit-f1-layout/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-gulf-of-fonseca-international-circuit-f1-layout.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/gulf-of-fonseca-international-circuit-f1-layout/asw-gulf-of-fonseca-international-circuit-f1-layout.7z",
-          "size": 312653539,
-          "sha256": "34951e82c80af6935a40a00738d56a9c2e4f33c826d5ca5e9ad85becfe5cf5e1"
-        }
-      ],
-      "size": 641401938,
-      "inside": [
-        "fonseca"
       ],
       "needs_csp": true,
       "permission": "Yes",
