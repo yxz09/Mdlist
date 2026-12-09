@@ -4,6 +4,59 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-330i-g20-track-legal",
+      "name": "BMW 330i G20 Track Legal",
+      "kind": "car",
+      "author": "BOSS",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:43:33Z",
+      "line": "Trackday BMW 330i",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-330i-g20-track-legal/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-330i-g20-track-legal.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-330i-g20-track-legal/asw-bmw-330i-g20-track-legal.7z",
+          "size": 101132570,
+          "sha256": "a7410be792f1724ace43ce348ae30f6ff3bb53e3584b9d1c31a637cf0066b799"
+        }
+      ],
+      "size": 270497284,
+      "inside": [
+        "BMW_G20_330i_2022_RHD_Track"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "volkswagen-polo-gti-vi-2024",
+      "name": "Volkswagen Polo GTI VI 2024",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:43:02Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK Fix tyres.ini (.lut broken) Update lights.ini Add COCKPIT_HR Add LODs Add ksWindscreen Add CSP wipers Add main_geometry.vao-patch The sixth generation Polo was unveiled on 16 June 2017, with production starting at the Pamplona plant on 17 July 2017. Built on the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-polo-gti-vi-2024/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-polo-gti-vi-2024.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-polo-gti-vi-2024/asw-volkswagen-polo-gti-vi-2024.zip",
+          "size": 59567587,
+          "sha256": "07b3bb96c8fa64fe39ce332e5a500ea5b4511f5f78663ad0bd6de8859284bc4f"
+        }
+      ],
+      "size": 204178138,
+      "inside": [
+        "vw_polo_gti_vi_2024"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-amg-e-53-4matic",
       "name": "Mercedes-AMG E 53 4MATIC+",
       "kind": "car",
