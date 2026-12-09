@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lm-corsa-toyota-gr-supra-gt-gt300-2022",
+      "name": "Toyota GR Supra GT GT300 2022 LM CORSA",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:11:13Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lm-corsa-toyota-gr-supra-gt-gt300-2022/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lm-corsa-toyota-gr-supra-gt-gt300_2022.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lm-corsa-toyota-gr-supra-gt-gt300-2022/asw-lm-corsa-toyota-gr-supra-gt-gt300_2022.7z",
+          "size": 67751511,
+          "sha256": "af500ae26c1428b1a96ab6e79a24189b4f1353af7ceac663e1480c57cfc4b9b5"
+        }
+      ],
+      "size": 355599952,
+      "inside": [
+        "acm_lm_corsa_gr_supra_super gt_gt300_2022"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-f40r-evo-1",
       "name": "Ferrari F40R EVO",
       "kind": "car",
