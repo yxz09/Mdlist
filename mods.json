@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "14",
+      "name": "Pasha Pel's Mansion",
+      "kind": "track",
+      "author": "Canechkka",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:48:17Z",
+      "line": "Model - Особняк Паши Пэла Convert - Canechkka",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/14/screenshot.webp",
+      "files": [
+        {
+          "name": "asw--14.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/14/asw--14.rar",
+          "size": 207866824,
+          "sha256": "b6ee81158f46ebdc9a144bd83fb0caad9eeaecfc66878e8a3287722e1f0e082c"
+        }
+      ],
+      "size": 337880734,
+      "inside": [
+        "PashaPel_by_Canechkka"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gran-turismo-7-brand-central",
       "name": "Gran Turismo 7 Brand Central",
       "kind": "track",
