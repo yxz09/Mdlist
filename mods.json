@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-2004-toyota-tf104",
+      "name": "Toyota TF104 - F1 2004",
+      "kind": "car",
+      "author": "The Race Project",
+      "version": "6.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:21:18Z",
+      "line": "",
+      "description": "The Toyota TF104 was a Formula One car used by the Toyota F1 team during the 2004 Formula One season. The car was the third and final Gustav Brunner and Ren Hilhorst designed Toyota in Formula One, and it was considered as another \"evolutionary step\" up from its predecessor the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-toyota-tf104/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2004-toyota-tf104.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-toyota-tf104/asw-f1-2004-toyota-tf104.7z",
+          "size": 197986752,
+          "sha256": "891c163c41bc047cb452816a0c0a33c33d0807928e8329be8d31ecd044f04826"
+        }
+      ],
+      "size": 1009197843,
+      "inside": [
+        "F1_2004_Toyota_TF104"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aiopods-datsun-620",
       "name": "Datsun 620 - AiO.Pods",
       "kind": "car",
