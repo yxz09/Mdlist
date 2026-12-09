@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "wild-stallions-dodge-charger-rt-general-lee-zedit",
+      "name": "Wild Stallions Dodge Charger R/T - General Lee zEdit",
+      "kind": "car",
+      "author": "FaB",
+      "version": "0.9",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:00:49Z",
+      "line": "",
+      "description": "The General Lee (sometimes referred to as simply \"the General\") is a 1969 Dodge Charger driven in the television series The Dukes of Hazzard by the Duke boys, Bo and Luke, along with cousins Coy and Vance (in season 5). It is known for its signature horn, its police chases…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/wild-stallions-dodge-charger-rt-general-lee-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-wild-stallions-dodge-charger-rt-general-lee-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/wild-stallions-dodge-charger-rt-general-lee-zedit/asw-wild-stallions-dodge-charger-rt-general-lee-zedit.zip",
+          "size": 77538474,
+          "sha256": "0027c2dd25ad4b24b2e055f2327bc33020a0b0ac95fe980b2e6310c92c13b163"
+        }
+      ],
+      "size": 172144685,
+      "inside": [
+        "wild_stallions_dodge_char_lee_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-f-150-shelby-super-snake-no-hesi-spec",
       "name": "Ford F-150 Shelby Super Snake | No Hesi Spec",
       "kind": "car",
