@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "snow-old-garage",
+      "name": "Snow Old Garage",
+      "kind": "track",
+      "author": "Canechkka",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:19:11Z",
+      "line": "Convert - Canechkka",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/snow-old-garage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-snow-old-garage.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/snow-old-garage/asw-snow-old-garage.rar",
+          "size": 273789466,
+          "sha256": "bfe889caf49b38ef47ddb49659c0c74bf6d6d6eeb00b499d94ae1a21aeda1d6f"
+        }
+      ],
+      "size": 326277785,
+      "inside": [
+        "SnowGarge_by_Canechkka"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bangkok-drag-avenue-souped-up-2024-1",
       "name": "Bangkok Drag Avenue - Souped Up 2024",
       "kind": "track",
