@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "fiat-tipo-copa-top-race-2025",
+      "name": "Fiat Tipo Copa Top Race 2025",
+      "kind": "car",
+      "author": "RR, IDM Studio",
+      "version": "1.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:13:53Z",
+      "line": "",
+      "description": "Fiat \"Tipo\" Copa Top Race 2025 Chasis Tubular Motor Monomarca V6 3.5L Caja de 6 velocidades Aleron trasero regulable Splitter delantero Fondo plano parcial con difusor trasero IDM STUDIO®",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fiat-tipo-copa-top-race-2025/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-fiat-tipo-copa-top-race-2025.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fiat-tipo-copa-top-race-2025/asw-fiat-tipo-copa-top-race-2025.zip",
+          "size": 145476602,
+          "sha256": "dbd43abef898aa4b0d9e426454fa3f323c298f8f69a12727278d38a7e9e5e23a"
+        }
+      ],
+      "size": 375028561,
+      "inside": [
+        "idm_tr_v6_fiat"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-amg-gt63se-facelift-2025-4real-1",
       "name": "Mercedes-AMG GT63SE (Facelift) 2025 4REAL",
       "kind": "car",
