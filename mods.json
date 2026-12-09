@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "subaru-impreza-wrx-sti-16",
+      "name": "Subaru Impreza WRX STi '16 Tuned",
+      "kind": "car",
+      "author": "Midnight Wanderers",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:41:01Z",
+      "line": "",
+      "description": "Although it was a FR machine with a 2.0-liter turbo engine that was once the royal road of tuning base, there is no car that fits that in the current domestic car lineup. It is this VAB WRX STI that you should pay attention to when you mourn for such a situation. The drive on…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/subaru-impreza-wrx-sti-16/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-subaru-impreza-wrx-sti-16.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/subaru-impreza-wrx-sti-16/asw-subaru-impreza-wrx-sti-16.rar",
+          "size": 51893295,
+          "sha256": "85ba4df0fbef0cda081ff1fa050e961442f2ebdd10b89e68a5fd06e673adf30f"
+        }
+      ],
+      "size": 118528645,
+      "inside": [
+        "midnight_wanderers_subaru_wrx_sti_vab_o&s"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "byd-e-seed-gt-1",
       "name": "BYD E-Seed GT",
       "kind": "car",
