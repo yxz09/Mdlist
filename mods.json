@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "zc-90s-toyota-ae86-levin",
+      "name": "Toyota AE86 Levin #ZC",
+      "kind": "car",
+      "author": "Winters, MUTINY",
+      "version": "2.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:47:21Z",
+      "line": "",
+      "description": "Toyota AE86 Levin for MUTINY | Touge and Drifting community - https://discord.gg/hTvVF9TEGG We have Assetto Corsa servers! Custom Shader Patch 0.2.0+ Required! EXTRAS: - parking lights Extra A — interior light Extra B — fog lights NOTES: - Set steering degrees (steer lock) to…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zc-90s-toyota-ae86-levin/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-zc-90s-toyota-ae86-levin.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zc-90s-toyota-ae86-levin/asw-zc-90s-toyota-ae86-levin.7z",
+          "size": 95333050,
+          "sha256": "64075aac202689b8fc915750fd62b62ebdc8640fdc71bdc70fd08c5086186234"
+        }
+      ],
+      "size": 292113803,
+      "inside": [
+        "mutiny_zc_toyota_ae86_levin"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-bcnr33r700-private-team",
       "name": "Nissan Skyline BCNR33/R700",
       "kind": "car",
