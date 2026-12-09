@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "fiat-pulse-tc2000-1",
+      "name": "Fiat Pulse TC2000",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:51:24Z",
+      "line": "",
+      "description": "v1.0.3 by ACTK Fix missing double sided with ext_config.ini Fix tyres.ini (.lut missing) Add AO skins Add LODs Add CSP wipers Add main_geometry.vao-patch El Fiat Pulse es un automóvil de formato crossover del segmento B desarrollado en la Plataforma MLA del Grupo Stellantis.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fiat-pulse-tc2000-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-fiat-pulse-tc2000-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fiat-pulse-tc2000-1/asw-fiat-pulse-tc2000-1.zip",
+          "size": 113525305,
+          "sha256": "05ad808b5819dab3bd83e1b03184a7ccb4f4992b356625f3bd0afe24594acc1a"
+        }
+      ],
+      "size": 354997310,
+      "inside": [
+        "suv_tc_2000_fiat_pulse"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m340i-sedan-xdrive-g20-1",
       "name": "BMW M340i Sedan xDrive (G20)",
       "kind": "car",
