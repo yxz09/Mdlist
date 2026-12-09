@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "desaf-o-ruta-40-argentina-ss0",
+      "name": "Desaf�o Ruta 40 Argentina SS0",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T05:22:10Z",
+      "line": "",
+      "description": "Usa el minimapa para poder orientarse, siguiendo la direcci�n de las flechas verdes y usa las lineas blancas para usar los trazados escondidos, y procura evitar cruzar las lineas rojas, para no colisionar con un muro invisible ademas de perder la direcci�n correcta/Use the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/desaf-o-ruta-40-argentina-ss0/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-desaf-o-ruta-40-argentina-ss0.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/desaf-o-ruta-40-argentina-ss0/asw-desaf-o-ruta-40-argentina-ss0.rar",
+          "size": 152857423,
+          "sha256": "de6d4507b1f38772f802d8a1635a53d154509acd550c7d5c22a507dc69c816dc"
+        }
+      ],
+      "size": 370024708,
+      "inside": [
+        "rw_ruta40_ss0"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dakar-2025-ss2",
       "name": "Dakar 2025 SS2",
       "kind": "track",
