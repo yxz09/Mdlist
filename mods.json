@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-aventador-hellspec",
+      "name": "Lamborghini Aventador Hellspec",
+      "kind": "car",
+      "author": "D1ablO",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:54:58Z",
+      "line": "",
+      "description": "Lamborghini Aventador Hellspec😈 -Base mods : Kunos -Physics,tyres,Engine and drivetrain : D1ablO -Sound by :GABEIS300 -Base driver :Joao Simoes -new 3D parts ,Android Car ,etc...: D1ablO -New textures or reworked textures -android car integrated : Extra A , B : Door animation…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-hellspec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-aventador-hellspec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-hellspec/asw-lamborghini-aventador-hellspec.7z",
+          "size": 87070236,
+          "sha256": "e5f9ae7fbc1abe5bb4e4797c14413e212f70c8b9d284af2926918b6c2ebcca10"
+        }
+      ],
+      "size": 199220710,
+      "inside": [
+        "lamborghini_aventador_hellspec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "alfa-romeo-4c-hellspec-6-gear-h-pattern",
       "name": "Alfa Romeo 4C Hellspec (6 Gear H Pattern)",
       "kind": "car",
