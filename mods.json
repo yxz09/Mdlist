@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-tracker-tc2000",
+      "name": "Chevrolet Tracker TC2000",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:41:46Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Fix tyres.ini (.lut missing) Fix driver3d.ini (HIDE_OBJECT) Update ext_config.ini Add LODs Add CSP wipers La Chevrolet Tracker es un SUV fabricado por General Motors y comercializado bajo la marca Chevrolet. Actualmente se produce en Brasil y Argentina para el…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-tracker-tc2000/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-tracker-tc2000.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-tracker-tc2000/asw-chevrolet-tracker-tc2000.zip",
+          "size": 103237565,
+          "sha256": "28381d65e0c687e99b45fceaf491713834901583056d55716c644a09bbe5c7fb"
+        }
+      ],
+      "size": 316830102,
+      "inside": [
+        "suv_tc_2000_chevrolet_tracker"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-sls-amg-black-series-fakee",
       "name": "Mercedes-Benz SLS AMG Black Series fakee",
       "kind": "car",
@@ -20886,6 +20913,32 @@
       "size": 483230286,
       "inside": [
         "B-track-II"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "tor-gokartowy-szczecin",
+      "name": "Tor Gokartowy Szczecin",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:05:11Z",
+      "line": "track",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tor-gokartowy-szczecin/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-tor-gokartowy-szczecin.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tor-gokartowy-szczecin/asw-tor-gokartowy-szczecin.zip",
+          "size": 120480393,
+          "sha256": "8b98da7ae56e60460baedb5e64fc6bc530ab3c5d114092301ca8970b19407310"
+        }
+      ],
+      "size": 140227507,
+      "inside": [
+        "tor_gokartowy_szczecin"
       ],
       "needs_csp": true,
       "permission": "Yes",
