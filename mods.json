@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs6-c7-2",
+      "name": "Audi RS6 C7",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "0.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:02:49Z",
+      "line": "v0.1.1 by ACTK (Decrypted) Fix tyres.ini (RADIUS) Add COCKPIT_HR Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-c7-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs6-c7-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-c7-2/asw-audi-rs6-c7-2.zip",
+          "size": 74109704,
+          "sha256": "7c32d3239fef5f6816c9e143661465a2211b86a0d7f1d6c2c8ef1ef914bd6409"
+        }
+      ],
+      "size": 198828768,
+      "inside": [
+        "audi_rs6_c7_edit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-mx-5-time-attack-2001",
       "name": "Mazda MX-5 Time Attack 2001",
       "kind": "car",
