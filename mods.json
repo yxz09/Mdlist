@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-g63-amg",
+      "name": "Mercedes-Benz G63 AMG",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T15:37:23Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-g63-amg/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-g63-amg.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-g63-amg/asw-mercedes-benz-g63-amg.zip",
+          "size": 106385925,
+          "sha256": "376fa64488c95acb44280a146413bbf5eeceda4c748ef324333345eeed8949cb"
+        }
+      ],
+      "size": 187777548,
+      "inside": [
+        "mercedes_g63_amg"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs6-c8-6",
       "name": "Audi RS6 C8",
       "kind": "car",
