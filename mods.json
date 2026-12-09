@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "studio-showroom-grey",
+      "name": "Studio Showroom Grey",
+      "kind": "track",
+      "author": "UolterUait",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T04:41:40Z",
+      "line": "",
+      "description": "Simple Studio Showroom, but grey this time\n\nOnly has PIT spawns, up to 21 so use it in Practice or Track Day modes only\n\nIt's mainly made for a single car to take preview shots or photo showroom shots\n\nContains two different ext_configs: a bright one and a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/studio-showroom-grey/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-studio-showroom-grey.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/studio-showroom-grey/asw-studio-showroom-grey.zip",
+          "size": 53893796,
+          "sha256": "055f716aecaa825c805f485abf7ba728f384128b45db71abb4044b5bde1a8cf9"
+        }
+      ],
+      "size": 91096966,
+      "inside": [
+        "ult_studio_grey"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "moyka-mperfomance",
       "name": "Moyka MPERFOMANCE",
       "kind": "track",
