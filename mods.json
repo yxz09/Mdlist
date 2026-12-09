@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nnts-skid-pad-complex",
+      "name": "NNTS skid pad complex",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:45:26Z",
+      "line": "Skid pad complex by by @nnts @naokinakamuratechniquestudyy",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nnts-skid-pad-complex/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nnts_skid_pad_complex.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nnts-skid-pad-complex/asw-nnts_skid_pad_complex.rar",
+          "size": 153755962,
+          "sha256": "efa6b4c3f8f0a2f863682b416e6dca490090ddcaf95923cee1922794b8f0a136"
+        }
+      ],
+      "size": 445450046,
+      "inside": [
+        "nnts_skidpad_complex"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nnts-nigerian-bridge",
       "name": "nnts nigerian bridge",
       "kind": "track",
