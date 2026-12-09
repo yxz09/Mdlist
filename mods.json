@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-650s-2014",
+      "name": "McLaren 650s 2014",
+      "kind": "car",
+      "author": "Chilllby, Charging",
+      "version": "1.0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:12:13Z",
+      "line": "",
+      "description": "v1.0.2 by ACTK (Decrypted) Add LODs Add CSP wipers Add main_geometry.vao-patch The McLaren 650S is a British sports car designed and manufactured by British automobile manufacturer McLaren Automotive. It was announced in February 2014 as a new model, but based on the existing…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-650s-2014/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-650s-2014.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-650s-2014/asw-mclaren-650s-2014.zip",
+          "size": 329556125,
+          "sha256": "3ee7deaa217dc3ca75b12c956563b1414151f7e24e70b2f27863224bfaa2288e"
+        }
+      ],
+      "size": 463345596,
+      "inside": [
+        "chillby_mclaren_650s"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "hyundai-eon-1",
       "name": "Hyundai Eon",
       "kind": "car",
