@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "skoda-octavia-mk4-rs-bac-4real-1",
+      "name": "Skoda Octavia (MK4) RS B.A.C 4Real",
+      "kind": "car",
+      "author": "Stélian, 4REAL",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:52:38Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Fix tyres.in (.lut broken) Add LODs *****4REAL vehicles are exclusively authorized for use on official 4REAL© servers. Any attempt to modify these vehicles or use it on other servers is strictly forbidden *** *****JOIN THE #1 REALISTIC TRAFFIC SERVERS…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/skoda-octavia-mk4-rs-bac-4real-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "no_o4rs_4real.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/skoda-octavia-mk4-rs-bac-4real-1/no_o4rs_4real.zip",
+          "size": 232148982,
+          "sha256": "1186be64f99c95893a7d2c2c2a5d5a0b38d5e7406a120f9b296409a72a287603"
+        }
+      ],
+      "size": 337679123,
+      "inside": [
+        "no_o4rs_4real"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx-7-fd3s-manhattan",
       "name": "Mazda RX-7 [FD3S] Manhattan",
       "kind": "car",
