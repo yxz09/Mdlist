@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "torino-luteral-comahue",
+      "name": "Torino Luteral Comahue",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:12:35Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/torino-luteral-comahue/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-torino-luteral-comahue.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/torino-luteral-comahue/asw-torino-luteral-comahue.rar",
+          "size": 92124055,
+          "sha256": "d067268a6dfd9ab1fe70954cf2876a9a9772e71437e9597cf3aae1645128047d"
+        }
+      ],
+      "size": 354801516,
+      "inside": [
+        "Torino_Comahue_Lutteral"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-gt3-rs-1997-martini-racing",
       "name": "Porsche 911 GT3 RS 1997 Martini Racing",
       "kind": "car",
