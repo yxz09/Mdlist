@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "subaru-brz-2",
+      "name": "SUBARU BRZ",
+      "kind": "car",
+      "author": "Crooked",
+      "version": "1.0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:06:55Z",
+      "line": "",
+      "description": "v1.0.3 by ACTK (Decrypted) Fix double sided with LODs Update ext_config.ini with LODs Add LODs Add CSP wipers **PLEASE READ** The ADL ELite Pack is a professional competitive drifting pack that are meant to offer a realistic feeling from each chassis. Horsepower ranges from 870…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/subaru-brz-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-subaru-brz-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/subaru-brz-2/asw-subaru-brz-2.zip",
+          "size": 201615034,
+          "sha256": "47cc690fc6f73012f2e7f39e092c38e372f854ea642d02a905e23e65b359bcf7"
+        }
+      ],
+      "size": 426044329,
+      "inside": [
+        "adl_elite_brz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kawasaki-ninja-h2-2020-p-spec",
       "name": "Kawasaki Ninja H2 2020 | P Spec",
       "kind": "car",
