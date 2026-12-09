@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bangkok-drag-avenue-souped-up-2024-1",
+      "name": "Bangkok Drag Avenue - Souped Up 2024",
+      "kind": "track",
+      "author": "Hothead Rework, Armgarage",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:14:56Z",
+      "line": "",
+      "description": "This Track Is Compatible with Drag Mode\nสนามนี้เข้ากันได้กับโหมด Drag\n\nข้อมูล....\nบริษัท บางกอก แดรก อเวนิว จำกัด ตั้งอยู่บนพื้นที่ 60 ไร่ (96,000 ตารางเมตร) มีสนามแข่งขันความเร็วบนระยะทางสั้นที่มีมาตรฐานสูงสุดแห่งหนึ่งในเอเชีย สำหรับรถยนต์และจักรยานยนต์…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bangkok-drag-avenue-souped-up-2024-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-bangkok-drag-avenue-souped-up-2024-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bangkok-drag-avenue-souped-up-2024-1/asw-bangkok-drag-avenue-souped-up-2024-1.7z",
+          "size": 122918219,
+          "sha256": "4508983247624f9fa11ebd17082f6df68f4ff05bb7f60a6a7cf4bca5e2f71088"
+        }
+      ],
+      "size": 391503600,
+      "inside": [
+        "arm_bangkok_drag_avenue(1)"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sagano-gt4",
       "name": "Sagano GT4",
       "kind": "track",
