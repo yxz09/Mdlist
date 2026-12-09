@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "abarth-punto-evo-supersport-2",
+      "name": "Abarth Punto Evo Supersport",
+      "kind": "car",
+      "author": "Simaothekid, Akatsuki",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:39:14Z",
+      "line": "",
+      "description": "Original by Simaothekid Rework by Akatsuki All my mods and reworks available here: https://patreon.com/AC_Akatsuki?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink CSP required Animations ( EXTRA A,B,C,D ) - EXTRA_A - Foglights…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/abarth-punto-evo-supersport-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-abarth-punto-evo-supersport-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/abarth-punto-evo-supersport-2/asw-abarth-punto-evo-supersport-2.zip",
+          "size": 82158541,
+          "sha256": "0ca5f8fd1beb37bd37e16f06f99cd8fb30123f1e8a449c996f8d7b5172036c2a"
+        }
+      ],
+      "size": 383526648,
+      "inside": [
+        "akatsuki_abarth_punto_evo_supersport"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "wuling-cortez-2019-black-mamba",
       "name": "Wuling Cortez 2019 Black Mamba",
       "kind": "car",
