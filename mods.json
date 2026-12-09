@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mosler-mt900-r-2004",
+      "name": "Mosler MT900 R 2004",
+      "kind": "car",
+      "author": "F302,Peugeot905",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:01:12Z",
+      "line": "",
+      "description": "Engine: Chevy 5.7L V8 (restricted) 450 bhp @ 5700 rpm 425 lb-ft of torque @ 5000 rpm Weight: 1100 kg Transmission: 6-speed sequential Layout: Mid-Engined,rear-wheel drive",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mosler-mt900-r-2004/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mosler-mt900-r-2004.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mosler-mt900-r-2004/asw-mosler-mt900-r-2004.zip",
+          "size": 88274005,
+          "sha256": "1ccf8e79dc26e9b03a973ce0fe1f888c7156e31a01fe75f97f3f982cdc1f3aab"
+        }
+      ],
+      "size": 227452158,
+      "inside": [
+        "f302_mosler_mt900r"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-supercars-gen3-2026",
       "name": "Toyota Supra Supercars Gen3 2026",
       "kind": "car",
