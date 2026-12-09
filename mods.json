@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "malaga-street-circuit",
+      "name": "Malaga Street Circuit",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:08:53Z",
+      "line": "Made by CarlosUre24",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/malaga-street-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-malaga-street-circuit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/malaga-street-circuit/asw-malaga-street-circuit.zip",
+          "size": 624377889,
+          "sha256": "75f9ed4848448f9ec276738368ee829844fb03bb01d965f3f9648f55e9cdce84"
+        }
+      ],
+      "size": 1267375455,
+      "inside": [
+        "malaga_street_circuit_by_carlosure24"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "barcelona-2023-2",
       "name": "Barcelona 2023",
       "kind": "track",
