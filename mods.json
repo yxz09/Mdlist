@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-asco",
+      "name": "BMW M5 ASCO",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:39:50Z",
+      "line": "",
+      "description": "ADDITIONAL FEATURES: -EXTRA A: Air suspension + ASCO body kit + ASCO wheels -EXTRA B: Move plates into interior -EXTRA C: 2WD/4WD -EXTRA D: Change dashboard + remove head-up display -EXTRA E: Change interior ambient light -EXTRA F: Beacons -EXTRA G: Disable/Enable rear-axle…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-asco/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-asco.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-asco/asw-bmw-m5-asco.zip",
+          "size": 219880915,
+          "sha256": "b9cdf6589e14ae3bfe2a681de2033b1a6d113b0b385654235ddc03501cee8795"
+        }
+      ],
+      "size": 715447919,
+      "inside": [
+        "bmw_m5_g90_asco"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aston-martin-vantage-v12-tuned-1",
       "name": "Aston Martin Vantage V12 Tuned",
       "kind": "car",
