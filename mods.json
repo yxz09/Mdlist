@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "roller-coaster-circuit",
+      "name": "Roller Coaster Circuit",
+      "kind": "track",
+      "author": "Trecorsa",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T03:33:23Z",
+      "line": "",
+      "description": "A fictional version of US AIR's Rollercoaster section made into its own circuit. Enjoy!",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/roller-coaster-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-roller-coaster-circuit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/roller-coaster-circuit/asw-roller-coaster-circuit.zip",
+          "size": 122059987,
+          "sha256": "6e62818b33ce119a92d03b50902a42d53c0d5bee1f4518099e4a31111fd095a5"
+        }
+      ],
+      "size": 243653263,
+      "inside": [
+        "roller_coaster_circuit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fergdrifts-mountain-of-eden",
       "name": "FergDrifts Mountain of Eden",
       "kind": "track",
