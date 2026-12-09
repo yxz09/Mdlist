@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-sileighty-circuit-street",
+      "name": "Nissan Sileighty Circuit Street",
+      "kind": "car",
+      "author": "r_gruzk0v",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:38:27Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Update dds to BC3/DXT5 Add new LODs (all lights work) Nissan Sileighty Extra B: ↑↓ Antenna Credits: Base: Polyphony Digital (Gran Turismo 7) Convert: twrd Edit: r_gruzk0v Rasty Bumper: Night Runners MSPORTS Rear bumper, Side Skirts: Night Runners IKEYA Spoiler…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-sileighty-circuit-street/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-sileighty-circuit-street.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-sileighty-circuit-street/asw-nissan-sileighty-circuit-street.zip",
+          "size": 103092214,
+          "sha256": "b84917684ff41afd20948a8fc7197ea13c31d989f441354342939ed18e59add2"
+        }
+      ],
+      "size": 343720864,
+      "inside": [
+        "gruzkovgarage_nissan_sileighty_circuit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-nissan-r34",
       "name": "NISSAN R34 DCGP 13",
       "kind": "car",
