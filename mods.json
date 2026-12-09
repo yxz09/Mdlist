@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-camry-25-2015-tuned",
+      "name": "Toyota Camry 2.5 2015 Tuned",
+      "kind": "car",
+      "author": "WestLin",
+      "version": "2.35",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:51:19Z",
+      "line": "",
+      "description": "模型：模型网站 转模：WestLin 数据：Soybean Milk/Subie 特别感谢Soybean Milk Toyota Camry V55 ‘15 V2.35 Updata!!! Special thanks to Soybean Milk Credit: Model: Original Author Unknown. Body kit & Fix: CarX WorX Car Conversion : WestLin Physics: Soybean Milk./Subie Zhang Beta Testing: Subie Zhang…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-camry-25-2015-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-camry-25-2015-tuned.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-camry-25-2015-tuned/asw-toyota-camry-25-2015-tuned.7z",
+          "size": 32357488,
+          "sha256": "f3b370052adb99b55a1f7d49217b318ba7c13f8f827fb45fae074b1b2f012c4f"
+        }
+      ],
+      "size": 104161413,
+      "inside": [
+        "Toyota_Camrry2.5_2015"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-crown-victoria-neighbor",
       "name": "Ford Crown Victoria (Neighbor)",
       "kind": "car",
@@ -8768,6 +8795,32 @@
       "size": 393831327,
       "inside": [
         "audi_rs4_2006_b7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "bmw-m2-f87-cs-stage-3-mlz-1",
+      "name": "BMW M2 F87 CS Stage 3 | MLZ",
+      "kind": "car",
+      "author": "TakumiMLZ",
+      "version": "3.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:38:12Z",
+      "line": "v3.1.1 by ACTK (Decrypted) Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-f87-cs-stage-3-mlz-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-f87-cs-stage-3-mlz-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-f87-cs-stage-3-mlz-1/asw-bmw-m2-f87-cs-stage-3-mlz-1.zip",
+          "size": 303185681,
+          "sha256": "036bce38f13ca82ea5ae4eb2a5fc696da0056d27a2042953f3c0319ed7ce20fc"
+        }
+      ],
+      "size": 543426448,
+      "inside": [
+        "bmw_m2_cs_mlz"
       ],
       "needs_csp": true,
       "permission": "Yes",
