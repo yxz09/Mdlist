@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-corolla-levin-ae86-n2-trd",
+      "name": "Toyota Corolla Levin AE86 N2 TRD",
+      "kind": "car",
+      "author": "101 Creative, Gravetrap",
+      "version": "1.01",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:15:49Z",
+      "line": "",
+      "description": "The Toyota AE86 TRD N2 is the pinnacle of the \"Hachi-Roku\" as a factory-backed race car. While the standard AE86 is a cult classic for drifting and street use, the N2 specification was built specifically for the grueling N2 Cup a Japanese touring car series that demanded…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-corolla-levin-ae86-n2-trd/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-corolla-levin-ae86-n2-trd.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-corolla-levin-ae86-n2-trd/asw-toyota-corolla-levin-ae86-n2-trd.rar",
+          "size": 238043367,
+          "sha256": "6e1befe0304d5ae386b83d0876f73540fee1c5dbede346214a0a033d43cb6860"
+        }
+      ],
+      "size": 814479706,
+      "inside": [
+        "n2_corolla_toyota_2000"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-sf90-2020-blackwidow",
       "name": "Ferrari SF90 2020 BlackWidow",
       "kind": "car",
