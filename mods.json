@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ssg-bmw-e36-328i-winterbeater",
+      "name": "BMW E36 328i Winterbeater",
+      "kind": "car",
+      "author": "Street Style Garage",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:59:20Z",
+      "line": "",
+      "description": "BMW E36 328i N/A Extras: - Extra A: Front bumper remove - Extra B: Underglow INTERIOR - Vertex Seats - Gutted interior - Fully reworked materials/shaders by INSOLIVION - CSP Config by INSOLIVION - ANDROID AUTO by TGEE (Youtube, Spotify, Radio, Camera) - Ambient lightning…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ssg-bmw-e36-328i-winterbeater/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ssg-bmw-e36-328i-winterbeater.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ssg-bmw-e36-328i-winterbeater/asw-ssg-bmw-e36-328i-winterbeater.zip",
+          "size": 59442818,
+          "sha256": "634eacf4455517e034c80bb850d6a393f00490fbaf2999d6e768b7fa190fcea6"
+        }
+      ],
+      "size": 137100745,
+      "inside": [
+        "ssg_bmw_e36_328i_winterbeater"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lada-niva-t2",
       "name": "Lada NIVA T2",
       "kind": "car",
