@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-type-r-fd2-spoon-super-taikyu-1",
+      "name": "Honda Civic Type R FD2  Spoon Super Taikyu",
+      "kind": "car",
+      "author": "101 Creative",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:56:56Z",
+      "line": "",
+      "description": "The Spoon Sports FD2 Honda Civic Type R is one of the most revered iterations of the FD2 chassis, representing the pinnacle of Spoon's \"balance over brute force\" philosophy. While there are several versions (including a wild turbocharged Time Attack car), the Super Taikyu…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-fd2-spoon-super-taikyu-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "civic_type_fd2_r_spoon.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-fd2-spoon-super-taikyu-1/civic_type_fd2_r_spoon.zip",
+          "size": 59141989,
+          "sha256": "24439781fde5fdd651947aa6c38b225bbec4e4cd53f7bddf92c1e386618163cd"
+        }
+      ],
+      "size": 114731785,
+      "inside": [
+        "civic_type_fd2_r_spoon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-panamera-turbo-techart-3",
       "name": "Porsche Panamera Turbo Techart",
       "kind": "car",
