@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "3-sisters-26",
+      "name": "3 Sisters 26",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T04:45:17Z",
+      "line": "3 Sisters 26",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/3-sisters-26/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-3-sisters-26.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/3-sisters-26/asw-3-sisters-26.zip",
+          "size": 121768320,
+          "sha256": "1162045140fad4c62c021da38863f8a551945a3836d08cee69ea1fc618c4049a"
+        }
+      ],
+      "size": 241154445,
+      "inside": [
+        "3_sisters_26"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "studio-showroom-grey",
       "name": "Studio Showroom Grey",
       "kind": "track",
