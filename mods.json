@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "gt2-rs",
+      "name": "Porsche 911 GT2 RS Cosworth",
+      "kind": "car",
+      "author": "𝖈𝖔𝖘𝖜𝖔𝖗𝖙𝖍",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:46:58Z",
+      "line": "",
+      "description": "𝖓𝖔 𝖉𝖊𝖏𝖊𝖘 𝖖𝖚𝖊 𝖙𝖊 𝖈𝖆𝖒𝖇𝖎𝖊𝖓 𝖈𝖔𝖘𝖜𝖔𝖗𝖙𝖍 GT2 RS extras: extraA air down extraB air up extraC change rim extraD change rear bumper extraE change spoiler extraF details color/carbon extraG stickers on/off base model= unknown edit= xi.th sound= GabelS300",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gt2-rs/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-gt2-rs.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gt2-rs/asw-gt2-rs.7z",
+          "size": 164782502,
+          "sha256": "b68c8d59e4f165115393fa39b8ccebbb30edbebfdc7ee4d50560c763af109b7c"
+        }
+      ],
+      "size": 352486934,
+      "inside": [
+        "cosworth_porsche_gt2_rs"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-viper-gts-2001-fireblade",
       "name": "Dodge Viper GTS 2001 Fireblade",
       "kind": "car",
