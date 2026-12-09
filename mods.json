@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-gt2-rs-trackday",
+      "name": "Porsche 911 GT2 RS Trackday",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:36:49Z",
+      "line": "Porsche 911 GT2 RS Trackday.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt2-rs-trackday/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-gt2-rs-trackday.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt2-rs-trackday/asw-porsche-911-gt2-rs-trackday.7z",
+          "size": 130165208,
+          "sha256": "c6d8cf9946d02ee22b36c451eb8cfd059f3e421d09752ade2dcde61905bc949f"
+        }
+      ],
+      "size": 225385808,
+      "inside": [
+        "porsche_911_gt2_2018_trackday"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dallara-stradale-x-onvisu-society",
       "name": "Dallara Stradale-X | OnVisu! Society",
       "kind": "car",
