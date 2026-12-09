@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-spec-r-aero-s15-3",
+      "name": "Nissan SILVIA spec-R AERO (S15)",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:40:26Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-spec-r-aero-s15-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-spec-r-aero-s15-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-spec-r-aero-s15-3/asw-nissan-silvia-spec-r-aero-s15-3.zip",
+          "size": 80130696,
+          "sha256": "1917ba77e6889c0ec77d6206fb83cc3b3dfd684222532a6f8e12c8db564a6aaa"
+        }
+      ],
+      "size": 408372236,
+      "inside": [
+        "nissan_s15_specr"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-f80-7",
       "name": "BMW M3 F80",
       "kind": "car",
@@ -19553,32 +19579,6 @@
       "size": 110784153,
       "inside": [
         "Cupecita_Chevrolet_Tarducci"
-      ],
-      "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "cupecita-chevrolet-de-malnatti-1",
-      "name": "Cupecita Chevrolet de Malnatti",
-      "kind": "car",
-      "author": "Irgam",
-      "version": "3",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:35:05Z",
-      "line": ".",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/cupecita-chevrolet-de-malnatti-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-cupecita-chevrolet-de-malnatti-1.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/cupecita-chevrolet-de-malnatti-1/asw-cupecita-chevrolet-de-malnatti-1.rar",
-          "size": 41234727,
-          "sha256": "67e2bdaf75ce913ef0562bc14808c03881b7a0c1768b2a97f037a6adfda4b505"
-        }
-      ],
-      "size": 76608534,
-      "inside": [
-        "Cupecita_Chevrolet_Malnatti"
       ],
       "needs_csp": false,
       "permission": "Yes",
