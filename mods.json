@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "hyundai-i20-rally1-2022-gravel-1",
+      "name": "Hyundai I20 Rally1 2022 Gravel",
+      "kind": "car",
+      "author": "AssettoCorsaMods",
+      "version": "v1.0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:49:06Z",
+      "line": "",
+      "description": "v1.0.3 by ACTK (Decrypted) Fix mirrors Fix tyres.ini (.lut missing) Add LODs Add ksWindscreen Add CSP wipers Si te gustan mis trabajos y quieres donar algo para un cafe, se agradece! Link paypal: paypal.me/assettocorsamods Link instragram…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hyundai-i20-rally1-2022-gravel-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hyundai-i20-rally1-2022-gravel-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hyundai-i20-rally1-2022-gravel-1/asw-hyundai-i20-rally1-2022-gravel-1.zip",
+          "size": 92083673,
+          "sha256": "ece3a7260c595dc4a53b6e5a3406a73f0e235b3a90336a5e0b894b10db1d5bb1"
+        }
+      ],
+      "size": 370119534,
+      "inside": [
+        "acme_hyundai_i20_rally1_22_gravel"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-puma-rally1-2022-gravel-1",
       "name": "Ford Puma Rally1 2022 Gravel",
       "kind": "car",
@@ -26182,33 +26209,6 @@
       "size": 385456669,
       "inside": [
         "bk_holden_hdt_commodore_vk_85_burnout_zEdit"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "ford-falcon-ba-xr6-turbo-zeditt",
-      "name": "Ford Falcon BA XR6 Turbo zEditt",
-      "kind": "car",
-      "author": "RJE",
-      "version": "v1.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:35:24Z",
-      "line": "",
-      "description": "AC Content Manager / CSP Features: (assign buttons for features to work) - working wipers - blinkers - hazard lights - number plate light - Sat Nav GPS",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-falcon-ba-xr6-turbo-zeditt/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-ford-falcon-ba-xr6-turbo-zeditt.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-falcon-ba-xr6-turbo-zeditt/asw-ford-falcon-ba-xr6-turbo-zeditt.zip",
-          "size": 100213666,
-          "sha256": "d6f79a7d6c04bcdf209af6ad1ef6619dbbc65a2f537c62f6e957cd2f854796b6"
-        }
-      ],
-      "size": 442254189,
-      "inside": [
-        "ford_falcon_ba_xr6_turbo_zEditt"
       ],
       "needs_csp": true,
       "permission": "Yes",
