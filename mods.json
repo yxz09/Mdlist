@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "rumi-junior-125cc",
+      "name": "Rumi Junior 125cc",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:38:10Z",
+      "line": "",
+      "description": "Rumi Junior 125 (1959) La Junior fue la moto de competición de 125 cc de la fábrica italiana Rumi, de Bergamo, producida entre 1955 y 1959 en apenas unas 300 unidades. Su motor era un bicilíndrico horizontal de dos tiempos de 124,6 cc, refrigerado por aire, con dos carburadores…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rumi-junior-125cc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rumi-junior-125cc.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rumi-junior-125cc/asw-rumi-junior-125cc.rar",
+          "size": 77019535,
+          "sha256": "a8136d38cbde9edced4d85548a6c05cffa305ba5aa8f78d7012569aace6540b1"
+        }
+      ],
+      "size": 337135041,
+      "inside": [
+        "Rumi_Jrs_125"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "grand-prix-2000-mp415",
       "name": "Grand Prix 2000 MP4/15",
       "kind": "car",
