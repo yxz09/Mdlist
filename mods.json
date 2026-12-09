@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "afc-lighty",
+      "name": "AFC Lighty",
+      "kind": "track",
+      "author": "Arif Furkan Çakmak, -afc, hanmastein",
+      "version": "v1.2 hotfix",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:03:16Z",
+      "line": "",
+      "description": "AFC Lighty is a showroom, converted from sketchfab hotfix contact on discord : afcmods#0842",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/afc-lighty/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-afc-lighty.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/afc-lighty/asw-afc-lighty.rar",
+          "size": 10563706,
+          "sha256": "8e8d8a307566b8f520357eba0438354adb5b5a408a93bd09ecc796da7f1cf0fd"
+        }
+      ],
+      "size": 10864183,
+      "inside": [
+        "afc_lighty"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "adams-bridge",
       "name": "Adams Bridge",
       "kind": "track",
