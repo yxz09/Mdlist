@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "graveyard",
+      "name": "Graveyard",
+      "kind": "track",
+      "author": "Beast",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:37:07Z",
+      "line": "",
+      "description": "This content belongs to beast patron, have fun!\n\nhttps://www.patreon.com/beastyboost\n\nhttps://discord.gg/ehrAUnxVxp",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/graveyard/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-graveyard.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/graveyard/asw-graveyard.zip",
+          "size": 157729729,
+          "sha256": "012b4eefba1b7f6a31777e167da2c388fcbc6c7d59fd886eb2c4d07af844f3eb"
+        }
+      ],
+      "size": 196265897,
+      "inside": [
+        "bst_graveyard"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cgm-gran-turismo-cafe",
       "name": "CGM | Gran Turismo Café",
       "kind": "track",
