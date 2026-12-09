@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "infinite-azure-ver-10",
+      "name": "Infinite Azure Ver 1.0",
+      "kind": "track",
+      "author": "KZ3N",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:59:44Z",
+      "line": "",
+      "description": "This map was a recreation of the Infinite Azure level from tekken, this is my first track mod so the qualit may not be so great. creadits to Soyo, TMCharly, Quy Quy for helping and assisting me with the mod. feel free to contact me for feedback and problems with mod. it is…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/infinite-azure-ver-10/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-infinite-azure-ver-10.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/infinite-azure-ver-10/asw-infinite-azure-ver-10.rar",
+          "size": 21154236,
+          "sha256": "0cee6b3663469cf31a60967dfd662cbffbf8d830f8213914abc97f86502e2eba"
+        }
+      ],
+      "size": 32276160,
+      "inside": [
+        "kzn_infinite_azure_ver_1.0"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "acc-showroom",
       "name": "ACC Showroom",
       "kind": "track",
