@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "photo-lm-car-detail-showroom",
+      "name": "(Photo) LM - Car Detail Showroom",
+      "kind": "track",
+      "author": "MacedoSTI",
+      "version": "photo",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:27:16Z",
+      "line": "https://www.patreon.com/MacedoSTI https://discord.gg/2N5KThWw7F",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/photo-lm-car-detail-showroom/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-photo-lm-car-detail-showroom.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/photo-lm-car-detail-showroom/asw-photo-lm-car-detail-showroom.zip",
+          "size": 85502009,
+          "sha256": "a7b1af545ec162664333e1c72ad801120be86d64bd1abfc082de1bd44da2ca9e"
+        }
+      ],
+      "size": 178515390,
+      "inside": [
+        "lm_cardet_showroom"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "meihan-c-course",
       "name": "Meihan C course",
       "kind": "track",
