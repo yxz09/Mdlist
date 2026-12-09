@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "desaf-o-ruta-40-argentina-ss6",
+      "name": "Desafió Ruta 40 Argentina SS6",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T05:55:33Z",
+      "line": "",
+      "description": "Usa el minimapa para poder orientarse, siguiendo la direcci�n de las flechas verdes y usa las lineas blancas para usar los trazados escondidos, y procura evitar cruzar las lineas rojas, para no colisionar con un muro invisible ademas de perder la direcci�n correcta/Use the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/desaf-o-ruta-40-argentina-ss6/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-desaf-o-ruta-40-argentina-ss6.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/desaf-o-ruta-40-argentina-ss6/asw-desaf-o-ruta-40-argentina-ss6.rar",
+          "size": 190172273,
+          "sha256": "fef5e2a4c925db8e13128b3f5d1d8bc316eab9b2745eaa85e1b73e47b3bd16a4"
+        }
+      ],
+      "size": 425122384,
+      "inside": [
+        "rw_ruta40_ss6"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dakar-2025-ss5",
       "name": "Dakar 2025 SS5",
       "kind": "track",
