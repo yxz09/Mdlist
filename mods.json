@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-e30-drift-500ch",
+      "name": "BMW M3 E30 Drift 500ch",
+      "kind": "car",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:51:34Z",
+      "line": "",
+      "description": "The Drift tuned version of E30 series is based on a stripped M3 E30 with an engine and grearbox swap from an E46 M3. The engine is capable of more than 340bhp but adds weight at the front. A completely locked rear diff, high duty coilover springs, bigger antiroll bars and lot's…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e30-drift-500ch/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-e30-drift-500ch.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e30-drift-500ch/asw-bmw-m3-e30-drift-500ch.zip",
+          "size": 70272261,
+          "sha256": "8eb8c5154e6652814cc00290c4889ae2fb1791e96f6ef967f46e9142f34f178d"
+        }
+      ],
+      "size": 144707963,
+      "inside": [
+        "bmw_m3_e30_drift_500ch"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pagani-zonda-cinque-2009-lhd-hypercar",
       "name": "Pagani Zonda Cinque 2009 LHD Hypercar",
       "kind": "car",
