@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "zanella-ceccato-100cc",
+      "name": "Zanella Ceccato 100cc",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:20:00Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Zanella 100 cc de competición (Zanella Ceccato) La primera moto que Zanella fabricó en Argentina fue la Ceccato de 100 cc, lanzada en 1957 con licencia de la marca italiana: un…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zanella-ceccato-100cc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-zanella-ceccato-100cc.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zanella-ceccato-100cc/asw-zanella-ceccato-100cc.rar",
+          "size": 257521940,
+          "sha256": "3fdeec6c347e7f85f8c61471a5d009ddcc23df815a41595d7b31cd2937ce1529"
+        }
+      ],
+      "size": 606621170,
+      "inside": [
+        "Zanella_Ceccato_100"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-f1-75-carlos-sainz",
       "name": "Ferrari F1-75 Carlos Sainz",
       "kind": "car",
