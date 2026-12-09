@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "esda-panama-summer-open",
+      "name": "Panama Summer Open ESDA",
+      "kind": "track",
+      "author": "phanatiik",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T06:51:27Z",
+      "line": "Assetto Corsa track — Unknown, Panama | N/A | 50 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/esda-panama-summer-open/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-esda-panama-summer-open.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/esda-panama-summer-open/asw-esda-panama-summer-open.zip",
+          "size": 798221243,
+          "sha256": "3ede282768bfb45b26e30d9eb9f4b67a802728927d3555d5d1e821ad1d5977c2"
+        }
+      ],
+      "size": 1203710990,
+      "inside": [
+        "ESDA Panama Summer Open 2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "denmark-by-4r-border-control-v13",
       "name": "DENMARK - Border Control v.1.3",
       "kind": "track",
