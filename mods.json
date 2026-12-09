@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gt86-rocket-bunny-v3-hellspec",
+      "name": "TOYOTA GT86 Rocket Bunny V3 Hellspec",
+      "kind": "car",
+      "author": "D1ablO",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:55:51Z",
+      "line": "",
+      "description": "TOYOTA GT86 Rocket Bunny V3 Hellspec 😈 -Base model: unknow -Physics , engine with adjustable turbo :D1ablO -Tyres :D1ablO -new 3d parts and new textures or reworked textures Steering wheel, exhaust ,rpm indicator,etc...: D1ablO -Base driver :Joao Simoes -Android car integrated…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gt86-rocket-bunny-v3-hellspec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gt86-rocket-bunny-v3-hellspec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gt86-rocket-bunny-v3-hellspec/asw-toyota-gt86-rocket-bunny-v3-hellspec.7z",
+          "size": 200036655,
+          "sha256": "10df386c2ee4068a2615a641fed3b1f1682f548066d1b2cb57440acc003025ab"
+        }
+      ],
+      "size": 559356435,
+      "inside": [
+        "toyota_gt86_rbv3_hellspec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-aventador-hellspec",
       "name": "Lamborghini Aventador Hellspec",
       "kind": "car",
