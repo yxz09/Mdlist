@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "s2000",
+      "name": "Honda S2000 𝖈𝖔𝖘𝖜𝖔𝖗𝖙𝖍",
+      "kind": "car",
+      "author": "𝖈𝖔𝖘𝖜𝖔𝖗𝖙𝖍",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:55:36Z",
+      "line": "",
+      "description": "𝖓𝖔 𝖉𝖊𝖏𝖊𝖘 𝖖𝖚𝖊 𝖙𝖊 𝖈𝖆𝖒𝖇𝖎𝖊𝖓 𝖈𝖔𝖘𝖜𝖔𝖗𝖙𝖍 S2000 extras: extraA air down extraB air up extraC change rim extraD roof on/off extraE fog lights on/off (front/rear) extraF rear flash on/off base model= unknown edit= xi.th https://discord.gg/BT2sn2Vcrw",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/s2000/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-s2000.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/s2000/asw-s2000.7z",
+          "size": 210681513,
+          "sha256": "443da3c72fadc55da0e3e0378e74f3f5e3f1355712badd167a9751c42fa7e33a"
+        }
+      ],
+      "size": 400790319,
+      "inside": [
+        "cosworth_honda_s2000"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-competition-m3-g80-2023",
       "name": "BMW M3 Competition M3 G80 2023",
       "kind": "car",
@@ -26526,6 +26553,32 @@
       "size": 756883749,
       "inside": [
         "cielo_vista"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "detroit-street-circuit-1985-1",
+      "name": "Detroit Street Circuit 1985",
+      "kind": "track",
+      "author": "shin956, dmarques, Carrera.4, AC",
+      "version": "1.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:24:04Z",
+      "line": "1985 Detroit Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1985-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-detroit-street-circuit-1985-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1985-1/asw-detroit-street-circuit-1985-1.zip",
+          "size": 54396158,
+          "sha256": "20d18f0b9f95234f2e8948aeb8185cff27dbbbd513aeb83ac4f277dbcf79bab2"
+        }
+      ],
+      "size": 160882029,
+      "inside": [
+        "detroit_1985"
       ],
       "needs_csp": true,
       "permission": "Yes",
