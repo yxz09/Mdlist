@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-urus-performante-no-hesi-realistic-1",
+      "name": "Lamborghini Urus Performante | No Hesi Realistic",
+      "kind": "car",
+      "author": "TimTheSpy, No Hesi, Hugo",
+      "version": "5.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:59:23Z",
+      "line": "",
+      "description": "v5.0.1 by ACTK (Decrypted and Unlocked) Model by Timthespy, integrated by Hugo_acmodding, with Realistic Physics by Ini-F. Lamborghini Urus Performante VLCT | No Hesi Realistic The Urus Performante VLCT feels like a supercar in disguise. Ini-F’s Realistic Physics capture its…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-urus-performante-no-hesi-realistic-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-urus-performante-no-hesi-realistic-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-urus-performante-no-hesi-realistic-1/asw-lamborghini-urus-performante-no-hesi-realistic-1.zip",
+          "size": 116302697,
+          "sha256": "214d4e2a127438332ba65ab356740d2244d99e71a0c1708eee2e41770f6aac93"
+        }
+      ],
+      "size": 247406615,
+      "inside": [
+        "nohesi_realistic_lamborghini_urus_performante_vlct"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-camaro-zl1-1le-redd",
       "name": "Chevrolet Camaro ZL1 1LE | Redd",
       "kind": "car",
