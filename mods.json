@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "alpine-alpenglow-hy6",
+      "name": "Alpine Alpenglow HY6",
+      "kind": "car",
+      "author": "Stélian, OnVisu! Society",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:19:53Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add COCKPIT_HR Add LODs Add data to data.acd EXTRAS Extra A : Driver door Extra B : Passenger door Base : TCM Conversion : Stélian Textures : VikingFreakZ 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/alpine-alpenglow-hy6/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-alpine-alpenglow-hy6.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/alpine-alpenglow-hy6/asw-alpine-alpenglow-hy6.zip",
+          "size": 139828432,
+          "sha256": "b0a44d0f54d4c196dec6d9c81d329878dc3ececa4ce51f33b42d8ef401cb4c96"
+        }
+      ],
+      "size": 265828266,
+      "inside": [
+        "onvisu_alpenglow_hy6"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mitsubishi-lancer-evo-8-1994-time-attack",
       "name": "Mitsubishi Lancer EVO 8 1994 Time Attack",
       "kind": "car",
