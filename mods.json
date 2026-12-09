@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "shelby-supersnake",
+      "name": "Shelby SuperSnake",
+      "kind": "car",
+      "author": "PowerSlide",
+      "version": "2.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:56:08Z",
+      "line": "",
+      "description": "Over five decades after the first Shelby Super Snake rolled out of Shelby American, the all-new 2019 is once again leaving the performance world “snake-bit.” Powered by an 825 horsepower supercharged Ford 5.0L V8, the Super Snake launches from 0-60 in 3.5 seconds. With new…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/shelby-supersnake/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-shelby-supersnake.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/shelby-supersnake/asw-shelby-supersnake.zip",
+          "size": 124015097,
+          "sha256": "10ea14f751b27243b0addb1c8b5ec132b3bf0468c17b3e458e7859599f20fca4"
+        }
+      ],
+      "size": 306750708,
+      "inside": [
+        "shelby_supersnake_pwr"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-corvette-c6-z06-nhs",
       "name": "Chevrolet Corvette C6 Z06 NHS",
       "kind": "car",
@@ -25644,6 +25671,32 @@
       "size": 1646394122,
       "inside": [
         "2026_nascar_mustang"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "chevrolet-camaro-nascar-cup-series",
+      "name": "Chevrolet Camaro NASCAR Cup Series",
+      "kind": "car",
+      "author": "Loganmanex",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:56:21Z",
+      "line": "v1.0.1 by ACTK Add COCKPIT_HR Add LODs Add main_geometry.vao-patch",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-nascar-cup-series/screenshot.jpg",
+      "files": [
+        {
+          "name": "2026_nascar_camaro.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-nascar-cup-series/2026_nascar_camaro.zip",
+          "size": 360833983,
+          "sha256": "717593adb7f4846ca77accb8d79178959eca69b549d641ed28eeb32146b61bd3"
+        }
+      ],
+      "size": 1672329558,
+      "inside": [
+        "2026_nascar_camaro"
       ],
       "needs_csp": true,
       "permission": "Yes",
