@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lexus-is-f302-racing-2008",
+      "name": "Lexus IS F302 Racing 2008",
+      "kind": "car",
+      "author": "Caleb",
+      "version": "1.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:08:08Z",
+      "line": "v1.2",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-is-f302-racing-2008/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-is-f302-racing-2008.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-is-f302-racing-2008/asw-lexus-is-f302-racing-2008.7z",
+          "size": 62485719,
+          "sha256": "8b4fa663c88551c0c52725ee7f1bb936b4cd71a836bdb2f6917d876fe6722984"
+        }
+      ],
+      "size": 124106977,
+      "inside": [
+        "lexus_is_racing_2008"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-908-k",
       "name": "Porsche 908 K",
       "kind": "car",
