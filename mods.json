@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-3100-57-4",
+      "name": "Chevrolet 3100 ´57",
+      "kind": "car",
+      "author": "Glenn Cooke, Irgam",
+      "version": "3.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:20:38Z",
+      "line": "Esta version contiene una fisica mas realista.que se condice con la epoca",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-3100-57-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "b805dd00a0b8735d8aec7881a310dd27.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-3100-57-4/b805dd00a0b8735d8aec7881a310dd27.rar",
+          "size": 87781193,
+          "sha256": "0b209cab3773803e54001ec4e5a85fc3fb11251c904af429a7d25a6d393873cc"
+        }
+      ],
+      "size": 266639219,
+      "inside": [
+        "687_Bros_Chevy_3100_1957_Pickup"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ika-estanciera-1",
       "name": "IKA Estanciera",
       "kind": "car",
