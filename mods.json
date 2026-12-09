@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "roc-canarias",
+      "name": "ROC Canarias",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T05:10:29Z",
+      "line": "Assetto Corsa track — ROC, Spain | N/A | 20 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/roc-canarias/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-roc-canarias.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/roc-canarias/asw-roc-canarias.rar",
+          "size": 118552792,
+          "sha256": "77d993b7d0016b00f339814b753a0e4276bbfed5c38e359d2eca1e2535639e60"
+        }
+      ],
+      "size": 227643398,
+      "inside": [
+        "rw_roc_canarias"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "extrem-e-arabia",
       "name": "extrem-e Arabia",
       "kind": "track",
