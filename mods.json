@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-cls-63s-amg-4",
+      "name": "Mercedes-Benz CLS 63S AMG",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T14:02:24Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cls-63s-amg-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-cls-63s-amg-4.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cls-63s-amg-4/asw-mercedes-benz-cls-63s-amg-4.zip",
+          "size": 162056924,
+          "sha256": "a451011582602153efb677614ff438a227423bb4b244edcf86590982b9a813ba"
+        }
+      ],
+      "size": 442212716,
+      "inside": [
+        "mercedes_cls63s_amg"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s14-spec",
       "name": "Nissan Silvia S14 Spec",
       "kind": "car",
