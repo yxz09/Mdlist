@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ironbark-raceway",
+      "name": "Ironbark Raceway",
+      "kind": "track",
+      "author": "Tory",
+      "version": "0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:09:48Z",
+      "line": "",
+      "description": "Ironbark Raceway is a premier Australian motor racing complex nestled in the rugged countryside outside Dubbo, New South Wales. Designed to FIA Grade 1 standards, this world-class circuit blends the high-speed aero demands of modern Formula 1 with the aggressive, close-quarters…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ironbark-raceway/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-ironbark-raceway.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ironbark-raceway/asw-ironbark-raceway.zip",
+          "size": 95884230,
+          "sha256": "1b23a2e0d3bb49611d68eb4111a34be812752af2d37c25bcaa637fdab164a96f"
+        }
+      ],
+      "size": 163365453,
+      "inside": [
+        "Ironbark_Raceway"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bristol-motor-speedway-dirt-1",
       "name": "Bristol Motor Speedway (Dirt)",
       "kind": "track",
