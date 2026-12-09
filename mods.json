@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "aiopods-chevrolet-chevette",
+      "name": "Chevrolet Chevette - AiO.Pods",
+      "kind": "car",
+      "author": "Podcast Primate",
+      "version": "0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T16:55:46Z",
+      "line": "",
+      "description": "Truly All In One Car 5 Physics and Multiple Tire Choices In Setup Menu. Run any Car w/ Any Physics You Want! - VDC - Gravy Garage - Deathwish Garage - Arch - Pod's Mods Engine Tune Options - 300whp - 500whp - 1000whp SSOFFICIALLY",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-chevette/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aiopods-chevrolet-chevette.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-chevette/asw-aiopods-chevrolet-chevette.7z",
+          "size": 35483406,
+          "sha256": "f298a3917d26558b35d94bbd43f15e1bf2912facb1ba2619749fd9eeb4b76ef9"
+        }
+      ],
+      "size": 100165121,
+      "inside": [
+        "+Pods.AIO+Chevy Chevette Stage 4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "stock-car-cup-2026-camry-st",
       "name": "Toyota Camry ST Stock Car Cup 2026",
       "kind": "car",
@@ -17186,32 +17213,6 @@
         "lake_afton"
       ],
       "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "lake-como-reverse",
-      "name": "Lake Como Reverse",
-      "kind": "track",
-      "author": "shin956",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T12:24:28Z",
-      "line": "Fictional Street Circuit",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/lake-como-reverse/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-lake-como-reverse.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/lake-como-reverse/asw-lake-como-reverse.zip",
-          "size": 70491766,
-          "sha256": "18afc160638a8cd4b4af3ebe3e10eabc4bc8fa3cc0d24df366813e23b1cd8ded"
-        }
-      ],
-      "size": 149012409,
-      "inside": [
-        "lake_como"
-      ],
-      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
