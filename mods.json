@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-competition-g82-coupe-m-performance-stage-3-by-amed-perf",
+      "name": "BMW M4 Competition G82 Coupe M-Performance STAGE 3+ BY AMED PERF",
+      "kind": "car",
+      "author": "Adriaan Suy",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:47:08Z",
+      "line": "",
+      "description": "Extraordinary sporting prowess marks out the character of the new BMW M3 Sedan and new BMW M4 Coupé in all their variants. BMW M Performance Parts – available immediately from launch – provide additional options for fine-tuning the intense driving experience and dynamic aura of…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-competition-g82-coupe-m-performance-stage-3-by-amed-perf/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-competition-g82-coupe-m-performance-stage-3-by-amed-perf.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-competition-g82-coupe-m-performance-stage-3-by-amed-perf/asw-bmw-m4-competition-g82-coupe-m-performance-stage-3-by-amed-perf.rar",
+          "size": 127585318,
+          "sha256": "448645c92a81b38c80cbd4f7ab4079f28b4a3e1e03478cbfd1a4005f78984e9d"
+        }
+      ],
+      "size": 345193828,
+      "inside": [
+        "as_bmw_m4_competition_g82_m_STAGE_3+_BY_AMED_PERF_"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "giulietta-qv-launch-edition-2014-1",
       "name": "Giulietta QV Launch Edition 2014",
       "kind": "car",
