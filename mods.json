@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-type-r-ek9-k20-swapped-hhrc-tuned-1",
+      "name": "Honda Civic Type R EK9 K20 Swapped HHRC Tuned",
+      "kind": "car",
+      "author": "Hell.Hound.Racing.Clan_HHRC",
+      "version": "V1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:02:04Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs Base Model Original Credits: Polyphony Digital GT7, Seb/Amy INSTAGRAM: https://www.instagram.com/hell.hound.racing.clan_hhrc?igsh=dzczbzV6d3ZhMm05&utm_source=qr DISCORD: https://discord.gg/bte2HCzg…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-ek9-k20-swapped-hhrc-tuned-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-type-r-ek9-k20-swapped-hhrc-tuned-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-ek9-k20-swapped-hhrc-tuned-1/asw-honda-civic-type-r-ek9-k20-swapped-hhrc-tuned-1.zip",
+          "size": 197946881,
+          "sha256": "309a0c739fceef83394fe656199c45ff6089a967517981141297a4d81d9917e2"
+        }
+      ],
+      "size": 425240657,
+      "inside": [
+        "hhrc_honda_ek9_typer"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mosler-mt900-r-2004",
       "name": "Mosler MT900 R 2004",
       "kind": "car",
@@ -21797,6 +21824,33 @@
       "size": 236188709,
       "inside": [
         "dczsandstorm"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "wada-uphill",
+      "name": "Wada uphill",
+      "kind": "track",
+      "author": "Nihon Drift Project",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:51:03Z",
+      "line": "",
+      "description": "Yamanashi Prefectural Road 104, which connects the city of Kofu with the mountain villages.\nIt’s a pretty scenic spot with a view of the city.\nStreet drifters used to gather here sometime in the early ’90s.\n\nModeling: Minto\n\nTesting: Menifuro, Tsukiyori…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/wada-uphill/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-wada-uphill.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/wada-uphill/asw-wada-uphill.zip",
+          "size": 122490022,
+          "sha256": "c4a585ac13402193b2110d319e4d26eb327a2af2692862009d4f026a178f1fef"
+        }
+      ],
+      "size": 133252921,
+      "inside": [
+        "ndp_wada"
       ],
       "needs_csp": true,
       "permission": "Yes",
