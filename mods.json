@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s14-kouki-d-max-1",
+      "name": "Nissan Silvia S14 Kouki D-MAX",
+      "kind": "car",
+      "author": "PowerSlide",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:14:40Z",
+      "line": "SR20DE",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-kouki-d-max-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s14-kouki-d-max-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-kouki-d-max-1/asw-nissan-silvia-s14-kouki-d-max-1.zip",
+          "size": 57357984,
+          "sha256": "90016c4555eb0ebc2df5d86496f6e4a7df6ff22b1ab179e1287861a2197ad6d2"
+        }
+      ],
+      "size": 164340249,
+      "inside": [
+        "pws_nissan_silvia_s14_street"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lada-2106-2",
       "name": "Lada 2106 Drift",
       "kind": "car",
@@ -10668,6 +10694,32 @@
       "size": 46013537,
       "inside": [
         "fb_hdri4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "fb-hdri-1",
+      "name": "FB HDRI 1",
+      "kind": "track",
+      "author": "FB Studio",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T03:25:47Z",
+      "line": "HDRI Berlin Photoscape",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fb-hdri-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-1/asw-fb-hdri-1.7z",
+          "size": 11198159,
+          "sha256": "795e9fafe47cc7d980015f3c600a7a5ff6d7a523d8367057db1318faab374101"
+        }
+      ],
+      "size": 46451437,
+      "inside": [
+        "fb_hdri1"
       ],
       "needs_csp": true,
       "permission": "Yes",
