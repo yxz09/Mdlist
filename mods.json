@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp-13-lexus-rcf",
+      "name": "LEXUS RCF DCGP 13",
+      "kind": "car",
+      "author": "Lukasz Jarecki",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:15:02Z",
+      "line": "",
+      "description": "LEXUS RCF LS2, Biturbo (800 bhp, 992 nm / 5200rpm) 3D model author: Lukasz Jarecki. Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-lexus-rcf/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-lexus-rcf.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-lexus-rcf/asw-dcgp-13-lexus-rcf.7z",
+          "size": 42137552,
+          "sha256": "6b72e866611c27f6b4f12a75b8f1afb9ede139360c51283538da5b6bcdf510c5"
+        }
+      ],
+      "size": 148083462,
+      "inside": [
+        "dcgp_13_lexus_rcf"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-g82-gt4-2024",
       "name": "BMW M4 G82 GT4 2024",
       "kind": "car",
