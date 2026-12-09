@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-s2000-time-attack-2004",
+      "name": "Honda S2000 Time Attack 2004",
+      "kind": "car",
+      "author": "Honda",
+      "version": "v1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:15:09Z",
+      "line": "",
+      "description": "The S2000 was introduced in 1999 for the 2000 model year and was given the chassis designation of \"AP1\". It features a front-mid engine rear-wheel-drive layout[11] with power delivered by a 1,997 cc (122 cu in) inline four-cylinder DOHC VTEC engine. The engine (codenamed F20C)…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-s2000-time-attack-2004/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-s2000-time-attack-2004.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-s2000-time-attack-2004/asw-honda-s2000-time-attack-2004.7z",
+          "size": 41809218,
+          "sha256": "dc25ffe7928ea47d77fcc6c1ab20d814f9ba48b583bc21482883bc0d3fc8fcb6"
+        }
+      ],
+      "size": 95096835,
+      "inside": [
+        "Honda_S2000_2004_Time_Attack"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs6-2023",
       "name": "Audi RS6 2023",
       "kind": "car",
@@ -18700,6 +18727,33 @@
         "molla_2020"
       ],
       "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "graveyard",
+      "name": "Graveyard",
+      "kind": "track",
+      "author": "Beast",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:37:07Z",
+      "line": "",
+      "description": "This content belongs to beast patron, have fun!\n\nhttps://www.patreon.com/beastyboost\n\nhttps://discord.gg/ehrAUnxVxp",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/graveyard/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-graveyard.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/graveyard/asw-graveyard.zip",
+          "size": 157729729,
+          "sha256": "012b4eefba1b7f6a31777e167da2c388fcbc6c7d59fd886eb2c4d07af844f3eb"
+        }
+      ],
+      "size": 196265897,
+      "inside": [
+        "bst_graveyard"
+      ],
+      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
