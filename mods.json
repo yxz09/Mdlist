@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "desaf-o-ruta-40-argentina-ss1",
+      "name": "Desafio Ruta 40 Argentina SS1",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T03:53:23Z",
+      "line": "",
+      "description": "Usa el minimapa para poder orientarse, siguiendo la direcci�n de las flechas verdes y usa las lineas blancas para usar los trazados escondidos, y procura evitar cruzar las lineas rojas, para no colisionar con un muro invisible ademas de perder la direcci�n correcta/Use the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/desaf-o-ruta-40-argentina-ss1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-desaf-o-ruta-40-argentina-ss1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/desaf-o-ruta-40-argentina-ss1/asw-desaf-o-ruta-40-argentina-ss1.rar",
+          "size": 211962773,
+          "sha256": "71d78855ab3b4e6cb61e7689602d2f2f33c2096f5a117389a0e5f984453e610d"
+        }
+      ],
+      "size": 419180351,
+      "inside": [
+        "rw_ruta40_ss1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "small-town-draft-first-snow",
       "name": "Small Town Draft First Snow",
       "kind": "track",
