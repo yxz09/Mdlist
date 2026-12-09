@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "holden-colorado-superute-zedit",
+      "name": "Holden Colorado Superute zEdit",
+      "kind": "car",
+      "author": "AK RACING",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:04:54Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add new LODs Holden Colorado Superute AK RACING TEAM Model edited by R15KY Physics --- MrSpool, Mellow & Pearce Sound Mod --- Falzon Skin Pack --- Hoodlum & Slyfox Flames --- Hughes ------------------------------------------------------------------ AK…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/holden-colorado-superute-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-holden-colorado-superute-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/holden-colorado-superute-zedit/asw-holden-colorado-superute-zedit.zip",
+          "size": 206889566,
+          "sha256": "f83f5c35ec0c99f1671b690afc294d707b622f78b70f371896f2e3aa688f6338"
+        }
+      ],
+      "size": 733417592,
+      "inside": [
+        "superutes_colorado_ak_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-competition-2018-xxxarm",
       "name": "BMW M2 Competition 2018 XXXarm",
       "kind": "car",
