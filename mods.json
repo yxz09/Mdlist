@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-cayman-gt4-hybrid-1s-tune-5",
+      "name": "Porsche Cayman GT4 Hybrid [1S Tune]",
+      "kind": "car",
+      "author": "Shorzz, 1",
+      "version": "v2.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:11:39Z",
+      "line": "",
+      "description": "Porsche Cayman GT4 Hybrid [1S Tune] by: (1)Shorzz This 2016 Porsche Cayman GT4 has undergone a series of specialized performance tests and top-tier modifications, transforming it into a true driver’s machine. The engine, ECU, and braking system have been significantly upgraded…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-cayman-gt4-hybrid-1s-tune-5/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-cayman-gt4-hybrid-1s-tune-5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-cayman-gt4-hybrid-1s-tune-5/asw-porsche-cayman-gt4-hybrid-1s-tune-5.zip",
+          "size": 74492184,
+          "sha256": "a36dc751726ca79f71d94ac8e4e7a9809f55ae118b7574536fab3e0c8766cb72"
+        }
+      ],
+      "size": 157291898,
+      "inside": [
+        "ks_porsche_cayman_gt4_std_1S_Tune_2025"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-s1-hybrid-1s-tune",
       "name": "Audi S1 Hybrid [1S Tune]",
       "kind": "car",
