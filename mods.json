@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-integra-type-r-3",
+      "name": "Honda Integra Type R",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:48:47Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-integra-type-r-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-integra-type-r-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-integra-type-r-3/asw-honda-integra-type-r-3.zip",
+          "size": 92572810,
+          "sha256": "12fd0f39bdfbc59ba175b99ce564ad000536002a616efa97b5cd75754674fde7"
+        }
+      ],
+      "size": 390535064,
+      "inside": [
+        "honda_integra_typer"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mitsubishi-lancer-evolution",
       "name": "Mitsubishi Lancer Evolution",
       "kind": "car",
