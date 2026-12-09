@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-gt2-ozoshi-racing-team",
+      "name": "BMW M3 GT2 Ozoshi Racing Team",
+      "kind": "car",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:15:35Z",
+      "line": "The BMW M3 Race Version. Sportiness personified..",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-gt2-ozoshi-racing-team/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-gt2-ozoshi-racing-team.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-gt2-ozoshi-racing-team/asw-bmw-m3-gt2-ozoshi-racing-team.7z",
+          "size": 49593503,
+          "sha256": "91fd18b9caaf7809517ba060ac6d87cf2964b1f249a61a582461aa6720fe2ec1"
+        }
+      ],
+      "size": 92029511,
+      "inside": [
+        "bmw_m3_gt2_ozoshi_racing"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-focus-16-2007",
       "name": "Ford Focus 1.6 2007",
       "kind": "car",
