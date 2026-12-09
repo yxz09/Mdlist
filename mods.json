@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-350z-espirits-2007",
+      "name": "Nissan 350z Espirits 2007",
+      "kind": "car",
+      "author": "Rls02",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:36:27Z",
+      "line": "release!",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-espirits-2007/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-350z-espirits-2007.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-espirits-2007/asw-nissan-350z-espirits-2007.7z",
+          "size": 43271942,
+          "sha256": "21e08aca7a728ad05a2a013dca3cf4077f9bf809389b04fc9e6b303f83d0f659"
+        }
+      ],
+      "size": 137947121,
+      "inside": [
+        "nissan_fairlady_z33_2007"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "volvo-s90-d5-awd-inscription-polestar",
       "name": "Volvo S90 D5 AWD Inscription Polestar",
       "kind": "car",
