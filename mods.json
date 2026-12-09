@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "alpine-a110-gt4-2020",
+      "name": "Alpine A110 GT4 2020",
+      "kind": "car",
+      "author": "League Racing Studios",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:29:43Z",
+      "line": "",
+      "description": "After several successful years in endurance racing, Alpine and Signatech have joined forces to develop the Alpine A110 GT4, the upgraded version of the A110 Cup. Developed for multi-brand championships and aimed at private teams looking for the best possible performance, the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/alpine-a110-gt4-2020/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-alpine-a110-gt4-2020.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/alpine-a110-gt4-2020/asw-alpine-a110-gt4-2020.zip",
+          "size": 136180628,
+          "sha256": "50127c684724d103896e5305147adb6e3edb8bf18bdf5aa7b3ed78a500fd636f"
+        }
+      ],
+      "size": 385000648,
+      "inside": [
+        "alpine_a110_gt4_2020"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cheval-marshall-2004-monster-truck",
       "name": "Cheval Marshall 2004 Monster Truck",
       "kind": "car",
