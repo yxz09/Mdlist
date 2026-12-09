@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "molla-2020",
+      "name": "Molla 2020",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:41:02Z",
+      "line": "Driftweekend.com first track, Remake",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/molla-2020/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-molla-2020.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/molla-2020/asw-molla-2020.rar",
+          "size": 193704001,
+          "sha256": "888548fa84b7753ba4d3be1cc77547d5666ab73c372a599e7a61ca6b846f6a48"
+        }
+      ],
+      "size": 333076791,
+      "inside": [
+        "molla_2020"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "graveyard",
       "name": "Graveyard",
       "kind": "track",
