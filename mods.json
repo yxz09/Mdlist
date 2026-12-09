@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp-13-bmw-f22",
+      "name": "BMW F22 DCGP 13",
+      "kind": "car",
+      "author": "Lukasz Jarecki",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:40:34Z",
+      "line": "",
+      "description": "BMW F22 M2 S55 Bi Turbo (800 bhp, 927 nm /4500rpm) 3D model author: Lukasz Jarecki. Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-bmw-f22/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-bmw-f22.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-bmw-f22/asw-dcgp-13-bmw-f22.7z",
+          "size": 52995816,
+          "sha256": "59e771a96e86f334511944b9dab087bfd3a89d87025c4275872cd7ee7f78733e"
+        }
+      ],
+      "size": 210384856,
+      "inside": [
+        "dcgp_13_bmw_f22"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mclaren-artura-gt4-2022",
       "name": "McLaren Artura GT4 2022",
       "kind": "car",
