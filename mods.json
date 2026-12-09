@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-comp-stage-3",
+      "name": "BMW M3 Comp. Stage 3",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.4",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:48:47Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-comp-stage-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-comp-stage-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-comp-stage-3/asw-bmw-m3-comp-stage-3.zip",
+          "size": 151796534,
+          "sha256": "437fcc839d093396a65f2214be3d0bd47fb3557cb06c03218b13f5f37d3c8973"
+        }
+      ],
+      "size": 880453960,
+      "inside": [
+        "bmw_m3_comp_stage3_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-cayenne-gts-4real",
       "name": "Porsche Cayenne GTS 4REAL",
       "kind": "car",
