@@ -22271,6 +22271,33 @@
       "classified": 2
     },
     {
+      "id": "toyota-hilux-superute-zedit",
+      "name": "Toyota Hilux Superute zEdit",
+      "kind": "car",
+      "author": "AK RACING",
+      "version": "v1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:40:46Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add new LODs Toyota Hilux Superute AK RACING TEAM Model edited by R15KY Physics --- MrSpool, Mellow & Pearce Sound Mod --- Falzon Skin Pack --- Hoodlum & Slyfox Flames --- Hughes ------------------------------------------------------------------ AK…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-hilux-superute-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-hilux-superute-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-hilux-superute-zedit/asw-toyota-hilux-superute-zedit.zip",
+          "size": 220376601,
+          "sha256": "25886bee057ae475c2c343fe1ba89a7f2f2d941bc3a46e415305a164446cf945"
+        }
+      ],
+      "size": 1258557708,
+      "inside": [
+        "superutes_hilux_ak_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-dino-308-gt4",
       "name": "Ferrari Dino 308 GT4",
       "kind": "car",
