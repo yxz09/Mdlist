@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "subaru-wrx-sti-s209-touge",
+      "name": "Subaru WRX STi S209 Touge",
+      "kind": "car",
+      "author": "Touge King",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:43:20Z",
+      "line": "v1.1.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/subaru-wrx-sti-s209-touge/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-subaru-wrx-sti-s209-touge.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/subaru-wrx-sti-s209-touge/asw-subaru-wrx-sti-s209-touge.7z",
+          "size": 44718764,
+          "sha256": "74c81b359233ebd82afd5385f2086387781714fcef35479f41922e5ef5757a92"
+        }
+      ],
+      "size": 176444096,
+      "inside": [
+        "subaru_wrx_Sti_2019_touge_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "silvia-s15-ver-10",
       "name": "Nissan Silvia S15 VER 1.0",
       "kind": "car",
@@ -24681,6 +24707,33 @@
       "size": 162560210,
       "inside": [
         "scirocco_r_vw_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "zc-nissan-silvia-s13",
+      "name": "#ZC Nissan Silvia S13",
+      "kind": "car",
+      "author": "MUTINY, Winters",
+      "version": "2.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:54:32Z",
+      "line": "",
+      "description": "Nissan Silvia S13 for MUTINY | Touge and Drifting community - https://discord.gg/hTvVF9TEGG We have Assetto Corsa servers! Custom Shader Patch 0.2.0+ Required! NOTES: - Set steering degrees (steer lock) to 1116° - Enable \"More physically accurate gyro implementation\" in…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s13/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-zc-nissan-silvia-s13.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s13/asw-zc-nissan-silvia-s13.7z",
+          "size": 103325032,
+          "sha256": "6213dc2e00d86f3bff2b48aa3236dc6937e33f94ccc76bd543e74c26b372a54f"
+        }
+      ],
+      "size": 430022393,
+      "inside": [
+        "mutiny_zc_nissan_ps13_street"
       ],
       "needs_csp": true,
       "permission": "Yes",
