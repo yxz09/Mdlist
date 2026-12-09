@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s14-origin-labo-onvius-society",
+      "name": "Nissan Silvia S14 Origin Labo | OnVius! Society",
+      "kind": "car",
+      "author": "Stélian, OnVisu! Society",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:07:52Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Fix tyres.ini (.lut missing) Add LODs Add data to data.acd GT7 CONVERSION 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page : https://www.patreon.com/c/onvisu_society 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-origin-labo-onvius-society/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s14-origin-labo-onvius-society.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-origin-labo-onvius-society/asw-nissan-silvia-s14-origin-labo-onvius-society.zip",
+          "size": 121541889,
+          "sha256": "e13f0dc7acd81c64bec316eec9ff0b2d0a2eb8f5cee177ce38c8dda01fd8a89e"
+        }
+      ],
+      "size": 622277698,
+      "inside": [
+        "onvisu_s14_originlabo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-toyota-mark-ii",
       "name": "TOYOTA Mark II DCGP 13",
       "kind": "car",
