@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-xm-larte-design-4real-performance-1",
+      "name": "BMW XM Larte Design 4Real Performance",
+      "kind": "car",
+      "author": "4Real Performance",
+      "version": "1.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:02:44Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK (Decrypted) Update engine.ini (damage) Add AO skins Add COCKPIT_HR Add LODs *****4REAL vehicles are exclusively authorized for use on official 4REAL© servers. Any attempt to modify these vehicles or use it on other servers is strictly forbidden *** *****JOIN THE…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-xm-larte-design-4real-performance-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-xm-larte-design-4real-performance-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-xm-larte-design-4real-performance-1/asw-bmw-xm-larte-design-4real-performance-1.zip",
+          "size": 182842742,
+          "sha256": "fec93885d52df1a8933ef0a8303ce39eb575118bd834d116eb8890a6b152c55f"
+        }
+      ],
+      "size": 540619664,
+      "inside": [
+        "onvisu_xm_larte_4real"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-318ti-compact-cup-1",
       "name": "BMW 318ti Compact Cup",
       "kind": "car",
