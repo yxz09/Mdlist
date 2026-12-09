@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-992-gt3-r-evo",
+      "name": "Porsche 992 GT3 R EVO",
+      "kind": "car",
+      "author": "vityaz35",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:36:23Z",
+      "line": "",
+      "description": "Porsche builds race cars with purpose. And the new 911 GT3 R is no exception. Developed from over 500 real-world race starts, it represents the next evolution of a proven winner. With refined aerodynamics, enhanced drivability and a focus on consistency, it’s built for one…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-992-gt3-r-evo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-992-gt3-r-evo.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-992-gt3-r-evo/asw-porsche-992-gt3-r-evo.zip",
+          "size": 292051629,
+          "sha256": "60e745c692b64e01ea227d717f2201fe24cf7962e294365730584ea57bf64db0"
+        }
+      ],
+      "size": 863716294,
+      "inside": [
+        "9nepe_porsche_992_gt3_r_evo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "grand-prix-2000-f1-2000",
       "name": "Grand Prix 2000 F1-2000",
       "kind": "car",
