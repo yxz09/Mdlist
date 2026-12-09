@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-sls-amg-black-series-fakee",
+      "name": "Mercedes-Benz SLS AMG Black Series fakee",
+      "kind": "car",
+      "author": "fakee",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:41:15Z",
+      "line": "",
+      "description": "_____/Mercedes-Benz SLS AMG Black Series\\_____ Working clicks: door; start/stop; hazard Author: fakee EXTRA_A - Start/Stop Engine EXTRA_B - Swap Cluster Mode EXTRA_C - Interior Light EXTRA_D - Launch Control EXTRA_E - Hide Plates ____/Contact\\____ https://t.me/fakeeac…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-sls-amg-black-series-fakee/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-sls-amg-black-series-fakee.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-sls-amg-black-series-fakee/asw-mercedes-benz-sls-amg-black-series-fakee.7z",
+          "size": 78592813,
+          "sha256": "5c40487a8f174b446a9ce47678ec858c05b9436331f17f6a305963c7527ae90f"
+        }
+      ],
+      "size": 156543095,
+      "inside": [
+        "fak_mercedes_sls_black_series"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx-7-spirit-r-venom-x4c-v2",
       "name": "Mazda RX-7 Spirit R Venom X4C V2",
       "kind": "car",
