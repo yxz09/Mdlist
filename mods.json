@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "acc-showroom",
+      "name": "ACC Showroom",
+      "kind": "track",
+      "author": "JavireTwo",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:58:58Z",
+      "line": "ACC Showroom conversion",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/acc-showroom/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-acc-showroom.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/acc-showroom/asw-acc-showroom.7z",
+          "size": 5760350,
+          "sha256": "61a1e88fe3cd464d5116a92533a81f864848e9b3cada6e8d6d817fd1895761fd"
+        }
+      ],
+      "size": 16808414,
+      "inside": [
+        "jt_showroom"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nfs-studio-showroom",
       "name": "NFS Studio Showroom",
       "kind": "track",
