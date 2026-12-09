@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rsq3-sportback-2021",
+      "name": "Audi RSQ3 Sportback 2021",
+      "kind": "car",
+      "author": "SHOOTKAM",
+      "version": "1.0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:01:26Z",
+      "line": "",
+      "description": "v1.0.2 by ACTK (Decrypted) Fix mirrors Fix ksWindscreen Update dds to BC3/DXT5 Update COCKPIT_HR Add LODs Add CSP wipers",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rsq3-sportback-2021/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rsq3-sportback-2021.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rsq3-sportback-2021/asw-audi-rsq3-sportback-2021.zip",
+          "size": 119358684,
+          "sha256": "1cc43c63d67a9a03dea427412d8d3c669c6b883b23e6de527d95e844d4376610"
+        }
+      ],
+      "size": 312619705,
+      "inside": [
+        "shootkam_audi_rsq3_sportback"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-x5m-f95-competition-4real",
       "name": "BMW X5M F95 Competition 4Real",
       "kind": "car",
@@ -1577,6 +1604,33 @@
       "size": 115905425,
       "inside": [
         "honda_s2000_diablo_2005"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "bmw-m2-cs-g87-police",
+      "name": "BMW M2 CS (G87) Police",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:16:18Z",
+      "line": "",
+      "description": "-EXTRA A: Driver door -EXTRA B: Passenger door -EXTRA C: Trunk -EXTRA D: ///M-Power + change dashboard + hide head-up display -EXTRA E: Rear fog lights -EXTRA F: Hide license plates -EXTRA G: Beacons on/off Launch Control activation: -Disable TC -Brake+throttle",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-cs-g87-police/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-cs-g87-police.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-cs-g87-police/asw-bmw-m2-cs-g87-police.zip",
+          "size": 130260205,
+          "sha256": "b9454d93a6d5db3aa619a0a18c94da0b7aa0886bc508da4faf11434145c46010"
+        }
+      ],
+      "size": 242610766,
+      "inside": [
+        "bmw_m2_2026_cs_police"
       ],
       "needs_csp": true,
       "permission": "Yes",
