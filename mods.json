@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-g87-2023-m-performance-635-racing-1",
+      "name": "BMW M2 (G87) 2023 M Performance //635 Racing",
+      "kind": "car",
+      "author": "Ceky 635 Racing",
+      "version": "v1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:31:01Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add COCKPIT_HR Add LODs The BMW M2 excites and delights with the skillset of a classical high-performance sports car – reproduced in highly concentrated form, more intensive than ever and cutting-edge technology. With its…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-g87-2023-m-performance-635-racing-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-g87-2023-m-performance-635-racing-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-g87-2023-m-performance-635-racing-1/asw-bmw-m2-g87-2023-m-performance-635-racing-1.zip",
+          "size": 162587408,
+          "sha256": "3c67185f1ea2d1f199e08ae927ff09ac6a60736650db4257c4f348240d8f9d3e"
+        }
+      ],
+      "size": 593392165,
+      "inside": [
+        "cky_bmwm2g87_2023_mperformance_635racing"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-r33-gt-r-v-spec-2",
       "name": "Nissan Skyline R33 GT-R V-spec",
       "kind": "car",
