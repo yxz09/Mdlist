@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "abbey-of-san-galgano",
+      "name": "Abbey of San Galgano",
+      "kind": "track",
+      "author": "ДЯДЯ ДИМА",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:04:00Z",
+      "line": "Siena, Tuscany",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/abbey-of-san-galgano/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-abbey-of-san-galgano.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/abbey-of-san-galgano/asw-abbey-of-san-galgano.rar",
+          "size": 41765851,
+          "sha256": "b8719157f0ee793ceb95b0a791c559fbcc228710e806c92a3c21efbbadc704ce"
+        }
+      ],
+      "size": 90216756,
+      "inside": [
+        "ddm_gt5_abbey"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "js-living",
       "name": "JS Living",
       "kind": "track",
