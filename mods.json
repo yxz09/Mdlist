@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-gt-r-nismo-3",
+      "name": "Nissan GT-R NISMO",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T15:45:48Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-nismo-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-gt-r-nismo-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-nismo-3/asw-nissan-gt-r-nismo-3.zip",
+          "size": 334840011,
+          "sha256": "f4d58b1b30641305ee55807ccb1bf76c57e45d53214c4479fef789a89ce693b2"
+        }
+      ],
+      "size": 476002892,
+      "inside": [
+        "nissan_gtr_nismo_r35"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-g63-amg",
       "name": "Mercedes-Benz G63 AMG",
       "kind": "car",
