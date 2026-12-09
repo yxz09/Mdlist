@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-e90-supercharged-6mt-pre-lci-hhrc-tuned-1",
+      "name": "BMW M3 E90 Supercharged 6MT Pre-LCI HHRC Tuned",
+      "kind": "car",
+      "author": "Hell.Hound.Racing.Clan_HHRC",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:10:04Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add COCKPIT_HR Add LODs Base Model Original Credits: Stelian https://www.patreon.com/posts/145112603?pr=true INSTAGRAM: https://www.instagram.com/hell.hound.racing.clan_hhrc?igsh=dzczbzV6d3ZhMm05&utm_source=qr DISCORD…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e90-supercharged-6mt-pre-lci-hhrc-tuned-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-e90-supercharged-6mt-pre-lci-hhrc-tuned-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e90-supercharged-6mt-pre-lci-hhrc-tuned-1/asw-bmw-m3-e90-supercharged-6mt-pre-lci-hhrc-tuned-1.zip",
+          "size": 256622778,
+          "sha256": "88bc9174589fa532691f9c8a7ceeceda1cc6e176cfd91f916a095bf3c36b6d90"
+        }
+      ],
+      "size": 415986974,
+      "inside": [
+        "hhrc_m3_e90"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-gts-4n-stroker-hhrc-tuned-1",
       "name": "BMW M4 GTS 4N Stroker HHRC Tuned",
       "kind": "car",
