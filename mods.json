@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "colors-street-legal-nissan-ps13-d-max-iii",
+      "name": "Colors' Street-Legal Nissan PS13 D-Max III",
+      "kind": "car",
+      "author": "@edf_colors",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:51:41Z",
+      "line": "",
+      "description": "INSTAGRAM: @edf_colors MOD SHOP FOR CARS AND 3D PARTS: https://vosan.co/user/Colors%20Mod%20Workshop TEAM: @eskukodrift ----------------------------------------------------------------------------------------- Intended to emulate the kind of street legal machines available in…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/colors-street-legal-nissan-ps13-d-max-iii/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-colors-street-legal-nissan-ps13-d-max-iii.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/colors-street-legal-nissan-ps13-d-max-iii/asw-colors-street-legal-nissan-ps13-d-max-iii.7z",
+          "size": 46152487,
+          "sha256": "f54f2c222294f81ccb4a3a9fb5335e096707294f871fc0f3f181684e9b0b9910"
+        }
+      ],
+      "size": 78894633,
+      "inside": [
+        "csl_nissan_ps13"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-camry-25-2015-tuned",
       "name": "Toyota Camry 2.5 2015 Tuned",
       "kind": "car",
@@ -3917,6 +3944,33 @@
       "size": 318039965,
       "inside": [
         "honda_s2000_a_spec_++"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "fuwa-fd3s-sexystyle",
+      "name": "Mazda RX-7 Fuwa FD3S",
+      "kind": "car",
+      "author": "Trawa",
+      "version": "v1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:48:05Z",
+      "line": "",
+      "description": "SexyStyle aero Bridgestone Potenza 235/35R19 13B-REW + GT35R @1.1bar Aftermarket coilovers Cut knuckles + Ackerman adjustment Zenki PS rack Welded factory differential Credits: Base model: Polyphony Digital Convert: Azunyan 3D: Trawa, Shadow Textures: Trawa Sound: TripledSevens…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fuwa-fd3s-sexystyle/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-fuwa-fd3s-sexystyle.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fuwa-fd3s-sexystyle/asw-fuwa-fd3s-sexystyle.zip",
+          "size": 194327208,
+          "sha256": "2a483da61e620f8330e9efca6a6581fca2782518bd33990a6c42624998e6c466"
+        }
+      ],
+      "size": 737133407,
+      "inside": [
+        "Fuwa FD3S SexyStyle"
       ],
       "needs_csp": true,
       "permission": "Yes",
@@ -8795,32 +8849,6 @@
       "size": 393831327,
       "inside": [
         "audi_rs4_2006_b7"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "bmw-m2-f87-cs-stage-3-mlz-1",
-      "name": "BMW M2 F87 CS Stage 3 | MLZ",
-      "kind": "car",
-      "author": "TakumiMLZ",
-      "version": "3.1.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T13:38:12Z",
-      "line": "v3.1.1 by ACTK (Decrypted) Add LODs",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-f87-cs-stage-3-mlz-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-bmw-m2-f87-cs-stage-3-mlz-1.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-f87-cs-stage-3-mlz-1/asw-bmw-m2-f87-cs-stage-3-mlz-1.zip",
-          "size": 303185681,
-          "sha256": "036bce38f13ca82ea5ae4eb2a5fc696da0056d27a2042953f3c0319ed7ce20fc"
-        }
-      ],
-      "size": 543426448,
-      "inside": [
-        "bmw_m2_cs_mlz"
       ],
       "needs_csp": true,
       "permission": "Yes",
