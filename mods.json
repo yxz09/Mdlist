@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-ps13-2",
+      "name": "NISSAN SILVIA PS13",
+      "kind": "car",
+      "author": "PowerSlide",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:44:00Z",
+      "line": "",
+      "description": "You can't hide the drivers! Model: slapav Edit Model: uyutnenko racing Physics: LXDS - Livery Design VQ37VHR Body: - Front Bumper \"Aero BodyKit\" - Skirts \" Aero BodyKit\" - Front Wings \"D-MAX TYPE 1\" - Rear Wings \"D-MAX TYPE 1\" - Rear Bumper \" Uras Type S\" - Rims \"SSR Agle…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-ps13-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-ps13-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-ps13-2/asw-nissan-silvia-ps13-2.zip",
+          "size": 203646106,
+          "sha256": "8b6e172f689335ae68815b10ac7e4966e63bc206a13872aee04ed46dfe1e6fce"
+        }
+      ],
+      "size": 482715705,
+      "inside": [
+        "nissan_ps13_street_sexy"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-ps13-1",
       "name": "NISSAN SILVIA PS13",
       "kind": "car",
@@ -23495,6 +23522,33 @@
       "size": 213413301,
       "inside": [
         "techspeed_taruma"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "florianopolis-street-track",
+      "name": "Florianópolis Street Track",
+      "kind": "track",
+      "author": "nulla",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:42:15Z",
+      "line": "",
+      "description": "Florianópolis Street Circuit is a hybrid race track blending permanent sections with public streets, located right in the heart of Santa Catarina, Brazil. Set between the lush hills and the iconic Lagoa da Conceição area in Florianópolis, this demanding layout was specially…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/florianopolis-street-track/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-florianopolis-street-track.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/florianopolis-street-track/asw-florianopolis-street-track.zip",
+          "size": 238405073,
+          "sha256": "5c583e854111739bdf1f58665fcd15a41d6449c55c596d3eff50bcc3ec16cca6"
+        }
+      ],
+      "size": 516101113,
+      "inside": [
+        "nulla_florianopolis"
       ],
       "needs_csp": true,
       "permission": "Yes",
