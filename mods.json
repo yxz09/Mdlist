@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ktm-x-bow-gt4-2018",
+      "name": "KTM X-Bow GT4 2018",
+      "kind": "car",
+      "author": "League Racing Studios",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:57:35Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add CSP wipers After intensive testing, and the release of some teaser shots, Austrian firm KTM has signed off on development of a new GT4-spec race car based on its X-Bow track machine. The new race car is called the “X-Bow GT4”, and it’s been developed together…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ktm-x-bow-gt4-2018/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ktm-x-bow-gt4-2018.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ktm-x-bow-gt4-2018/asw-ktm-x-bow-gt4-2018.zip",
+          "size": 137856803,
+          "sha256": "40bc87ec3ab8b8d42c01ff777d2ec42d421559a7c84e941387e05b82ed26e51b"
+        }
+      ],
+      "size": 461596469,
+      "inside": [
+        "gt4_ktm_xbow_2018"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-nissan-s14",
       "name": "DCGP 13 NISSAN S14",
       "kind": "car",
