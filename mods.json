@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-720s-2017-carbon",
+      "name": "McLaren 720S 2017 Carbon",
+      "kind": "car",
+      "author": "Cassie",
+      "version": "v0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:12:36Z",
+      "line": "",
+      "description": "McLaren’s know-how with lightweight, aerodynamic, ferocious supercars is undeniable, and the 720S is proof.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-2017-carbon/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-720s-2017-carbon.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-2017-carbon/asw-mclaren-720s-2017-carbon.7z",
+          "size": 72607351,
+          "sha256": "423c7efc39405acf7af80bdedfabbd953216f909228165ce49f2fdc072c1809a"
+        }
+      ],
+      "size": 215789251,
+      "inside": [
+        "mclaren_720s_2017_carbon"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-sf-75-2022-leclerc",
       "name": "Ferrari SF-75 2022 Leclerc",
       "kind": "car",
@@ -15066,32 +15093,6 @@
       "size": 130922220,
       "inside": [
         "b16v_autocross_benja16v"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "hungaroring-5",
-      "name": "Hungaroring",
-      "kind": "track",
-      "author": "Fenryr",
-      "version": "2.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T23:37:12Z",
-      "line": "Assetto Corsa track — Budapest, Hungary | 4.4 km | 40 pitboxes",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/hungaroring-5/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-hungaroring-5.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/hungaroring-5/asw-hungaroring-5.zip",
-          "size": 491494691,
-          "sha256": "2d8df33ed98a7354b7a44e4f676ffd2bda902533b3b7327b8e770b05cf1d6e65"
-        }
-      ],
-      "size": 1135877246,
-      "inside": [
-        "fn_hungaroring"
       ],
       "needs_csp": true,
       "permission": "Yes",
