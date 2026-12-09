@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "cheval-marshall-2004-monster-truck",
+      "name": "Cheval Marshall 2004 Monster Truck",
+      "kind": "car",
+      "author": "HammeR",
+      "version": "v0.1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:23:49Z",
+      "line": "The Liberator.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cheval-marshall-2004-monster-truck/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cheval-marshall-2004-monster-truck.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cheval-marshall-2004-monster-truck/asw-cheval-marshall-2004-monster-truck.7z",
+          "size": 22667151,
+          "sha256": "29ab22eb855331a15505578690405a7abf81c2b65c7ca3d3f37f6bd38e495db2"
+        }
+      ],
+      "size": 54207034,
+      "inside": [
+        "Cheval_Marshall_2004_Monster_Truck"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-718-gt4-clubsport-mr-2019",
       "name": "Porsche 718 GT4 Clubsport MR 2019",
       "kind": "car",
