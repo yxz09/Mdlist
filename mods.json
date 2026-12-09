@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-ruf-evo2-cup",
+      "name": "Porsche RUF EVO2 Cup",
+      "kind": "car",
+      "author": "Pitone ion",
+      "version": "V1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:42:09Z",
+      "line": "",
+      "description": "The engine isn't from Porsche, but it relies on the Hans Mezger Special design that Porsche used for eons. A 3.6-liter, twin-turbocharged flat six sings the song of its people, to the tune of 793 horsepower and 700 pound-feet of torque. (Get your German Hellcat jokes out now…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-ruf-evo2-cup/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-ruf-evo2-cup.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-ruf-evo2-cup/asw-porsche-ruf-evo2-cup.7z",
+          "size": 94149067,
+          "sha256": "daa2da6222d2ef5d3512dd6557f589f4f6bc53290c9456581f334fb9bc842c80"
+        }
+      ],
+      "size": 706024431,
+      "inside": [
+        "ruf_yellowbird_cup"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-bmw-f22",
       "name": "BMW F22 DCGP 13",
       "kind": "car",
