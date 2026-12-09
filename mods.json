@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "summernats-38",
+      "name": "Summernats 38",
+      "kind": "track",
+      "author": "Aussie Daves",
+      "version": "0.9",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:10:02Z",
+      "line": "",
+      "description": "Aussie Daves 2026 add-on to Brucektrains Freeroam Map - Added Dual Skid-Row, Pedestrian Bridges, Lights, Crowds, Real Event Sounds, Track Cams, Road Feel, New & Collidable Objects, 3D-Trees, Grass, New and Updated Signage, Timers, AI Spline, Mountains and more",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/summernats-38/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-summernats-38.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/summernats-38/asw-summernats-38.zip",
+          "size": 1140550526,
+          "sha256": "63e3fc5cccf4e7fe9839a4a5b455afe0a3c3a73680147891c286f78acdb914ce"
+        }
+      ],
+      "size": 1719556121,
+      "inside": [
+        "ausdaves_summernats38"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "l-showroom-1",
       "name": "L Showroom 1",
       "kind": "track",
