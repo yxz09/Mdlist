@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-aventador-red-devil-2011",
+      "name": "Lamborghini Aventador Red Devil 2011",
+      "kind": "car",
+      "author": "Wicz",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:09:46Z",
+      "line": "Lamborghini Aventador Red Devil",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-red-devil-2011/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-aventador-red-devil-2011.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-red-devil-2011/asw-lamborghini-aventador-red-devil-2011.7z",
+          "size": 63767367,
+          "sha256": "d35c77a331b023f89f3c042ca2f46cef7ca045c5ba26a654196ca9bd323a76ed"
+        }
+      ],
+      "size": 118607441,
+      "inside": [
+        "lamborghini_aventador_red_devil_2021"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lexus-top-race-v6",
       "name": "Lexus Top Race V6",
       "kind": "car",
