@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-mcl-lmdh-2027",
+      "name": "Mclaren MCL LMDh 2027",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:23:08Z",
+      "line": "",
+      "description": "McLaren MCL-HY is McLaren's official LMDh (Le Mans Daytona h) sports prototype built to compete in the Hypercar class of the FIA World Endurance Championship (WEC) starting in 2027, marking 30 years after its 1995 24 Hours of Le Mans victory.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-mcl-lmdh-2027/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-mcl-lmdh-2027.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-mcl-lmdh-2027/asw-mclaren-mcl-lmdh-2027.7z",
+          "size": 84705807,
+          "sha256": "c58fc4d7fc7b3a4117286f40c6ead823b29b5aea9f425a44331bb68cc5f8bd22"
+        }
+      ],
+      "size": 360674254,
+      "inside": [
+        "mclaren_mcl_hy_lmdh_2027"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "jd-drifts-jzx100",
       "name": "Toyota JZX100 MARK II - JD-Drifts",
       "kind": "car",
