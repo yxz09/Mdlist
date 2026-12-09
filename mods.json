@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-f40-liberty-walk",
+      "name": "Ferrari F40 Liberty Walk",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:53:43Z",
+      "line": "WideBody Liberty Walk F40",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-f40-liberty-walk/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-f40-liberty-walk.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-f40-liberty-walk/asw-ferrari-f40-liberty-walk.7z",
+          "size": 83359302,
+          "sha256": "ba43e52e60008e96ec7d435f5a28ae5da330de03fc40f22383f2ca69f1dd8213"
+        }
+      ],
+      "size": 156945249,
+      "inside": [
+        "Ferrari_F40_LibertyWalk_Bodykit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-veneno-2013",
       "name": "Lamborghini VENENO 2013",
       "kind": "car",
@@ -31953,6 +31979,33 @@
       "size": 718650323,
       "inside": [
         "F1_2004_Sauber_C23"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "holden-hsv-vy-clubsport-r8-zedit",
+      "name": "Holden HSV VY Clubsport R8 zEdit",
+      "kind": "car",
+      "author": "Assettomods",
+      "version": "2.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:39:37Z",
+      "line": "",
+      "description": "v2.1 by ACTK Add LODs 2004 HSV VY Clubsport Series II Coinciding with the release of the VY Commodore, HSV produced the Y Series models adopting an even more distinguishing design and an alphabetical designation to further distance itself from donor Holden. The Clubsport and…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/holden-hsv-vy-clubsport-r8-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-holden-hsv-vy-clubsport-r8-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/holden-hsv-vy-clubsport-r8-zedit/asw-holden-hsv-vy-clubsport-r8-zedit.zip",
+          "size": 76531295,
+          "sha256": "1516d0475b890e2371390fc1f5dfa930db31ba90368de941fb411b8ce2c6771f"
+        }
+      ],
+      "size": 200725328,
+      "inside": [
+        "holden_vy_clubsport_r8_zEdit"
       ],
       "needs_csp": true,
       "permission": "Yes",
