@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "1968-honda-ra301",
+      "name": "Honda RA301",
+      "kind": "car",
+      "author": "Claire",
+      "version": "3.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:49:49Z",
+      "line": "",
+      "description": "The T130/RA300 was only ever intended as a stop-gap measure so, for 1968, Lola and Honda introduced the T180/RA301. Most obvious change was the new four-valve V12 engine from Honda using newly designed block and cylinder heads that produced a claimed 420 bhp with (much needed)…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/1968-honda-ra301/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-1968-honda-ra301.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/1968-honda-ra301/asw-1968-honda-ra301.7z",
+          "size": 34546161,
+          "sha256": "0307dba50d30379e78bb00b4011de6e02e4bfd53e110abf270dad172713454b6"
+        }
+      ],
+      "size": 164013834,
+      "inside": [
+        "_1968_Honda_RA301"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "charles-leclerc-ferrari-sf26",
       "name": "Ferrari SF26 Charles Leclerc",
       "kind": "car",
