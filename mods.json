@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "noly-garage",
+      "name": "Noly Garage",
+      "kind": "track",
+      "author": "NOLY",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T03:08:42Z",
+      "line": "",
+      "description": "model come from : https://www.cgtrader.com/free-3d-models/architectural/other/free-garage-scene\n\nThis map may have issues sometimes\nits my first map\nenjoy it\ngive feedback on discord: jynkei_._",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/noly-garage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-noly-garage.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/noly-garage/asw-noly-garage.zip",
+          "size": 458099002,
+          "sha256": "ee9dd10e236b6b7cdc40b7692eed24df124da0aa555a6605a35d565089136e5b"
+        }
+      ],
+      "size": 754491857,
+      "inside": [
+        "noly_garage"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chillby-alley-map",
       "name": "Chillby Alley Map",
       "kind": "track",
