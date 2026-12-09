@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nfs-studio-showroom",
+      "name": "NFS Studio Showroom",
+      "kind": "track",
+      "author": "Vatsky @the_clava",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:58:36Z",
+      "line": "Showroom",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nfs-studio-showroom/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nfs-studio-showroom.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nfs-studio-showroom/asw-nfs-studio-showroom.zip",
+          "size": 165091003,
+          "sha256": "453de620cb01934d5b66d1aa793cfba56d516bdffb0ffa2567136be2e1d4ba93"
+        }
+      ],
+      "size": 176226818,
+      "inside": [
+        "nfs_studio_showroom"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "waves",
       "name": "Waves",
       "kind": "track",
