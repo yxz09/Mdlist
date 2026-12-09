@@ -4,6 +4,60 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-corvette-c7-grand-sport-coupe-2016",
+      "name": "Chevrolet Corvette C7 Grand Sport Coupe 2016",
+      "kind": "car",
+      "author": "GS",
+      "version": "V1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:15:46Z",
+      "line": "",
+      "description": "With the power of the legendary LT1 V8 engine and many of the aerodynamic components found on Z06, Grand Sport provides the perfect combination of power and handling to help make you feel closer to the road than you ever have before. Engineers worked overtime to integrate…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c7-grand-sport-coupe-2016/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-corvette-c7-grand-sport-coupe-2016.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c7-grand-sport-coupe-2016/asw-chevrolet-corvette-c7-grand-sport-coupe-2016.7z",
+          "size": 21417730,
+          "sha256": "2687b228ca985c88e87bc8e5b6b36d585d7adace312e4a062f74e33caecc4aef"
+        }
+      ],
+      "size": 106573236,
+      "inside": [
+        "Chevrolet_Corvette_C7_GS_Coupe_2016"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "mclaren-mp41b-1982-grand-prix",
+      "name": "McLaren MP4/1B 1982",
+      "kind": "car",
+      "author": "Chili",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:15:30Z",
+      "line": "",
+      "description": "The McLaren MP4/1 (initially known as the MP4) was a Formula One racing car produced by the McLaren team. It was used during the 1981, 1982 and 1983 seasons. It was the second Formula One car to use a monocoque chassis wholly manufactured from carbon fibre composite, after the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-mp41b-1982-grand-prix/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-mp41b-1982-grand-prix.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-mp41b-1982-grand-prix/asw-mclaren-mp41b-1982-grand-prix.7z",
+          "size": 41540280,
+          "sha256": "27764f7429ad28fa7149f3febd4883a3b9d061f5f7d23ccd33695bf0ae0b9a28"
+        }
+      ],
+      "size": 280258846,
+      "inside": [
+        "Mclaren_MP41B_1982_GP"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-s2000-time-attack-2004",
       "name": "Honda S2000 Time Attack 2004",
       "kind": "car",
@@ -18727,33 +18781,6 @@
         "molla_2020"
       ],
       "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "graveyard",
-      "name": "Graveyard",
-      "kind": "track",
-      "author": "Beast",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T00:37:07Z",
-      "line": "",
-      "description": "This content belongs to beast patron, have fun!\n\nhttps://www.patreon.com/beastyboost\n\nhttps://discord.gg/ehrAUnxVxp",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/graveyard/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-graveyard.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/graveyard/asw-graveyard.zip",
-          "size": 157729729,
-          "sha256": "012b4eefba1b7f6a31777e167da2c388fcbc6c7d59fd886eb2c4d07af844f3eb"
-        }
-      ],
-      "size": 196265897,
-      "inside": [
-        "bst_graveyard"
-      ],
-      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
