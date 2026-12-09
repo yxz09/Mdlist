@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "orr-san-ysidro",
+      "name": "ORR San Ysidro",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:27:54Z",
+      "line": "off road racing pack",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/orr-san-ysidro/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-orr-san-ysidro.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/orr-san-ysidro/asw-orr-san-ysidro.rar",
+          "size": 17939798,
+          "sha256": "8d205e20109e97c9cc11951375f226f9cbf9077e9046533d3ae546e0b0f85bc3"
+        }
+      ],
+      "size": 37000766,
+      "inside": [
+        "rw_san_ysidro"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fuji",
       "name": "Fuji",
       "kind": "track",
