@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "panhard-levassor-1894-1",
+      "name": "Panhard Levassor 1894",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "4",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:29:48Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/panhard-levassor-1894-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-panhard-levassor-1894-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/panhard-levassor-1894-1/asw-panhard-levassor-1894-1.rar",
+          "size": 39786118,
+          "sha256": "42f030bfe2c7ca21e2602197b6e723f0bd8ca79ee964e96bf211e5d6273af060"
+        }
+      ],
+      "size": 53712822,
+      "inside": [
+        "Panhard_Levassor_1894"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "suzuki-rk67",
       "name": "Suzuki RK67",
       "kind": "car",
@@ -19530,6 +19556,33 @@
       "classified": 2
     },
     {
+      "id": "bathurst-mount-panorama-gravel",
+      "name": "Bathurst (Mount Panorama) Gravel",
+      "kind": "track",
+      "author": "Reboot Team",
+      "version": "1.1.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:43:27Z",
+      "line": "",
+      "description": "Laser Scanned ACC Conversion.\n\nMount Panorama Circuit is a motor racing track located in Bathurst, New South Wales, Australia. It is situated on a hill with the dual official names of Mount Panorama and Wahluu and is best known as the home of the Bathurst 12 Hour event…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bathurst-mount-panorama-gravel/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-bathurst-mount-panorama-gravel.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bathurst-mount-panorama-gravel/asw-bathurst-mount-panorama-gravel.7z",
+          "size": 244788830,
+          "sha256": "fd76e2289ace0c8453deec0b09994ec24cf0d0579123b0a45e6b4da366b524ee"
+        }
+      ],
+      "size": 879024184,
+      "inside": [
+        "bathurst_gravel"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kg-akina-scan-uphill",
       "name": "KG Akina Scan - Uphill",
       "kind": "track",
@@ -19631,33 +19684,6 @@
       "size": 1960647058,
       "inside": [
         "neon_oasis"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "kartodromo-aldeia-da-serra-by-vinicius-mota",
-      "name": "Kartódromo Aldeia da Serra – by Vinícius Mota",
-      "kind": "track",
-      "author": "Vinícius Mota",
-      "version": "45.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T18:34:50Z",
-      "line": "",
-      "description": "Kartódromo Aldeia da Serra (Barueri - SP) recriado por Vinícius Mota — versão 45, novembro de 2026. Pista reconstruída do zero a partir de fotos, vídeos e telemetria reais: asfalto, zebras, grama, areia, traçado ideal e IA, grid, barreiras de pneus 3D, árvores 3D, telhados…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/kartodromo-aldeia-da-serra-by-vinicius-mota/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-kartodromo-aldeia-da-serra-by-vinicius-mota.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/kartodromo-aldeia-da-serra-by-vinicius-mota/asw-kartodromo-aldeia-da-serra-by-vinicius-mota.zip",
-          "size": 278219649,
-          "sha256": "5bf35d5e07c24cf1bbbe7e49ce15ad12a0ad59c765a9087cb32287e982fbdee4"
-        }
-      ],
-      "size": 633679122,
-      "inside": [
-        "kartodromo_aldeia_da_serra_vm"
       ],
       "needs_csp": true,
       "permission": "Yes",
