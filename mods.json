@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s15-spec-r-street",
+      "name": "Nissan Silvia S15 Spec-R Street",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:57:31Z",
+      "line": "",
+      "description": "Upgraded version of the Nissan Silvia S13 drift car. The car has removed unneccesary parts resulting in 55kg weight reduction and a 2cm reduction in the center of gravity height. The cars engine has been bored out to 2.2L displacement proving more power from the engine itself…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-spec-r-street/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s15-spec-r-street.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-spec-r-street/asw-nissan-silvia-s15-spec-r-street.zip",
+          "size": 75681314,
+          "sha256": "d19f7394694f7e09a6cb6bfadadf43ea5504690a90559db78bafc20104dad9c8"
+        }
+      ],
+      "size": 126641906,
+      "inside": [
+        "nissan_silvia_s15_street"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-z-gt4-2023",
       "name": "Nissan Z GT4 2023",
       "kind": "car",
