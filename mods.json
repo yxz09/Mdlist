@@ -4,6 +4,59 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-330i-stage-3-1",
+      "name": "BMW 330i Stage 3",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:27:03Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-330i-stage-3-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-330i-stage-3-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-330i-stage-3-1/asw-bmw-330i-stage-3-1.zip",
+          "size": 87900351,
+          "sha256": "b19aa6311b4decbad69ea0b55e61debcb9a28ffb62f38fb9245911704771984a"
+        }
+      ],
+      "size": 365726876,
+      "inside": [
+        "bmw_330i"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "mini-john-cooper-gp-2020-trackday",
+      "name": "Mini John Cooper GP 2020 Trackday",
+      "kind": "car",
+      "author": "PoD",
+      "version": "1.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:26:23Z",
+      "line": "",
+      "description": "v1.2 The MINI GP is a car that delights and frustrates in equal measure. The performance from its 2.0-litre engine is phenomenal, while it feels like a miniature touring car thanks to its handling set-up. What hinders the GP is its slow automatic gearbox and overly firm ride.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mini-john-cooper-gp-2020-trackday/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mini-john-cooper-gp-2020-trackday.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mini-john-cooper-gp-2020-trackday/asw-mini-john-cooper-gp-2020-trackday.7z",
+          "size": 52047918,
+          "sha256": "da24b4c6574cb708a2b0033b0807e16e6562bbb70fce4ca6324314ddb4596cbb"
+        }
+      ],
+      "size": 215745657,
+      "inside": [
+        "mini_cooper_2020_trackday"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "stock-car-cup-2026-camaro-i",
       "name": "Chevrolet Camaro I Stock Car Cup 2026",
       "kind": "car",
