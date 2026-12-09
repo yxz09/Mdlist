@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-valvetronic-gt",
+      "name": "Porsche Valvetronic GT",
+      "kind": "car",
+      "author": "OnVisu! Society, Stélian",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:14:19Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Update dds to BC3/DXT5 Update COCKPIT_HR Add LODs Add data to data.acd Basemodel : Gran Turismo 7 Basemod : Ebissou Edit : Stélian 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page : https://www.patreon.com/c/onvisu_society 𝙊𝙣𝙑𝙞𝙨𝙪!…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-valvetronic-gt/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-valvetronic-gt.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-valvetronic-gt/asw-porsche-valvetronic-gt.zip",
+          "size": 137858860,
+          "sha256": "72cab86541bbcd0f38bf5f512b31011b222ec281e1b7a3e0de2579c174e2a3f1"
+        }
+      ],
+      "size": 774619634,
+      "inside": [
+        "onvisu_valvetronic_gt"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-viper-acr-2016-black-zetto",
       "name": "Dodge Viper ACR 2016 Black Zetto",
       "kind": "car",
