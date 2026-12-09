@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "z-showroom1",
+      "name": "Z Showroom 1",
+      "kind": "track",
+      "author": "Zaentyt",
+      "version": "0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:32:06Z",
+      "line": "Map released in this",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/z-showroom1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-z_showroom1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/z-showroom1/asw-z_showroom1.zip",
+          "size": 84102057,
+          "sha256": "8d63b471b7bdbcf456f8eb65ba2ee53353a6bf18b651c4f5d290758287762b16"
+        }
+      ],
+      "size": 97270410,
+      "inside": [
+        "Z_ShowroomV1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nnts-aioms-lot",
       "name": "nnts_aioms_lot",
       "kind": "track",
