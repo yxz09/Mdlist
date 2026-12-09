@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp-13-toyota-mark-ii",
+      "name": "TOYOTA Mark II DCGP 13",
+      "kind": "car",
+      "author": "Lukasz Jarecki",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:06:58Z",
+      "line": "",
+      "description": "TOYOTA Marc II 2JZ Biturbo (800 bhp, 873 nm/ 5500rpm) 3D model author: Lukasz Jarecki. Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-toyota-mark-ii/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-toyota-mark-ii.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-toyota-mark-ii/asw-dcgp-13-toyota-mark-ii.7z",
+          "size": 48628869,
+          "sha256": "d63554a63ea10174774c4accbe41f8e3852839987cd1948b1d379f705be1e5cb"
+        }
+      ],
+      "size": 167633005,
+      "inside": [
+        "dcgp_13_toyota_markii"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs-3-sedan-mlz",
       "name": "Audi RS 3 Sedan | MLZ",
       "kind": "car",
