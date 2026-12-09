@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "byd-seal-06-gt-2025",
+      "name": "BYD Seal 06 GT 2025",
+      "kind": "car",
+      "author": "Jay",
+      "version": "v1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:43:10Z",
+      "line": "",
+      "description": "base model: nfs mobile, converted by Jay update1.1:correct physic,interior aos,interior glass",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/byd-seal-06-gt-2025/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-byd-seal-06-gt-2025.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/byd-seal-06-gt-2025/asw-byd-seal-06-gt-2025.7z",
+          "size": 38244936,
+          "sha256": "077635ed6c2f0a3082f06c5571f6803d85449f4553931cba71a751ab2952c2bf"
+        }
+      ],
+      "size": 73475964,
+      "inside": [
+        "jay_seal06gt(1.1)"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "alfa-romeo-stelvio-qv-stage-2-by-amed",
       "name": "Alfa Romeo Stelvio QV STAGE 2 + BY AMED",
       "kind": "car",
