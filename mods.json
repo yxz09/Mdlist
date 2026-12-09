@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-cinque-2009-lhd-hypercar",
+      "name": "Pagani Zonda Cinque 2009 LHD Hypercar",
+      "kind": "car",
+      "author": "Cloud9",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:49:52Z",
+      "line": "",
+      "description": "Pagani know-how involved in the Zonda Cinque project, with a production limited to only 5 cars, the Zonda Cinque Roadster is developed by the unparalleled Pagani team passionately committed to creating a Roadster version of each road-legal model. To obviate the austere…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-cinque-2009-lhd-hypercar/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-cinque-2009-lhd-hypercar.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-cinque-2009-lhd-hypercar/asw-pagani-zonda-cinque-2009-lhd-hypercar.7z",
+          "size": 157319823,
+          "sha256": "eb5608863856ecdcd2fe1a550f788d7253381c571c10d27f7d2d98c51ce6c3c8"
+        }
+      ],
+      "size": 526018673,
+      "inside": [
+        "pagani_zonda_2009_LHD_hypercar"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aston-martin-dbr13",
       "name": "Aston Martin DBR1/3",
       "kind": "car",
