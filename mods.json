@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-charger-srt-1000hp",
+      "name": "Dodge Charger SRT 1000HP",
+      "kind": "car",
+      "author": "SWRVN>>, Sparko",
+      "version": "1.00.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:55:55Z",
+      "line": "",
+      "description": "v1.00.1 by ACTK (Decrypted) Fix tyres.ini (RADIUS) Update dds to BC3/DXT5 Add COCKPIT_HR Add LODs Charger SRT Hellcat Redeye A heavily upgraded version of the Hellcat was introduced as the Hellcat Redeye for 2021. Like the Challenger Redeye, it is equipped with a supercharged…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-charger-srt-1000hp/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-charger-srt-1000hp.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-charger-srt-1000hp/asw-dodge-charger-srt-1000hp.zip",
+          "size": 104068993,
+          "sha256": "19f0679108445de057e690c5d1aa882afdf4eff9511cf03189a7a1499dda87bc"
+        }
+      ],
+      "size": 219443938,
+      "inside": [
+        "2t_x_swrvnxrealism_dodge_charger"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-r8-coupe-v10-quattro-2018",
       "name": "Audi R8 Coupé V10 Quattro 2018",
       "kind": "car",
