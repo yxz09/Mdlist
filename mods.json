@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-318ti-compact-cup-1",
+      "name": "BMW 318ti Compact Cup",
+      "kind": "car",
+      "author": "., El Dembo, Davz",
+      "version": "1.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:01:21Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK Add new LODs (all lights work) BMW E36 318ti Compact Cup - Espíritu de paddock. El BMW 318ti Compact de la Copa representa una de las caras más puras del automovilismo de base europeo. Nacido como una alternativa accesible dentro de las competiciones monomarca…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-318ti-compact-cup-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-318ti-compact-cup-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-318ti-compact-cup-1/asw-bmw-318ti-compact-cup-1.zip",
+          "size": 401827160,
+          "sha256": "494151cbea9733c1fbe85edb380402cb302b44a93df370448bb52db8b98e6b20"
+        }
+      ],
+      "size": 1778698992,
+      "inside": [
+        "bmw_318_compact_davz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "peugeot-106-gti-s16-copa-1",
       "name": "Peugeot 106 GTI S16 COPA",
       "kind": "car",
