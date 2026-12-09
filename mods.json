@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-gt3-rs-992-weissach-package-8",
+      "name": "Porsche 911 GT3 RS (992) Weissach Package",
+      "kind": "car",
+      "author": "Hell.Hound.Racing.Clan_HHRC",
+      "version": "V2.5.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:48:16Z",
+      "line": "",
+      "description": "v2.5.1 by ACTK (Decrypted) Add LODs Reworked Updated model: DARK HHRC Base Model Credits : YuMeX, MMW Modding Group INSTAGRAM: https://www.instagram.com/hell.hound.racing.clan_hhrc?igsh=dzczbzV6d3ZhMm05&utm_source=qr DISCORD: https://discord.gg/bte2HCzg SPECIFICATIONS: -Motec…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-992-weissach-package-8/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-gt3-rs-992-weissach-package-8.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-992-weissach-package-8/asw-porsche-911-gt3-rs-992-weissach-package-8.zip",
+          "size": 320042758,
+          "sha256": "9d20d21bf96f0b4697df2408595b1a72f7dcbcba8ef1cfbc49b9eee96251bd2a"
+        }
+      ],
+      "size": 541990090,
+      "inside": [
+        "hhrc_porsche_992_wp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gt2-rs",
       "name": "Porsche 911 GT2 RS Cosworth",
       "kind": "car",
