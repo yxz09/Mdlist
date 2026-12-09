@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "fiat-marea-turbo-2",
+      "name": "Fiat Marea Turbo 2000HP",
+      "kind": "car",
+      "author": "MrN designs",
+      "version": "1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:28:53Z",
+      "line": "",
+      "description": "The Fiat Marea (Type 185) is a small family car available as a saloon and an estate, produced by the Italian automaker Fiat. Launched in September 1996, the Marea models were essentially different body styles of Fiat's hatchback offerings, the Bravo and Brava. The Marea…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fiat-marea-turbo-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-fiat-marea-turbo-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fiat-marea-turbo-2/asw-fiat-marea-turbo-2.zip",
+          "size": 191299163,
+          "sha256": "73373666457e0cc6dcee359d2824ce237c44b71eef3cf84f58782adad6fea667"
+        }
+      ],
+      "size": 653416073,
+      "inside": [
+        "marea 2000hp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s15-japan-sim-drift-championship",
       "name": "Nissan Silvia S15 Japan Sim Drift Championship",
       "kind": "car",
