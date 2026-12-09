@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "puma-gte",
+      "name": "Puma GTE",
+      "kind": "car",
+      "author": "Henrique_Drifter",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:03:49Z",
+      "line": "",
+      "description": "O Puma GTE foi um automóvel esportivo brasileiro fabricado pela Puma Veículos e Motores. Produzido com carroceria de fibra de vidro e mecânica Volkswagen boxer entre os anos de 1970 e 1980, este modelo foi baseado no Puma GT. A letra “E”, adicionada à nomenclatura, significa…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/puma-gte/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-puma-gte.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/puma-gte/asw-puma-gte.rar",
+          "size": 43482500,
+          "sha256": "fb3a11eaa8b55cc62efe1e7327b796d44fdc03b6a2bb92b32fe3961b8b296955"
+        }
+      ],
+      "size": 120164113,
+      "inside": [
+        "hd_puma_gte"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-ek4-vti-dohc-ek9-body-1",
       "name": "Honda Civic (EK4) VTi DOHC EK9 Body",
       "kind": "car",
