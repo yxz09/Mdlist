@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "hyundai-i20-rally1-2022-1",
+      "name": "Hyundai I20 Rally1 2022",
+      "kind": "car",
+      "author": "AssettoCorsaMods",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:49:38Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs Si te gustan mis trabajos y quieres donar algo para un cafe, se agradece! Con la colaboracion de Koldo83, ErreFactor y Delirioworks",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hyundai-i20-rally1-2022-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hyundai-i20-rally1-2022-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hyundai-i20-rally1-2022-1/asw-hyundai-i20-rally1-2022-1.zip",
+          "size": 99543662,
+          "sha256": "fda07160111f2b1af56ee2bc95e22b41cf8882676fe7cfd57a56cae0e66defbb"
+        }
+      ],
+      "size": 418113984,
+      "inside": [
+        "acme_hyundai_i20_rally1_22"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "hyundai-i20-rally1-2022-gravel-1",
       "name": "Hyundai I20 Rally1 2022 Gravel",
       "kind": "car",
@@ -23899,6 +23926,33 @@
         "megane_trophy_endurance"
       ],
       "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "cadillac-v-16-roadster-1930",
+      "name": "Cadillac V-16 Roadster 1930",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:37:48Z",
+      "line": "",
+      "description": "1930 Cadillac V-16 (Series 452) roadster, Fleetwood style 4302: 105 built, the least expensive of the Sixteens at $5,350. 452 cu in 45-degree overhead-valve V16 with hydraulic valve silencers: 175 bhp at 3400 rpm, 320 lb-ft at 1400 and over 300 from idle. Three-speed…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cadillac-v-16-roadster-1930/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cadillac-v-16-roadster-1930.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cadillac-v-16-roadster-1930/asw-cadillac-v-16-roadster-1930.zip",
+          "size": 52431724,
+          "sha256": "c659085524c93aa7b3f9b98a938eb174d5ceed7743267688163920a07e6fda5a"
+        }
+      ],
+      "size": 94424537,
+      "inside": [
+        "cadillac_v16_roadster_1930"
+      ],
+      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
