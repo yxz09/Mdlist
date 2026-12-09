@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "small-town-draft-first-snow",
+      "name": "Small Town Draft First Snow",
+      "kind": "track",
+      "author": "Baker, Sergey Verhotyrov",
+      "version": "0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T03:50:16Z",
+      "line": "",
+      "description": "Model - nedo\nConvert - baker\n\nSource: https://sketchfab.com/3d-models/first-snow-fca1d21541724148a38f7636777394fa",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/small-town-draft-first-snow/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-small-town-draft-first-snow.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/small-town-draft-first-snow/asw-small-town-draft-first-snow.zip",
+          "size": 37074948,
+          "sha256": "d369f958cff9213fbffb202062fcee1f513085a69cc59c03590fc37b301a5f90"
+        }
+      ],
+      "size": 40207467,
+      "inside": [
+        "first_snow"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fergdrifts-full-lock-drift",
       "name": "FergDrifts Full Lock Drift",
       "kind": "track",
