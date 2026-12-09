@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "prunieres-embrun",
+      "name": "Prunières-Embrun",
+      "kind": "track",
+      "author": "SuperStage",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T03:25:24Z",
+      "line": "Treacherous rally stage around the Lac de Serre-Poncon",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/prunieres-embrun/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-prunieres-embrun.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/prunieres-embrun/asw-prunieres-embrun.7z",
+          "size": 314446715,
+          "sha256": "7ed19ba37811cbbac9343783216e44db0d42eaa79ec5c7471010f2d700ba333a"
+        }
+      ],
+      "size": 800260726,
+      "inside": [
+        "ss_prunieres"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cgm-ambient-showroom",
       "name": "Ambient Showroom CGM",
       "kind": "track",
