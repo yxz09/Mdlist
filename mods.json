@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "kia-sportage-2023-gt-line",
+      "name": "Kia Sportage 2023 GT Line",
+      "kind": "car",
+      "author": "Vam",
+      "version": "1.8",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:12:55Z",
+      "line": "",
+      "description": "Bold design, a confident stance and a cabin built around the people inside it. This is the new Kia Sportage GT-Line, a family SUV that brings sporting character to everyday life, made for the school run, the long motorway trip and the back road home. The fifth-generation…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kia-sportage-2023-gt-line/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-kia-sportage-2023-gt-line.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kia-sportage-2023-gt-line/asw-kia-sportage-2023-gt-line.7z",
+          "size": 72892252,
+          "sha256": "73cd1a80829fcc1803e4abfc08308f8919b078960d5d0b138915b1894e6f17b2"
+        }
+      ],
+      "size": 125703147,
+      "inside": [
+        "kia_sportage_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-nismo-r37-concept",
       "name": "Nissan Skyline Nismo R37 Concept",
       "kind": "car",
