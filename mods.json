@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-e55-amg-s211-1",
+      "name": "Mercedes-Benz E55 AMG S211",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:04:52Z",
+      "line": "",
+      "description": "Extra A = Daytime running light Extra B = Fog lights Extra C = Open/close hood Extra D = Activate/Deactivate the Arab chip Extra E = open/close RF door Extra F = open/close LR door Extra G = open/close RR door Extra H = open/close trunk Extra I = open/close LF door",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-e55-amg-s211-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-e55-amg-s211-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-e55-amg-s211-1/asw-mercedes-benz-e55-amg-s211-1.zip",
+          "size": 351614145,
+          "sha256": "4ce66cd51a2488834d52c7da7c6756d1f43b68f7477f7bc5f24991ad6ade2e08"
+        }
+      ],
+      "size": 594651618,
+      "inside": [
+        "mercedes_e55_amg_wagon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sebastian-vettel-2010-red-bull-rb6",
       "name": "Red Bull RB6 Sebastian Vettel",
       "kind": "car",
