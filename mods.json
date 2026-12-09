@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "hyundai-elantra-n-tcr-2018-performance",
+      "name": "Hyundai Elantra N TCR 2018 Performance",
+      "kind": "car",
+      "author": "RHN",
+      "version": "1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:42:04Z",
+      "line": "",
+      "description": "Hyundai Elantra N TCR The Elantra N is the third Hyundai model created under the TCR regulations. For the first time, in 2021 after the successes of the i30 N and the Veloster N, the Korean brand launched a three-volume car in the Series. DIMENSIONS Length: 4710 mm Width: 1950…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hyundai-elantra-n-tcr-2018-performance/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hyundai-elantra-n-tcr-2018-performance.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hyundai-elantra-n-tcr-2018-performance/asw-hyundai-elantra-n-tcr-2018-performance.7z",
+          "size": 45672198,
+          "sha256": "58e66850dbc6531028db7609138132ca5174286e67f5b778cdf0445fbad3c572"
+        }
+      ],
+      "size": 139486580,
+      "inside": [
+        "hyundai_elantra_n_tcr_performance"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-type-r-2007-fn2-dohc",
       "name": "Honda Civic Type-R 2007 (FN2) DOHC",
       "kind": "car",
