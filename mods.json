@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "skyline-gt-r-r-tune-r34-nismo-1",
+      "name": "Skyline GT-R R-Tune (R34) NISMO",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:09:09Z",
+      "line": "",
+      "description": "=== EXTRA CONTROLS === ► EXTRA A: Left door ► EXTRA B: Right door ► EXTRA C: RWD/AWD ► EXTRA D: Rear fog light ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬ Use the corresponding keys in Content Manager ▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/skyline-gt-r-r-tune-r34-nismo-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-skyline-gt-r-r-tune-r34-nismo-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/skyline-gt-r-r-tune-r34-nismo-1/asw-skyline-gt-r-r-tune-r34-nismo-1.zip",
+          "size": 114081168,
+          "sha256": "b8b1d3a9b4514a634e66c3cf2a10fc75e8a1d6adda9e00801de8f5b275f28b6c"
+        }
+      ],
+      "size": 330426056,
+      "inside": [
+        "nissan_skyline_r34_nismo_r_tune"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs6-c7-1",
       "name": "Audi RS6 C7",
       "kind": "car",
