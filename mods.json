@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-grmn-corolla",
+      "name": "Toyota GRMN Corolla",
+      "kind": "car",
+      "author": "OnVisu! Society",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:14:15Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add LODs Add data to data.acd Add main_geometry.vao-patch 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page : https://www.patreon.com/c/onvisu_society 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Features…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-grmn-corolla/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-grmn-corolla.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-grmn-corolla/asw-toyota-grmn-corolla.zip",
+          "size": 89667971,
+          "sha256": "efea5388e910dec84386a2fb2c11a5bd01ab9297c36353c27a2e16d1a891f750"
+        }
+      ],
+      "size": 155733017,
+      "inside": [
+        "onvisu_grmn_corolla"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-930-rwb-hhrc-tuned-1",
       "name": "Porsche 930 RWB HHRC Tuned",
       "kind": "car",
