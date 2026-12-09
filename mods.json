@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m340i-g20-stage-3-mlz-1",
+      "name": "BMW M340i G20 Stage 3 | MLZ",
+      "kind": "car",
+      "author": "TakumiMLZ",
+      "version": "1.2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:34:35Z",
+      "line": "v1.2.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add COCKPIT_HR Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340i-g20-stage-3-mlz-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m340i-g20-stage-3-mlz-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340i-g20-stage-3-mlz-1/asw-bmw-m340i-g20-stage-3-mlz-1.zip",
+          "size": 156022818,
+          "sha256": "4c9a8f34c711df4199fa84372b46e6545677c9547da02b91c468e278624ed435"
+        }
+      ],
+      "size": 264514262,
+      "inside": [
+        "bmw_m340i_g20_mlz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-mr2-hell-spec-4real-tuned-1",
       "name": "Toyota MR2 hell-spec 4Real Tuned",
       "kind": "car",
