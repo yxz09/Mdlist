@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lada-2106-2",
+      "name": "Lada 2106 Drift",
+      "kind": "car",
+      "author": "six111xxx",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:14:16Z",
+      "line": "~Made by: S1X Mods AC~ Contact: t.me/six111xxx",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lada-2106-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lada-2106-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lada-2106-2/asw-lada-2106-2.rar",
+          "size": 57646779,
+          "sha256": "607e3720e1cbfc5968df8a3b344ceaa458c83dfdbeed76209852504e2bec68b6"
+        }
+      ],
+      "size": 148629462,
+      "inside": [
+        "vaz_2106_drift"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-charger-srt-2024-widebody",
       "name": "Dodge Charger SRT 2024 Widebody",
       "kind": "car",
