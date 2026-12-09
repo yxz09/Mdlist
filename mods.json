@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-718-cayman-gt4-2019-pdk",
+      "name": "Porsche 718 Cayman GT4 2019 Pdk",
+      "kind": "car",
+      "author": "Matth, Xzlu1s",
+      "version": "V1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:40:00Z",
+      "line": "",
+      "description": "718 Cayman GT4 Porsche presented the 718 Cayman GT4 on June 18, 2019. It is powered by a 4.0 L naturally aspirated flat six, derived from the 3.0 L Turbo engine of the recent Porsche 911 (992), bored to 4 liters , providing 420 hp and 420 N m of torque. The six-cylinder 718 is…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-718-cayman-gt4-2019-pdk/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-718-cayman-gt4-2019-pdk.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-718-cayman-gt4-2019-pdk/asw-porsche-718-cayman-gt4-2019-pdk.zip",
+          "size": 233220752,
+          "sha256": "3ff50e5d419e34692d161ccf03cb79c6515d4810450e18e60e3abbe86a138c73"
+        }
+      ],
+      "size": 907906071,
+      "inside": [
+        "mttg_porsche_cayman_718_gt4_Pdk"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-718-cayman-gt4-2019-style2",
       "name": "Porsche 718 Cayman GT4 2019 Style2",
       "kind": "car",
