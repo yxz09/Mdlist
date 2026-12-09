@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-s3-2018-rhd",
+      "name": "Audi S3 2018 RHD",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "5.3.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:37:53Z",
+      "line": "AUDI S3 HATCH RDH 2018",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-s3-2018-rhd/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-s3-2018-rhd.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-s3-2018-rhd/asw-audi-s3-2018-rhd.7z",
+          "size": 62143629,
+          "sha256": "49c5b4622b413dace8d9d3f6cda235b1940d86157819e9741523846f0e8655c4"
+        }
+      ],
+      "size": 300275989,
+      "inside": [
+        "audi_s3_2018_rhd"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fernando-alonso-2003-f1-renault",
       "name": "Fernando Alonso 2003 F1 Renault",
       "kind": "car",
@@ -22083,6 +22109,33 @@
       "classified": 2
     },
     {
+      "id": "the-springs-2",
+      "name": "The Springs",
+      "kind": "track",
+      "author": "Assaultz",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:06:41Z",
+      "line": "",
+      "description": "The Springs, Trax UK Street Racing Map based on a shopping centre in West Yorkshire.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/the-springs-2/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-the-springs-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/the-springs-2/asw-the-springs-2.zip",
+          "size": 613968506,
+          "sha256": "42720ec36159b07914c344d75cd7a7e70018913fa2e1750fb4aeccf731ae0af3"
+        }
+      ],
+      "size": 1261920362,
+      "inside": [
+        "The Springs"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "calaveras-road-northbound",
       "name": "Calaveras Road",
       "kind": "track",
@@ -29682,33 +29735,6 @@
         "ga_vgt_hyundai_n_2025"
       ],
       "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "honda-civic-sir-ii-dohc-fog-lights",
-      "name": "Honda Civic SiR-II DOHC FOG LIGHTS",
-      "kind": "car",
-      "author": "evadelsol",
-      "version": "REV29",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:32:21Z",
-      "line": "",
-      "description": "Backed by Yokai Features: Extra A - Interior dome lights Extra B - Fold rear seats Credits: Plates - RiZe/C13/Drifty Joe Physics - Raptor Jeezus Base model - GT7 Sound - JakubP Lua - Yokai Newest CSP recommended",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-sir-ii-dohc-fog-lights/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-honda-civic-sir-ii-dohc-fog-lights.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-sir-ii-dohc-fog-lights/asw-honda-civic-sir-ii-dohc-fog-lights.rar",
-          "size": 134198246,
-          "sha256": "f4432d2441a938a17266bfc8dc126319357a44489bcddc570faa6b27bff31ef6"
-        }
-      ],
-      "size": 630763361,
-      "inside": [
-        "honda_eg6_SIR_DOHC_1994 FOG LIGHTS"
-      ],
-      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
