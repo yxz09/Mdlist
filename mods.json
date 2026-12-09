@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "onestep-x-gr31g",
+      "name": "ONESTEP x GR31G",
+      "kind": "track",
+      "author": "Onestep",
+      "version": "0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T04:15:42Z",
+      "line": "Photomap",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/onestep-x-gr31g/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-onestep_x_gr31g.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/onestep-x-gr31g/asw-onestep_x_gr31g.zip",
+          "size": 98725430,
+          "sha256": "413fbb2f0416cc4dc482ffb6aad1be5b761429d24d44f6d2def7d3d699cc4014"
+        }
+      ],
+      "size": 182716668,
+      "inside": [
+        "onestep_x_GR31G"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cnchkk-detailing",
       "name": "Cnchkk Detailing",
       "kind": "track",
