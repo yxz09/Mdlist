@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-x5m-f95-ofast-unmarked-4real",
+      "name": "BMW X5M F95 O.F.A.S.T Unmarked 4REAL",
+      "kind": "car",
+      "author": "4real",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:36:10Z",
+      "line": "",
+      "description": "*****4REAL vehicles are exclusively authorized for use on official 4REAL© servers. Any attempt to modify these vehicles or use it on other servers is strictly forbidden *** *****JOIN THE #1 REALISTIC TRAFFIC SERVERS ON ASSETTO CORSA -- https://discord.gg/FhJhBFYaHV -- BMW X5M…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-f95-ofast-unmarked-4real/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-x5m-f95-ofast-unmarked-4real.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-f95-ofast-unmarked-4real/asw-bmw-x5m-f95-ofast-unmarked-4real.rar",
+          "size": 251392474,
+          "sha256": "b0d4275861920ba1b24433472627892cdb142f7eb7b72a0d90c5cf49c8b49c4b"
+        }
+      ],
+      "size": 428402218,
+      "inside": [
+        "melkat_bmw_x5_f95_4real_police"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-gt3-rs-992-2022-manthey-racing-kit",
       "name": "Porsche 911 GT3 RS (992) 2022 Manthey Racing Kit",
       "kind": "car",
