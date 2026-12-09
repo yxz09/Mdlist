@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-charger-police-patrol-2019",
+      "name": "Dodge Charger Police Patrol 2019",
+      "kind": "car",
+      "author": "Dodge",
+      "version": "2.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:56:54Z",
+      "line": "MPW Police Dodge Charger Patrol Car (2019)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-charger-police-patrol-2019/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-charger-police-patrol-2019.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-charger-police-patrol-2019/asw-dodge-charger-police-patrol-2019.7z",
+          "size": 34628335,
+          "sha256": "15631b3fc351f02fa186ee7eee2a88dd3010796fbad73162599850e161aff1bb"
+        }
+      ],
+      "size": 146911665,
+      "inside": [
+        "dodge_charger_police_2019"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mitsubishi-lancer-evolution-vi-tommi-maekinen-1999",
       "name": "Mitsubishi Lancer Evolution VI Tommi Mäkinen 1999",
       "kind": "car",
@@ -25136,33 +25162,6 @@
         "swerv_bmw_m4_competition_2021_track_build"
       ],
       "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "mclaren-720s-zacoe-galaxy",
-      "name": "McLaren 720S ZACOE Galaxy",
-      "kind": "car",
-      "author": "ZACOE, conversion",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:11:21Z",
-      "line": "",
-      "description": "McLaren 720S préparée par ZACOE Performance : kit carrosserie large « Galaxy » en carbone sec sergé 2x2 (lame avant 3 pièces, ailes élargies, bas de caisse, diffuseur 2 pièces, aileron 2 pièces), échappement central quadruple façon 765LT (Fi EXHAUST). V8 4,0 l biturbo M840T de…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-zacoe-galaxy/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-mclaren-720s-zacoe-galaxy.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-zacoe-galaxy/asw-mclaren-720s-zacoe-galaxy.rar",
-          "size": 41803714,
-          "sha256": "5d1d5646293e56167707b97cc0407a10fde394b83ab7628e3e0f731a32942929"
-        }
-      ],
-      "size": 70485391,
-      "inside": [
-        "mclaren_720s_zacoe_galaxy"
-      ],
-      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
