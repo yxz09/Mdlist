@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-rwb",
+      "name": "Porsche 911 RWB",
+      "kind": "car",
+      "author": "BadBoy Production",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:47:18Z",
+      "line": "",
+      "description": "The Porsche 911 (pronounced Nine Eleven or German: Neunelfer) is a two-door, 2+2 high performance classic German sports car made since 1963 by Porsche AG of Stuttgart, Germany. It has a rear-mounted six cylinder boxer engine and all round independent suspension. It has…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-rwb/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-rwb.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-rwb/asw-porsche-911-rwb.7z",
+          "size": 60834158,
+          "sha256": "49c7912af74aab943cfc64f2e040349c6934b32bc9e4b893f507e2045943cc7d"
+        }
+      ],
+      "size": 371625492,
+      "inside": [
+        "porsche_911_rwb"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-mustang-mach-1-turismo-carretera",
       "name": "Ford Mustang Mach 1 Turismo Carretera",
       "kind": "car",
