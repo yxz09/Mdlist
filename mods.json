@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-x5m-f95-competition-4real",
+      "name": "BMW X5M F95 Competition 4Real",
+      "kind": "car",
+      "author": "4real",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:59:40Z",
+      "line": "",
+      "description": "*****4REAL vehicles are exclusively authorized for use on official 4REAL© servers. Any attempt to modify these vehicles or use it on other servers is strictly forbidden *** *****JOIN THE #1 REALISTIC TRAFFIC SERVERS ON ASSETTO CORSA -- https://discord.gg/FhJhBFYaHV -- BMW X5M…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-f95-competition-4real/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-x5m-f95-competition-4real.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-f95-competition-4real/asw-bmw-x5m-f95-competition-4real.zip",
+          "size": 256773745,
+          "sha256": "6571e39e059e58124673fe18a9a57b2ef49174ef99dd9836fdc5494333f5a1b0"
+        }
+      ],
+      "size": 603724086,
+      "inside": [
+        "melkat_bmw_x5_f95_4real"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "opel-astra-gsi-16v-gra",
       "name": "Opel Astra GSi 16v Gr.A",
       "kind": "car",
