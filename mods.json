@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp-13-mazda-rx7",
+      "name": "MAZDA RX7 DCGP 13",
+      "kind": "car",
+      "author": "Jack Cliffe",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:59:31Z",
+      "line": "",
+      "description": "MAZDA RX7 Rotary x3 Tutbo (800 bhp, 766 nm / 6500rpm) 3D model author: Jack Cliffe. Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-mazda-rx7/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-mazda-rx7.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-mazda-rx7/asw-dcgp-13-mazda-rx7.7z",
+          "size": 52302125,
+          "sha256": "f4fb78767014d9cff3d75fe7102853b7dbdb75f52ec26bf321504d9cb9c9084b"
+        }
+      ],
+      "size": 201732061,
+      "inside": [
+        "dcgp_13_mazda_rx7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-amg-gt4-2019",
       "name": "Mercedes AMG GT4 2019",
       "kind": "car",
