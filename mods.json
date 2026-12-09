@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "zanella-100cc",
+      "name": "Zanella 100cc",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:47:57Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Zanella Ceccato 100 cc de competición (Zanella Ceccato) La primera moto que Zanella fabricó en Argentina fue la Ceccato de 100 cc, lanzada en 1957 con licencia de la marca italiana: un…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zanella-100cc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-zanella-100cc.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zanella-100cc/asw-zanella-100cc.rar",
+          "size": 279358283,
+          "sha256": "935b274c8bcc6699a67b124116973dc0a3a1aa90d24fe18f100382311c6076a0"
+        }
+      ],
+      "size": 660874423,
+      "inside": [
+        "Zanella_100"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-cr93",
       "name": "Honda CR93 Benly",
       "kind": "car",
@@ -22159,6 +22186,33 @@
       "size": 64137359,
       "inside": [
         "fernando_s_dream_track"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "zheleznitsa-business-park-sofia",
+      "name": "Zheleznitsa - Business Park Sofia",
+      "kind": "track",
+      "author": "Claude",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:46:00Z",
+      "line": "",
+      "description": "Real road 181 from the Lukoil station at Business Park Sofia (Mladost 4) through Bistritsa to Zheleznitsa. 14.0 km, climbs 422 m.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zheleznitsa-business-park-sofia/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-zheleznitsa-business-park-sofia.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zheleznitsa-business-park-sofia/asw-zheleznitsa-business-park-sofia.zip",
+          "size": 72735553,
+          "sha256": "61c8a700e8cc4cc3558ca7594320c01811fd3db96f4cda37a9fd6cde376fdd1a"
+        }
+      ],
+      "size": 167599799,
+      "inside": [
+        "bp_zheleznitsa"
       ],
       "needs_csp": true,
       "permission": "Yes",
