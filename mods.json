@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-f10-lci-sr-spec",
+      "name": "BMW M5 F10 LCI SR (Spec)",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:13:17Z",
+      "line": "",
+      "description": "-EXTRA A: Head-up display -EXTRA B: Hide license plates -EXTRA C: Rear fog lights -EXTRA D: Engine off/on -EXTRA E: Change wheels -EXTRA F: Sunroof -EXTRA G: Interior light -EXTRA H: Left door -EXTRA I: Right door⠀ Launch Control activation: -Disable TC -Brake+throttle⠀⠀⠀",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f10-lci-sr-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-f10-lci-sr-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f10-lci-sr-spec/asw-bmw-m5-f10-lci-sr-spec.zip",
+          "size": 202525544,
+          "sha256": "e2f265d90c9eaac44c3de7a4865d66e92db73d84d1c20746eccee6b17c918363"
+        }
+      ],
+      "size": 394614743,
+      "inside": [
+        "bmw_m5_f10_lci_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-turbo-s-abriolet-1",
       "name": "Porsche 911 Turbo S Сabriolet",
       "kind": "car",
@@ -13237,6 +13264,33 @@
       "size": 99105085,
       "inside": [
         "okdrive_mijen_v2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "garuda-wisnu-kencana-drift-circuit",
+      "name": "Garuda Wisnu Kencana Drift Circuit",
+      "kind": "track",
+      "author": "OKDrive",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:56:33Z",
+      "line": "",
+      "description": "Designed by Team OKDrive.\n\n A modernized homage to the abandoned Garuda Wisnu Kencana track in Bali, Indonesia.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/garuda-wisnu-kencana-drift-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-garuda-wisnu-kencana-drift-circuit.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/garuda-wisnu-kencana-drift-circuit/asw-garuda-wisnu-kencana-drift-circuit.7z",
+          "size": 28407643,
+          "sha256": "79e3c009701010fe73c0ba93ba643879dacaae2e510055b02826c10200e37001"
+        }
+      ],
+      "size": 43096099,
+      "inside": [
+        "okdrive_gwk"
       ],
       "needs_csp": true,
       "permission": "Yes",
