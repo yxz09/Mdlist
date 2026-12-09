@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "ktm-x-bow-gt2-2023-endurance",
+      "name": "KTM X-BOW GT2 2023 ENDURANCE",
+      "kind": "car",
+      "author": "CFMoto",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:52:21Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ktm-x-bow-gt2-2023-endurance/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ktm-x-bow-gt2-2023-endurance.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ktm-x-bow-gt2-2023-endurance/asw-ktm-x-bow-gt2-2023-endurance.7z",
+          "size": 65148023,
+          "sha256": "3e55b5ab8fa99bd540200d21b3187275a38aaf50d02d3cc442fca7af3790aab3"
+        }
+      ],
+      "size": 360254905,
+      "inside": [
+        "ktm_xbow_gt2_endurance_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-cs-2025-100000ch",
       "name": "BMW M4 CS (2025) 100000ch",
       "kind": "car",
