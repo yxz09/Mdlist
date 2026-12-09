@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "grand-prix-2000-f1-2000",
+      "name": "Grand Prix 2000 F1-2000",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.00",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:31:00Z",
+      "line": "",
+      "description": "The 2000 FIA Formula One World Championship was the 54th season of FIA Formula One motor racing. It commenced on 12 March and ended on 22 October after seventeen races. Michael Schumacher became Ferrari's first World Drivers' Champion in 21 years, having clinched the Drivers'…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-2000-f1-2000/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-grand-prix-2000-f1-2000.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-2000-f1-2000/asw-grand-prix-2000-f1-2000.7z",
+          "size": 167354350,
+          "sha256": "cb197c464085608ef0fd3a7b44def82ecbc1b430b915997707499315b1e19a0c"
+        }
+      ],
+      "size": 1103724575,
+      "inside": [
+        "gp_2000_f2000"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "alpine-a110-gt4-2020",
       "name": "Alpine A110 GT4 2020",
       "kind": "car",
