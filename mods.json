@@ -13229,6 +13229,33 @@
       "classified": 2
     },
     {
+      "id": "desaf-o-ruta-40-argentina-ss4",
+      "name": "Desafio Ruta 40 Argentina SS4",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T04:13:45Z",
+      "line": "",
+      "description": "Usa el minimapa para poder orientarse, siguiendo la direcci�n de las flechas verdes y usa las lineas blancas para usar los trazados escondidos, y procura evitar cruzar las lineas rojas, para no colisionar con un muro invisible ademas de perder la direcci�n correcta/Use the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/desaf-o-ruta-40-argentina-ss4/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-desaf-o-ruta-40-argentina-ss4.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/desaf-o-ruta-40-argentina-ss4/asw-desaf-o-ruta-40-argentina-ss4.rar",
+          "size": 241289939,
+          "sha256": "8e80afd817c2fbeaafdf9acd13ca0925f82c0d647f7ab342e84ee9f47de1d706"
+        }
+      ],
+      "size": 550889452,
+      "inside": [
+        "rw_ruta40_ss4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dakar-2025-ss4",
       "name": "Dakar 2025 SS4",
       "kind": "track",
