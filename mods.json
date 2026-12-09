@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nnts-nigerian-bridge",
+      "name": "nnts nigerian bridge",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:41:04Z",
+      "line": "Rileys mountain pass",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nnts-nigerian-bridge/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nnts_nigerian_bridge.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nnts-nigerian-bridge/asw-nnts_nigerian_bridge.rar",
+          "size": 123903777,
+          "sha256": "2d5b146a0735e5214c0ac1a7e30ee881002b1102232d38239839b469add9afd6"
+        }
+      ],
+      "size": 278782819,
+      "inside": [
+        "nnts_nigerian_bridge"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nnts-shokuji-free",
       "name": "nnts shokuji free",
       "kind": "track",
