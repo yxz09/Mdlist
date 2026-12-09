@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fb-hdri-9",
+      "name": "FB HDRI 9",
+      "kind": "track",
+      "author": "FB Studio",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:00:36Z",
+      "line": "HDRI Berlin Photoscape",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-9/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fb-hdri-9.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-9/asw-fb-hdri-9.7z",
+          "size": 5921039,
+          "sha256": "38b018941c70f87cc39f4a373d51bce66d330661bd6e48d07dd97d81a2d78af8"
+        }
+      ],
+      "size": 14538043,
+      "inside": [
+        "fb_hdri9"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "photo-lm-re2-raccoon-police-garage",
       "name": "RE2 Raccoon Police Garage",
       "kind": "track",
@@ -6468,33 +6494,6 @@
       "classified": 2
     },
     {
-      "id": "alto-del-leon-offline",
-      "name": "Alto del León - Offline",
-      "kind": "track",
-      "author": "Unknown",
-      "version": "0.3",
-      "added": "2026-12-08",
-      "published": "2026-12-08T17:09:38Z",
-      "line": "",
-      "description": "Tramo real por la N-VI de Guadarrama a San Rafael por el Alto del León (1.511 m), para jugar solo: salida en Guadarrama, parciales a 4,4 km y en la cima. Relieve: IGN/CNIG MDT02. Trazado: © colaboradores de OpenStreetMap (ODbL).",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/alto-del-leon-offline/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-alto-del-leon-offline.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/alto-del-leon-offline/asw-alto-del-leon-offline.zip",
-          "size": 320276951,
-          "sha256": "d55e26b1c5e98c7991ce80c973504b2f6a220a687b9297189ef4a8d32036cbe4"
-        }
-      ],
-      "size": 402712069,
-      "inside": [
-        "alto_del_leon"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "gta-san-andreas-full-map",
       "name": "GTA SAN ANDREAS FULL MAP",
       "kind": "track",
@@ -9508,6 +9507,33 @@
         "megane_trophy_2005"
       ],
       "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "nissan-370z-nismo-hhrc-tuned",
+      "name": "Nissan 370z Nismo HHRC Tuned",
+      "kind": "car",
+      "author": "Hell.Hound.Racing.Clan_HHRC",
+      "version": "V2.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:22:53Z",
+      "line": "",
+      "description": "2015 Nissan 370z Nismo Single Turbo Engine: -VQ37VHR (3.8 Stroked) DISCLAIMER: I do not give a flying FUCK lol how not perfect these models are done, each model has their own flaw as I'm still learning with modding, These cars are NOT resold or used for money The HHRC team does…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-370z-nismo-hhrc-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-370z-nismo-hhrc-tuned.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-370z-nismo-hhrc-tuned/asw-nissan-370z-nismo-hhrc-tuned.rar",
+          "size": 98829379,
+          "sha256": "dfbd2de08fbb6867287d44ff0a815a23184a4ab9066f3a757b76b5feb41126ce"
+        }
+      ],
+      "size": 276722895,
+      "inside": [
+        "hhrc_spits_370_nismo"
+      ],
+      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
