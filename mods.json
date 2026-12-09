@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-a90-gt4-2019",
+      "name": "Toyota Supra A90 GT4 2019",
+      "kind": "car",
+      "author": "League Racing Studios",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:56:47Z",
+      "line": "",
+      "description": "The GR Supra GT4 is based on the GR Supra - TOYOTA GAZOO Racing's first-ever global model released earlier this year - and is developed and produced by TOYOTA Motorsport GmbH. A three-litre in-line six cylinder engine with single twin-scroll turbocharger has been tuned to…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-a90-gt4-2019/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-a90-gt4-2019.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-a90-gt4-2019/asw-toyota-supra-a90-gt4-2019.zip",
+          "size": 169088469,
+          "sha256": "5d86451de1056e916f4409415780461cddd73f094dbfed23e7ade127ac9df22c"
+        }
+      ],
+      "size": 338545260,
+      "inside": [
+        "toyota_supra_gt4_2019"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "uds-s2-bmw-e30-rb28dett",
       "name": "BMW E30 RB28DETT | UDS S2",
       "kind": "car",
