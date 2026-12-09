@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-c63s-brabus-1",
+      "name": "Mercedes-Benz C63s Brabus",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:24:08Z",
+      "line": "v1.2.1 by ACTK (Decrypted) Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63s-brabus-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-c63s-brabus-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63s-brabus-1/asw-mercedes-benz-c63s-brabus-1.zip",
+          "size": 263716450,
+          "sha256": "e8bd200173bb17fa6a9768705e11d46ff600d2605509036b0587b0d54323d625"
+        }
+      ],
+      "size": 466006773,
+      "inside": [
+        "mercedes_c63s_brabus"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-mondeo-copa-top-race-2025",
       "name": "Ford Mondeo Copa Top Race 2025",
       "kind": "car",
