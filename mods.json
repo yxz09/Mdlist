@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "jarno-trulli-2003-f1-renault",
+      "name": "Jarno Trulli 2003 F1 Renault",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:36:42Z",
+      "line": "The Jarno Trulli 2003 F1 Renault.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/jarno-trulli-2003-f1-renault/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-jarno-trulli-2003-f1-renault.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/jarno-trulli-2003-f1-renault/asw-jarno-trulli-2003-f1-renault.7z",
+          "size": 44967567,
+          "sha256": "467db54f51b557856b2ba0380f40f75fab0581ae66a9acb4fb3f903aa191eee7"
+        }
+      ],
+      "size": 137205096,
+      "inside": [
+        "Jarno_Trulli_2003_F1_Renault"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-7-series-ii-1969",
       "name": "Toyota 7 Series II (1969)",
       "kind": "car",
@@ -21681,33 +21707,6 @@
       "size": 633679122,
       "inside": [
         "kartodromo_aldeia_da_serra_vm"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "technoring-circuit-v25",
-      "name": "Technoring circuit v2.5",
-      "kind": "track",
-      "author": "See NOTICES.txt",
-      "version": "2.5",
-      "added": "2026-12-08",
-      "published": "2026-12-08T18:33:41Z",
-      "line": "",
-      "description": "Technoring circuit v2.5. Circuit for Assetto Corsa. Replay camera sets: F3. Local and personal use; see NOTICES.txt.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/technoring-circuit-v25/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-technoring-circuit-v25.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/technoring-circuit-v25/asw-technoring-circuit-v25.zip",
-          "size": 795357224,
-          "sha256": "7ed8a048669aa12f98a99f98181c6f467ef26894c2e525aa36c55b4cc34aa546"
-        }
-      ],
-      "size": 1601925371,
-      "inside": [
-        "technoring_v2_5"
       ],
       "needs_csp": true,
       "permission": "Yes",
