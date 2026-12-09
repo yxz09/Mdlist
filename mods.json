@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-rc145",
+      "name": "Honda RC145",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:28:54Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Honda RC145 (1963) Moto de Gran Premio de 125 cc con la que Honda dominó la categoría en 1963. Su motor era un bicilíndrico de cuatro tiempos, con doble árbol de levas accionado por…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-rc145/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-rc145.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-rc145/asw-honda-rc145.rar",
+          "size": 67741782,
+          "sha256": "15997437334229a535a02d8094b63a37dc699304e5af9876c85ab6267331ed34"
+        }
+      ],
+      "size": 275268900,
+      "inside": [
+        "Honda_RC146"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tehuelche-75-cc",
       "name": "Tehuelche 75 cc",
       "kind": "car",
