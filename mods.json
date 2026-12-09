@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "homespace-forza-street",
+      "name": "Homespace Forza Street",
+      "kind": "track",
+      "author": "RiZe",
+      "version": "0.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:05:53Z",
+      "line": "Original model and textures from Forza Street.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/homespace-forza-street/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-homespace-forza-street.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/homespace-forza-street/asw-homespace-forza-street.7z",
+          "size": 11529523,
+          "sha256": "c6bfda07bc8fd1ad65c1aeb83be68eec57fdf3dc844c7c9bad76024b4b3dfd88"
+        }
+      ],
+      "size": 15018057,
+      "inside": [
+        "rize_homespace_forzastreet"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "arch-parking-1",
       "name": "Arch Parking 1",
       "kind": "track",
