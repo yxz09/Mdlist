@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "sebastian-vettel-2019-ferrari-sf90",
+      "name": "Ferrari SF90 Sebastian Vettel 2019",
+      "kind": "car",
+      "author": "Kain",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:15:32Z",
+      "line": "",
+      "description": "The new regulations for the 2019 season meant that the teams had to adopt a new simpler front wing design and a higher and wider rear wing. Ferrari produced a radical front wing design, that tapered downwards from the middle towards the endplates of the wing, whereas Mercedes…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sebastian-vettel-2019-ferrari-sf90/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-sebastian-vettel-2019-ferrari-sf90.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sebastian-vettel-2019-ferrari-sf90/asw-sebastian-vettel-2019-ferrari-sf90.7z",
+          "size": 44762656,
+          "sha256": "6ec1ddcf13250cf126b3bd990ef6012ab0fcab978f3fce53b8be05cd36aa603e"
+        }
+      ],
+      "size": 310761197,
+      "inside": [
+        "ferrari_sf90_2019_vettel"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "renault-avantime-30-v6-02",
       "name": "Renault Avantime 3.0 V6 '02",
       "kind": "car",
@@ -22408,33 +22435,6 @@
       "size": 222864681,
       "inside": [
         "autocross_consuegra"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "clear-lake-road",
-      "name": "Clear Lake Road",
-      "kind": "track",
-      "author": "DerAdenauer",
-      "version": "0.8",
-      "added": "2026-12-08",
-      "published": "2026-12-08T16:39:08Z",
-      "line": "",
-      "description": "Author: Der Adenauer\n\nClear Lake is a small, rural town in Deuel County, South Dakota established in 1885. Known for its surrounding glacial lakes and agricultural, small-town atmosphere, the area gained attention in 2025 due to a significant tornado. It serves as a…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/clear-lake-road/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-clear-lake-road.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/clear-lake-road/asw-clear-lake-road.zip",
-          "size": 560346844,
-          "sha256": "7f24d03b841d7a765dd4a0001ae0f939a858d73cd7acf9be4e13ad9b5ce61d24"
-        }
-      ],
-      "size": 965002972,
-      "inside": [
-        "clear_lake"
       ],
       "needs_csp": true,
       "permission": "Yes",
