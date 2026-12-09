@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "puma-98-cc-serie-2",
+      "name": "Puma 98 cc Serie 2",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:02:14Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Puma 98 cc, preparación de carreras (recreación) Interpretación libre de lo que pudieron haber sido las Puma de carrera argentinas. La Puma fue una marca nacional de motos livianas con…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/puma-98-cc-serie-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-puma-98-cc-serie-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/puma-98-cc-serie-2/asw-puma-98-cc-serie-2.rar",
+          "size": 230560278,
+          "sha256": "49f6db8fd5579ff1abe200d218fc82b16199675ba99787be31e768207eb603c0"
+        }
+      ],
+      "size": 498090409,
+      "inside": [
+        "Puma_98cc_SII"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tehuelche-125-cc",
       "name": "Tehuelche 125 cc",
       "kind": "car",
