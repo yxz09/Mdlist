@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-mk4-a80",
+      "name": "Toyota Supra MK4 A80",
+      "kind": "car",
+      "author": "PowerSlide",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:17:36Z",
+      "line": "EXTRA \"A\" - remove wing",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mk4-a80/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-mk4-a80.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mk4-a80/asw-toyota-supra-mk4-a80.zip",
+          "size": 66082153,
+          "sha256": "1326076c9f77bd44f75dd2807b0dbe9e93cc46bbbf2b0e811e180951ca24f165"
+        }
+      ],
+      "size": 146062739,
+      "inside": [
+        "pws_toyota_supra_mk4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pagani-zonda-f-stage3",
       "name": "Pagani Zonda F Stage 3",
       "kind": "car",
