@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nnts-aioms-lot",
+      "name": "nnts_aioms_lot",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:29:35Z",
+      "line": "aioms special home lot",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nnts-aioms-lot/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nnts_aioms_lot.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nnts-aioms-lot/asw-nnts_aioms_lot.rar",
+          "size": 73536750,
+          "sha256": "7171fe7b1d3fa00362e66983de12af77c7c3f88f34bcf0732c74054b645bc3c2"
+        }
+      ],
+      "size": 152089020,
+      "inside": [
+        "nnts_aioms_lot"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "photo-lm-car-detail-showroom",
       "name": "(Photo) LM - Car Detail Showroom",
       "kind": "track",
