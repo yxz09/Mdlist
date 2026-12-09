@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "igora-drive-dev-drift",
+      "name": "Igora Drive dev - drift",
+      "kind": "track",
+      "author": "Tilke",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:00:53Z",
+      "line": "Your description",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/igora-drive-dev-drift/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-igora-drive-dev-drift.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/igora-drive-dev-drift/asw-igora-drive-dev-drift.zip",
+          "size": 522700006,
+          "sha256": "4e2f23ab7a0fef3f5c23df3f66c6705fe8804307b86ca18f0d568fd8483a7430"
+        }
+      ],
+      "size": 1054626515,
+      "inside": [
+        "igora_drive"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "esda-panama-summer-open",
       "name": "Panama Summer Open ESDA",
       "kind": "track",
