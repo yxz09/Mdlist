@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "sebastian-vettel-2010-red-bull-rb6",
+      "name": "Red Bull RB6 Sebastian Vettel",
+      "kind": "car",
+      "author": "BieBieq",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T16:59:07Z",
+      "line": "Sebastian Vettel's 2010 RB6.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sebastian-vettel-2010-red-bull-rb6/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-sebastian-vettel-2010-red-bull-rb6.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sebastian-vettel-2010-red-bull-rb6/asw-sebastian-vettel-2010-red-bull-rb6.7z",
+          "size": 51769777,
+          "sha256": "55ce90a29e5855c07c5473e5044bf6d14a56c9d7d5ba72023728d47957d91453"
+        }
+      ],
+      "size": 213772000,
+      "inside": [
+        "redbull_RB6_2010_sebastian_vettel"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-535i-e34-turbo-tune",
       "name": "BMW 535I E34 [Turbo Tune]",
       "kind": "car",
