@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "buick-roadmaster-1957-5",
+      "name": "Buick Roadmaster 1957",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:00:44Z",
+      "line": "",
+      "description": "1957 Buick Roadmaster Riviera two-door hardtop (model 76A): 364 cu in \"Nailhead\" V8, 10.0:1, four-barrel, 300 bhp at 4600 rpm and 400 lb-ft at 3200, Variable Pitch Dynaflow (modelled as a 1.82/1.00 two-speed, AC has no torque converter), 3.07 torque-tube axle, coil springs all…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/buick-roadmaster-1957-5/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-buick-roadmaster-1957-5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/buick-roadmaster-1957-5/asw-buick-roadmaster-1957-5.zip",
+          "size": 41072576,
+          "sha256": "12d26f3837dece78cc3ae7d8e1eb2f8c0c4b3501402441c4dd0e9aae54998b6f"
+        }
+      ],
+      "size": 78956947,
+      "inside": [
+        "buick_roadmaster_1957"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-mazda-rx7",
       "name": "MAZDA RX7 DCGP 13",
       "kind": "car",
