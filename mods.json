@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-camaro-z28-1971",
+      "name": "Chevrolet Camaro Z28 1971",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:37:08Z",
+      "line": "v1.1",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-z28-1971/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-camaro-z28-1971.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-z28-1971/asw-chevrolet-camaro-z28-1971.7z",
+          "size": 66404705,
+          "sha256": "933803981ef020e4ee985944b89da8c848cf158c76b9bcd5a2a26b368ada1378"
+        }
+      ],
+      "size": 256606047,
+      "inside": [
+        "Chevrolet_Camaro_z28_1971"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "jarno-trulli-2003-f1-renault",
       "name": "Jarno Trulli 2003 F1 Renault",
       "kind": "car",
@@ -29490,6 +29516,38 @@
       "size": 164116727,
       "inside": [
         "nohesi_toyota_yaris_gr"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "techspeed-rental-v1-13hp",
+      "name": "Techspeed Rental v1 13hp",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:34:49Z",
+      "line": "",
+      "description": "Techspeed Rental v1 13hp (Honda GX390, 13hp), as run at Velopark. Built from photos of the real ones; physics adapted from the GoKart 0.5c mod and Honda data.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/techspeed-rental-v1-13hp/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-techspeed-rental-v2-11hp.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/techspeed-rental-v1-13hp/asw-pack-techspeed-rental-v2-11hp.7z",
+          "size": 54113317,
+          "sha256": "17691b8ac78323ea0067766328aa2da14767fbce23f427ba5ebcc82c0ccba33c"
+        }
+      ],
+      "size": 306437556,
+      "inside": [
+        "techspeed_rental_11hp",
+        "techspeed_rental_13hp",
+        "techspeed_rental_9hp",
+        "techspeed_rental_v1_11hp",
+        "techspeed_rental_v1_13hp",
+        "techspeed_rental_v1_9hp"
       ],
       "needs_csp": true,
       "permission": "Yes",
