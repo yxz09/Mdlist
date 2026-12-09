@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "fuckjeje-525tds-e34",
+      "name": "BMW 525TDS E34 FJeJe",
+      "kind": "car",
+      "author": "FuckJeje12",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:50:56Z",
+      "line": "",
+      "description": "Original 3D: RemcoJZA80, J-specN1 & abbo90 Modification 3D/Data/Skin: FuckJeje12 cartography: Akina Style",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fuckjeje-525tds-e34/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-fuckjeje-525tds-e34.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fuckjeje-525tds-e34/asw-fuckjeje-525tds-e34.rar",
+          "size": 27380190,
+          "sha256": "ac14bc77c0392178f06ff68ab6e2de53ece4108bdc618feb83316969d634549a"
+        }
+      ],
+      "size": 114405511,
+      "inside": [
+        "FuckJeje 525tds e34"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-lci-g87-1",
       "name": "BMW M2 LCI (G87)",
       "kind": "car",
