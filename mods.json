@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "extrem-e-arabia",
+      "name": "extrem-e Arabia",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T05:06:53Z",
+      "line": "baja pack",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/extrem-e-arabia/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-extrem-e-arabia.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/extrem-e-arabia/asw-extrem-e-arabia.rar",
+          "size": 116949835,
+          "sha256": "6de564aacc549dd58e2f6334eed5b1da501e8c8fae7db93f4c1a6b0e12a964f7"
+        }
+      ],
+      "size": 270939680,
+      "inside": [
+        "rw_extrem_e_arabia"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dakar-2024-stage-7",
       "name": "Dakar 2024 Stage 7",
       "kind": "track",
