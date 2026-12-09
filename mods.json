@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-panamera-gts-4real-2025-1",
+      "name": "Porsche Panamera GTS 4REAL 2025",
+      "kind": "car",
+      "author": "4REAL, Stélian",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:02:29Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add COCKPIT_HR Add main_geometry.vao-patch *****4REAL vehicles are exclusively authorized for use on official 4REAL© servers. Any attempt to modify these vehicles or use it on other servers is strictly forbidden *** *****JOIN…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-panamera-gts-4real-2025-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-panamera-gts-4real-2025-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-panamera-gts-4real-2025-1/asw-porsche-panamera-gts-4real-2025-1.zip",
+          "size": 158220245,
+          "sha256": "7bb575c707b2169dfa551cf26fa2cb3a63bddf53c97384373e3c730ec219dc33"
+        }
+      ],
+      "size": 282544890,
+      "inside": [
+        "ste_panamera_gts_25_4real"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gt-r-r32-jtcc-6",
       "name": "Nissan Skyline GT-R R32 JTCC",
       "kind": "car",
