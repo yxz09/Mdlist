@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-f82-stage-3-mlz-1",
+      "name": "BMW M4 F82 Stage 3 | MLZ",
+      "kind": "car",
+      "author": "TakumiMLZ",
+      "version": "1.2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:44:22Z",
+      "line": "v1.2.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs Add CSP wipers",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-f82-stage-3-mlz-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-f82-stage-3-mlz-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-f82-stage-3-mlz-1/asw-bmw-m4-f82-stage-3-mlz-1.zip",
+          "size": 168425121,
+          "sha256": "dc4cd23decf0237c18778a894998d119f63702fc54a25ceac8360550c44abce1"
+        }
+      ],
+      "size": 285901037,
+      "inside": [
+        "bmw_m4_800hp_mlz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs4-b7-tuned-8-speed-conversion-9000rpm-700hp-1",
       "name": "Audi RS4 B7 Tuned 8-Speed Conversion 9000RPM 700HP",
       "kind": "car",
