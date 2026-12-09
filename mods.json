@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-2004-williams-fw26",
+      "name": "Williams FW26 - F1 2004",
+      "kind": "car",
+      "author": "The Race Projec",
+      "version": "6.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:32:20Z",
+      "line": "",
+      "description": "The Williams FW26 is a Formula One racing car designed and built by Williams F1 for the 2004 Formula One season. The design team was led by Patrick Head, Gavin Fisher and Antonia Terzi. It was driven by Ralf Schumacher and Juan Pablo Montoya and proved to be one of the most…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-williams-fw26/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2004-williams-fw26.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-williams-fw26/asw-f1-2004-williams-fw26.7z",
+          "size": 223179931,
+          "sha256": "52487359cbe97bc0178a5390d9415d8632287a81304c9883c5d49667e77c8b2a"
+        }
+      ],
+      "size": 1299808799,
+      "inside": [
+        "F1_2004_Williams_FW26"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-e30-bigturbo-1000000ch",
       "name": "BMW M3 E30 BigTurbo 1000000ch",
       "kind": "car",
