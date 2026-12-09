@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "js-living",
+      "name": "JS Living",
+      "kind": "track",
+      "author": "The Assetto Version Team",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:03:35Z",
+      "line": "Assetto Corsa track — Unknown, United States | N/A | 4 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/js-living/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-js-living.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/js-living/asw-js-living.rar",
+          "size": 9320772,
+          "sha256": "3a48664e810b9b2c9ed7460f880b637caf75bbd529dfe893edc7d2f419f3e776"
+        }
+      ],
+      "size": 10806217,
+      "inside": [
+        "js_living"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "afc-lighty",
       "name": "AFC Lighty",
       "kind": "track",
