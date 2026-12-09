@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-s63-coupe-2018",
+      "name": "Mercedes Benz S63 Coupe 2018",
+      "kind": "car",
+      "author": "Benz",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:44:25Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-s63-coupe-2018/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-s63-coupe-2018.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-s63-coupe-2018/asw-mercedes-benz-s63-coupe-2018.7z",
+          "size": 98784580,
+          "sha256": "237184f6cf0d4b13fa8482e64bea6c749edecccd6e485c28359308f35a657962"
+        }
+      ],
+      "size": 470006043,
+      "inside": [
+        "Mercedes_benz_s63_Coupe_2018"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-330i-g20-track-legal",
       "name": "BMW 330i G20 Track Legal",
       "kind": "car",
