@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-718-cayman-gt4-2022-egcu-spec-1",
+      "name": "Porsche 718 Cayman GT4 2022 | EGCU Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:30:25Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add news LODs (all lights work) Add CSP wipers Porsche 718 Cayman GT4 2022 | EGCU Spec 🚗 Interactive Extra Keys Extra A: Front Left Door Extra B: Front Right Door Extra C: Hood (Front Trunk/Frunk) Extra D: Trunk (Rear Engine Bay…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-718-cayman-gt4-2022-egcu-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-718-cayman-gt4-2022-egcu-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-718-cayman-gt4-2022-egcu-spec-1/asw-porsche-718-cayman-gt4-2022-egcu-spec-1.zip",
+          "size": 284691743,
+          "sha256": "4f6a626994c696714500d22a16d687760a28679788a2be9789e368cdae85ce76"
+        }
+      ],
+      "size": 600615476,
+      "inside": [
+        "porsche_cayman_718_gt4_2022_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-c63s-brabus-1",
       "name": "Mercedes-Benz C63s Brabus",
       "kind": "car",
