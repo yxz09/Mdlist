@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s15-12",
+      "name": "Nissan Silvia S15",
+      "kind": "car",
+      "author": "Nomernoy",
+      "version": "2.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:57:14Z",
+      "line": "",
+      "description": "v2.0.1 by ACTK (Decrypted) Add AO skins Add COCKPIT_HR Add LODs Add main_geometry.vao-patch",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-12/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s15-12.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-12/asw-nissan-silvia-s15-12.zip",
+          "size": 125845950,
+          "sha256": "543d745cee3a7157e6330d36cf89fc04f65ce5db35aa2993781b8b51db543655"
+        }
+      ],
+      "size": 185782125,
+      "inside": [
+        "ivdc_nissan_silvia_15"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mitsubishi-lancer-evolution-iii-3",
       "name": "Mitsubishi Lancer Evolution III",
       "kind": "car",
