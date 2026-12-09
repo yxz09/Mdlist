@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mz-re-125",
+      "name": "MZ RE 125",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:03:02Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam MZ RE 125 (1963) La RE 125 fue la moto de Gran Premio de la fábrica estatal MZ, de Zschopau, en la Alemania Oriental, que entre 1957 y 1973 fue la principal marca alemana del Mundial en las…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mz-re-125/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mz-re-125.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mz-re-125/asw-mz-re-125.rar",
+          "size": 83923713,
+          "sha256": "57891e436edb7f38cac9e1208a9f3dbd0b219d3bc8b5e08d72546a8ab08d6aaa"
+        }
+      ],
+      "size": 388383312,
+      "inside": [
+        "MZ_RE_125"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-2004-ferrari-f2004-3",
       "name": "Ferrari F2004 - F1 2004",
       "kind": "car",
