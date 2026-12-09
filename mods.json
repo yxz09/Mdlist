@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-c63s-amg",
+      "name": "Mercedes-Benz C63S AMG",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:50:35Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63s-amg/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-c63s-amg.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63s-amg/asw-mercedes-benz-c63s-amg.zip",
+          "size": 222222641,
+          "sha256": "af12e2b4a97247e0fe34acd7448bf4db84efe67b6d68dc56fcf48b99befa23c6"
+        }
+      ],
+      "size": 377118912,
+      "inside": [
+        "mercedes_c63_w205_19"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-comp-stage-3",
       "name": "BMW M3 Comp. Stage 3",
       "kind": "car",
