@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "alfa-romeo-4c-hellspec-6-gear-h-pattern",
+      "name": "Alfa Romeo 4C Hellspec (6 Gear H Pattern)",
+      "kind": "car",
+      "author": "D1ablO",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:54:31Z",
+      "line": "",
+      "description": "Alfa Romeo 4C Hellspec😈(6 gear H pattern) -Base model: Kunos -Physics ,Tyres, engine ,gearbox: D1ablO -New textures or improvements -New 3D parts -Base driver :Joao Simoes -Extra B and C :Door animations Extra A: Car audio -patreon.com/HellspecAssettocorsa",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeo-4c-hellspec-6-gear-h-pattern/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-alfa-romeo-4c-hellspec-6-gear-h-pattern.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeo-4c-hellspec-6-gear-h-pattern/asw-alfa-romeo-4c-hellspec-6-gear-h-pattern.7z",
+          "size": 80786174,
+          "sha256": "10fd90a040e847be04399390fc781009583eaad37f6fec06c75ce5d31d15a3ef"
+        }
+      ],
+      "size": 287237668,
+      "inside": [
+        "alfa_romeo_4c_hellspec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cadillac-ct5-v-blackwing-2023-cleetus-mcfarland",
       "name": "Cadillac CT5-V Blackwing 2023 Cleetus McFarland",
       "kind": "car",
