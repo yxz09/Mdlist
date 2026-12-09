@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dkw-rt-125cc",
+      "name": "DKW RT 125cc",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:09:05Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam DKW RT 125 de competición (1963) La DKW RT 125 fue una de las motos livianas más difundidas de posguerra, y en Argentina se fabricó desde 1960 bajo licencia en San Martín, Buenos Aires, a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dkw-rt-125cc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dkw-rt-125cc.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dkw-rt-125cc/asw-dkw-rt-125cc.rar",
+          "size": 53860225,
+          "sha256": "fb7946731916fd77d48485690043db051712d6fb1178f81801da814d9a249f34"
+        }
+      ],
+      "size": 179337009,
+      "inside": [
+        "DKW_RT125"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tehuelche-125-cc-fim",
       "name": "Tehuelche 125 cc (FIM)",
       "kind": "car",
