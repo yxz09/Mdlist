@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-rc146",
+      "name": "Honda RC146",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:30:19Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Honda RC146 (1964) La RC146 fue la moto con la que Honda defendió su título en la categoría de 125 cc del Campeonato Mundial de 1964, frente al avance de los motores de dos tiempos. Era un…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-rc146/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-rc146.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-rc146/asw-honda-rc146.rar",
+          "size": 64157104,
+          "sha256": "b9cf16f0bb26ef235f91f16c46dfbdba8ed2b0361b2c0a93a19c6cafe4de4bd2"
+        }
+      ],
+      "size": 251111396,
+      "inside": [
+        "Honda_RC145"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-rc145",
       "name": "Honda RC145",
       "kind": "car",
