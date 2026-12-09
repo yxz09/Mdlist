@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-g-class-amg-63-2019",
+      "name": "Mercedes-Benz G-Class AMG 63 2019",
+      "kind": "car",
+      "author": "Benz",
+      "version": "1.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:22:31Z",
+      "line": "",
+      "description": "EXTRA_A - Parking Lights EXTRA_B - Extra Display EXTRA_C - Hood animation EXTRA_D - SunRoof animation EXTRA_E - Sport Dashboard EXTRA_F - Hidding Plate and Front extra mesh -------------Features------------------------ - Launch-Control with animation (USE HANDBRAKE+BRAKE+FULL…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-g-class-amg-63-2019/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-g-class-amg-63-2019.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-g-class-amg-63-2019/asw-mercedes-benz-g-class-amg-63-2019.7z",
+          "size": 156786934,
+          "sha256": "a61ff2b58eff9422ca7f878f52bb2714181bb35b3e5f24650aaed71a9af3a0b2"
+        }
+      ],
+      "size": 397779109,
+      "inside": [
+        "Mercedes_Benz_AMG_GClas_2019_"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-ka-2007-16-8v-kapiroto",
       "name": "Ford Ka 2007 1.6 8v KApiroto",
       "kind": "car",
@@ -13833,6 +13860,33 @@
       "size": 148083462,
       "inside": [
         "dcgp_13_lexus_rcf"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "bmw-m4-g82-gt4-2024",
+      "name": "BMW M4 G82 GT4 2024",
+      "kind": "car",
+      "author": "League Racing Studios",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:14:24Z",
+      "line": "",
+      "description": "Technical specifications WEIGHT= 1.310 KG POWER= 518 hp (adjustable to BoP requirements) ENGINE= S58 3.0 l six-cylinder in-line with M TwinPower Turbo Technology GEARBOX = 7 SPEED + REVERSE GEAR",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-g82-gt4-2024/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-g82-gt4-2024.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-g82-gt4-2024/asw-bmw-m4-g82-gt4-2024.zip",
+          "size": 110618007,
+          "sha256": "0bfe0c985988f9ae345bac7ba426b67c2b623deebebabfa7dd71791abc0f30dd"
+        }
+      ],
+      "size": 314500877,
+      "inside": [
+        "bmw_m4_g86_gt4_2024"
       ],
       "needs_csp": true,
       "permission": "Yes",
