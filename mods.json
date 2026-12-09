@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-camaro-gt4r-2019",
+      "name": "Chevrolet Camaro GT4.R 2019",
+      "kind": "car",
+      "author": "League Racing Studios",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:30:08Z",
+      "line": "",
+      "description": "Chevrolet is arriving fashionably late to the GT4 party with a factory-built Camaro that's being sold as a turnkey race car. General Motors was eager to join the GT4 class, which already includes the Mustang as well as the likes of the Porsche Cayman and McLaren 570S (see page…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-gt4r-2019/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-camaro-gt4r-2019.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-gt4r-2019/asw-chevrolet-camaro-gt4r-2019.zip",
+          "size": 83301285,
+          "sha256": "e1b0528e65c5268aa52a0e2e881fba82a6f94025d8a608025bd6fad65065c988"
+        }
+      ],
+      "size": 255834412,
+      "inside": [
+        "chevrolet_camaro_gt4r_2019"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pagani-zonda-c12r-shcc",
       "name": "Pagani Zonda C12R SHCC",
       "kind": "car",
