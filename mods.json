@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "demo-fujioka-circuit-db1",
+      "name": "Demo Fujioka Circuit DB1",
+      "kind": "track",
+      "author": "Double1",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:17:10Z",
+      "line": "Fujioka Circuit Demo",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/demo-fujioka-circuit-db1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-demo_fujioka-circuit-db1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/demo-fujioka-circuit-db1/asw-demo_fujioka-circuit-db1.7z",
+          "size": 510667384,
+          "sha256": "da10a608701638ed8431daf602331bdf40b7d6c0142be5f95e6a56563e95ded9"
+        }
+      ],
+      "size": 823299168,
+      "inside": [
+        "DB1_fujioka_deom"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "summernats-38",
       "name": "Summernats 38",
       "kind": "track",
