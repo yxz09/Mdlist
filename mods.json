@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-gt3-rs-1997-martini-racing",
+      "name": "Porsche 911 GT3 RS 1997 Martini Racing",
+      "kind": "car",
+      "author": "OG",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:10:51Z",
+      "line": "",
+      "description": "The 911 GT3 RS 4.0, launched in 2011, was the final evolution of the 997 GT3 and featured a 4.0 litre flat-six engine (the largest engine offered in a street-legal 911). The engine itself uses the crankshaft from the RSR with increased stroke dimensions (from 76.4 mm to 80.4…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-1997-martini-racing/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-gt3-rs-1997-martini-racing.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-1997-martini-racing/asw-porsche-911-gt3-rs-1997-martini-racing.7z",
+          "size": 276631698,
+          "sha256": "5046e4a1fadfb11664d674ef10d02d6690b90a17caec1aaf78eb67fb488941ee"
+        }
+      ],
+      "size": 640922831,
+      "inside": [
+        "porsche_gt3_rs_1997"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-aventador-red-devil-2011",
       "name": "Lamborghini Aventador Red Devil 2011",
       "kind": "car",
@@ -22238,33 +22265,6 @@
       "size": 2622472017,
       "inside": [
         "RTS_Ferrari_296_GT3_2023"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "toyota-hilux-superute-zedit",
-      "name": "Toyota Hilux Superute zEdit",
-      "kind": "car",
-      "author": "AK RACING",
-      "version": "v1.0.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:40:46Z",
-      "line": "",
-      "description": "v1.0.1 by ACTK (Decrypted) Add new LODs Toyota Hilux Superute AK RACING TEAM Model edited by R15KY Physics --- MrSpool, Mellow & Pearce Sound Mod --- Falzon Skin Pack --- Hoodlum & Slyfox Flames --- Hughes ------------------------------------------------------------------ AK…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-hilux-superute-zedit/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-toyota-hilux-superute-zedit.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-hilux-superute-zedit/asw-toyota-hilux-superute-zedit.zip",
-          "size": 220376601,
-          "sha256": "25886bee057ae475c2c343fe1ba89a7f2f2d941bc3a46e415305a164446cf945"
-        }
-      ],
-      "size": 1258557708,
-      "inside": [
-        "superutes_hilux_ak_zEdit"
       ],
       "needs_csp": true,
       "permission": "Yes",
