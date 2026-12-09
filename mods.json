@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-8-6",
+      "name": "Mazda RX-8",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:05:10Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-8-6/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-8-6.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-8-6/asw-mazda-rx-8-6.zip",
+          "size": 81174587,
+          "sha256": "f85f12e1701cb90b6f6cf010db44558a163c9584d5babf5f4ab32a6cdcc40f7c"
+        }
+      ],
+      "size": 186532101,
+      "inside": [
+        "mazda_rx8"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-r33-gts25t-type-m",
       "name": "Nissan Skyline R33 GTS25t Type M",
       "kind": "car",
