@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "range-rover-sv",
+      "name": "Range Rover SV",
+      "kind": "car",
+      "author": "LaJiao",
+      "version": "v1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:33:05Z",
+      "line": "",
+      "description": "v1.3版本 更新了前日行灯和转向灯折射效果 V1.2 版本增加了电动踏板，迎宾灯，展牌，空气悬挂 V1.1版本优化了一些小细节增加了一些内饰的着色器 此MOD为免费发布, 禁止用来售卖，修改发布需经过作者允许。 This mod is released for free and is prohibited from being sold. Modification and release require the author's permission. EXTRA_A=左前车门 EXTRA_A=Front Left Door…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/range-rover-sv/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-range-rover-sv.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/range-rover-sv/asw-range-rover-sv.rar",
+          "size": 242764002,
+          "sha256": "bd2950f7e67157f1c76968a12f47ce0363986db329555907d6390bbe667a95a7"
+        }
+      ],
+      "size": 737544264,
+      "inside": [
+        "lj_Range Rover SV"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-v-1994-kanjo",
       "name": "Honda Civic V 1994 Kanjo",
       "kind": "car",
