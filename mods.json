@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "peugeot-306-550cv-truitetuned",
+      "name": "Peugeot 306 +550CV (TRUITEtuned)",
+      "kind": "car",
+      "author": "Lynxkenny",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:59:56Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/peugeot-306-550cv-truitetuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-peugeot-306-550cv-truitetuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/peugeot-306-550cv-truitetuned/asw-peugeot-306-550cv-truitetuned.zip",
+          "size": 84067876,
+          "sha256": "ffac3b8c9d09df9d1ec71f468867b82f40b9b746b5aecb5625cb93944f3fafdb"
+        }
+      ],
+      "size": 274895468,
+      "inside": [
+        "peugeot_306_+550hp_TRUITEtuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ssg-bmw-e36-328i-winterbeater",
       "name": "BMW E36 328i Winterbeater",
       "kind": "car",
