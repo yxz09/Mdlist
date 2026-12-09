@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "tcc-renault-laguna-st",
+      "name": "Renault Laguna ST",
+      "kind": "car",
+      "author": "Cyril Cherry",
+      "version": "1.5.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:55:36Z",
+      "line": "",
+      "description": "v1.5.1 by ACTK Update driver3d.ini Add AO skins Add news LODs Add main_geometry.vao-patch",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tcc-renault-laguna-st/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-tcc-renault-laguna-st.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tcc-renault-laguna-st/asw-tcc-renault-laguna-st.zip",
+          "size": 78783930,
+          "sha256": "17d9d8430d16da02503507521af286eb68c507ebb084c1c4679344701271634b"
+        }
+      ],
+      "size": 407346593,
+      "inside": [
+        "tcc_renault_laguna_st"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "proton-saga-r3-cup",
       "name": "Proton Saga R3 Cup",
       "kind": "car",
