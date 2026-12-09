@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "aiopods-datsun-620",
+      "name": "Datsun 620 - AiO.Pods",
+      "kind": "car",
+      "author": "Podcast Primate",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:20:16Z",
+      "line": "",
+      "description": "Truly All In One Car 5 Physics and Multiple Tire Choices In Setup Menu. Run any Car w/ Any Physics You Want! - VDC - Gravy Garage - Deathwish Garage - Arch - Pod's Mods Engine Tune Options - 300whp - 500whp - 1000whp Original : high dimension 3d_magic_mike Datsun 620 Truck by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aiopods-datsun-620/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aiopods-datsun-620.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aiopods-datsun-620/asw-aiopods-datsun-620.7z",
+          "size": 40799953,
+          "sha256": "d950a122df16f8a02b32a9fefe28b17a1fde80b160ec198297b6d9e26c811d4a"
+        }
+      ],
+      "size": 105087546,
+      "inside": [
+        "+AiO.Pods+Datsun 620"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "polestar-2-long-range-dual-motor",
       "name": "Polestar 2 Long Range Dual Motor",
       "kind": "car",
@@ -19213,33 +19240,6 @@
       "size": 167946024,
       "inside": [
         "Stock_Fairlane_1957"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "cefiro-a31-uncle-shah-zedit",
-      "name": "Cefiro A31 Uncle Shah zEdit",
-      "kind": "car",
-      "author": "SWARM || Fluffs",
-      "version": "V3.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:03:16Z",
-      "line": "",
-      "description": "𝔹𝕒𝕤𝕖 𝕔𝕒𝕣: ℂ𝕒𝕣 𝕩 串联 𝔻𝕠𝕣𝕚 | 𝕊𝕡𝕒𝕔𝕖 ℙ𝕒𝕣𝕥𝕤: 串联 𝔻𝕠𝕣𝕚 | 𝕊𝕡𝕒𝕔𝕖, ℕ𝕖𝕝𝕤𝕠𝕟 𝔸𝕝𝕝𝕖𝕟 ℂ𝕠𝕟𝕗𝕚𝕘: 𝕄𝕚𝕥𝕥𝕪27, 串联 𝔻𝕠𝕣𝕚 | 𝕊𝕡𝕒𝕔𝕖 ℙ𝕙𝕪𝕤𝕚𝕔𝕤: 𝕄𝕚𝕥𝕥𝕪27 & 𝕋𝕖𝕒𝕞 𝕊𝕨𝕒𝕣𝕞 𝔻𝕎𝔾 𝔽𝕣𝕠𝕟𝕥 𝕘𝕖𝕠𝕞𝕖𝕥𝕣𝕪 𝔼𝕟𝕘𝕚𝕟𝕖: 4ℝ𝕠𝕥𝕠𝕣 𝕊𝕜𝕚𝕟𝕤: 𝕋𝔹ℤ_𝕊𝕥𝕪𝕝𝕖 ,𝔻𝕐𝕆𝕌𝕂ℕ𝕀𝕋, 𝔽𝕦𝕝𝕝𝕒𝕘𝕒𝕞𝕚𝕟𝕘 𝕊𝕠𝕦𝕟𝕕: 𝕂𝕒𝕨𝕒 𝔼𝕩𝕥𝕣𝕒 𝕆𝕡𝕥𝕚𝕠𝕟 𝔸= 𝕤𝕥𝕣𝕠𝕓𝕖 𝕝𝕚𝕘𝕙𝕥𝕤 discord.gg/teamswarm…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/cefiro-a31-uncle-shah-zedit/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-cefiro-a31-uncle-shah-zedit.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/cefiro-a31-uncle-shah-zedit/asw-cefiro-a31-uncle-shah-zedit.zip",
-          "size": 123223769,
-          "sha256": "e8404b94a6062a4f69f60726432ba20e2a8ecf56382497c67ddb1ef4d44b05db"
-        }
-      ],
-      "size": 300409352,
-      "inside": [
-        "swarm_mitty_cefiro_beta_zEdit"
       ],
       "needs_csp": true,
       "permission": "Yes",
