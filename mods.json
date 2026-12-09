@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "studio-1",
+      "name": "Studio",
+      "kind": "track",
+      "author": "Beast",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:01:11Z",
+      "line": "This content belongs to beast discord, have fun!",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/studio-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-studio-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/studio-1/asw-studio-1.rar",
+          "size": 49834656,
+          "sha256": "11e98a28733ed6a6e06817772c381b8604fd1577afc2f0883ba6572caa8a535d"
+        }
+      ],
+      "size": 60384357,
+      "inside": [
+        "bst_studio"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "infinite-azure-ver-10",
       "name": "Infinite Azure Ver 1.0",
       "kind": "track",
