@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-sir-ii-dohc-3",
+      "name": "Honda Civic SiR-II DOHC",
+      "kind": "car",
+      "author": "evadelsol",
+      "version": "REV29",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:10:02Z",
+      "line": "",
+      "description": "Backed by Yokai Features: Extra A - Interior dome lights Extra B - Fold rear seats Credits: Plates - RiZe/C13/Drifty Joe Physics - Raptor Jeezus Base model - GT7 Sound - JakubP Lua - Yokai Newest CSP recommended",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-sir-ii-dohc-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-sir-ii-dohc-3.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-sir-ii-dohc-3/asw-honda-civic-sir-ii-dohc-3.rar",
+          "size": 117892567,
+          "sha256": "af0fbe5547f09b2ebaf063ae1f038b5d6135ab045e97dc8b76291223060b5279"
+        }
+      ],
+      "size": 603398943,
+      "inside": [
+        "honda_eg6_SIR_DOHC_1994"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-gr-4-2021-trackday-spec",
       "name": "BMW M4 GR 4 2021 Trackday Spec",
       "kind": "car",
