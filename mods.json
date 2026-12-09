@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp-13-bmw-m4-f82",
+      "name": "BMW M4 F82 DCGP 13",
+      "kind": "car",
+      "author": "Lukasz Jarecki",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:53:55Z",
+      "line": "",
+      "description": "BMW F82 S58B30T0 , Twin-Turbo (800 bhp, 927 nm /4500rpm) 3D model author: Lukasz Jarecki. Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-bmw-m4-f82/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-bmw-m4-f82.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-bmw-m4-f82/asw-dcgp-13-bmw-m4-f82.7z",
+          "size": 42231060,
+          "sha256": "cb48ba21658d31e15bce0266cd494ed161a0f467a984be35669e2d15566d0d72"
+        }
+      ],
+      "size": 140057269,
+      "inside": [
+        "dcgp_13_bmw_m4_f82"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-murcielago-lb-silhouette-gt-evo-2007",
       "name": "Lamborghini Murciélago LB-Silhouette GT Evo 2007",
       "kind": "car",
