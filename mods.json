@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-9912-gt3-rs-weissach-package-hhrc-tuned",
+      "name": "Porsche 911 (991.2) GT3 RS Weissach Package HHRC Tuned",
+      "kind": "car",
+      "author": "Hell.Hound.Racing.Clan_HHRC",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:51:39Z",
+      "line": "",
+      "description": "2018 Porsche 911 GT3 RS Weissach Package Base Model Original Credits: CSR2/Kunos Jerry Wei…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-9912-gt3-rs-weissach-package-hhrc-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-9912-gt3-rs-weissach-package-hhrc-tuned.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-9912-gt3-rs-weissach-package-hhrc-tuned/asw-porsche-911-9912-gt3-rs-weissach-package-hhrc-tuned.rar",
+          "size": 291230368,
+          "sha256": "c61bbfa91dc047c3e8e16deb79222f7c09de76c331218ca5837163334787f412"
+        }
+      ],
+      "size": 352003331,
+      "inside": [
+        "hhrc_porsche_991.2_rs_w"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kreidler-renn-florett",
       "name": "Kreidler Renn-Florett",
       "kind": "car",
