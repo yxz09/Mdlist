@@ -4,6 +4,34 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gt-r-r34-v-spec-sunline-racing-n1-iii",
+      "name": "Nissan Skyline GT-R R34 V-Spec Sunline Racing N1 III",
+      "kind": "car",
+      "author": "Passu",
+      "version": "1.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:38:18Z",
+      "line": "",
+      "description": "ExtraA = Low Beam ExtraB = Pop the Hood The Sunline Racing (SLR) Nissan Skyline GT-R (BNR34) was built as a dedicated time-attack and circuit demo car by Sunline Racing in Okayama, Japan. Unlike street-oriented cosmetic kits, this setup prioritizes extreme weight reduction…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r-r34-v-spec-sunline-racing-n1-iii/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-nissan-skyline-gt-r-r34-v-spec-sunline-racing-n1-ii.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r-r34-v-spec-sunline-racing-n1-iii/asw-pack-nissan-skyline-gt-r-r34-v-spec-sunline-racing-n1-ii.zip",
+          "size": 423993945,
+          "sha256": "12a07e13c1a0c8205f28c879940459ca8463c7d27f1863c1647703281a7c30ee"
+        }
+      ],
+      "size": 1057944805,
+      "inside": [
+        "passu_r34_sunline_N1_II",
+        "passu_r34_sunline_N1_III"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-gt2-rs-trackday",
       "name": "Porsche 911 GT2 RS Trackday",
       "kind": "car",
