@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-speedster",
+      "name": "Porsche 911 Speedster",
+      "kind": "car",
+      "author": "LaJiao",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:35:33Z",
+      "line": "",
+      "description": "By 🌶 https://space.bilibili.com/3546611124799584?spm_id_from=333.1007.0.0 EXTRA_A=左车门开关 EXTRA_B=右车门开关 EXTRA_C=尾翼开关 EXTRA_D=机盖开关 EXTRA_E=敞篷开关 EXTRA_F=隐藏车牌 EXTRA_A = Left door switch EXTRA_B = Right door switch EXTRA_C = Tail flap switch EXTRA_D = Hood switch EXTRA_E =…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-speedster/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-speedster.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-speedster/asw-porsche-911-speedster.rar",
+          "size": 403601275,
+          "sha256": "270eb1dcae8c37d8f6015cd20a2e459e68ad0b12b411d7856241cc448d247bc8"
+        }
+      ],
+      "size": 2868145252,
+      "inside": [
+        "lj_porsche_911_speedster"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-g99-mansory-2024-sayrx-specs-2",
       "name": "BMW M5 G99 Mansory 2024 | Sayrx Specs",
       "kind": "car",
