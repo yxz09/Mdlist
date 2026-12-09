@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gt86-rocket-bunny-v3-hellspec-drift",
+      "name": "TOYOTA GT86 Rocket Bunny V3 Hellspec  (Drift)",
+      "kind": "car",
+      "author": "D1ablO",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:56:50Z",
+      "line": "",
+      "description": "TOYOTA GT86 Rocket Bunny V3 Hellspec 😈(Drift) -Base model: unknow -Physics , engine with adjustable turbo :D1ablO -Tyres :D1ablO -new 3d parts and new textures or reworked textures Steering wheel, exhaust ,rpm indicator,etc...: D1ablO -Base driver :Joao Simoes -Android car…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gt86-rocket-bunny-v3-hellspec-drift/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gt86-rocket-bunny-v3-hellspec-drift.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gt86-rocket-bunny-v3-hellspec-drift/asw-toyota-gt86-rocket-bunny-v3-hellspec-drift.7z",
+          "size": 239908528,
+          "sha256": "ec8fd1b3df1426004270cb03ace08c7fbdbef28c4f7d93ebed581b85c0851ebc"
+        }
+      ],
+      "size": 518443923,
+      "inside": [
+        "toyota_gt86_rbv3_hellspec_drift"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gt86-rocket-bunny-v3-hellspec",
       "name": "TOYOTA GT86 Rocket Bunny V3 Hellspec",
       "kind": "car",
