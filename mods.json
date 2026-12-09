@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-gtr-r35-2018-drag-king",
+      "name": "Nissan GTR-R35 2018 Drag King",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:13:31Z",
+      "line": "King of Drag.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-gtr-r35-2018-drag-king/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-gtr-r35-2018-drag-king.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-gtr-r35-2018-drag-king/asw-nissan-gtr-r35-2018-drag-king.7z",
+          "size": 55821950,
+          "sha256": "dbe7b751bc951f5c80678f9fd55f489b2953da27be628b204d78eab2eca6cdc4"
+        }
+      ],
+      "size": 132853524,
+      "inside": [
+        "nissan_gtr_r35_2018_drag_king"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gr-supra-a90-2",
       "name": "Toyota GR Supra A90",
       "kind": "car",
@@ -4950,6 +4976,33 @@
       "size": 360254905,
       "inside": [
         "ktm_xbow_gt2_endurance_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "bmw-m4-cs-2025-100000ch",
+      "name": "BMW M4 CS (2025) 100000ch",
+      "kind": "car",
+      "author": "Xzlu1s, Free_workshop",
+      "version": "0.9 LCI",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:51:07Z",
+      "line": "",
+      "description": "----BMW M4 CS G82 ---- The BMW M4 CS (G82) is a high-performance, track-focused version of the M4, blending daily usability with motorsport DNA. It features a 3.0L twin-turbo inline-6 engine with 543 hp, all-wheel drive, and a lightweight design with carbon fiber elements…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-cs-2025-100000ch/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-cs-2025-100000ch.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-cs-2025-100000ch/asw-bmw-m4-cs-2025-100000ch.zip",
+          "size": 380833552,
+          "sha256": "9ddb5e699386bd0de380f0ba148b78263544260c324795f10fabb02a76da8032"
+        }
+      ],
+      "size": 1865364323,
+      "inside": [
+        "bmw_m4cs_2025_100000ch"
       ],
       "needs_csp": true,
       "permission": "Yes",
@@ -15512,33 +15565,6 @@
       "size": 20651667,
       "inside": [
         "td_the_streets"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "jaun-pass-reidenbach-broc",
-      "name": "Jaun Pass - Reidenbach - Broc",
-      "kind": "track",
-      "author": "Unknown",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T20:16:03Z",
-      "line": "",
-      "description": "Rue de Montsalvens, Route de la Jogne, Rue du Centre, Hauptstrasse, Jaunpassstrasse, Kappelboden, Bataille, Les Charrières, La Tzintre, La Bourlianda, Les Auges, Pont du Roc, Route du Pont du Javro from Broc (718 m) to Reidenbach (844 m), highest point 1508 m. Road geometry…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/jaun-pass-reidenbach-broc/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-jaun-pass-reidenbach-broc.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/jaun-pass-reidenbach-broc/asw-jaun-pass-reidenbach-broc.zip",
-          "size": 867295517,
-          "sha256": "aa9b06bccda574934210bc99e2bbf192212381fd1b75d6501b2f0152dfd81069"
-        }
-      ],
-      "size": 1295970728,
-      "inside": [
-        "jaun"
       ],
       "needs_csp": true,
       "permission": "Yes",
