@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "volvo-s90-d5-awd-inscription-polestar",
+      "name": "Volvo S90 D5 AWD Inscription Polestar",
+      "kind": "car",
+      "author": "lazercar, model, CC-BY-4.0",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:35:47Z",
+      "line": "",
+      "description": "Volvo S90 D5 AWD Inscription, model year 2017, 2.0 l twin-turbo diesel with Polestar optimisation, eight-speed automatic. Model: \"Volvo S90 Recharge (Free)\" by lazercar, CC-BY-4.0. Unofficial fan mod. The physics figures are tuned values, not a faithful simulation of the real…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volvo-s90-d5-awd-inscription-polestar/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volvo-s90-d5-awd-inscription-polestar.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volvo-s90-d5-awd-inscription-polestar/asw-volvo-s90-d5-awd-inscription-polestar.zip",
+          "size": 121675659,
+          "sha256": "98f4d302104014d0e3c2e3bedff282b136e5883dbc1147d4517d0468aff7e92b"
+        }
+      ],
+      "size": 430233861,
+      "inside": [
+        "volvo_s90"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-23-myteam-car",
       "name": "F1 23 Myteam Car",
       "kind": "car",
