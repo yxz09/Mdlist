@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-escort-rs-cosworth-edf-ander-g-acme-x-tunermnr-wwweskukodriftcom",
+      "name": "Ford Escort RS Cosworth EDF Ander G. ACME X TUNERMNR",
+      "kind": "car",
+      "author": "Tuner MNR Cars",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:34:01Z",
+      "line": "",
+      "description": "Pro Spec Drift EDF Escort RS Reworked by: TunerMNRcars Base model by: ACME HB, Sequential Shifter & ECU: CDT Rims: CDT Wheel: DCGP Dash & Wheel paint: Pask Drft Physics: VDC (Modified by: Jason Coté) Engine: SR23 825whp EDF Concept livery by: The Livery Plug…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-escort-rs-cosworth-edf-ander-g-acme-x-tunermnr-wwweskukodriftcom/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-escort-rs-cosworth-edf-ander-g-acme-x-tunermnr-wwweskukodriftcom.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-escort-rs-cosworth-edf-ander-g-acme-x-tunermnr-wwweskukodriftcom/asw-ford-escort-rs-cosworth-edf-ander-g-acme-x-tunermnr-wwweskukodriftcom.rar",
+          "size": 67031021,
+          "sha256": "e49bd38d81e03470dc7050c317f80932148b334087b0160426415b00a3d96510"
+        }
+      ],
+      "size": 109482863,
+      "inside": [
+        "tunermnrcars_acme_ford_escort_drift"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "shelby-mustang-gt350r-1000r-hhrc-tuned-1",
       "name": "Shelby Mustang GT350r 1000R HHRC Tuned",
       "kind": "car",
@@ -28450,6 +28477,33 @@
       "classified": 2
     },
     {
+      "id": "grand-prix-1998-ap01",
+      "name": "Grand Prix 1998 AP01",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.00",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:07:42Z",
+      "line": "",
+      "description": "The 1998 FIA Formula One World Championship was the 52nd season of FIA Formula One motor racing. It featured the 1998 Formula One World Championship for Drivers and the 1998 Formula One World Championship for Constructors, which were contested concurrently over a sixteen-race…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-ap01/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-grand-prix-1998-ap01.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-ap01/asw-grand-prix-1998-ap01.7z",
+          "size": 102027315,
+          "sha256": "2d42e67ceec59916768178f6c4c182cd1de4f2abc54d0f7179d54c4de7fad1e9"
+        }
+      ],
+      "size": 1200807958,
+      "inside": [
+        "gp_1998_ap01"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "arash-af10-hybrid",
       "name": "Arash AF10 Hybrid",
       "kind": "car",
@@ -28579,33 +28633,6 @@
       "size": 215033208,
       "inside": [
         "Proton_S70_Cup_2023"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "grand-prix-1998-a19",
-      "name": "Arrows A19",
-      "kind": "car",
-      "author": "Unknown",
-      "version": "1.00",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:03:49Z",
-      "line": "",
-      "description": "The 1998 FIA Formula One World Championship was the 52nd season of FIA Formula One motor racing. It featured the 1998 Formula One World Championship for Drivers and the 1998 Formula One World Championship for Constructors, which were contested concurrently over a sixteen-race…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-a19/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-grand-prix-1998-a19.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-a19/asw-grand-prix-1998-a19.7z",
-          "size": 67494860,
-          "sha256": "81f204ee59b8afc3de9524047acda477ccd29a94030b878ccdab92ffbc80783f"
-        }
-      ],
-      "size": 808743264,
-      "inside": [
-        "gp_1998_a19"
       ],
       "needs_csp": true,
       "permission": "Yes",
