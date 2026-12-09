@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gr-86-fujiwara",
+      "name": "Toyota GR 86 Fujiwara",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:34:38Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-86-fujiwara/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr-86-fujiwara.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-86-fujiwara/asw-toyota-gr-86-fujiwara.7z",
+          "size": 82337119,
+          "sha256": "ed72f4946da20ca6970f28680be1f4fc0b458b991034fa3fbbd5887c4a352633"
+        }
+      ],
+      "size": 192308218,
+      "inside": [
+        "Toyota_GR86_2021_Fujiwara"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "range-rover-sv",
       "name": "Range Rover SV",
       "kind": "car",
