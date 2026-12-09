@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-r8-lms-gt4-2018",
+      "name": "Audi R8 LMS GT4 2018",
+      "kind": "car",
+      "author": "League Racing Studios",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:30:45Z",
+      "line": "",
+      "description": "The Audi R8 LMS GT4 stands for production-based racing. Directly derived from the road-approved Audi R8 Coupe V10, the GT4 is powerful and offers a high level of safety. At the same time, it is an affordable choice in terms of purchasing price and cost of ownership. It is the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-lms-gt4-2018/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-r8-lms-gt4-2018.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-lms-gt4-2018/asw-audi-r8-lms-gt4-2018.zip",
+          "size": 98025234,
+          "sha256": "799f49f2224fae5fe89b418c998885009f52f82180fe1811c93023b64af77c1b"
+        }
+      ],
+      "size": 281860366,
+      "inside": [
+        "audi_r8_gt4_2018"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aston-martin-vantage-gt4-2019",
       "name": "Aston Martin Vantage GT4 2019",
       "kind": "car",
