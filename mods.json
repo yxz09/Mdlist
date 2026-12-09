@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "sagano-gt4",
+      "name": "Sagano GT4",
+      "kind": "track",
+      "author": "Armgarage",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:11:15Z",
+      "line": "",
+      "description": "Track For Photo\nแนะนำให้ปรับภาพใน photo mode ดังนี้\nค่าอุณหภูมิสี 5000 - 5500 K\nค่าความสดของภาพ ปรับตามชอบ\nสภาพอากาศแนะนำให้ตั้งเป็น Clear\nหากรู้สึกว่าแมพมืด สามารถลดความมืดลงได้ใน Pure Config - Light - VAO - vao.track-exponent ค่าดั้งเดิมคือ 0.5…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sagano-gt4/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-sagano-gt4.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sagano-gt4/asw-sagano-gt4.7z",
+          "size": 14487983,
+          "sha256": "fc7838a87ac06ab4f560e190073a6de860451af3a2ec5e4ac1fb91e1c1f19f97"
+        }
+      ],
+      "size": 24341523,
+      "inside": [
+        "arm_sagano_gt4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fb-rf2-photoscape",
       "name": "FB RF2 Photoscape",
       "kind": "track",
