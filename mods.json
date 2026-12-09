@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-312pb-2",
+      "name": "Ferrari 312PB",
+      "kind": "car",
+      "author": "Legion",
+      "version": "20190929",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:54:13Z",
+      "line": "",
+      "description": "1972 Ferrari 312PB SpA Ferrari SEFAC The racing debut of the engine was made in a 312 B Formula 1 racer. The 'B' represented the Forghieri V12 engine, though it was not a boxer engine. The Ferrari engine rested in an aluminum semi-monocoque, similar to the F1 car. In other…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-312pb-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-312pb-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-312pb-2/asw-ferrari-312pb-2.rar",
+          "size": 63680486,
+          "sha256": "b327f6d7a87eb662a7a89a52d90c7d5132706f652e6d495a5d75995abe0d92cb"
+        }
+      ],
+      "size": 186102004,
+      "inside": [
+        "legion_ferrari_312pb"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lmp1-o-porsche-919-hybrid-2017",
       "name": "Porsche 919 Hybrid LMP1 2017",
       "kind": "car",
