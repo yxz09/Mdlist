@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-nismo-rv37",
+      "name": "Nissan Skyline Nismo (RV37)",
+      "kind": "car",
+      "author": "YuMeX",
+      "version": "2.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:17:29Z",
+      "line": "",
+      "description": "Features: Extra A - Daylights Extra B - Fog Lights Extra C - Rear Fog Lights Credits: Base conversion - Blue Impulse Gauge - B_SK Lights - Ryu-2hu Skins - Tidy Plates - RiZe/C13/Drifty Joe Newest CSP recommended The Nissan Skyline V37 Nismo is a limited-production…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-nismo-rv37/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-nismo-rv37.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-nismo-rv37/asw-nissan-skyline-nismo-rv37.rar",
+          "size": 67585952,
+          "sha256": "b9f8b2d929cb1e073f4e30c26e7e06593e58b1e37d7501496e9944bc310fe3ef"
+        }
+      ],
+      "size": 201548857,
+      "inside": [
+        "YuMeX_v37_nismo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-nsx-r-8",
       "name": "Honda NSX-R",
       "kind": "car",
