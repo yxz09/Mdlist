@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "fuwa-fd3s-sexystyle",
+      "name": "Mazda RX-7 Fuwa FD3S",
+      "kind": "car",
+      "author": "Trawa",
+      "version": "v1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:48:05Z",
+      "line": "",
+      "description": "SexyStyle aero Bridgestone Potenza 235/35R19 13B-REW + GT35R @1.1bar Aftermarket coilovers Cut knuckles + Ackerman adjustment Zenki PS rack Welded factory differential Credits: Base model: Polyphony Digital Convert: Azunyan 3D: Trawa, Shadow Textures: Trawa Sound: TripledSevens…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fuwa-fd3s-sexystyle/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-fuwa-fd3s-sexystyle.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fuwa-fd3s-sexystyle/asw-fuwa-fd3s-sexystyle.zip",
+          "size": 194327208,
+          "sha256": "2a483da61e620f8330e9efca6a6581fca2782518bd33990a6c42624998e6c466"
+        }
+      ],
+      "size": 737133407,
+      "inside": [
+        "Fuwa FD3S SexyStyle"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-competition-g82-coupe-m-performance-stage-3-by-amed-perf",
       "name": "BMW M4 Competition G82 Coupe M-Performance STAGE 3+ BY AMED PERF",
       "kind": "car",
