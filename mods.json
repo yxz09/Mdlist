@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fuji",
+      "name": "Fuji",
+      "kind": "track",
+      "author": "Puchy",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:27:21Z",
+      "line": "Recommended time: November 18th, 2025. Lighting angle: -12 / Time offset: 8:01h",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fuji/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fuji.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fuji/asw-fuji.rar",
+          "size": 79654348,
+          "sha256": "477995e2c72efdbb1939f99193c43d09629094f34c6ca89114f905e6180d7403"
+        }
+      ],
+      "size": 79655151,
+      "inside": [
+        "fuji"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "island",
       "name": "Island",
       "kind": "track",
