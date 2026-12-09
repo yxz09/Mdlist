@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "syouwadori",
+      "name": "Syouwadori",
+      "kind": "track",
+      "author": "Beast",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:54:03Z",
+      "line": "",
+      "description": "This content belongs to beast patrons, have fun!\nhttps://www.patreon.com/beastyboost\nhttps://discord.gg/ehrAUnxVxp",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/syouwadori/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-syouwadori.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/syouwadori/asw-syouwadori.rar",
+          "size": 1014692160,
+          "sha256": "020eb261eba0e67a3a001981c893fed3eb157a45306be6bd63d3159e0a31bebb"
+        }
+      ],
+      "size": 1292965253,
+      "inside": [
+        "bst_kamurocho"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "vulk-rick-roll-bridge",
       "name": "Vulk Rick Roll Bridge",
       "kind": "track",
