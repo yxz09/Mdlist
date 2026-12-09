@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fb-hdri-8",
+      "name": "FB HDRI 8",
+      "kind": "track",
+      "author": "FB Studio",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:00:56Z",
+      "line": "HDRI Berlin Photoscape",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-8/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fb-hdri-8.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-8/asw-fb-hdri-8.7z",
+          "size": 11640593,
+          "sha256": "cb1010db53864d2ad25f9885074c759bd4ee7c4d4516bc736868216d0b351e47"
+        }
+      ],
+      "size": 48209458,
+      "inside": [
+        "fb_hdri8"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fb-hdri-9",
       "name": "FB HDRI 9",
       "kind": "track",
@@ -9538,33 +9564,6 @@
       "classified": 2
     },
     {
-      "id": "nissan-370z-nismo-hhrc-tuned",
-      "name": "Nissan 370z Nismo HHRC Tuned",
-      "kind": "car",
-      "author": "Hell.Hound.Racing.Clan_HHRC",
-      "version": "V2.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:22:53Z",
-      "line": "",
-      "description": "2015 Nissan 370z Nismo Single Turbo Engine: -VQ37VHR (3.8 Stroked) DISCLAIMER: I do not give a flying FUCK lol how not perfect these models are done, each model has their own flaw as I'm still learning with modding, These cars are NOT resold or used for money The HHRC team does…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-370z-nismo-hhrc-tuned/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-nissan-370z-nismo-hhrc-tuned.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-370z-nismo-hhrc-tuned/asw-nissan-370z-nismo-hhrc-tuned.rar",
-          "size": 98829379,
-          "sha256": "dfbd2de08fbb6867287d44ff0a815a23184a4ab9066f3a757b76b5feb41126ce"
-        }
-      ],
-      "size": 276722895,
-      "inside": [
-        "hhrc_spits_370_nismo"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "mclaren-720s-lb-works",
       "name": "McLaren 720S LB-WORKS",
       "kind": "car",
@@ -10101,6 +10100,33 @@
         "gp_1998_ap01"
       ],
       "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "arash-af10-hybrid",
+      "name": "Arash AF10 Hybrid",
+      "kind": "car",
+      "author": "CC, Sketchfab, conversion Claude, 4.0, amogusstrikesback2",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:06:56Z",
+      "line": "",
+      "description": "Arash AF10 Hybrid (2016, salon de Genève) : hypercar britannique hybride rechargeable (batterie 32 kWh), 4645 mm de long, empattement 2730 mm, à conduite à droite et châssis carbone en 13 pièces. V8 6,2 l à compresseur (900 bhp) + quatre moteurs électriques Compact Dynamics de…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/arash-af10-hybrid/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-arash-af10-hybrid.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/arash-af10-hybrid/asw-arash-af10-hybrid.rar",
+          "size": 69374274,
+          "sha256": "6d6195aaa55e3ffd4819eeef7f9c43cebeb006aa7592a1a13a2eb25197b85f1f"
+        }
+      ],
+      "size": 80753147,
+      "inside": [
+        "arash_af10"
+      ],
+      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
