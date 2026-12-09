@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-mx5-nb-rocket-bunny-drift",
+      "name": "Mazda MX5 - NB - Rocket Bunny - Drift",
+      "kind": "car",
+      "author": "Matrix Studios",
+      "version": "0.9",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:41:20Z",
+      "line": "",
+      "description": "Mazda MX-5 (Miata) NB1 - Rocket Bunny CSP 1.78+ is required. Credits: 3D Model - MATRIX Studios Interior - Forza Motorsport 4 Hardtop - Forza Motorsport 4 Convert - Lynxkenny Sounds - Kunos Simulazioni Physics - DCGP21 Power - zeperfs.com We kindly ask not to steal or edit the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-mx5-nb-rocket-bunny-drift/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-mx5-nb-rocket-bunny-drift.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-mx5-nb-rocket-bunny-drift/asw-mazda-mx5-nb-rocket-bunny-drift.7z",
+          "size": 41496947,
+          "sha256": "810e4b385834e2ec448cf115c206dc978bf69029eb4573d4c1b30ef6828610ea"
+        }
+      ],
+      "size": 187052352,
+      "inside": [
+        "mazda_mx5-nb-rocketbunny - drift"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-competition",
       "name": "BMW M4 Competition",
       "kind": "car",
