@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-f-2005-flask",
+      "name": "Pagani Zonda F 2005 Flask",
+      "kind": "car",
+      "author": "Flask",
+      "version": "2.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:41:19Z",
+      "line": "",
+      "description": "Extra A = Front fog lights Extra B = Rear fog light Extra C = Marker lamps Extra D = Interior Lights Extra E = Left Door Anim Extra F = Right Door Anim Selflight used, please check extra fx if lights not working The Zonda sales brouche is included in the car root folder. The…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-2005-flask/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-f-2005-flask.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-2005-flask/asw-pagani-zonda-f-2005-flask.7z",
+          "size": 76799740,
+          "sha256": "b29baf9e3891d57faa85c16a5223a385df9634f9923ed013a935b1fd0ebc22bd"
+        }
+      ],
+      "size": 369693465,
+      "inside": [
+        "pagani_zonda_f_2005_flask"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-330i-2020-sayrx-specs",
       "name": "BMW 330I 2020 | Sayrx Specs",
       "kind": "car",
