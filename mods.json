@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m6-e63-lci",
+      "name": "BMW M6 E63 LCI",
+      "kind": "car",
+      "author": "myttsside",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:07:35Z",
+      "line": "",
+      "description": "The BMW M6 E63 LCI (2007–2010) is the pinnacle of BMW’s V10 era, blending raw performance with grand touring luxury. Powered by the legendary S85 5.0L V10 engine producing 506 hp, it rockets from 0–100 km/h in just 4.6 seconds, controlled through a 6-speed manual or 7-speed SMG…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m6-e63-lci/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m6-e63-lci.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m6-e63-lci/asw-bmw-m6-e63-lci.zip",
+          "size": 113702654,
+          "sha256": "85bddecc2e0b0ba0cef602d0debfae41073124940b7e6d064eb4bb8ef99648e8"
+        }
+      ],
+      "size": 148999997,
+      "inside": [
+        "myttsside_bmw_m6_e63_lci"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "stock-car-cup-2026-camry-i",
       "name": "Toyota Camry I Stock Car Cup 2026",
       "kind": "car",
