@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cgm-gran-turismo-cafe",
+      "name": "CGM | Gran Turismo Café",
+      "kind": "track",
+      "author": "Cottons Gay Modding, Cotton",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:34:33Z",
+      "line": "",
+      "description": "Model: Polyphony Digital\nConvert: Cotton\nTextures: Cotton\nEXT Config: Cotton\n\nFuck you Ifso",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cgm-gran-turismo-cafe/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-cgm-gran-turismo-cafe.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cgm-gran-turismo-cafe/asw-cgm-gran-turismo-cafe.rar",
+          "size": 472765708,
+          "sha256": "56e536c4905244bac78b684ca8d1d27189b9928b17ccb231a30447d92b2cb91a"
+        }
+      ],
+      "size": 964241353,
+      "inside": [
+        "CGM_GT7_Cafe"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "stena-05-showroom",
       "name": "Stena 05 ShowRoom",
       "kind": "track",
