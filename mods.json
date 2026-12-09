@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "aiopods-chevrolet-corvette-c7",
+      "name": "Chevrolet Corvette C7 - AiO.Pods",
+      "kind": "car",
+      "author": "Podcast Primate",
+      "version": "0.4",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:14:02Z",
+      "line": "",
+      "description": "Truly All In One Car 5 Physics and Multiple Tire Choices In Setup Menu. Run any Car w/ Any Physics You Want! - VDC - Gravy Garage - Deathwish Garage - Arch - Pod's Mods Engine Tune Options - 300whp - 500whp - 1000whp v1.1 by ACTK Fix ai.ini Add LODs Add data to data.acd…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-corvette-c7/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aiopods-chevrolet-corvette-c7.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-corvette-c7/asw-aiopods-chevrolet-corvette-c7.7z",
+          "size": 343820142,
+          "sha256": "633c1048ac09ae90c1d0c7939e734f70c8eaf4fba06319972b600b62bd4dcbff"
+        }
+      ],
+      "size": 646288562,
+      "inside": [
+        "+AiO.Pods+Chevy Corvette C7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aiopods-nissan-laurel-c33",
       "name": "Nissan Laurel C33 - AiO.Pods",
       "kind": "car",
