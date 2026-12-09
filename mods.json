@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "byd-e-seed-gt-1",
+      "name": "BYD E-Seed GT",
+      "kind": "car",
+      "author": "W1sp3rs.",
+      "version": "0.9",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:31:03Z",
+      "line": "",
+      "description": "The E-SEED GT concept car represents the pinnacle of BYD's design by fusing the expertise of three international design experts: Wolfgang Egger, BYD global design director, JuanMa Lopez, BYD global exterior design director, and Michele Jauch-Paganetti, BYD global interior…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/byd-e-seed-gt-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-byd-e-seed-gt-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/byd-e-seed-gt-1/asw-byd-e-seed-gt-1.7z",
+          "size": 35343868,
+          "sha256": "02aae9294dcb39eec8efa5b710fa0902fcecf7b3bd5a87ccabb1ad127fe6d8d4"
+        }
+      ],
+      "size": 146019557,
+      "inside": [
+        "New folder"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx7-fast-and-furious-tokyo-drift-hans",
       "name": "Mazda Rx7 Fast and Furious Tokyo Drift Han's",
       "kind": "car",
@@ -5251,33 +5278,6 @@
         "porsche_911_rwb"
       ],
       "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "ford-mustang-mach-1-turismo-carretera",
-      "name": "Ford Mustang Mach 1 Turismo Carretera",
-      "kind": "car",
-      "author": "Unknown",
-      "version": "0.8.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T12:46:44Z",
-      "line": "",
-      "description": "v0.8.1 by ACTK (Decrypted) Fix tyres.ini (SHORT_NAME) Update shaders Update dds to BC3/DXT5 Add COCKPIT_HR Add LODs Add CSP wipers Add main_geometry.vao-patch La temporada 2024 de Turismo Carretera es la 81.ª edicion del citado campeonato argentino de automovilismo. Para esta…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-mach-1-turismo-carretera/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-ford-mustang-mach-1-turismo-carretera.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-mach-1-turismo-carretera/asw-ford-mustang-mach-1-turismo-carretera.zip",
-          "size": 149509221,
-          "sha256": "808b33ecb3ab8473e9605c014f1bc956e72d59753d623be5ebf35b83f151b843"
-        }
-      ],
-      "size": 1662040509,
-      "inside": [
-        "24tc_mustang_premiun_rabiptv"
-      ],
-      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
