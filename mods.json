@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nnts-mizunami-free",
+      "name": "Mizunami Free NNTS",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:06:18Z",
+      "line": "",
+      "description": "Mizunami FREE TEST VERSION. Full version has another skidpad, more detailing and more sections. Get the full on my gumroad https://naokitechnique.gumroad.com/l/mizunami or dm me on @nntstracks instagram or with a hadashi, meihan and bihoku twist from @nntstracks…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nnts-mizunami-free/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nnts_mizunami_free.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nnts-mizunami-free/asw-nnts_mizunami_free.rar",
+          "size": 170424736,
+          "sha256": "afe4b809b3749ce98c41d3f0eb964314c8361ebd6eca56aff4ac9c9bc741bddd"
+        }
+      ],
+      "size": 456750753,
+      "inside": [
+        "nnts_mizunami_free"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "studio-1",
       "name": "Studio",
       "kind": "track",
