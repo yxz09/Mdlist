@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "aston-martin-vantage-v12-tuned-1",
+      "name": "Aston Martin Vantage V12 Tuned",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:38:57Z",
+      "line": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-vantage-v12-tuned-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aston-martin-vantage-v12-tuned-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-vantage-v12-tuned-1/asw-aston-martin-vantage-v12-tuned-1.zip",
+          "size": 71419955,
+          "sha256": "a8b8f6818ef5d53aa3ef7d808559b288e9c2261f77e49ad7843500ff36eba8a0"
+        }
+      ],
+      "size": 202708946,
+      "inside": [
+        "astonmartin_vantage_tuned_v12"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "torino-lutteral",
       "name": "Torino Lutteral",
       "kind": "car",
