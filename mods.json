@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-c63-amg-2012",
+      "name": "Mercedes Benz C63 AMG 2012",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:42:16Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63-amg-2012/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-c63-amg-2012.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63-amg-2012/asw-mercedes-benz-c63-amg-2012.7z",
+          "size": 575472637,
+          "sha256": "ce9fbf6fa34e1377b14a4d9195efb4126e9be8e9b9802a63fda11c0f71736c07"
+        }
+      ],
+      "size": 898015024,
+      "inside": [
+        "mercedes_benz_c63_amg_2012"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-718-cayman-gt4-2019-pdk",
       "name": "Porsche 718 Cayman GT4 2019 Pdk",
       "kind": "car",
