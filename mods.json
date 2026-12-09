@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-type-r-ek9-99-tuned-3",
+      "name": "Honda Civic Type-R (EK9) '99 Tuned",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:21:26Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-ek9-99-tuned-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-type-r-ek9-99-tuned-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-ek9-99-tuned-3/asw-honda-civic-type-r-ek9-99-tuned-3.zip",
+          "size": 91650287,
+          "sha256": "e3be5fdf0a076850850c016439cbdad677c6fc8b0bcd2cdeba3c4f7843f1fc5f"
+        }
+      ],
+      "size": 484184857,
+      "inside": [
+        "honda_civic_ek9_typer"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx-vision-2023-formula-gp",
       "name": "Mazda RX Vision 2023 Formula GP",
       "kind": "car",
