@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-urus-abt",
+      "name": "Lamborghini Urus ABT",
+      "kind": "car",
+      "author": "OnVisu! Society, Stélian",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:35:47Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Update dds to BC3/DXT5 Add LODs Add data to data.acd 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page : https://www.patreon.com/c/onvisu_society 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-urus-abt/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-urus-abt.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-urus-abt/asw-lamborghini-urus-abt.zip",
+          "size": 132778575,
+          "sha256": "016312e5f878b79e4f3841286f5b47cc9f5b14d9db425273981694d0ff685cd4"
+        }
+      ],
+      "size": 226154862,
+      "inside": [
+        "onvisu_urus_abt"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-nsx-gt-2002",
       "name": "Honda NSX-GT 2002",
       "kind": "car",
@@ -1645,33 +1672,6 @@
       "size": 217603776,
       "inside": [
         "wuling_cortez_2019"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "nissan-silvia-s15-vertex-lang-1",
-      "name": "Nissan Silvia S15 Vertex Lang",
-      "kind": "car",
-      "author": "wing21",
-      "version": "v1.0.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T21:38:13Z",
-      "line": "",
-      "description": "v1.0.1 by ACTK Add LODs Add data to data.acd Credits: Base model - Gran Turismo 7 Base mod/converter - jugee8 Sound - DW S15 Physics - Dingo",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-vertex-lang-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-nissan-silvia-s15-vertex-lang-1.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-vertex-lang-1/asw-nissan-silvia-s15-vertex-lang-1.zip",
-          "size": 120541749,
-          "sha256": "b96aab794d01c7e17adc888604e7308d927a05ebd087c21ab9545996a1cd82c1"
-        }
-      ],
-      "size": 453600712,
-      "inside": [
-        "w21_nissan_s15_vertex_lang"
       ],
       "needs_csp": true,
       "permission": "Yes",
