@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cadillac-ct5-v-blackwing-2023-cleetus-mcfarland",
+      "name": "Cadillac CT5-V Blackwing 2023 Cleetus McFarland",
+      "kind": "car",
+      "author": "Team Lock2Lock",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:53:58Z",
+      "line": "",
+      "description": "CADILLAC CT5-V BLACKWING 2023 Made By Ogge Customs & Drake Creations Base Model: ACTK by Samuel David: www.patreon.com/Youngdavesamzy Edits by Ogge Custom: Rims,Tires: AutoModWorkshop Hood: Ogge Handbrake: Ogge Edits By Drake Creations: Light Bar & Flashers Replica Livery…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cadillac-ct5-v-blackwing-2023-cleetus-mcfarland/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cadillac-ct5-v-blackwing-2023-cleetus-mcfarland.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cadillac-ct5-v-blackwing-2023-cleetus-mcfarland/asw-cadillac-ct5-v-blackwing-2023-cleetus-mcfarland.7z",
+          "size": 107056774,
+          "sha256": "c8853fef7ed3e4fbeaa80fe23ef7a090781e3f47bc7689a31c12f7d9a666b162"
+        }
+      ],
+      "size": 356075972,
+      "inside": [
+        "cleetus_blackwing_ogge"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "1998-mclaren-mp4-98t",
       "name": "F1 1998 - McLaren MP4-98T",
       "kind": "car",
