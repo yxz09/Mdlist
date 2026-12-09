@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-huracan-evo-1",
+      "name": "Lamborghini Huracan EVO",
+      "kind": "car",
+      "author": "IFSO, Modified, CA44",
+      "version": "0.6",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:16:31Z",
+      "line": "",
+      "description": "The Lamborghini Huracán is a sport car built by Lamborghini, replacing the Gallardo.The name of the Huracan LP 610-4 comes from the fact that this car has 610horsepower and 4 wheel drive. The Huracán's name (huracán being the Spanish word for hurricane) is inspired by a Spanish…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-huracan-evo-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-huracan-evo-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-huracan-evo-1/asw-lamborghini-huracan-evo-1.rar",
+          "size": 99305717,
+          "sha256": "143bee005c2ba8db2d2e204cf0107d0ddb328514aa124424167507923f3bb406"
+        }
+      ],
+      "size": 507974738,
+      "inside": [
+        "Lamborghini_huracan_evo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-csl-e46-2004",
       "name": "BMW M3 CSL E46 2004",
       "kind": "car",
