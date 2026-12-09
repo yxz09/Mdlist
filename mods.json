@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-i8-2014-blaze",
+      "name": "BMW i8 2014 Blaze",
+      "kind": "car",
+      "author": "Blaze",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:38:18Z",
+      "line": "",
+      "description": "Credits: Model & textures: Forza Horizon 4 / few details from CSR2 / reworked by Blaze Sound: Esprit3905 (modified via CSP config) Polish plates: Chris Goleador",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-i8-2014-blaze/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-i8-2014-blaze.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-i8-2014-blaze/asw-bmw-i8-2014-blaze.7z",
+          "size": 29040932,
+          "sha256": "b500ba6097cbe1d9907266ea41fd18e2c8fad031b09beb25400d94574c201a5c"
+        }
+      ],
+      "size": 62119395,
+      "inside": [
+        "bmw_i8_2014"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-s3-2018-rhd",
       "name": "Audi S3 2018 RHD",
       "kind": "car",
@@ -22076,33 +22103,6 @@
       "size": 252397392,
       "inside": [
         "streetcircuit - Copy"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "the-springs-2",
-      "name": "The Springs",
-      "kind": "track",
-      "author": "Assaultz",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T18:06:41Z",
-      "line": "",
-      "description": "The Springs, Trax UK Street Racing Map based on a shopping centre in West Yorkshire.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/the-springs-2/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-the-springs-2.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/the-springs-2/asw-the-springs-2.zip",
-          "size": 613968506,
-          "sha256": "42720ec36159b07914c344d75cd7a7e70018913fa2e1750fb4aeccf731ae0af3"
-        }
-      ],
-      "size": 1261920362,
-      "inside": [
-        "The Springs"
       ],
       "needs_csp": true,
       "permission": "Yes",
