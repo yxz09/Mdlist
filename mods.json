@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "walt-disney-world-speedway",
+      "name": "Walt Disney World Speedway",
+      "kind": "track",
+      "author": "John Norton, FerrariFanatic9",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:19:51Z",
+      "line": "",
+      "description": "Located in the Magic Kingdom parking lot\nWinners of the Indy 200 at the Mickyard were\nBuzz Calkins 96'\nEddie Cheever 97', 99'\nTony Stewart 98'\nRobbie Buhl 00'\n\nBanking\nTurn 1: 10 degrees\nTurn 2: 8.5 degrees\nTurn 3: 7 degrees",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/walt-disney-world-speedway/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-walt-disney-world-speedway.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/walt-disney-world-speedway/asw-walt-disney-world-speedway.zip",
+          "size": 44883292,
+          "sha256": "8732a836a34b4121e7f7cbc888c3ae13ab26a058f489a5e081ddce169b90fd92"
+        }
+      ],
+      "size": 187785983,
+      "inside": [
+        "WaltDisneyWorldSpeedway"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nord-norsk-trafikksenter-as-full-track",
       "name": "Nord-Norsk Trafikksenter AS Full Track",
       "kind": "track",
