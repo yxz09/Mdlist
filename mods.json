@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-2004-ferrari-f2004-3",
+      "name": "Ferrari F2004 - F1 2004",
+      "kind": "car",
+      "author": "TheRaceProject",
+      "version": "6.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:01:10Z",
+      "line": "",
+      "description": "The year 2004, the record season for Ferrari, went into a second act with the 2004 Championship: out of the 18 GPs, the Scuderia won 15 races (13 by Schumacher, 2 by Barrichello), 8 one-two wins, 12 pole positions for a total of 262 points in the Constructors' Championship.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-ferrari-f2004-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2004-ferrari-f2004-3.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-ferrari-f2004-3/asw-f1-2004-ferrari-f2004-3.7z",
+          "size": 264209612,
+          "sha256": "937db4ea2612c3ae148d6f1a5d2b73a7e323a7361acea4249e6fe248c4963583"
+        }
+      ],
+      "size": 2340926905,
+      "inside": [
+        "F1_2004_Ferrari_F2004_Kun"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-rgt3",
       "name": "Porsche RGT3",
       "kind": "car",
