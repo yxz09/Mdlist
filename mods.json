@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp-13-nissan-180sx",
+      "name": "NISSAN 180sx DCGP 13",
+      "kind": "car",
+      "author": "MarcosClutch",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:44:47Z",
+      "line": "",
+      "description": "NISSAN 180sx Type X RB34, Biturbo (800 bhp, 921 nm /5500rpm) 3D model author: MarcosClutch. Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-nissan-180sx/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-nissan-180sx.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-nissan-180sx/asw-dcgp-13-nissan-180sx.7z",
+          "size": 40493352,
+          "sha256": "edeee3bcee2773a0f0d25f8c6c4feda9cf211d1f1774c3958cb968157535b6ec"
+        }
+      ],
+      "size": 137376309,
+      "inside": [
+        "dcgp_13_nissan_180sx"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "stock-car-cup-2026-camry-ss",
       "name": "Toyota Camry SS Stock Car Cup 2026",
       "kind": "car",
