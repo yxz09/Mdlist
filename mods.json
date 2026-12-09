@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "aiopods-ford-mustang-rtr",
+      "name": "Ford Mustang RTR - AiO.Pods",
+      "kind": "car",
+      "author": "Podcast Primate",
+      "version": "0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:21:25Z",
+      "line": "",
+      "description": "Truly All In One Car 5 Physics and Multiple Tire Choices In Setup Menu. Run any Car w/ Any Physics You Want! - VDC - Gravy Garage - Deathwish Garage - Arch - Pod's Mods Engine Tune Options - 300whp - 500whp - 1000whp v1.1 by ACTK (no encrypted version) Model By : SSOFFICIALLY…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aiopods-ford-mustang-rtr/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aiopods-ford-mustang-rtr.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aiopods-ford-mustang-rtr/asw-aiopods-ford-mustang-rtr.7z",
+          "size": 64028613,
+          "sha256": "6ecedac75903e3f92a5bda61f6264f3bded8bc6930a3b9c780c7b2a48002623d"
+        }
+      ],
+      "size": 167997533,
+      "inside": [
+        "+Pods.AIO+Ford Mustang RTR Stage 4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m6-e63-lci-2",
       "name": "BMW M6 E63 LCI",
       "kind": "car",
