@@ -31,33 +31,6 @@
       "classified": 2
     },
     {
-      "id": "bmw-m3-csl-e46-2004",
-      "name": "BMW M3 CSL E46 2004",
-      "kind": "car",
-      "author": "101 Creative",
-      "version": "VERSION 1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T19:15:59Z",
-      "line": "",
-      "description": "The renowned, high-performance, limited-edition BMW M3 CSL (E46) coupe was manufactured by BMW M GmbH in 2003 and 2004. CSL, which stands for Coupé Sport Leichtbau (Coupe Sport Lightweight), was a simplified, track-oriented variant of the already hugely popular E46 M3. Many…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-csl-e46-2004/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-bmw-m3-csl-e46-2004.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-csl-e46-2004/asw-bmw-m3-csl-e46-2004.rar",
-          "size": 49105151,
-          "sha256": "64f4f2cf0725fee9b0105cc2df05c77fac38ab9801fbed0e93ad623706c36866"
-        }
-      ],
-      "size": 152163717,
-      "inside": [
-        "bmw_2004_m3_csl"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "bmw-m3-gt2-ozoshi-racing-team",
       "name": "BMW M3 GT2 Ozoshi Racing Team",
       "kind": "car",
@@ -3107,6 +3080,32 @@
       "size": 525002680,
       "inside": [
         "audi_s8"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "porsche-911-gt3-mlz",
+      "name": "Porsche 911 GT3 | MLZ",
+      "kind": "car",
+      "author": "TakumiMLZ",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T14:11:49Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-mlz/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-gt3-mlz.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-mlz/asw-porsche-911-gt3-mlz.7z",
+          "size": 93761093,
+          "sha256": "ffd68c87acc55d6aa9ca7576747c3d8772896f7c34686275b3f08f64bb9e6f94"
+        }
+      ],
+      "size": 171501190,
+      "inside": [
+        "porscha_gt3_mlz"
       ],
       "needs_csp": true,
       "permission": "Yes",
