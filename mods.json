@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lexus-lfa-spyder-2011-cab",
+      "name": "Lexus LFA Spyder 2011 Cab",
+      "kind": "car",
+      "author": "Cab",
+      "version": "2.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:41:49Z",
+      "line": "",
+      "description": "Features: Extra A - Swap gauges between normal and sport Extra B - Daytime running lights (DRL) Extra C - Raise wing for pictures Newest CSP recommended",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-lfa-spyder-2011-cab/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-lfa-spyder-2011-cab.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-lfa-spyder-2011-cab/asw-lexus-lfa-spyder-2011-cab.7z",
+          "size": 45967152,
+          "sha256": "11c91831bf5227404e9fec51604eae2a03f6927ff2b035e2e8721ffde6e6dddf"
+        }
+      ],
+      "size": 150882794,
+      "inside": [
+        "Lexus_lfa_Spyder_2011_street"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pagani-zonda-f-2005-flask",
       "name": "Pagani Zonda F 2005 Flask",
       "kind": "car",
