@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-uno",
+      "name": "Pagani Zonda Uno",
+      "kind": "car",
+      "author": "LaJiao",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:37:37Z",
+      "line": "",
+      "description": "帕加尼 Zonda Uno 是一辆全球仅有一辆的帕加尼定制车型，其前身是卡塔尔阿勒萨尼皇室成员（KHK）的 Zonda F Roadster（底盘编号 76103），因2009年发生事故后返厂重修，并重新设计为独一无二的 Zonda Uno 。该车采用绿松石色涂装及碳纤维车身，融合 Zonda Cinque Roadster 车身套件和 Zonda Tricolore 设计元素，配备 7.3 升 V12 自然吸气发动机，输出约 680-700 马力 。 Zonda Uno 最初为卡塔尔皇室定制，后因合同纠纷未交付，于 2012…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-uno/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-uno.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-uno/asw-pagani-zonda-uno.rar",
+          "size": 143834117,
+          "sha256": "eab52a0f818e644fdb1e83d61ab8eea3af9f0afb6e98889e5b4204c493d55358"
+        }
+      ],
+      "size": 541591877,
+      "inside": [
+        "LJ_Zonda_Uno"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-mx5-2020-street",
       "name": "Mazda MX5 2020 Street",
       "kind": "car",
