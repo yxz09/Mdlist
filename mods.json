@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "jd-drifts-jzx100",
+      "name": "Toyota JZX100 MARK II - JD-Drifts",
+      "kind": "car",
+      "author": "JD-Drifts",
+      "version": "V.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:22:39Z",
+      "line": "",
+      "description": "JZX100 MARK II [EXTRA_DESCRIPTION] EXTRA_A=Underglow EXTRA_B=WIP EXTRA_C=Driver Door EXTRA_D=Passenger Door EXTRA_E=Bonnet EXTRA_F=Boot Engine - 1UZ ;)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/jd-drifts-jzx100/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-jd-drifts-jzx100.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/jd-drifts-jzx100/asw-jd-drifts-jzx100.rar",
+          "size": 275002420,
+          "sha256": "3b2165336ccf7069c5530666c626472261bb2e92095d3a3592ef5df319cd601f"
+        }
+      ],
+      "size": 524804854,
+      "inside": [
+        "JD-JZX100"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-type-r-ek9-99-tuned-3",
       "name": "Honda Civic Type-R (EK9) '99 Tuned",
       "kind": "car",
