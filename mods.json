@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-f12-2015",
+      "name": "Ferrari F12 TDF 2015",
+      "kind": "car",
+      "author": "Binary Motors, Jerry Wei",
+      "version": "2.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:21:03Z",
+      "line": "",
+      "description": "2015 Ferrari F12tdf Model from The Crew/CSR2 Physics by VR Driving Converted by Jerry Wei Skins by Jerry Wei V2.0 2024/2/17 - New Exterior model - Added skins - Added trunk and hood animation V1.1 2024/1/25 - Updated Physics(Tyre,suspension) - Fixed meshes clipping - Added…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-f12-2015/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-f12-2015.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-f12-2015/asw-ferrari-f12-2015.7z",
+          "size": 53023612,
+          "sha256": "8d0a075da7dae446ac1b08022e52aa15b4a005ced3b66e92a2b80e4b175ca2e8"
+        }
+      ],
+      "size": 292555961,
+      "inside": [
+        "Ferrari_F12_700hp_2015"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "akr-supercars-gen3-camaro-2026",
       "name": "AKR Supercars Gen3 Camaro 2026",
       "kind": "car",
