@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-chaser-jzx100-6",
+      "name": "Toyota Chaser JZX100",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.4",
+      "added": "2026-12-09",
+      "published": "2026-12-09T14:08:49Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-chaser-jzx100-6/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-chaser-jzx100-6.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-chaser-jzx100-6/asw-toyota-chaser-jzx100-6.zip",
+          "size": 186433690,
+          "sha256": "ca7fe42085303b5bad8020cbcc6eb6c695e1c2590ff7a9d3bbbb13e4e9936c5d"
+        }
+      ],
+      "size": 703975848,
+      "inside": [
+        "toyota_chaser_jzx100"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx-7-gto-imsa",
       "name": "Mazda RX-7 GTO IMSA",
       "kind": "car",
