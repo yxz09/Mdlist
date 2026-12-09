@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-s2000-4",
+      "name": "Honda S2000",
+      "kind": "car",
+      "author": "D1ablO",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:48:48Z",
+      "line": "",
+      "description": "Honda S2000 H3ll-Spec: F20C Toda Racing Ogura Clutch TODA Flywheel Full exhaust HKS AEM ecu EMS BC Racing Coilovers Whiteline Strut bar Brembo brake Volk-racing wheel Sparco evo seat Nardi wheel-steering Hardtop Mugen Body kit js-racing",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-s2000-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-s2000-4.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-s2000-4/asw-honda-s2000-4.rar",
+          "size": 111252346,
+          "sha256": "6b0f0b0ac079dc348382732ccbaabfcc8d10e47637bd6024d5a33ed4828be6d2"
+        }
+      ],
+      "size": 318039965,
+      "inside": [
+        "honda_s2000_a_spec_++"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fuwa-fd3s-sexystyle",
       "name": "Mazda RX-7 Fuwa FD3S",
       "kind": "car",
