@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s15-japan-sim-drift-championship",
+      "name": "Nissan Silvia S15 Japan Sim Drift Championship",
+      "kind": "car",
+      "author": "JSDC",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:28:02Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-japan-sim-drift-championship/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s15-japan-sim-drift-championship.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-japan-sim-drift-championship/asw-nissan-silvia-s15-japan-sim-drift-championship.7z",
+          "size": 49212650,
+          "sha256": "7bf1d145c46eb266af92b1e8a1feff992d89ef7fa0ac5095f087859ced2ed150"
+        }
+      ],
+      "size": 202299140,
+      "inside": [
+        "nissan_silvia_s15_jdc"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-180sx-11",
       "name": "Nissan 180SX",
       "kind": "car",
