@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "hyundai-accent-16-1",
+      "name": "Hyundai Accent 1.6",
+      "kind": "car",
+      "author": "ASKHD11",
+      "version": "v1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:10:39Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Fix ext_config.ini (WIPERS_TRACE) Add AO skins Add COCKPIT_HR Add LODs Add main_geometry.vao-patch The Hyundai Accent, or Hyundai Verna is a subcompact car produced by Hyundai. In Australia, the first generation models carried over the Hyundai Excel…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hyundai-accent-16-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hyundai-accent-16-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hyundai-accent-16-1/asw-hyundai-accent-16-1.7z",
+          "size": 32527175,
+          "sha256": "2e1eb95c1b09c92328aef572dd26b1536e9654100b3a3722ca265681b9d7478b"
+        }
+      ],
+      "size": 78487407,
+      "inside": [
+        "ask_accent01"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "zanella-rk-125-cc-1",
       "name": "Zanella RK 125 cc",
       "kind": "car",
@@ -18125,33 +18152,6 @@
       "size": 228308629,
       "inside": [
         "Indianapolis_60s"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "sierra-de-cadiz-drift",
-      "name": "Sierra de Cadiz - Drift",
-      "kind": "track",
-      "author": "CarbonTNT, lux3y",
-      "version": "v0.932",
-      "added": "2026-12-08",
-      "published": "2026-12-08T22:10:06Z",
-      "line": "",
-      "description": "Just 4 Fun.\nBased on mainly real roads and partially fictional roads.\nWork in progress...\n!! Delete old version every update !!",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/sierra-de-cadiz-drift/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-sierra-de-cadiz-drift.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/sierra-de-cadiz-drift/asw-sierra-de-cadiz-drift.rar",
-          "size": 1371421279,
-          "sha256": "82616298d8e032a46df5b34e2fd79f0f4d63e8e31bb7defde254aa6a1bf5f195"
-        }
-      ],
-      "size": 2552277553,
-      "inside": [
-        "sierra_de_cadiz"
       ],
       "needs_csp": true,
       "permission": "Yes",
