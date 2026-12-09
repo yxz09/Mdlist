@@ -3089,6 +3089,33 @@
       "classified": 2
     },
     {
+      "id": "aftrnoons-350hp-c6-vinny-matsuri",
+      "name": "Chevrolet Corvette C6 350HP (Vinny Matsuri)",
+      "kind": "car",
+      "author": "Aftnoon.JP",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:45:42Z",
+      "line": "",
+      "description": "Aftrnoon's custom c6 Parts - ACMP, Aftrnoon, Phanatiik (wheels), wayout discord, etc Aftrnoon Customs C6 kit, eyelids, floormats, shifter, skirt and rear splitters. Physics - VDC (retweaked), Vinny Matsuri/Tsuji tires Custom LS1 data Lambo doors, Strobe lights, Interior…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aftrnoons-350hp-c6-vinny-matsuri/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aftrnoons-350hp-c6-vinny-matsuri.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aftrnoons-350hp-c6-vinny-matsuri/asw-aftrnoons-350hp-c6-vinny-matsuri.zip",
+          "size": 257764371,
+          "sha256": "db646b06ac5d271a27ebfd3748c0d6ca247e8a6e7d2aa14ec3189c0aa68c401f"
+        }
+      ],
+      "size": 514622710,
+      "inside": [
+        "aftrnoon's_350hp_c6_vinny_matsuri"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-chevelle-ss-1970",
       "name": "Chevrolet Chevelle SS 1970",
       "kind": "car",
