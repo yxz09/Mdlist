@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-chevelle-ss-1970",
+      "name": "Chevrolet Chevelle SS 1970",
+      "kind": "car",
+      "author": "Zyns",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:44:31Z",
+      "line": "Spinner Winner.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-chevelle-ss-1970/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-chevelle-ss-1970.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-chevelle-ss-1970/asw-chevrolet-chevelle-ss-1970.7z",
+          "size": 34694009,
+          "sha256": "15ff464f4ca17d19a98ce13bade9975d954e5dc792c09951b73881e0eda67475"
+        }
+      ],
+      "size": 79161453,
+      "inside": [
+        "chevrolet_chevelle_SS_1970"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lexus-lfa-spyder",
       "name": "Lexus LFA Spyder",
       "kind": "car",
