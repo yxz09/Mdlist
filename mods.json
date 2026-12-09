@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "aiopods-nissan-370z",
+      "name": "Nissan 370Z - AiO.Pods",
+      "kind": "car",
+      "author": "Podcast Primate, Stratigic Civilian",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:09:32Z",
+      "line": "",
+      "description": "Truly All In One Car 5 Physics and Multiple Tire Choices In Setup Menu. Run any Car w/ Any Physics You Want! - VDC - Gravy Garage - Deathwish Garage - Arch - Pod's Mods Engine Tune Options - 300whp - 500whp - 1000whp Updated 28.04.2021 by Assettoland - Updated ambient shadows.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aiopods-nissan-370z/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aiopods-nissan-370z.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aiopods-nissan-370z/asw-aiopods-nissan-370z.7z",
+          "size": 22318262,
+          "sha256": "e4295307b98a5e7d50694efed67e94b2863bf07702378c059edb946d80dd9eb5"
+        }
+      ],
+      "size": 56448282,
+      "inside": [
+        "+AiO.Pods+Nissan 370Z"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-r8-2023-p-spec-rich-ac",
       "name": "Audi R8 2023 | P Spec | RICH AC",
       "kind": "car",
@@ -23299,33 +23326,6 @@
       "size": 630763361,
       "inside": [
         "honda_eg6_SIR_DOHC_1994 FOG LIGHTS"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "chevrolet-corvette-c8-zr1-no-hesi-realistic-1",
-      "name": "Chevrolet Corvette C8 ZR1 | No Hesi Realistic",
-      "kind": "car",
-      "author": "TimTheSpy, Hugo, No Hesi",
-      "version": "20.0.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:31:41Z",
-      "line": "",
-      "description": "v20.0.1 by ACTK (Decrypted and Unlocked) Mid-engine balance, American power, and European composure. The C8 ZR1 takes everything the standard Stingray got right and turns it up to eleven. Ini-F’s Realistic Physics give the car a razor-sharp response through the front end and…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c8-zr1-no-hesi-realistic-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-chevrolet-corvette-c8-zr1-no-hesi-realistic-1.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c8-zr1-no-hesi-realistic-1/asw-chevrolet-corvette-c8-zr1-no-hesi-realistic-1.zip",
-          "size": 100904060,
-          "sha256": "dd6877f1bfb64f2d6694dd4fcdfacfd7a8a9b165e34e743cb2ff0b158f1f99ba"
-        }
-      ],
-      "size": 250243085,
-      "inside": [
-        "nohesi_realistic_chevrolet_c8_zr1"
       ],
       "needs_csp": true,
       "permission": "Yes",
