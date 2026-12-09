@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mitsubishi-lancer-evolution",
+      "name": "Mitsubishi Lancer Evolution",
+      "kind": "car",
+      "author": "No107064",
+      "version": "0.91",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:47:45Z",
+      "line": "",
+      "description": "1994-1995 Mitsubishi Lancer Evolution 2 GSR (CD9A) Market: Japan Specification: Engine: 4G63T (inline4, 16v, DOHC) Fuel: petrol Engine Capacity: 2.0L (1997ccm) Aspiration: Turbocharged Power: 256bhp @ 6000rpm Torque: 309Nm @ 3000rpm Weight: 1250kg (with driver: 1325kg)…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mitsubishi-lancer-evolution.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution/asw-mitsubishi-lancer-evolution.zip",
+          "size": 119897903,
+          "sha256": "5e70734aac9edcbf31beb9057d8131bc617dc8777e0faf385b5316cf66bf51a4"
+        }
+      ],
+      "size": 197353674,
+      "inside": [
+        "no_evo1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-a80-1",
       "name": "Toyota Supra A80",
       "kind": "car",
@@ -933,33 +960,6 @@
       "size": 98350877,
       "inside": [
         "j8_honda_civic_ek9_type_r_98"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "legends-car-1934-ford-sedan",
-      "name": "Ford Sedan 1934 Legends Car",
-      "kind": "car",
-      "author": "David125_ITA",
-      "version": "1.3",
-      "added": "2026-12-09",
-      "published": "2026-12-09T17:54:32Z",
-      "line": "",
-      "description": "Legends was created in 1992 in USA as an affordable racing class and it offers close and exiting racing experience as all the cars are equal. Engine: Yamaha MT-09 Tuned 140HP Tires: Nankang NA-1 Tread camber cut to outside edge Body / Chassis: Glassfiber with steel tube frame…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/legends-car-1934-ford-sedan/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-legends-car-1934-ford-sedan.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/legends-car-1934-ford-sedan/asw-legends-car-1934-ford-sedan.zip",
-          "size": 361893548,
-          "sha256": "e59a6d05bd647e6fb78727438d507625525e973abeac0c6e53be50950d36ecaf"
-        }
-      ],
-      "size": 1567599179,
-      "inside": [
-        "legends_cars_2026"
       ],
       "needs_csp": true,
       "permission": "Yes",
