@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m340i-g20-pre-lci-4real",
+      "name": "BMW M340i (G20) Pre-LCI 4REAL",
+      "kind": "car",
+      "author": "4REAL, Stélian",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:04:12Z",
+      "line": "",
+      "description": "Voiture commandée par Cobra212 / 4REAL ! Car ordered by Cobra212 / 4REAL ! *****4REAL vehicles are exclusively authorized for use on official 4REAL© servers. Any attempt to modify these vehicles or use it on other servers is strictly forbidden *** *****JOIN THE #1 REALISTIC…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340i-g20-pre-lci-4real/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m340i-g20-pre-lci-4real.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340i-g20-pre-lci-4real/asw-bmw-m340i-g20-pre-lci-4real.zip",
+          "size": 196684062,
+          "sha256": "07499b75e9727d4b90bb5d73ac504a0723b520ed36ec35ba2358676e476525da"
+        }
+      ],
+      "size": 326013675,
+      "inside": [
+        "ste_m340i_prelci_g20_4real"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "raffic-ua-bogdan-a092",
       "name": "Traffic UA - Bogdan A092",
       "kind": "car",
