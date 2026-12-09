@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "buick-riviera-1963-4",
+      "name": "Buick Riviera 1963",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:36:07Z",
+      "line": "",
+      "description": "1963 Buick Riviera Sport Coupe (series 4747), the first-year personal-luxury Riviera, production held to 40,000, $4,333 base. 401 cu in Nailhead V8 (\"Wildcat 445\"), 10.25:1, Carter AFB four-barrel, 325 bhp at 4400 rpm and 445 lb-ft at 2800; Twin Turbine automatic (modelled as a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/buick-riviera-1963-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "7e9621c866ff7e30accc70024a408cee.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/buick-riviera-1963-4/7e9621c866ff7e30accc70024a408cee.zip",
+          "size": 42920695,
+          "sha256": "e0c0442b14738d1406e07a6a8ae6a66c743396d7c93d132a0830c53194094049"
+        }
+      ],
+      "size": 74721214,
+      "inside": [
+        "buick_riviera_1963"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx-7-fd3s-kyoko-iwase",
       "name": "Mazda RX-7 [FD3S] Kyoko Iwase",
       "kind": "car",
