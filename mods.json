@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ramonot-100-cc",
+      "name": "Ramonot 100 cc",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:21:07Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Ramonot 100 cc (1924-1946) La Ramonot fue la primera moto argentina fabricada en serie, nacida en Palmira, Mendoza. Se produjo entre 1924 y 1946 (fechas aproximadas), con unas 3.000…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ramonot-100-cc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ramonot-100-cc.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ramonot-100-cc/asw-ramonot-100-cc.rar",
+          "size": 246096437,
+          "sha256": "476ea643d6f359f263ed9958cb88f92b5eed21aca8bfb2acf0c09649e4fb6280"
+        }
+      ],
+      "size": 523704717,
+      "inside": [
+        "Ramonot_100"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "zanella-ceccato-100cc",
       "name": "Zanella Ceccato 100cc",
       "kind": "car",
@@ -24943,32 +24970,6 @@
       "size": 110784153,
       "inside": [
         "Cupecita_Chevrolet_Tarducci"
-      ],
-      "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "cupecita-chevrolet-de-malnatti-1",
-      "name": "Cupecita Chevrolet de Malnatti",
-      "kind": "car",
-      "author": "Irgam",
-      "version": "3",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:35:05Z",
-      "line": ".",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/cupecita-chevrolet-de-malnatti-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-cupecita-chevrolet-de-malnatti-1.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/cupecita-chevrolet-de-malnatti-1/asw-cupecita-chevrolet-de-malnatti-1.rar",
-          "size": 41234727,
-          "sha256": "67e2bdaf75ce913ef0562bc14808c03881b7a0c1768b2a97f037a6adfda4b505"
-        }
-      ],
-      "size": 76608534,
-      "inside": [
-        "Cupecita_Chevrolet_Malnatti"
       ],
       "needs_csp": false,
       "permission": "Yes",
