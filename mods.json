@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s15-godzilla",
+      "name": "Nissan Silvia S15 Godzilla",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "V1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:43:47Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-godzilla/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s15-godzilla.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-godzilla/asw-nissan-silvia-s15-godzilla.7z",
+          "size": 395476753,
+          "sha256": "5278ab44c5f60ae7dc9568cf9247008c4efbeae1f3b878dcfe8093617adaf3e0"
+        }
+      ],
+      "size": 1110537237,
+      "inside": [
+        "Nissan_s15_2000_Godzilla"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-c63-amg-2012",
       "name": "Mercedes Benz C63 AMG 2012",
       "kind": "car",
