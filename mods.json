@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gr-corolla-st2-1",
+      "name": "Toyota GR Corolla St.2",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:43:45Z",
+      "line": "",
+      "description": "Extra A - Fog lights Extra B - Interior light Extra C - Modes: City (60/40), Track (50/50) + tachometer change, Sport (30/70)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-corolla-st2-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr-corolla-st2-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-corolla-st2-1/asw-toyota-gr-corolla-st2-1.zip",
+          "size": 66874674,
+          "sha256": "e65d9f0967ada06648568abe4fff4468accea06c340f579b40c2daf18f7c589e"
+        }
+      ],
+      "size": 145153153,
+      "inside": [
+        "toyota_gr_corolla"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "subaru-wrx-sti-s209-touge",
       "name": "Subaru WRX STi S209 Touge",
       "kind": "car",
@@ -7045,6 +7072,33 @@
       "size": 102292785,
       "inside": [
         "chevrolet_impala_sedan_1960"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "buick-roadmaster-skylark-1953-5",
+      "name": "Buick Roadmaster Skylark 1953",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.6",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:48:15Z",
+      "line": "",
+      "description": "1953 Buick Roadmaster Skylark (model 76X), the 50th-anniversary convertible with the chopped windscreen, notched beltline and open wheel arches: 1,690 built, $5,000 list. 322 cu in Fireball V8 (\"Nailhead\"), 8.5:1, four-barrel, 188 bhp at 4000 rpm and 300 lb-ft at 2400…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/buick-roadmaster-skylark-1953-5/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-buick-roadmaster-skylark-1953-5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/buick-roadmaster-skylark-1953-5/asw-buick-roadmaster-skylark-1953-5.zip",
+          "size": 58154905,
+          "sha256": "8e0cbdfb6b0fb3033ec150663d2c55fd470f1c1a9dfed47756206c3aeb713baa"
+        }
+      ],
+      "size": 106826342,
+      "inside": [
+        "buick_skylark_1953"
       ],
       "needs_csp": true,
       "permission": "Yes",
@@ -24707,33 +24761,6 @@
       "size": 162560210,
       "inside": [
         "scirocco_r_vw_egcu_spec"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "zc-nissan-silvia-s13",
-      "name": "#ZC Nissan Silvia S13",
-      "kind": "car",
-      "author": "MUTINY, Winters",
-      "version": "2.5",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:54:32Z",
-      "line": "",
-      "description": "Nissan Silvia S13 for MUTINY | Touge and Drifting community - https://discord.gg/hTvVF9TEGG We have Assetto Corsa servers! Custom Shader Patch 0.2.0+ Required! NOTES: - Set steering degrees (steer lock) to 1116° - Enable \"More physically accurate gyro implementation\" in…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s13/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-zc-nissan-silvia-s13.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s13/asw-zc-nissan-silvia-s13.7z",
-          "size": 103325032,
-          "sha256": "6213dc2e00d86f3bff2b48aa3236dc6937e33f94ccc76bd543e74c26b372a54f"
-        }
-      ],
-      "size": 430022393,
-      "inside": [
-        "mutiny_zc_nissan_ps13_street"
       ],
       "needs_csp": true,
       "permission": "Yes",
