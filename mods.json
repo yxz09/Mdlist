@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-mkiv-trd-tuned-1",
+      "name": "Toyota Supra MKIV TRD Tuned",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T15:59:13Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mkiv-trd-tuned-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-mkiv-trd-tuned-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mkiv-trd-tuned-1/asw-toyota-supra-mkiv-trd-tuned-1.zip",
+          "size": 205046944,
+          "sha256": "a5d9254b3738d7388c543a5b9e63efc1f05ff94dffbd79887cfa1afbab4a3f07"
+        }
+      ],
+      "size": 747885572,
+      "inside": [
+        "toyota_supra_mk4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-e46-luisz",
       "name": "BMW E46 Luis.Z",
       "kind": "car",
