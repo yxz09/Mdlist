@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-mission-r-2022-mercury",
+      "name": "Porsche Mission R 2022 Mercury",
+      "kind": "car",
+      "author": "Mercury",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:16:29Z",
+      "line": "",
+      "description": "The Porsche Mission R is the vision of an all-electric vehicle for customer motorsports. The development of a brand-linked, all-electric customer racing platform is yet another logical step being taken by Porsche on the way to a sustainable motorsports future. With 30 one-make…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-mission-r-2022-mercury/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-mission-r-2022-mercury.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-mission-r-2022-mercury/asw-porsche-mission-r-2022-mercury.7z",
+          "size": 54209342,
+          "sha256": "f4c0e6133afafca7c629e7e93fcdc9d476a971c2342dffaa207b37cde824da1d"
+        }
+      ],
+      "size": 227582041,
+      "inside": [
+        "Porsche_MissionR_2022_Mercury"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs6-2020-hycade",
       "name": "Audi RS6 2020 Hycade",
       "kind": "car",
@@ -30052,33 +30079,6 @@
       "size": 167946024,
       "inside": [
         "Stock_Fairlane_1957"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "cefiro-a31-uncle-shah-zedit",
-      "name": "Cefiro A31 Uncle Shah zEdit",
-      "kind": "car",
-      "author": "SWARM || Fluffs",
-      "version": "V3.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:03:16Z",
-      "line": "",
-      "description": "𝔹𝕒𝕤𝕖 𝕔𝕒𝕣: ℂ𝕒𝕣 𝕩 串联 𝔻𝕠𝕣𝕚 | 𝕊𝕡𝕒𝕔𝕖 ℙ𝕒𝕣𝕥𝕤: 串联 𝔻𝕠𝕣𝕚 | 𝕊𝕡𝕒𝕔𝕖, ℕ𝕖𝕝𝕤𝕠𝕟 𝔸𝕝𝕝𝕖𝕟 ℂ𝕠𝕟𝕗𝕚𝕘: 𝕄𝕚𝕥𝕥𝕪27, 串联 𝔻𝕠𝕣𝕚 | 𝕊𝕡𝕒𝕔𝕖 ℙ𝕙𝕪𝕤𝕚𝕔𝕤: 𝕄𝕚𝕥𝕥𝕪27 & 𝕋𝕖𝕒𝕞 𝕊𝕨𝕒𝕣𝕞 𝔻𝕎𝔾 𝔽𝕣𝕠𝕟𝕥 𝕘𝕖𝕠𝕞𝕖𝕥𝕣𝕪 𝔼𝕟𝕘𝕚𝕟𝕖: 4ℝ𝕠𝕥𝕠𝕣 𝕊𝕜𝕚𝕟𝕤: 𝕋𝔹ℤ_𝕊𝕥𝕪𝕝𝕖 ,𝔻𝕐𝕆𝕌𝕂ℕ𝕀𝕋, 𝔽𝕦𝕝𝕝𝕒𝕘𝕒𝕞𝕚𝕟𝕘 𝕊𝕠𝕦𝕟𝕕: 𝕂𝕒𝕨𝕒 𝔼𝕩𝕥𝕣𝕒 𝕆𝕡𝕥𝕚𝕠𝕟 𝔸= 𝕤𝕥𝕣𝕠𝕓𝕖 𝕝𝕚𝕘𝕙𝕥𝕤 discord.gg/teamswarm…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/cefiro-a31-uncle-shah-zedit/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-cefiro-a31-uncle-shah-zedit.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/cefiro-a31-uncle-shah-zedit/asw-cefiro-a31-uncle-shah-zedit.zip",
-          "size": 123223769,
-          "sha256": "e8404b94a6062a4f69f60726432ba20e2a8ecf56382497c67ddb1ef4d44b05db"
-        }
-      ],
-      "size": 300409352,
-      "inside": [
-        "swarm_mitty_cefiro_beta_zEdit"
       ],
       "needs_csp": true,
       "permission": "Yes",
