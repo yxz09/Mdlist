@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ivdc-nissan-skyline-r34-public-20",
+      "name": "Nissan Skyline R34 Public 2.0 IVDC",
+      "kind": "car",
+      "author": "DxnKor",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:21:32Z",
+      "line": "",
+      "description": "IVDC Nissan Skyline R34 VDC 3.0 Data Credits: Car Model - DxnKor (https://linktr.ee/dxnkor) Livery - (https://www.instagram.com/ink3y.dsgn/?utm_source=ig_web_button_share_sheet)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ivdc-nissan-skyline-r34-public-20/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ivdc-nissan-skyline-r34-public-20.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ivdc-nissan-skyline-r34-public-20/asw-ivdc-nissan-skyline-r34-public-20.7z",
+          "size": 82187232,
+          "sha256": "3330a6e212bdc71a675aceec5cdd99fde778eb82bbaee5310b3aea457f645860"
+        }
+      ],
+      "size": 158196820,
+      "inside": [
+        "ivdc_nissan_r34_public_2.0"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ivdc-toyota-supra-a80-public-20",
       "name": "Toyota Supra A80 Public 2.0 IVDC",
       "kind": "car",
