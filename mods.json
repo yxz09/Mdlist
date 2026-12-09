@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dtdw-flanker-f",
+      "name": "Flanker F",
+      "kind": "car",
+      "author": "jo�o victor, O&S",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:16:40Z",
+      "line": "",
+      "description": "Sergei Kabargin is a mainstay of the Russian drifting scene, having co-founded the oldest Russian drift team in existence, Evil Empire, back in 2009. For years, Kabargin campaigned custom-built Toyota Supras and a C6 Chevrolet Corvette Z06 in drifting competition; but in 2017…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dtdw-flanker-f/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dtdw-flanker-f.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dtdw-flanker-f/asw-dtdw-flanker-f.7z",
+          "size": 57761714,
+          "sha256": "e2e6ef7995a0edba578141b1477ba567d2aac36afa8a919543c72c256ea781da"
+        }
+      ],
+      "size": 111377686,
+      "inside": [
+        "o&s_flanker_f_dtdw"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-ps13-326-power-3d-star-lsd-spec",
       "name": "NISSAN SILVIA (PS13) 326 Power 3D-STAR (LSD SPEC)",
       "kind": "car",
