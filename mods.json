@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-jc",
+      "name": "Pagani Zonda JC",
+      "kind": "car",
+      "author": "LaJiao",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:11:59Z",
+      "line": "",
+      "description": "帕加尼 Zonda 760 JC（Pagani Zonda 760 \"JC\"） 是意大利超级跑车制造商帕加尼（Pagani）专为中国大陆富豪（车主首字母为 J.C.）定制打造的全球唯一一辆独一无二的 Zonda 760 系列定制超跑。 • 外观设计：全车采用裸露的碳纤维材质车身，并搭配了车主标志性的粉色线条与细节装饰，在凶猛的空气动力学与极致性能之外增添了一抹独特的个性色彩。 • 动力系统：搭载由梅赛德斯-AMG提供调校的 7.3升 V12 自然吸气发动机，最大马力可达 760马力。 • 传动系统：匹配 6速序列式变速箱。 • 稀有身份：作为…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-jc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-jc.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-jc/asw-pagani-zonda-jc.rar",
+          "size": 206599817,
+          "sha256": "527841a8555c3e639e82930c84e3b8ef02c13ed7288c225dd2267c8a2fa5751e"
+        }
+      ],
+      "size": 744254337,
+      "inside": [
+        "LJ_Zonda_JC"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-kiks-suv-tc2000",
       "name": "Nissan kiks suv TC2000",
       "kind": "car",
