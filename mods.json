@@ -24248,6 +24248,32 @@
       "classified": 2
     },
     {
+      "id": "volkswagen-golf-8-gti-clubsport-2025",
+      "name": "Volkswagen Golf 8 GTi Clubsport 2025",
+      "kind": "car",
+      "author": "Bi7s",
+      "version": "1.7",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:56:30Z",
+      "line": "Volkswagen Golf 8 GTi Clubsport",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-8-gti-clubsport-2025/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-golf-8-gti-clubsport-2025.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-8-gti-clubsport-2025/asw-volkswagen-golf-8-gti-clubsport-2025.7z",
+          "size": 109336139,
+          "sha256": "c71493e526cb08ce5fa7962d4944572fb4fef775f8c7dac714ed445a551efc60"
+        }
+      ],
+      "size": 190941839,
+      "inside": [
+        "vw_golf_gti_2025"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-opala-jose-valentini",
       "name": "Chevrolet Opala José Valentini",
       "kind": "car",
