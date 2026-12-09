@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "kreidler-renn-florett",
+      "name": "Kreidler Renn-Florett",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:50:06Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Kreidler Renn-Florett 50cc (1963-1964) Moto de carrera de 50 cc de la fábrica alemana Kreidler, de Kornwestheim, derivada de su popular ciclomotor Florett. Fue la gran rival de las Suzuki…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kreidler-renn-florett/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-kreidler-renn-florett.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kreidler-renn-florett/asw-kreidler-renn-florett.rar",
+          "size": 201726722,
+          "sha256": "4a7b24f1e52d5ab7045bd3e922e1a96d3ee9a271077865918258b817bbd94e62"
+        }
+      ],
+      "size": 421387721,
+      "inside": [
+        "Kreidler_Renn_Florett"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-cla45-brabus-2020",
       "name": "Mercedes-Benz CLA45 Brabus 2020",
       "kind": "car",
