@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "aston-martin-dbr13",
+      "name": "Aston Martin DBR1/3",
+      "kind": "car",
+      "author": "Deputy Dawg, Hispanico, SBH, tuning assistance, Stones, Grok",
+      "version": "V1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:47:44Z",
+      "line": "",
+      "description": "The Aston Martin DBR1 is one of the most iconic and successful sports racing cars of the late 1950s. Built by Aston Martin, the DBR1 combined superb handling, a powerful 3.0L RB6 straight-six engine, and lightweight construction to dominate the World Sportscar Championship era.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbr13/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aston-martin-dbr13.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbr13/asw-aston-martin-dbr13.zip",
+          "size": 41941456,
+          "sha256": "ee9a8513445fc2c4fe991e9b005f5a7b8bc363b81d106db510e2684d535bafec"
+        }
+      ],
+      "size": 135277515,
+      "inside": [
+        "aston_martin_dbr1_'58"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-rwb",
       "name": "Porsche 911 RWB",
       "kind": "car",
