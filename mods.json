@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "l-showroom-1",
+      "name": "L Showroom 1",
+      "kind": "track",
+      "author": "Kanye East",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:06:21Z",
+      "line": "Assetto Corsa track — Showroom, Germany | 25.0 km | 21 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/l-showroom-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-l-showroom-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/l-showroom-1/asw-l-showroom-1.rar",
+          "size": 24641727,
+          "sha256": "0f1cf79c6e5d67305a4ecaa6cc8394bee72c1602c92200e98e0a7fb52ed6d576"
+        }
+      ],
+      "size": 170793704,
+      "inside": [
+        "l_showroom1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "homespace-forza-street",
       "name": "Homespace Forza Street",
       "kind": "track",
