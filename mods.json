@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "keisuke-takahashis-mazda-rx-7-spec-iii",
+      "name": "Mazda RX-7 Spec III Keisuke Takahashi's",
+      "kind": "car",
+      "author": "Jugee8",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T16:04:45Z",
+      "line": "",
+      "description": "Commissioned by RedHoodie15 Features: Extra A - Flip headlights Extra B - Bumper lights Extra C - Interior dome light Credits: Physics - Dingo Base model - GT7 Plates - RiZe/C13/Drifty Joe Sound - TripledSevens Rims - Emfini Initial d plates - sergeant_google Driver model - Ony…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/keisuke-takahashis-mazda-rx-7-spec-iii/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-keisuke-takahashis-mazda-rx-7-spec-iii.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/keisuke-takahashis-mazda-rx-7-spec-iii/asw-keisuke-takahashis-mazda-rx-7-spec-iii.7z",
+          "size": 54049262,
+          "sha256": "87a5ae3d10b316ce68bc59bd00c0e97a32ff1cad9e448f5cbd3828fcd1976e16"
+        }
+      ],
+      "size": 204512678,
+      "inside": [
+        "j8_keisuke_fd_spec_iii"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "red-bull-rb6-2010-mark-webber",
       "name": "Red Bull RB6 2010 Mark Webber",
       "kind": "car",
@@ -13070,32 +13097,6 @@
       "size": 373382226,
       "inside": [
         "ascc_chicago_pier"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "kunming-madness-kartdrome",
-      "name": "Kunming Madness Kartdrome",
-      "kind": "track",
-      "author": "Unknown",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T20:17:39Z",
-      "line": "Assetto Corsa track — Kunming, China | 1.5 km | 20 pitboxes",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/kunming-madness-kartdrome/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-kunming-madness-kartdrome.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/kunming-madness-kartdrome/asw-kunming-madness-kartdrome.rar",
-          "size": 105580803,
-          "sha256": "aebbd8495ab2888802c99f642c0b46fd80715e2a3c3d4062e5dd6642efd287ec"
-        }
-      ],
-      "size": 164043762,
-      "inside": [
-        "kunming_madness_kartdrome"
       ],
       "needs_csp": true,
       "permission": "Yes",
