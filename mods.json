@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-7-spirit-hellspec",
+      "name": "Mazda RX-7 Spirit hellspec 😈",
+      "kind": "car",
+      "author": "D1ablO",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:14:16Z",
+      "line": "",
+      "description": "Mazda RX-7 Spirit hellspec 😈 -Base model: Kunos,unknow... -Physics Tyres Drivetrain with adjustable gearbox and turbo: D1ablO -Sound by : SCIBSOUND -New 3D parts ,new textures or improvements -Base driver :Joao Simoes, -Extra A and B : Door animations…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-hellspec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-spirit-hellspec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-hellspec/asw-mazda-rx-7-spirit-hellspec.7z",
+          "size": 96001404,
+          "sha256": "58b1a119862b366e4f94a5363f30b98c651ef10f327f4290a7c29ab4d2fb1cc0"
+        }
+      ],
+      "size": 395356026,
+      "inside": [
+        "mazda_rx7_spirit_r_hellspec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pagani-zonda-kiryu",
       "name": "Pagani Zonda Kiryu",
       "kind": "car",
@@ -11455,32 +11482,6 @@
       "classified": 2
     },
     {
-      "id": "motopark-raceway",
-      "name": "Motopark Raceway",
-      "kind": "track",
-      "author": "AllAlongTheRacetrack",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T07:32:01Z",
-      "line": "Formula 1 Wärtsilä Finnish Grand Prix",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/motopark-raceway/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-motopark-raceway.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/motopark-raceway/asw-motopark-raceway.7z",
-          "size": 430140036,
-          "sha256": "e86e97093ef1c469d63eb69ecf74995ef9dc640a76b6a1f498029f7a7d43c3f4"
-        }
-      ],
-      "size": 799313854,
-      "inside": [
-        "motopark_karsikumpu"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "orr-san-ysidro",
       "name": "ORR San Ysidro",
       "kind": "track",
@@ -19786,6 +19787,32 @@
       "size": 421633707,
       "inside": [
         "2026_d1nz_teretonga_park"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "i5",
+      "name": "Chehalis-Longview I5",
+      "kind": "track",
+      "author": "Gingy",
+      "version": "1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:42:01Z",
+      "line": "Created By Gingy",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/i5/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-i5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/i5/asw-i5.zip",
+          "size": 1319501203,
+          "sha256": "5f3399f89ce8d0d944505bf598e74c2a3d05cc3de4edaf25bcbb2d242d660955"
+        }
+      ],
+      "size": 1747340015,
+      "inside": [
+        "I5"
       ],
       "needs_csp": true,
       "permission": "Yes",
