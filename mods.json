@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dymaxion-car-2",
+      "name": "Dymaxion Car",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:08:46Z",
+      "line": "",
+      "description": "ADVERTENCIA! este mod esta hecho con la ayuda de una IA, si esto es un problema para usted, borrelo de im,ediato, que no le haga mal a su salud... El \"Avión sin alas\" Diseñado por el visionario Buckminster Fuller en 1933, el Dymaxion no era un auto, sino un concepto de \"unidad…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dymaxion-car-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dymaxion-car-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dymaxion-car-2/asw-dymaxion-car-2.rar",
+          "size": 99951600,
+          "sha256": "caa712d26885f3cf5b5af26c9a58da5ae4d431eee578923165fc5458c65b2d34"
+        }
+      ],
+      "size": 285360839,
+      "inside": [
+        "Dimaxion_Car"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "subaru-brz-2",
       "name": "SUBARU BRZ",
       "kind": "car",
@@ -24196,6 +24223,33 @@
       "size": 1050948324,
       "inside": [
         "gp_2000_ap03"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "honda-civic-si-group-a-1987",
+      "name": "Honda Civic Si Group A 1987",
+      "kind": "car",
+      "author": "101Creative",
+      "version": "0.99",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:51:27Z",
+      "line": "",
+      "description": "Race cars involved in exciting battles make for truly captivating stories. One such example is the Mugen MOTUL Civic, a car that really embodies excitement and exhilaration. The base model is a 1.6L twin-cam 'S', introduced for the third-generation Civic. Honda sent this hot…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-si-group-a-1987/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-si-group-a-1987.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-si-group-a-1987/asw-honda-civic-si-group-a-1987.rar",
+          "size": 95873234,
+          "sha256": "a117fdbcfd0d47aaa92864d4152994c9e8d4b39f404747ece71f263b97936b69"
+        }
+      ],
+      "size": 237164638,
+      "inside": [
+        "si_civic_gra87"
       ],
       "needs_csp": true,
       "permission": "Yes",
