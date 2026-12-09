@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "syotengai",
+      "name": "Syotengai",
+      "kind": "track",
+      "author": "Beast",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:49:44Z",
+      "line": "",
+      "description": "This content belongs to beast patrons, have fun!\n\nhttps://www.patreon.com/beastyboost\n\nhttps://discord.gg/ehrAUnxVxp",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/syotengai/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-syotengai.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/syotengai/asw-syotengai.zip",
+          "size": 74906892,
+          "sha256": "2f49e8a6604b30625765c7ebb210d07a11a73c8361543a6d9ea038287228f351"
+        }
+      ],
+      "size": 86876236,
+      "inside": [
+        "bst_syotengai"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "14",
       "name": "Pasha Pel's Mansion",
       "kind": "track",
