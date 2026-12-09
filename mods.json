@@ -24016,6 +24016,33 @@
       "classified": 2
     },
     {
+      "id": "aston-martin-dbs-vantage",
+      "name": "Aston Martin DBS Vantage",
+      "kind": "car",
+      "author": "ChatGPT, manico",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:03:22Z",
+      "line": "",
+      "description": "The James Bond Edition DBS Vantage from Forza Horizon 4. The 3,995 cc twin-cam straight-six has three Weber 45 DCOE carburettors and 9.4:1 compression. The five-speed ZF manual drives the rear wheels through a 3.73:1 limited-slip axle. Advertised engine figures are 325 bhp at…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbs-vantage/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aston-martin-dbs-vantage.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbs-vantage/asw-aston-martin-dbs-vantage.zip",
+          "size": 50353182,
+          "sha256": "8c72d95f1ba26f5802aacd311a88ff27acbdf7b1f3fda2aaa04a29e59f63b326"
+        }
+      ],
+      "size": 259045527,
+      "inside": [
+        "manico_aston_martin_dbs_vantage_69"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-amg-s55-w220-onvisu-mafia-spec",
       "name": "Mercedes-AMG S55 ( W220 ) | OnVisu Mafia Spec",
       "kind": "car",
