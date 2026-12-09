@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-tiguan-rsr-london-remapped",
+      "name": "Volkswagen Tiguan RSR London Remapped",
+      "kind": "car",
+      "author": "MLGZ, FloriBaj",
+      "version": "v1.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:12:24Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK (Decrypted) Fix tyres.ini (.lut missing) Update dash_cam.ini Update car.ini Update dds to BC3/DXT5 Add COCKPIT_HR Add LODs Onestep x FloriBaj Tiguan RSR >>>>>>>>>>STYLING<<<<<<<<<< -Maxton Design Kit >>>>>>>>>>FEATURES<<<<<<<<<< -Rhd Conversion -Ambient lighting…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-tiguan-rsr-london-remapped/screenshot.jpg",
+      "files": [
+        {
+          "name": "floribaj_volkswagen_tiguan_rsr.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-tiguan-rsr-london-remapped/floribaj_volkswagen_tiguan_rsr.zip",
+          "size": 143096761,
+          "sha256": "b5e99c11b8d40191d88d8299c085b60548ba28fddd8e65c02342aeba39b931f2"
+        }
+      ],
+      "size": 315927369,
+      "inside": [
+        "floribaj_volkswagen_tiguan_rsr"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-cayman-gt4-hybrid-1s-tune-5",
       "name": "Porsche Cayman GT4 Hybrid [1S Tune]",
       "kind": "car",
