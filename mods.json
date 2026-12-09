@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-gallardo-04-gt3-reiter-extenso",
+      "name": "Lamborghini Gallardo '04 - GT3 Reiter Extenso",
+      "kind": "car",
+      "author": "iHTuning",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:18:46Z",
+      "line": "",
+      "description": "Visually it's supposed to be an Reiter Extenso variant etc. Obviously it's not since it has an roofscop. But the rest of the car is \"accurate\" to the Extenso car. Credits Skins: Unknown, These skins are old & some of them were from friends, or included with the files i grabbed…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-gallardo-04-gt3-reiter-extenso/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-gallardo-04-gt3-reiter-extenso.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-gallardo-04-gt3-reiter-extenso/asw-lamborghini-gallardo-04-gt3-reiter-extenso.rar",
+          "size": 137539513,
+          "sha256": "e940539d879a37550a99bf5e74ac0724fe37041620c3aa1997ba6e6f25c868f4"
+        }
+      ],
+      "size": 591741838,
+      "inside": [
+        "iht_lamborghini_gallardo_gt3"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "grand-prix-1998-b198",
       "name": "Grand Prix 1998 B198",
       "kind": "car",
