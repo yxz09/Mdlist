@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "red-bull-peugeot-208-t16-pikes-peak-2013",
+      "name": "Red Bull Peugeot 208 T16 Pikes Peak 2013",
+      "kind": "car",
+      "author": "YaC",
+      "version": "1.7",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:47:34Z",
+      "line": "Version 1.7.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/red-bull-peugeot-208-t16-pikes-peak-2013/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-red-bull-peugeot-208-t16-pikes-peak-2013.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/red-bull-peugeot-208-t16-pikes-peak-2013/asw-red-bull-peugeot-208-t16-pikes-peak-2013.7z",
+          "size": 38181862,
+          "sha256": "b6897d725311d408ba60c1faf00dd39a4a094d35e4a1751e9dad80bcf32bf2c0"
+        }
+      ],
+      "size": 136430819,
+      "inside": [
+        "Peugeot_208_T16_Redbull_Pikes_Peak"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "williams-fx-gt-shcc",
       "name": "Williams FX GT SHCC",
       "kind": "car",
