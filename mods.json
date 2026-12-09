@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-cls-63s-amg-mlz-1",
+      "name": "Mercedes-Benz CLS 63S AMG | MLZ",
+      "kind": "car",
+      "author": "TakumiMLZ",
+      "version": "1.2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:39:46Z",
+      "line": "v1.2.1 by ACTK (Decrypted) Fix wipers double sided Add COCKPIT_HR Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cls-63s-amg-mlz-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "mercedes_cls_mlz.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cls-63s-amg-mlz-1/mercedes_cls_mlz.zip",
+          "size": 199329310,
+          "sha256": "e7ebc5ee12befe7f8b6d670b6337ba1854f1b5732fd156c47c4f726d2f60315c"
+        }
+      ],
+      "size": 355944375,
+      "inside": [
+        "mercedes_cls_mlz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rumi-junior-125cc",
       "name": "Rumi Junior 125cc",
       "kind": "car",
