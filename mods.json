@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "alfa-romeo-se-048sp-90-group-c",
+      "name": "Alfa Romeo SE 048SP '90 - Group C",
+      "kind": "car",
+      "author": "iHTuning",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T15:24:14Z",
+      "line": "",
+      "description": "The Alfa Romeo SE 048SP was a Group C racing car built by Alfa Romeo in the early 1990s. Designed to replace the Lancia LC2 after the Group C regulations had undergone a major revamp, the SE 048SP had an Abarth-developed chassis mated to the 3.5-litre V10 engine from the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeo-se-048sp-90-group-c/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-alfa-romeo-se-048sp-90-group-c.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeo-se-048sp-90-group-c/asw-alfa-romeo-se-048sp-90-group-c.rar",
+          "size": 52446476,
+          "sha256": "9a8e17aad8f2c684fbc790c0f3e6fbe9c18dd043088a1f59e6f65b03705591e2"
+        }
+      ],
+      "size": 185149995,
+      "inside": [
+        "iht_alfa_romeo_se048sp_grpc"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "stock-car-cup-2026-mustang-st",
       "name": "Ford Mustang ST Stock Car Cup 2026",
       "kind": "car",
