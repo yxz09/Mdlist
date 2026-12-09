@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "tarragona",
+      "name": "Tarragona",
+      "kind": "track",
+      "author": "VULK",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:22:23Z",
+      "line": "",
+      "description": "---------------------------------------------\n-Vao Patch included\n-SSGI enabled\n-Bonus 830k poly (30fps gameplay btw)\n----------------------------------------------\nConverted to assetto corsa by Canechkka",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tarragona/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-tarragona.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tarragona/asw-tarragona.rar",
+          "size": 1107418725,
+          "sha256": "3a97e1388472ab56d97f75a34e513946286329334534b95c2c3e14c166ad1afe"
+        }
+      ],
+      "size": 1117253017,
+      "inside": [
+        "Cnchkk_Tarragona"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "taupo-motorsport-park-short",
       "name": "Taupo Motorsport Park - Short",
       "kind": "track",
