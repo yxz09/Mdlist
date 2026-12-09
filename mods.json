@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-s63-brabus-800",
+      "name": "Mercedes S63 Brabus 800",
+      "kind": "car",
+      "author": "OnVisu! Society, Stélian",
+      "version": "1.2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:11:36Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK Update dds to BC3/DXT5 Add LODs Add data to data.acd 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page : https://www.patreon.com/c/onvisu_society 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-s63-brabus-800/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-s63-brabus-800.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-s63-brabus-800/asw-mercedes-s63-brabus-800.7z",
+          "size": 70901807,
+          "sha256": "796a4da396aef7ade22dbf988dbfa5ba97478823b6a791b5e06464a1eb28599a"
+        }
+      ],
+      "size": 189657532,
+      "inside": [
+        "onvisu_brabus_s63"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-prelude-hev-2025-sayrx-specs",
       "name": "Honda Prelude HEV 2025 | Sayrx Specs",
       "kind": "car",
@@ -22502,6 +22529,33 @@
       "size": 70322614,
       "inside": [
         "ats_rr_turbo"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "artega-scalo-superelletra",
+      "name": "Artega Scalo Superelletra",
+      "kind": "car",
+      "author": "Conversion Sketchfab",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:38:58Z",
+      "line": "",
+      "description": "Artega Scalo Superelletra (2017) : concept électrique allemand dessiné avec Paolo Pininfarina, 4 moteurs Voltabox, 1020 ch nominaux, 1620 Nm, 4 roues motrices à dominante arrière, batterie 120 kWh 800 V, 1850 kg, 0-100 km/h en 2,7 s, 300 km/h (limitée). Pneus estimés.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/artega-scalo-superelletra/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-artega-scalo-superelletra.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/artega-scalo-superelletra/asw-artega-scalo-superelletra.rar",
+          "size": 30081217,
+          "sha256": "ac4cbce4c516fdddb74c0d3bd352535b3c8e53ffb1581c2c0285786b8df68640"
+        }
+      ],
+      "size": 48965334,
+      "inside": [
+        "artega_scalo_superelletra"
       ],
       "needs_csp": false,
       "permission": "Yes",
