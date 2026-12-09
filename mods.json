@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "m-tower-2",
+      "name": "M Tower",
+      "kind": "track",
+      "author": "Beast",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:49:47Z",
+      "line": "",
+      "description": "This content belongs to beast patron, have fun!\n\nhttps://www.patreon.com/beastyboost\n\nhttps://discord.gg/ehrAUnxVxp",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/m-tower-2/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-m-tower-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/m-tower-2/asw-m-tower-2.zip",
+          "size": 110085058,
+          "sha256": "c49dbe2cfe1edbf1cf145df81230bb85f8a7a12d1b92981485973cb15645acaa"
+        }
+      ],
+      "size": 146947523,
+      "inside": [
+        "bst_mtower"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "csr-workshop-garage",
       "name": "CSR Workshop Garage",
       "kind": "track",
