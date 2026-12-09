@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "legends-car-1934-ford-sedan",
+      "name": "Ford Sedan 1934 Legends Car",
+      "kind": "car",
+      "author": "David125_ITA",
+      "version": "1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:54:32Z",
+      "line": "",
+      "description": "Legends was created in 1992 in USA as an affordable racing class and it offers close and exiting racing experience as all the cars are equal. Engine: Yamaha MT-09 Tuned 140HP Tires: Nankang NA-1 Tread camber cut to outside edge Body / Chassis: Glassfiber with steel tube frame…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/legends-car-1934-ford-sedan/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-legends-car-1934-ford-sedan.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/legends-car-1934-ford-sedan/asw-legends-car-1934-ford-sedan.zip",
+          "size": 361893548,
+          "sha256": "e59a6d05bd647e6fb78727438d507625525e973abeac0c6e53be50950d36ecaf"
+        }
+      ],
+      "size": 1567599179,
+      "inside": [
+        "legends_cars_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-aventador-gt-evo-2011-lbwk-kit",
       "name": "Lamborghini Aventador GT EVO 2011 LBWK Kit",
       "kind": "track",
