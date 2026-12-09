@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "manfeild-back-track-drift",
+      "name": "Manfeild Back-Track Drift",
+      "kind": "track",
+      "author": "Falkor",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T06:11:40Z",
+      "line": "Manfeild Back Track Cone Drift",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/manfeild-back-track-drift/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-manfeild-back-track-drift.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/manfeild-back-track-drift/asw-manfeild-back-track-drift.zip",
+          "size": 253641297,
+          "sha256": "0197faf865dc33248601972ee8083b7c04ad73868229d2a6337ef899e320c695"
+        }
+      ],
+      "size": 253675250,
+      "inside": [
+        "manfeild_back_track_drift"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dakar-2024-stage-6",
       "name": "Dakar 2024 Stage 6",
       "kind": "track",
