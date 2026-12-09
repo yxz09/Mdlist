@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lexus-top-race-v6",
+      "name": "Lexus Top Race V6",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:09:19Z",
+      "line": "v1.0.1 by ACTK Add LODs Add CSP wipers",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-top-race-v6/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-top-race-v6.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-top-race-v6/asw-lexus-top-race-v6.zip",
+          "size": 79673988,
+          "sha256": "27332fe3c3c65201ad2a413a4753214ac63b4fc73b803cf4e235a19987a73d03"
+        }
+      ],
+      "size": 139977947,
+      "inside": [
+        "trv6_lexus"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lexus-is-f302-racing-2008",
       "name": "Lexus IS F302 Racing 2008",
       "kind": "car",
