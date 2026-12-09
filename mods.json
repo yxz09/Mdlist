@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "zanella-rk-125-cc",
+      "name": "Zanella RK 125 cc",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:45:19Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Zanella RK 125 (1963) (Campeonato mundial de velocidad) Nacida de la sociedad entre RK y Zanella a partir de 1963, la RK 125 fue una máquina construida en Argentina para competir en los…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zanella-rk-125-cc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-zanella-rk-125-cc.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zanella-rk-125-cc/asw-zanella-rk-125-cc.rar",
+          "size": 41285759,
+          "sha256": "87bfac6b50111e36856d2fdb352a0ef2ab2d587f1353bd7ab9e459347257d04f"
+        }
+      ],
+      "size": 186516013,
+      "inside": [
+        "Zanella_RK125_CMV"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-accord-2004",
       "name": "Honda Accord 2004",
       "kind": "car",
@@ -27389,33 +27416,6 @@
       "size": 162560210,
       "inside": [
         "scirocco_r_vw_egcu_spec"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "zc-nissan-silvia-s13",
-      "name": "#ZC Nissan Silvia S13",
-      "kind": "car",
-      "author": "MUTINY, Winters",
-      "version": "2.5",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:54:32Z",
-      "line": "",
-      "description": "Nissan Silvia S13 for MUTINY | Touge and Drifting community - https://discord.gg/hTvVF9TEGG We have Assetto Corsa servers! Custom Shader Patch 0.2.0+ Required! NOTES: - Set steering degrees (steer lock) to 1116° - Enable \"More physically accurate gyro implementation\" in…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s13/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-zc-nissan-silvia-s13.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s13/asw-zc-nissan-silvia-s13.7z",
-          "size": 103325032,
-          "sha256": "6213dc2e00d86f3bff2b48aa3236dc6937e33f94ccc76bd543e74c26b372a54f"
-        }
-      ],
-      "size": 430022393,
-      "inside": [
-        "mutiny_zc_nissan_ps13_street"
       ],
       "needs_csp": true,
       "permission": "Yes",
