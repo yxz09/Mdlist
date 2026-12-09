@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fb-hdri-7",
+      "name": "FB HDRI 7",
+      "kind": "track",
+      "author": "FB Studio",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:01:11Z",
+      "line": "HDRI Berlin Photoscape",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-7/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fb-hdri-7.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-7/asw-fb-hdri-7.7z",
+          "size": 8860177,
+          "sha256": "d2b3e7f8e0753806914553c07befc73f3c47b7b338c5baa839ebd4105df8d38b"
+        }
+      ],
+      "size": 27662258,
+      "inside": [
+        "fb_hdri7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fb-hdri-8",
       "name": "FB HDRI 8",
       "kind": "track",
@@ -10100,33 +10126,6 @@
         "gp_1998_ap01"
       ],
       "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "arash-af10-hybrid",
-      "name": "Arash AF10 Hybrid",
-      "kind": "car",
-      "author": "CC, Sketchfab, conversion Claude, 4.0, amogusstrikesback2",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:06:56Z",
-      "line": "",
-      "description": "Arash AF10 Hybrid (2016, salon de Genève) : hypercar britannique hybride rechargeable (batterie 32 kWh), 4645 mm de long, empattement 2730 mm, à conduite à droite et châssis carbone en 13 pièces. V8 6,2 l à compresseur (900 bhp) + quatre moteurs électriques Compact Dynamics de…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/arash-af10-hybrid/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-arash-af10-hybrid.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/arash-af10-hybrid/asw-arash-af10-hybrid.rar",
-          "size": 69374274,
-          "sha256": "6d6195aaa55e3ffd4819eeef7f9c43cebeb006aa7592a1a13a2eb25197b85f1f"
-        }
-      ],
-      "size": 80753147,
-      "inside": [
-        "arash_af10"
-      ],
-      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
