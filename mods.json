@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lmp1-o-porsche-919-hybrid-2017",
+      "name": "Porsche 919 Hybrid LMP1 2017",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:52:54Z",
+      "line": "",
+      "description": "The WEC regulations lay down strict requirements relating to efficiency, safety and sustainability in motorsports. In short: vehicles that are designed for the future. These requirements have inspired Porsche's engineers to carry on what Porsche has been doing for over 60…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lmp1-o-porsche-919-hybrid-2017/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-lmp1-o-porsche-919-hybrid-2017.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lmp1-o-porsche-919-hybrid-2017/asw-pack-lmp1-o-porsche-919-hybrid-2017.zip",
+          "size": 119129264,
+          "sha256": "4fd1000953241cb2a1596a86cdf43651c9cc7d6205bc78a822324aa15966a138"
+        }
+      ],
+      "size": 356505449,
+      "inside": [
+        "gtp_porsche_919_2017"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-camaro-zl1-1le-fastlife-spec-1",
       "name": "Chevrolet Camaro ZL1 1LE FASTLIFE SPEC",
       "kind": "car",
