@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-camaro-zl1-1le-fastlife-spec-1",
+      "name": "Chevrolet Camaro ZL1 1LE FASTLIFE SPEC",
+      "kind": "car",
+      "author": "swerv",
+      "version": "0.99.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:52:12Z",
+      "line": "v0.99.1 by ACTK (Decrypted) Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-zl1-1le-fastlife-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-camaro-zl1-1le-fastlife-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-zl1-1le-fastlife-spec-1/asw-chevrolet-camaro-zl1-1le-fastlife-spec-1.zip",
+          "size": 156054320,
+          "sha256": "a9d4c17fc248cc59bedde52e83657264b1b255ae31cf879f03f3ee6c1cc938a0"
+        }
+      ],
+      "size": 229847666,
+      "inside": [
+        "swerv_fastlife_nick_chevrolet_camaro_zl1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-viper-acr-16-extreme-package-3",
       "name": "Dodge Viper ACR '16 Extreme Package",
       "kind": "car",
