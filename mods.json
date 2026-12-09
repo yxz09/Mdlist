@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp-13-nissan-370z",
+      "name": "NISSAN 370z DCGP 13",
+      "kind": "car",
+      "author": "Lukasz Jarecki",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:30:31Z",
+      "line": "",
+      "description": "NISSAN 370z LSX (800 bhp, 857 nm/ 6000rpm) 3D model author: Lukasz Jarecki. Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-nissan-370z/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-nissan-370z.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-nissan-370z/asw-dcgp-13-nissan-370z.7z",
+          "size": 37542697,
+          "sha256": "2c1089aa076aa79a364c3d29c620d81ed95d2a908c7ff5140a7b878555298eed"
+        }
+      ],
+      "size": 119121414,
+      "inside": [
+        "dcgp_13_nissan_370z"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-camaro-gt4r-2019",
       "name": "Chevrolet Camaro GT4.R 2019",
       "kind": "car",
