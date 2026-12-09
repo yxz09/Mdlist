@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp-13-bmw-e36",
+      "name": "BMW E36 DCGP 13",
+      "kind": "car",
+      "author": "Lukasz Jarecki",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:15:52Z",
+      "line": "",
+      "description": "BMW E36 M50B29 Turbo (800 bhp, 946 nm /5000rpm) 3D model author: Lukasz Jarecki. Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-bmw-e36/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-bmw-e36.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-bmw-e36/asw-dcgp-13-bmw-e36.7z",
+          "size": 57010667,
+          "sha256": "7af31769e984aab14f8920668529b1e13d59f4aaee9d0b0b5b6399df72cd6f57"
+        }
+      ],
+      "size": 185710771,
+      "inside": [
+        "dcgp_13_bmw_e36"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-lexus-rcf",
       "name": "LEXUS RCF DCGP 13",
       "kind": "car",
