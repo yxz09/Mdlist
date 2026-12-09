@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx7-racer-1994",
+      "name": "Mazda RX7 Racer 1994",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:26:48Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx7-racer-1994/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx7-racer-1994.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx7-racer-1994/asw-mazda-rx7-racer-1994.7z",
+          "size": 55973213,
+          "sha256": "5399a53cd02ceaf272d4abf0b8208e837c88c81ab68d4cbb2da6ccec89503f3a"
+        }
+      ],
+      "size": 203106862,
+      "inside": [
+        "Mazda_RX7_RG_1994"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mitsubishi-lancer-evolution-x-fbo-400-whp-lhd",
       "name": "Mitsubishi Lancer Evolution X - FBO 400 WHP (LHD)",
       "kind": "car",
@@ -14973,6 +14999,33 @@
       "size": 459072266,
       "inside": [
         "aston_martin_dbs_2022_egcu"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "bmw-m5-e60-egcu-spec-1",
+      "name": "BMW M5 E60 | EGCU Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "5.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:15:02Z",
+      "line": "",
+      "description": "v5.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add new LODs (all lights work) BMW M5 E60 2005 Features: Custom Sound Mod: 🔊 Engine audio captured from a real-life BMW M5 E60 2005, delivering a true-to-life symphony of the iconic V10 engine roar, elevating your driving…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-e60-egcu-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-e60-egcu-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-e60-egcu-spec-1/asw-bmw-m5-e60-egcu-spec-1.zip",
+          "size": 138754013,
+          "sha256": "ee52a4c574eb8ecbc0066440a9572272010cc6f56f5d2f68f5db03bd6741150e"
+        }
+      ],
+      "size": 410696648,
+      "inside": [
+        "bmw_m5_e60_egcu"
       ],
       "needs_csp": true,
       "permission": "Yes",
