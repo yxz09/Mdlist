@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-f90-lci-22-1",
+      "name": "BMW M5 F90 LCI '22",
+      "kind": "car",
+      "author": "GearMod",
+      "version": "4",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:39:56Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-lci-22-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-f90-lci-22-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-lci-22-1/asw-bmw-m5-f90-lci-22-1.zip",
+          "size": 227375016,
+          "sha256": "56634c437719ad55150ad4539f634184bfce55a91ff8aa82beb299f3af3fa347"
+        }
+      ],
+      "size": 1145037852,
+      "inside": [
+        "bmw_m5_f90_2022"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "buick-riviera-1963-4",
       "name": "Buick Riviera 1963",
       "kind": "car",
