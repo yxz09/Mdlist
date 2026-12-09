@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "stanley-model-ex-speedsters",
+      "name": "Stanley model EX \"Speedsters\"",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "v1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:24:28Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/stanley-model-ex-speedsters/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-stanley-model-ex-speedsters.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/stanley-model-ex-speedsters/asw-stanley-model-ex-speedsters.rar",
+          "size": 52923591,
+          "sha256": "ff180d971a6eec74d5dff29dac6e310b518df54af5c6c2a4eda918abdb875dc9"
+        }
+      ],
+      "size": 126701191,
+      "inside": [
+        "Stanley_EX"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-eg6-sir-ii-1993",
       "name": "Honda Civic EG6 SiR·II 1993",
       "kind": "car",
