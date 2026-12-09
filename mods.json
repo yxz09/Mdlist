@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-corolla-2025-race-track",
+      "name": "Toyota Corolla 2025 Race Track",
+      "kind": "car",
+      "author": "GraSie",
+      "version": "1.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:35:29Z",
+      "line": "V1.5 Trackday Corolla 2025",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-corolla-2025-race-track/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-corolla-2025-race-track.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-corolla-2025-race-track/asw-toyota-corolla-2025-race-track.7z",
+          "size": 180284973,
+          "sha256": "02b9c9062ddd944a01349a3dd9e0ce0b5c9545c54b3f69a695b4ba78e3f1d875"
+        }
+      ],
+      "size": 255265173,
+      "inside": [
+        "toyota_corolla_2025_raceday"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gr-86-fujiwara",
       "name": "Toyota GR 86 Fujiwara",
       "kind": "car",
