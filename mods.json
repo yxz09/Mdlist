@@ -10432,6 +10432,33 @@
       "classified": 2
     },
     {
+      "id": "dcgp-13-nissan-r34",
+      "name": "NISSAN R34 DCGP 13",
+      "kind": "car",
+      "author": "Jack Cliffe, DCGP",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:37:43Z",
+      "line": "",
+      "description": "NISSAN R34 RB34, Biturbo (800 bhp, 921 nm /5500rpm) 3D model author: Jack Cliffe. Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-nissan-r34/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-nissan-r34.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-nissan-r34/asw-dcgp-13-nissan-r34.7z",
+          "size": 40201826,
+          "sha256": "c7f5906e4f0871915dbbbec90ff8508d6bb929fadc56225aa4e2111bc09def93"
+        }
+      ],
+      "size": 137028765,
+      "inside": [
+        "dcgp_13_nissan_r34"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-toyota-supra",
       "name": "TOYOTA SUPRA DCGP 13",
       "kind": "car",
