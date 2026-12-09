@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-cla45-amg-4matic-2017-stage-3-by-amed",
+      "name": "Mercedes-Benz CLA45 AMG 4MATIC 2017 STAGE 3 + BY AMED",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:46:06Z",
+      "line": "v1.1 by ACTK Add LODs Mercedes-Benz CLA45 AMG 4MATIC 2017",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cla45-amg-4matic-2017-stage-3-by-amed/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-cla45-amg-4matic-2017-stage-3-by-amed.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cla45-amg-4matic-2017-stage-3-by-amed/asw-mercedes-benz-cla45-amg-4matic-2017-stage-3-by-amed.rar",
+          "size": 88846852,
+          "sha256": "75bce82dccae62d1359b71e57a94bd636657cb5c4b7cd6702d043076576a0866"
+        }
+      ],
+      "size": 207596563,
+      "inside": [
+        "mercedes_amg_cla45_2017_STAGE_3_+_BY_AMED_"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f10-5",
       "name": "BMW M5 F10",
       "kind": "car",
