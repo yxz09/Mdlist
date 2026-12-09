@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-718-cayman-gt4-rs-4",
+      "name": "Porsche 718 Cayman GT4 RS",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:14:51Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-718-cayman-gt4-rs-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-718-cayman-gt4-rs-4.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-718-cayman-gt4-rs-4/asw-porsche-718-cayman-gt4-rs-4.zip",
+          "size": 89351009,
+          "sha256": "1b352621f4e038573ccd77799f4e87e12112ddade278b980ff090b7cabcf5928"
+        }
+      ],
+      "size": 191099321,
+      "inside": [
+        "porsche_cayman_718_gt4_rs"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pagani-zonda-cinque-roadster-3",
       "name": "Pagani Zonda Cinque Roadster",
       "kind": "car",
