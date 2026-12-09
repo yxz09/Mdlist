@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mt-senkoji-observatory",
+      "name": "Mt. Senkoji Observatory",
+      "kind": "track",
+      "author": "Beast",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:25:34Z",
+      "line": "",
+      "description": "This content belongs to beast patron, have fun!\n\nhttps://www.patreon.com/beastyboost\n\nhttps://discord.gg/ehrAUnxVxp",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mt-senkoji-observatory/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-mt-senkoji-observatory.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mt-senkoji-observatory/asw-mt-senkoji-observatory.zip",
+          "size": 218120276,
+          "sha256": "1843e34e851ae6cd1c23877ce630da83e81f79795a5da419e2876813ef815c4a"
+        }
+      ],
+      "size": 231526858,
+      "inside": [
+        "bst_observatory"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "walt-disney-world-speedway",
       "name": "Walt Disney World Speedway",
       "kind": "track",
