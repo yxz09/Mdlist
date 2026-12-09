@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "cnchkk-detailing",
+      "name": "Cnchkk Detailing",
+      "kind": "track",
+      "author": "Canechkka",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T04:14:42Z",
+      "line": "Шоурум для скринов, сделан под ночь.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cnchkk-detailing/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-cnchkk-detailing.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cnchkk-detailing/asw-cnchkk-detailing.rar",
+          "size": 164082798,
+          "sha256": "1e281441a13324730d634590152478842090725772353fe51f2a53a91a65d7fc"
+        }
+      ],
+      "size": 275868901,
+      "inside": [
+        "Canechkka_detailing"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "desaf-o-ruta-40-argentina-ss4",
       "name": "Desafio Ruta 40 Argentina SS4",
       "kind": "track",
