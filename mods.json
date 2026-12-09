@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-765lt-peacekeeper",
+      "name": "Mclaren 765LT Peacekeeper",
+      "kind": "car",
+      "author": "PeaceKeepers",
+      "version": "1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:52:28Z",
+      "line": "v1",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-765lt-peacekeeper/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-765lt-peacekeeper.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-765lt-peacekeeper/asw-mclaren-765lt-peacekeeper.7z",
+          "size": 79539760,
+          "sha256": "71fe1b82cb865873fe941bd80e15f12b3fc28e5f16b00f73c5a2d53caebc87b7"
+        }
+      ],
+      "size": 442034707,
+      "inside": [
+        "Mclaren_765lt_Peacekeeper"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-9912-gt3-rs-weissach-package-hhrc-tuned",
       "name": "Porsche 911 (991.2) GT3 RS Weissach Package HHRC Tuned",
       "kind": "car",
