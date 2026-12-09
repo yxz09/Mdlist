@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-murcielago-lb-silhouette-gt-evo-2007",
+      "name": "Lamborghini Murciélago LB-Silhouette GT Evo 2007",
+      "kind": "car",
+      "author": "YuMeX",
+      "version": "1.0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:53:01Z",
+      "line": "",
+      "description": "Update 1.0.2 by ModsPalace: • Added LODs • Added CSP Wipers • Added ksWindscreen • Added main_geometry.vao-patch ModsPalace Website For More Mods: https://modspalace.carcitysharing.workers.dev ---------------------------------------------- Features: Extra A - Start car Extra B…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-murcielago-lb-silhouette-gt-evo-2007/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-murcielago-lb-silhouette-gt-evo-2007.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-murcielago-lb-silhouette-gt-evo-2007/asw-lamborghini-murcielago-lb-silhouette-gt-evo-2007.zip",
+          "size": 125928758,
+          "sha256": "595c7eaeea2b0b565da9a7dd5f4096c04b2acc59e9d28569ba565bcaf7248329"
+        }
+      ],
+      "size": 282084502,
+      "inside": [
+        "yumex_murcie_lbwk"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sayrx-nissan-gt-r-r34-rocket-blacked-out-specs-v2",
       "name": "Sayrx Nissan GT-R R34 Rocket | Blacked-out Specs V2",
       "kind": "car",
