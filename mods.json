@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lada-niva-t2",
+      "name": "Lada NIVA T2",
+      "kind": "car",
+      "author": "HTRacingS, Andkorot",
+      "version": "0.99.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:58:49Z",
+      "line": "",
+      "description": "v0.99.1 by ACTK Add COCKPIT_HR Add LODs Add ksWindscreen Add CSP wipers Add main_geometry.vao-patch",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lada-niva-t2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lada-niva-t2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lada-niva-t2/asw-lada-niva-t2.zip",
+          "size": 120321162,
+          "sha256": "784b2d206f7760f96b415993e96d1c2f93b3bf0052ea383ea226da517cfb5853"
+        }
+      ],
+      "size": 327708921,
+      "inside": [
+        "htrs_niva_t2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-jza80-stage-1",
       "name": "Toyota Supra (JZA80) Stage 1",
       "kind": "car",
