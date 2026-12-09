@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-cla45-brabus-2020",
+      "name": "Mercedes-Benz CLA45 Brabus 2020",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:46:18Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cla45-brabus-2020/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-cla45-brabus-2020.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cla45-brabus-2020/asw-mercedes-benz-cla45-brabus-2020.7z",
+          "size": 111720567,
+          "sha256": "7ca7f5afde138ecfda492786c4223af3f4dca8cf29ec1e285da5381fa33a61a8"
+        }
+      ],
+      "size": 411883335,
+      "inside": [
+        "Mercedes_benz_CLA45_Brabus_2020"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-sf90-spider-trackday",
       "name": "Ferrari SF90 Spider Trackday",
       "kind": "car",
