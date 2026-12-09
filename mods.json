@@ -31,33 +31,6 @@
       "classified": 2
     },
     {
-      "id": "ivdc-toyota-supra-a80-public-20",
-      "name": "Toyota Supra A80 Public 2.0 IVDC",
-      "kind": "car",
-      "author": "DxnKor",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T21:20:17Z",
-      "line": "",
-      "description": "IVDC Toyota Supra A80 VDC 3.0 Data Credits: Car Model - DxnKor (https://linktr.ee/dxnkor) Livery - (https://www.instagram.com/ink3y.dsgn/?utm_source=ig_web_button_share_sheet)",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/ivdc-toyota-supra-a80-public-20/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-ivdc-toyota-supra-a80-public-20.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/ivdc-toyota-supra-a80-public-20/asw-ivdc-toyota-supra-a80-public-20.7z",
-          "size": 65639380,
-          "sha256": "93df5848afa828dde041ec7efaa92561f39ae90e182b080261d01bf864a80935"
-        }
-      ],
-      "size": 124723977,
-      "inside": [
-        "ivdc_supra_a80_public_2.0"
-      ],
-      "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "ivdc-bmw-m3-e92-public-20",
       "name": "BMW M3 E92 Public 2.0 IVDC",
       "kind": "car",
@@ -12823,6 +12796,33 @@
       "size": 93923264,
       "inside": [
         "moykamperfomance"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "public-studio",
+      "name": "Public Studio",
+      "kind": "track",
+      "author": "Beast",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T04:39:43Z",
+      "line": "",
+      "description": "This content belongs to beast discord, have fun!\n\nhttps://www.patreon.com/beastyboost\n\nhttps://discord.gg/ehrAUnxVxp",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/public-studio/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-public-studio.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/public-studio/asw-public-studio.zip",
+          "size": 29967333,
+          "sha256": "a18ba91052a6b5567142e24c5214c03e16b384b1b081f5fd5259c3958b1f122f"
+        }
+      ],
+      "size": 31830010,
+      "inside": [
+        "bst_public_studio"
       ],
       "needs_csp": true,
       "permission": "Yes",
