@@ -31,33 +31,6 @@
       "classified": 2
     },
     {
-      "id": "alfa-romeo-giulia-zf8-veloce-q2-280ch",
-      "name": "Alfa Romeo Giulia ZF8 Veloce Q2 280ch",
-      "kind": "car",
-      "author": "Kilian",
-      "version": "1.0.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T21:36:27Z",
-      "line": "",
-      "description": "v1.0.1 by ACTK Add LODs Add data to data.acd Add main_geometry.vao-patch Version plus basique de la giulia, avec le moteur 2.0 de 280 cv et la boite zf8. Déja assez performante.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeo-giulia-zf8-veloce-q2-280ch/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-alfa-romeo-giulia-zf8-veloce-q2-280ch.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeo-giulia-zf8-veloce-q2-280ch/asw-alfa-romeo-giulia-zf8-veloce-q2-280ch.7z",
-          "size": 35320419,
-          "sha256": "3e8f748b2d95b87a63a6d053b7b23dfd0b677c3765d608b1f103967e644f2c95"
-        }
-      ],
-      "size": 83333823,
-      "inside": [
-        "giulia_quadrifoglio_zf8_veloce_q2_280ch"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "chrysler-300-hellcat-swap-fastlife-nick-edition-1",
       "name": "Chrysler 300 HELLCAT SWAP | FASTLIFE NICK EDITION",
       "kind": "car",
@@ -1041,6 +1014,33 @@
         "ste_m340i_prelci_g20_4real"
       ],
       "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "raffic-ua-bogdan-a092",
+      "name": "Traffic UA - Bogdan A092",
+      "kind": "car",
+      "author": "myttsside",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:02:11Z",
+      "line": "",
+      "description": "The Bogdan A092 (renamed ATAMAN after 2012) is a 7-meter mid-size bus manufactured in Ukraine. Production began in 2003 at the facilities of JSC Cherkasy Bus in Cherkasy, which at the time was part of the Bogdan Corporation. Due to its large-scale production, the A092 became…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/raffic-ua-bogdan-a092/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-raffic-ua-bogdan-a092.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/raffic-ua-bogdan-a092/asw-raffic-ua-bogdan-a092.7z",
+          "size": 26355845,
+          "sha256": "777f858a3eea11a43c066f45e31bda3c361d486c388cd5c20e003241cc4aaa48"
+        }
+      ],
+      "size": 58043355,
+      "inside": [
+        "traffic_bogdan_a092"
+      ],
+      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
