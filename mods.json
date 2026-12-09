@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "silvia-s15-ver-10",
+      "name": "Nissan Silvia S15 VER 1.0",
+      "kind": "car",
+      "author": "i!",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:41:48Z",
+      "line": "tuned by i! origin - #ZC '90s Nissan Silvia S15 by Winters | MUTINY",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/silvia-s15-ver-10/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-180sx-i-ver-10.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/silvia-s15-ver-10/asw-pack-180sx-i-ver-10.zip",
+          "size": 129296658,
+          "sha256": "342a9a8089cbccdaebfbbec09d76483dd511b02af872ca33ac9dd57f87ce6d39"
+        }
+      ],
+      "size": 315386922,
+      "inside": [
+        "nissan_180sx_i!_ver1.0",
+        "Silvia_S15ver1.0"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lexus-rc-f-rocket-bunny-realistic",
       "name": "Lexus RC F Rocket Bunny (Realistic)",
       "kind": "car",
