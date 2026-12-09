@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-180sx-11",
+      "name": "Nissan 180SX",
+      "kind": "car",
+      "author": "Urlb",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:27:27Z",
+      "line": "Physics- X10DD Edits- Urlb Model- Turn 10",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-180sx-11/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-180sx-11.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-180sx-11/asw-nissan-180sx-11.zip",
+          "size": 295110683,
+          "sha256": "d23bea995e23995aca1355621342016105f54da86428a4eb5340afa7ae9a7a80"
+        }
+      ],
+      "size": 962499065,
+      "inside": [
+        "Url Spec_180"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "x2b-s15-ps-duce-kiira",
       "name": "Nissan Silvia S15 X2B Ps duce Kiira",
       "kind": "car",
