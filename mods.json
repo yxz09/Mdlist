@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-e63s-amg-2",
+      "name": "Mercedes-Benz E63S AMG",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:04:17Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-e63s-amg-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-e63s-amg-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-e63s-amg-2/asw-mercedes-benz-e63s-amg-2.zip",
+          "size": 172784942,
+          "sha256": "f50b8ca8a6e308bf245be00f5a10a2e4f530e830cc7999ca5bb0aa7d8997cc3f"
+        }
+      ],
+      "size": 316939808,
+      "inside": [
+        "mercedes_e63s_w213"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f90-cs-1",
       "name": "BMW M5 F90 CS",
       "kind": "car",
@@ -23825,6 +23851,33 @@
       "size": 438595148,
       "inside": [
         "Plymouth_Roadronner_1970"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "aston-martin-db5-1964",
+      "name": "Aston Martin DB5 1964",
+      "kind": "car",
+      "author": "ChatGPT, manico",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:44:40Z",
+      "line": "",
+      "description": "1964 Silver Birch DB5, based on the Goldfinger road car. Triple-SU 3,995 cc straight-six, ZF five-speed manual and 3.77:1 rear axle. The period saloon specification gives a 19 Imperial gallon (86.4 litre) tank. Includes sound from the Aston Martin DB4 Zagato 1960 mod by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-db5-1964/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aston-martin-db5-1964.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-db5-1964/asw-aston-martin-db5-1964.zip",
+          "size": 41852526,
+          "sha256": "b74251bdba45942fe830d107656c5578e67aae6f9ab59896d8ab9481070b7089"
+        }
+      ],
+      "size": 128252439,
+      "inside": [
+        "manico_aston_martin_db5_64"
       ],
       "needs_csp": true,
       "permission": "Yes",
