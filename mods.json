@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ef26-nurburgring",
+      "name": "eF26 Nurburgring",
+      "kind": "track",
+      "author": "eF, From KUNOS",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T06:18:06Z",
+      "line": "",
+      "description": "Drift layout added by eF to the original KUNOS track, for the 2026 season round 6",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ef26-nurburgring/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-ef26-nurburgring.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ef26-nurburgring/asw-ef26-nurburgring.zip",
+          "size": 451475183,
+          "sha256": "42abfa3fdbd9b9acade8d0e0b9668d6c45e7bb2d948a70c87fc9b82cca18d12e"
+        }
+      ],
+      "size": 706567982,
+      "inside": [
+        "eF26_Nurburgring"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "shanghai-gp-sm",
       "name": "Shanghai GP SM",
       "kind": "track",
