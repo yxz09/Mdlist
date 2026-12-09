@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "foster-ital",
+      "name": "Foster Ital",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:27:32Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Foster-Ital 50cc (1967) Moto especial de 50 cc preparada por un particular, de las que corrían en la categoría pequeña del TT de la Isla de Man en una época dominada por las máquinas…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/foster-ital/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-foster-ital.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/foster-ital/asw-foster-ital.rar",
+          "size": 169127803,
+          "sha256": "93f5a5cbca342e843ce4001b833babcf4b6f3b92f38c75c2bc8f2fdefdfa3f1c"
+        }
+      ],
+      "size": 310612031,
+      "inside": [
+        "Foster_Ital"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "stanley-model-ex-speedsters",
       "name": "Stanley model EX \"Speedsters\"",
       "kind": "car",
