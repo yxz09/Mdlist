@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "charles-leclerc-ferrari-sf26",
+      "name": "Ferrari SF26 Charles Leclerc",
+      "kind": "car",
+      "author": "VannS",
+      "version": "3.4",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:49:13Z",
+      "line": "",
+      "description": "The Ferrari SF-26 is the team’s challenger for the 2026 Formula One season, built for a completely new technical era. Overseen by Technical Director Enrico Cardile, the car is driven by Charles Leclerc alongside Lewis Hamilton, marking one of the most significant driver…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/charles-leclerc-ferrari-sf26/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-charles-leclerc-ferrari-sf26.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/charles-leclerc-ferrari-sf26/asw-charles-leclerc-ferrari-sf26.7z",
+          "size": 174284465,
+          "sha256": "48f293ef43d5c756b9105a3557126002b578f0ac3c426f37023922e0a619f79e"
+        }
+      ],
+      "size": 1246023697,
+      "inside": [
+        "Ferrari_sf26_2026_leclerc"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "zc-90s-toyota-ae86-levin",
       "name": "Toyota AE86 Levin #ZC",
       "kind": "car",
