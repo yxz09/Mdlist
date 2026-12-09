@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gt-r33-v-spec",
+      "name": "Nissan Skyline GT-R33 V-Spec",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:45:09Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r33-v-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gt-r33-v-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r33-v-spec/asw-nissan-skyline-gt-r33-v-spec.zip",
+          "size": 80545979,
+          "sha256": "5b585b3f23acdf79d436813b3e851f20a77b26f9ed2b8b40fe846d43f77b1206"
+        }
+      ],
+      "size": 185016923,
+      "inside": [
+        "nissan_r33_gtr_vspec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lola-t70-mkii-spyder-chevrolet-59",
       "name": "Lola T70 MkII Spyder Chevrolet 5.9",
       "kind": "car",
