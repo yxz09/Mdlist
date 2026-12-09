@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "suzuki-rk67",
+      "name": "Suzuki RK67",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:29:24Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Suzuki RK67 50cc es ampliamente considerada como la cúspide de la ingeniería de dos tiempos de ultracilindrada y una de las máquinas de competición más extremas jamás construidas para el…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/suzuki-rk67/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-suzuki-rk67.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/suzuki-rk67/asw-suzuki-rk67.rar",
+          "size": 98254275,
+          "sha256": "4285a91880f73fc41657941718fc9cc1fc9ba531c88123abaa9ca20b048928fb"
+        }
+      ],
+      "size": 261280620,
+      "inside": [
+        "Suzuki_RK67"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "foster-ital",
       "name": "Foster Ital",
       "kind": "car",
@@ -19604,6 +19631,33 @@
       "size": 1960647058,
       "inside": [
         "neon_oasis"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "kartodromo-aldeia-da-serra-by-vinicius-mota",
+      "name": "Kartódromo Aldeia da Serra – by Vinícius Mota",
+      "kind": "track",
+      "author": "Vinícius Mota",
+      "version": "45.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:34:50Z",
+      "line": "",
+      "description": "Kartódromo Aldeia da Serra (Barueri - SP) recriado por Vinícius Mota — versão 45, novembro de 2026. Pista reconstruída do zero a partir de fotos, vídeos e telemetria reais: asfalto, zebras, grama, areia, traçado ideal e IA, grid, barreiras de pneus 3D, árvores 3D, telhados…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kartodromo-aldeia-da-serra-by-vinicius-mota/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kartodromo-aldeia-da-serra-by-vinicius-mota.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kartodromo-aldeia-da-serra-by-vinicius-mota/asw-kartodromo-aldeia-da-serra-by-vinicius-mota.zip",
+          "size": 278219649,
+          "sha256": "5bf35d5e07c24cf1bbbe7e49ce15ad12a0ad59c765a9087cb32287e982fbdee4"
+        }
+      ],
+      "size": 633679122,
+      "inside": [
+        "kartodromo_aldeia_da_serra_vm"
       ],
       "needs_csp": true,
       "permission": "Yes",
