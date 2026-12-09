@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cupecita-ford-galera-1",
+      "name": "Cupecita Ford \"Galera\"",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:18:11Z",
+      "line": "",
+      "description": ".Las cupecitas de Turismo Carretera fueron la base de la categoría en sus inicios. Estos autos, principalmente modelos Ford y Chevrolet de los años 30 y 40, eran la esencia de las carreras de ruta y los grandes premios en Argentina. Con sus carrocerías modificadas, chasis…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cupecita-ford-galera-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cupecita-ford-galera-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cupecita-ford-galera-1/asw-cupecita-ford-galera-1.rar",
+          "size": 36569763,
+          "sha256": "a5c37bea25c4ea4af6d2108fd6cc02b2126eee1422082eb72d38c1c04e04e940"
+        }
+      ],
+      "size": 90981346,
+      "inside": [
+        "Cupecita_Ford_de_Emiliozzi"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f90-cs-egcu-spec-2",
       "name": "BMW M5 F90 CS | EGCU Spec",
       "kind": "car",
