@@ -4,6 +4,36 @@
   "featured": [],
   "mods": [
     {
+      "id": "mitsuoka-viewt-lemons-2023-1",
+      "name": "Mitsuoka Viewt Lemons 2023",
+      "kind": "car",
+      "author": "Chris Rae",
+      "version": "1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:32:49Z",
+      "line": "",
+      "description": "1995 Mitsuoka Viewt, as raced by team 'Lost in Translation' in the '24 Hours of Lemons' series in the USA. Tyres: 185/60R14 Vredestein Quatrac 5 on 14\" steel wheels. Raced at: - Thunder Hill, May 2023 (best lap 4:48) - The Ridge, October 2023 (best lap 2:42) - The Ridge, April…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mitsuoka-viewt-lemons-2023-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-mitsuoka-viewt-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mitsuoka-viewt-lemons-2023-1/asw-pack-mitsuoka-viewt-1.zip",
+          "size": 303858368,
+          "sha256": "0c7ea56aca86eb279ed23062c7e30d34ce82616b74e236088429673bcc8c0b25"
+        }
+      ],
+      "size": 358332728,
+      "inside": [
+        "mitsuoka_viewt",
+        "mitsuoka_viewt_lemons_2023",
+        "mitsuoka_viewt_lemons_2024",
+        "mitsuoka_viewt_lemons_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-countach-lpi-800-4-sv-1",
       "name": "Lamborghini Countach LPI 800-4 SV",
       "kind": "car",
