@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-gt-r-r35-2017-godzilla",
+      "name": "Nissan GT-R R35 2017 Godzilla",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:28:48Z",
+      "line": "Nissan GT-R R35 Nismo 2017 Godzilla",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-r35-2017-godzilla/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-gt-r-r35-2017-godzilla.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-r35-2017-godzilla/asw-nissan-gt-r-r35-2017-godzilla.7z",
+          "size": 104403011,
+          "sha256": "558a31b576f70c8f5e59c0612f1f67385aac2f16e57cfc6414836cb7f11a10df"
+        }
+      ],
+      "size": 434325303,
+      "inside": [
+        "Nissan_GTR_R35_Godzilla_2017"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "xiaomi-su7-max-police-2024",
       "name": "Xiaomi SU7 Max Police 2024",
       "kind": "car",
