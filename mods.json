@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-765lt-spider-2",
+      "name": "McLaren 765LT Spider",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "0.9.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:00:37Z",
+      "line": "v0.9.1 by ACTK (Decrypted) Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-765lt-spider-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-765lt-spider-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-765lt-spider-2/asw-mclaren-765lt-spider-2.zip",
+          "size": 144723488,
+          "sha256": "db032e39dced64c6e1c17012f88ea9e5361dd5396addcc0723b17cefa15e7210"
+        }
+      ],
+      "size": 214843946,
+      "inside": [
+        "mclaren_765lt_spider"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "byd-yangwang-u9-xtreme-1",
       "name": "BYD Yangwang U9 Xtreme",
       "kind": "car",
