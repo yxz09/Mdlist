@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-g87-2023-manual-1",
+      "name": "BMW M2 (G87) 2023 Manual",
+      "kind": "car",
+      "author": "Ceky Performance",
+      "version": "v1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:31:33Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs The BMW M2 excites and delights with the skillset of a classical high-performance sports car – reproduced in highly concentrated form, more intensive than ever and cutting-edge technology. With its compact dimensions, an…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-g87-2023-manual-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-g87-2023-manual-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-g87-2023-manual-1/asw-bmw-m2-g87-2023-manual-1.zip",
+          "size": 109160670,
+          "sha256": "39ea4b12bfe5e37f6ab3a67b542d2c16009dce0b23bfcc705cb286d6aa65d9a8"
+        }
+      ],
+      "size": 444215761,
+      "inside": [
+        "cky_bmwm2g87_2023_manual"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-g87-2023-m-performance-635-racing-1",
       "name": "BMW M2 (G87) 2023 M Performance //635 Racing",
       "kind": "car",
@@ -13196,33 +13223,6 @@
       "size": 275868901,
       "inside": [
         "Canechkka_detailing"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "desaf-o-ruta-40-argentina-ss4",
-      "name": "Desafio Ruta 40 Argentina SS4",
-      "kind": "track",
-      "author": "unknown",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T04:13:45Z",
-      "line": "",
-      "description": "Usa el minimapa para poder orientarse, siguiendo la direcci�n de las flechas verdes y usa las lineas blancas para usar los trazados escondidos, y procura evitar cruzar las lineas rojas, para no colisionar con un muro invisible ademas de perder la direcci�n correcta/Use the…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/desaf-o-ruta-40-argentina-ss4/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-desaf-o-ruta-40-argentina-ss4.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/desaf-o-ruta-40-argentina-ss4/asw-desaf-o-ruta-40-argentina-ss4.rar",
-          "size": 241289939,
-          "sha256": "8e80afd817c2fbeaafdf9acd13ca0925f82c0d647f7ab342e84ee9f47de1d706"
-        }
-      ],
-      "size": 550889452,
-      "inside": [
-        "rw_ruta40_ss4"
       ],
       "needs_csp": true,
       "permission": "Yes",
