@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-f80-stage3-og-schaefchen-single-turbo",
+      "name": "BMW M3 F80 Stage3-OG Schaefchen Single turbo",
+      "kind": "car",
+      "author": "swerv",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:18:28Z",
+      "line": "",
+      "description": "NNN N N H H SSSSSSSS N N N N H H S N N N N HHHHHHHH SSSSSSS N NN N H H S N NN H H SSSSSSSS NO HALF SENDS INTL",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-f80-stage3-og-schaefchen-single-turbo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-f80-stage3-og-schaefchen-single-turbo.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-f80-stage3-og-schaefchen-single-turbo/asw-bmw-m3-f80-stage3-og-schaefchen-single-turbo.7z",
+          "size": 278759911,
+          "sha256": "771997730413f25d97e6c26922e650243239fd5061b1049cb2f3190897311389"
+        }
+      ],
+      "size": 301475818,
+      "inside": [
+        "bmw_m3_F80_OG_Schaefchen"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-512-testarossa-hellspec",
       "name": "Ferrari 512 Testarossa hellspec😈",
       "kind": "car",
@@ -21615,6 +21642,33 @@
       "size": 1043714555,
       "inside": [
         "milpitas_calaveras"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "motopark-torun",
+      "name": "Motopark Toruń",
+      "kind": "track",
+      "author": "@krstgp, Claude",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:02:23Z",
+      "line": "",
+      "description": "Autorzy: @krstgp oraz Claude. Pomysł wziął się z jazdy po prawdziwym torze MotoPark Toruń. W symulatorze nie dało się go przejechać, więc powstał od zera z danych dostępnych w internecie i jest odwzorowany tak wiernie, jak się dało. Kształt i wysokości pochodzą ze skanowania…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/motopark-torun/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-motopark-torun.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/motopark-torun/asw-motopark-torun.zip",
+          "size": 113499771,
+          "sha256": "cc428b488232c7a563528ee7ffdaf11b483b328ac8fa056b7f35b91e6e083da4"
+        }
+      ],
+      "size": 392218161,
+      "inside": [
+        "motopark_torun"
       ],
       "needs_csp": true,
       "permission": "Yes",
