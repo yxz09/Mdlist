@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-535d-xdrive-mrndes",
+      "name": "BMW 535D XDrive | MRNDES",
+      "kind": "car",
+      "author": "MRN designs",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:47:33Z",
+      "line": "",
+      "description": "Credit for Design/Materials/Tunnig: Mrn Desings. (DECRYPTED MOD) ------------------------------------------------------IMPORTANT IMFORMATION---------------------------------------------------------- -------------------------------THIS MOD IS NOT FOR COMMERCIAL USE OUTSIDE : MRN…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-535d-xdrive-mrndes/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-535d-xdrive-mrndes.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-535d-xdrive-mrndes/asw-bmw-535d-xdrive-mrndes.7z",
+          "size": 66194841,
+          "sha256": "bf8485436ea3e8b8ba5daa99134ae394d5efc2ded99f7691cde789064b7650c1"
+        }
+      ],
+      "size": 177289966,
+      "inside": [
+        "MRNDES_Bmw_535D-F10_2013"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "1998-auto-produce-boss-lancer-gsr-evolution-v-cp9a",
       "name": "1998 Auto Produce BOSS Lancer GSR Evolution V (CP9A)",
       "kind": "car",
