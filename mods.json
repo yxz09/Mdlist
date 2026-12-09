@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-r33-gts25t-type-m",
+      "name": "Nissan Skyline R33 GTS25t Type M",
+      "kind": "car",
+      "author": "Ma7heus, Arch",
+      "version": "v1.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:04:40Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK Add LODs Add CSP wipers The R33 GTS began limited production in 1992 and was officially introduced in August of 1993: nearly a full two years before the GT-R. The GTS was the rear wheel drive version of the Skyline lineup, powered by either a two-liter RB20E SOHC…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-r33-gts25t-type-m/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-r33-gts25t-type-m.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-r33-gts25t-type-m/asw-nissan-skyline-r33-gts25t-type-m.zip",
+          "size": 62057424,
+          "sha256": "e1887036f2db12c70e1ab9ea548d8ed87c9bf2d843b9f1c756d6d70030f9df7d"
+        }
+      ],
+      "size": 162398136,
+      "inside": [
+        "m7_nissan_r33_1993_gts25t_typem"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-e63s-amg-2",
       "name": "Mercedes-Benz E63S AMG",
       "kind": "car",
@@ -23851,33 +23878,6 @@
       "size": 438595148,
       "inside": [
         "Plymouth_Roadronner_1970"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "aston-martin-db5-1964",
-      "name": "Aston Martin DB5 1964",
-      "kind": "car",
-      "author": "ChatGPT, manico",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:44:40Z",
-      "line": "",
-      "description": "1964 Silver Birch DB5, based on the Goldfinger road car. Triple-SU 3,995 cc straight-six, ZF five-speed manual and 3.77:1 rear axle. The period saloon specification gives a 19 Imperial gallon (86.4 litre) tank. Includes sound from the Aston Martin DB4 Zagato 1960 mod by…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-db5-1964/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-aston-martin-db5-1964.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-db5-1964/asw-aston-martin-db5-1964.zip",
-          "size": 41852526,
-          "sha256": "b74251bdba45942fe830d107656c5578e67aae6f9ab59896d8ab9481070b7089"
-        }
-      ],
-      "size": 128252439,
-      "inside": [
-        "manico_aston_martin_db5_64"
       ],
       "needs_csp": true,
       "permission": "Yes",
