@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-250-tr-customer-1958",
+      "name": "Ferrari 250 TR Customer 1958",
+      "kind": "car",
+      "author": "Legion",
+      "version": "20230910",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:17:54Z",
+      "line": "Customer versions were all LHD pontoon bodied. Live axle LHD",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-250-tr-customer-1958/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-250-tr-customer-1958.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-250-tr-customer-1958/asw-ferrari-250-tr-customer-1958.rar",
+          "size": 65929937,
+          "sha256": "938234b6dff0cc1463538940cdf705a1b08b354a0897b2aa58f1f8a84d584813"
+        }
+      ],
+      "size": 213799098,
+      "inside": [
+        "ferrari_250_testarossa_customer"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-nismo-rv37",
       "name": "Nissan Skyline Nismo (RV37)",
       "kind": "car",
@@ -238,6 +264,33 @@
         "+AiO.Pods+Nissan 370Z"
       ],
       "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "audi-r8-2023-p-spec-rich-ac",
+      "name": "Audi R8 2023 | P Spec | RICH AC",
+      "kind": "car",
+      "author": "TGN, P",
+      "version": "v1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:09:07Z",
+      "line": "",
+      "description": "Extra A : Swap Front Bumper Extra B : Enable RGB Flowing Tails Extra C : Enable AWD Extra D : Put Rear Bumper On (spawns off) + Animated Plate Extra E : Show 360 Recording Camera Extra F : Remove Spoiler",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-2023-p-spec-rich-ac/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-r8-2023-p-spec-rich-ac.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-2023-p-spec-rich-ac/asw-audi-r8-2023-p-spec-rich-ac.zip",
+          "size": 94362230,
+          "sha256": "599449cbf017d4e75969b7c144c278c0cfbfbf26738b8baf2466a52733624699"
+        }
+      ],
+      "size": 190960208,
+      "inside": [
+        "pxh_5"
+      ],
+      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
