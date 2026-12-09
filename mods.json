@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "gilera-4-500cc-1",
+      "name": "Gilera 4 500cc",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:46:06Z",
+      "line": "",
+      "description": "Gilera 500 4C (1957) La Gilera 500 de cuatro cilindros fue la moto de Gran Premio con la que la marca de Arcore dominó la categoría reina durante gran parte de los años 50. Su motor era un cuatro cilindros en línea, refrigerado por aire, de doble árbol de levas y dos válvulas…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gilera-4-500cc-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-gilera-4-500cc-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gilera-4-500cc-1/asw-gilera-4-500cc-1.rar",
+          "size": 48287498,
+          "sha256": "b4782a16e03aab0f9ffb5ef92269394053e527ffc488afd1bb71453614802f7b"
+        }
+      ],
+      "size": 199267131,
+      "inside": [
+        "Gilera_4_500"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "suzuki-rt63",
       "name": "Suzuki RT63",
       "kind": "car",
