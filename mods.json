@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-g82-gt4-2024",
+      "name": "BMW M4 G82 GT4 2024",
+      "kind": "car",
+      "author": "League Racing Studios",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:14:24Z",
+      "line": "",
+      "description": "Technical specifications WEIGHT= 1.310 KG POWER= 518 hp (adjustable to BoP requirements) ENGINE= S58 3.0 l six-cylinder in-line with M TwinPower Turbo Technology GEARBOX = 7 SPEED + REVERSE GEAR",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-g82-gt4-2024/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-g82-gt4-2024.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-g82-gt4-2024/asw-bmw-m4-g82-gt4-2024.zip",
+          "size": 110618007,
+          "sha256": "0bfe0c985988f9ae345bac7ba426b67c2b623deebebabfa7dd71791abc0f30dd"
+        }
+      ],
+      "size": 314500877,
+      "inside": [
+        "bmw_m4_g86_gt4_2024"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s13-nakamura-spec-onvisu-society",
       "name": "Nissan Silvia S13 Nakamura Spec | OnVisu! Society",
       "kind": "car",
