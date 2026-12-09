@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-e36-318i-itb",
+      "name": "BMW E36 318i ITB",
+      "kind": "car",
+      "author": "720ttk",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:44:45Z",
+      "line": "",
+      "description": "\"Gdzie jest muj kutas\" to prozaiczny utwor dzieki ktoremu poznajemy swiat zewnetrzny ukazany w ciemnych zakatkach naszgo zycia",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-e36-318i-itb/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-e36-318i-itb.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-e36-318i-itb/asw-bmw-e36-318i-itb.7z",
+          "size": 93408854,
+          "sha256": "2b48babe6c7e68b407ce381a6758bc56d6e008afafa2d66fa73f15aad489161f"
+        }
+      ],
+      "size": 158518358,
+      "inside": [
+        "bmw_e36_320i_nietymbark"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lexus-ls400-ucf10-1993",
       "name": "Lexus LS400 UCF10 1993",
       "kind": "car",
