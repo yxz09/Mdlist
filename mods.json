@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "vulk-rick-roll-bridge",
+      "name": "Vulk Rick Roll Bridge",
+      "kind": "track",
+      "author": "VULK",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:50:44Z",
+      "line": "",
+      "description": "The arches under the railway bridge at the junction of Freston Road and Lockton Street, Notting Hill, London. This bridge was used as a backdrop for the official music video to Never Gonna Give You Up by Rick Astley. https://www.youtube.com/watch?v=dQw4w9WgXcQ The video was…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/vulk-rick-roll-bridge/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-vulk-rick-roll-bridge.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/vulk-rick-roll-bridge/asw-vulk-rick-roll-bridge.rar",
+          "size": 101970590,
+          "sha256": "6c6532e191d95fedb0c61b1fb03ecdad7d659879d1f2f13cc5c38d9f67612446"
+        }
+      ],
+      "size": 269799916,
+      "inside": [
+        "Vulk_Rick_Roll_Bridge"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "motorland-karting",
       "name": "Motorland karting",
       "kind": "track",
