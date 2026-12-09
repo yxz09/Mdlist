@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m6-f13-gran-coupe",
+      "name": "BMW M6 F13 | Gran Coupe",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "0.9",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:48:45Z",
+      "line": "Base model = Faz king",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m6-f13-gran-coupe/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m6-f13-gran-coupe.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m6-f13-gran-coupe/asw-bmw-m6-f13-gran-coupe.7z",
+          "size": 163394939,
+          "sha256": "13abd0e65f27237b1769107925b055f7642c713b595ec73f785137bc6b6f3f38"
+        }
+      ],
+      "size": 199180628,
+      "inside": [
+        "bmw_m6_gc"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s14-bn-sports-type-4-onvisu-society",
       "name": "Nissan Silvia S14 BN Sports Type 4 | OnVisu! Society",
       "kind": "car",
