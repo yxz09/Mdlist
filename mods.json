@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-f87-cs-stage-3-mlz-1",
+      "name": "BMW M2 F87 CS Stage 3 | MLZ",
+      "kind": "car",
+      "author": "TakumiMLZ",
+      "version": "3.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:38:12Z",
+      "line": "v3.1.1 by ACTK (Decrypted) Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-f87-cs-stage-3-mlz-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-f87-cs-stage-3-mlz-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-f87-cs-stage-3-mlz-1/asw-bmw-m2-f87-cs-stage-3-mlz-1.zip",
+          "size": 303185681,
+          "sha256": "036bce38f13ca82ea5ae4eb2a5fc696da0056d27a2042953f3c0319ed7ce20fc"
+        }
+      ],
+      "size": 543426448,
+      "inside": [
+        "bmw_m2_cs_mlz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m340i-g20-stage-3-mlz-1",
       "name": "BMW M340i G20 Stage 3 | MLZ",
       "kind": "car",
