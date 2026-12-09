@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nord-norsk-trafikksenter-as-full-track",
+      "name": "Nord-Norsk Trafikksenter AS Full Track",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:17:35Z",
+      "line": "full track v0.4.7",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nord-norsk-trafikksenter-as-full-track/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nord-norsk-trafikksenter-as-full-track.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nord-norsk-trafikksenter-as-full-track/asw-nord-norsk-trafikksenter-as-full-track.rar",
+          "size": 52572408,
+          "sha256": "6b415163584453c67947f352c4f7018d65381a4a416889be97ef5faf353a1811"
+        }
+      ],
+      "size": 147783001,
+      "inside": [
+        "Nord-Norsk Trafikksenter AS Full Track"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "demo-fujioka-circuit-db1",
       "name": "Demo Fujioka Circuit DB1",
       "kind": "track",
