@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "aiopods-chevrolet-corvette-c6",
+      "name": "AiO.Pods - Chevrolet Corvette C6",
+      "kind": "car",
+      "author": "Podcast Primate",
+      "version": "0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:14:32Z",
+      "line": "",
+      "description": "Truly All In One Car 5 Physics and Multiple Tire Choices In Setup Menu. Run any Car w/ Any Physics You Want! - VDC - Gravy Garage - Deathwish Garage - Arch - Pod's Mods Engine Tune Options - 300whp - 500whp - 1000whp v1.2 by ACTK (no encrypted version) SSOFFICIALLY Fix ai.ini…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-corvette-c6/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aiopods-chevrolet-corvette-c6.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-corvette-c6/asw-aiopods-chevrolet-corvette-c6.7z",
+          "size": 38480451,
+          "sha256": "b7bb23ae6928c73d0d811fdc1ee520c213a078bd65d4456eb22911e754965794"
+        }
+      ],
+      "size": 122080688,
+      "inside": [
+        "+Pods.AIO+Chevy Corvette C6 Stage 4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aiopods-chevrolet-corvette-c7",
       "name": "Chevrolet Corvette C7 - AiO.Pods",
       "kind": "car",
