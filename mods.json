@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-f10-lci-sr-1",
+      "name": "BMW M5 F10 LCI SR",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:42:26Z",
+      "line": "",
+      "description": "/////////////////////EXTRAS///////////////////// -EXTRA A: Head-up display on/off -EXTRA B: Remove license plates -EXTRA C: Fog lights on/off -EXTRA D: Engine off/on -EXTRA E: Body kit + change wheels -EXTRA F: Open/Close sunroof -EXTRA G: Interior light -EXTRA H: Driver door…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f10-lci-sr-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-f10-lci-sr-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f10-lci-sr-1/asw-bmw-m5-f10-lci-sr-1.zip",
+          "size": 205275926,
+          "sha256": "f0212449d955fd43ba04035179debbc57825d666e980f8e600199bc360fa9560"
+        }
+      ],
+      "size": 405388315,
+      "inside": [
+        "bmw_m5_f10_lci"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-mx5-nb-rocket-bunny-drift",
       "name": "Mazda MX5 - NB - Rocket Bunny - Drift",
       "kind": "car",
