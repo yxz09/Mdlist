@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "vgdc-nissan-silvia-s15-slxw-scott-2026",
+      "name": "Nissan Silvia S15 Slxw Scott 2026 VGDC",
+      "kind": "car",
+      "author": "CollorWine",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:59:20Z",
+      "line": "",
+      "description": "Nissan S15 stripped and built to VDC specs. To achieve this the car has been stripped of all unnecessary parts, equipped with a full roll-cage and has had the stock engine replaced with a fully forged 2JZ. The cars engine has been replaced with a 2JZ-GTE, featuring P Carrillo…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/vgdc-nissan-silvia-s15-slxw-scott-2026/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-vgdc-nissan-silvia-s15-slxw-scott-2026.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/vgdc-nissan-silvia-s15-slxw-scott-2026/asw-vgdc-nissan-silvia-s15-slxw-scott-2026.rar",
+          "size": 83869725,
+          "sha256": "f30e702c6bfcfbee3d9cd9532bef227549e3c1f9640ed1b218e0cf1edaa36153"
+        }
+      ],
+      "size": 151640024,
+      "inside": [
+        "vgdc_nissan_silvia_s15_slxw_scott"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "oscar-piastri-2025-f1-mclaren-mcl39",
       "name": "McLaren MCL39 Oscar Piastri",
       "kind": "car",
