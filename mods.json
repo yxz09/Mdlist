@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "z-turkgarage",
+      "name": "Z TurkGarage",
+      "kind": "track",
+      "author": "Zaentyt",
+      "version": "0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:21:40Z",
+      "line": "",
+      "description": "A turk garage\nMap converted by Zaent and released in: https://discord.gg/gETpkd2rKm\nOriginal 3D model here:",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/z-turkgarage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-z_turkgarage.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/z-turkgarage/asw-z_turkgarage.zip",
+          "size": 389560994,
+          "sha256": "b667e30272d2ac6a7fd88994027565c72be0cbf0252a697e264ac15402d738d2"
+        }
+      ],
+      "size": 409323609,
+      "inside": [
+        "Z_TurkGarage"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ironbark-raceway",
       "name": "Ironbark Raceway",
       "kind": "track",
