@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "derbi-49-gran-sport-1",
+      "name": "Derbi 49 Gran Sport",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:31:27Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Derbi Gran Sport / Carreras-Cliente En los años 60, si eras un privado en Europa y querías correr en 50cc sin el presupuesto astronómico de los japoneses, la opción lógica era una Derbi. La…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/derbi-49-gran-sport-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-derbi-49-gran-sport-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/derbi-49-gran-sport-1/asw-derbi-49-gran-sport-1.rar",
+          "size": 145578667,
+          "sha256": "d36b864786525e6a528033e76859ff7d4ac4dbb495f38ade3437314c463500dc"
+        }
+      ],
+      "size": 356373829,
+      "inside": [
+        "Derbi_49"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-2018-mercedes-w09",
       "name": "F1 2018 - Mercedes W09",
       "kind": "car",
@@ -14448,6 +14475,33 @@
       "size": 120164113,
       "inside": [
         "hd_puma_gte"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "honda-civic-ek4-vti-dohc-ek9-body-1",
+      "name": "Honda Civic (EK4) VTi DOHC EK9 Body",
+      "kind": "car",
+      "author": "evadelsol, Honda Civic Ek4 VTi DOHC 1995",
+      "version": "REV21",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:02:11Z",
+      "line": "",
+      "description": "1995 Honda Civic (EK4) Trim: PS+ABS+SRS Layout: FF Engine/Configuration: B16A / L4 Displacement/Aspiration: 1595cc / NA Transmission/Final Drive: 5MT / 4.25 Differential: Torsen Tires: Bridgestone Potenza RE010 195/55R15 Performance: 0-100kph - 8:62s 0-160kph - 21:70s 0-400m…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-ek4-vti-dohc-ek9-body-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-ek4-vti-dohc-ek9-body-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-ek4-vti-dohc-ek9-body-1/asw-honda-civic-ek4-vti-dohc-ek9-body-1.rar",
+          "size": 134858111,
+          "sha256": "dcb52948ba111012b746ebfff5b28608bf0a01dbe8fc091396e2d17d5a462aaf"
+        }
+      ],
+      "size": 294337700,
+      "inside": [
+        "Honda Civic (EK4) VTi DOHC EK9 Body"
       ],
       "needs_csp": true,
       "permission": "Yes",
