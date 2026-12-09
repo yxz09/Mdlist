@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s14-5",
+      "name": "Nissan Silvia S14",
+      "kind": "car",
+      "author": "PIB",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:04:09Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs Add data to data.acd Nissan Silvia S14 Angle Kit Coilovers Work Wheels Brembo Brakes HKS Exhaust Thrash Racing Seats",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-5/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s14-5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-5/asw-nissan-silvia-s14-5.zip",
+          "size": 49471845,
+          "sha256": "431ee61c183cc3f446a21542db319600fac36f6c7ee6fa5d784320b8c804d44e"
+        }
+      ],
+      "size": 197049146,
+      "inside": [
+        "pib_s14"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cadillac-ats-v-6ae47-serie-1",
       "name": "Cadillac ATS-V [6AE47] Serie",
       "kind": "car",
