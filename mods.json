@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-viper-srt-10-v8-2008",
+      "name": "Dodge Viper SRT-10 V8 2008",
+      "kind": "car",
+      "author": "Wei Long",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:52:34Z",
+      "line": "",
+      "description": "The Viper SRT-10 ACR (American Club Racer) is a track-focused, performance-oriented variant of the Viper SRT-10. The intention was to combine Dodge's racing DNA into the road legal Viper to produce a car that was fast, agile and lightweight without compromising its normal…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-srt-10-v8-2008/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-viper-srt-10-v8-2008.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-srt-10-v8-2008/asw-dodge-viper-srt-10-v8-2008.7z",
+          "size": 77976115,
+          "sha256": "dd593d78280356ae8ab3b872eac42d49800566c4b0e0a20bf76fa80adef1388d"
+        }
+      ],
+      "size": 188497129,
+      "inside": [
+        "dodge_viper_srt10_v88_2008"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-e30-drift-500ch",
       "name": "BMW M3 E30 Drift 500ch",
       "kind": "car",
