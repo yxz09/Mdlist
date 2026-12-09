@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp-13-toyota-supra",
+      "name": "TOYOTA SUPRA DCGP 13",
+      "kind": "car",
+      "author": "Lukasz Jarecki",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:37:19Z",
+      "line": "",
+      "description": "TOYOTA SUPRA 2JZ Biturbo (800 bhp, 873nm / 5500rpm) 3D model author: Lukasz Jarecki. Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-toyota-supra/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-toyota-supra.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-toyota-supra/asw-dcgp-13-toyota-supra.7z",
+          "size": 49013228,
+          "sha256": "260ee1614c81f3d0f8b283832a834463e4b6dfaa2c8f6004f8a61fcdab7d5201"
+        }
+      ],
+      "size": 177744541,
+      "inside": [
+        "dcgp_13_toyota_supra"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-bmw-e92",
       "name": "BMW E92 DCGP 13",
       "kind": "car",
@@ -5477,6 +5504,32 @@
       "size": 149480528,
       "inside": [
         "Kannonzaki"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "kitami-store",
+      "name": "KITAMI STORE",
+      "kind": "track",
+      "author": "r_gruzk0v",
+      "version": "0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:51:39Z",
+      "line": "Assetto Corsa track — Unknown, Japan | N/A | 1 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kitami-store/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kitami-store.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kitami-store/asw-kitami-store.7z",
+          "size": 14098480,
+          "sha256": "c9c156f87c6acc59a0c60948d1e7274b9e10a4ebd768078f152e92f3e0d70e59"
+        }
+      ],
+      "size": 18039139,
+      "inside": [
+        "Kitami_Store"
       ],
       "needs_csp": true,
       "permission": "Yes",
