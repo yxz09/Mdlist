@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-amg-gt-2020-safety-car",
+      "name": "Mercedes Benz AMG GT 2020 Safety Car",
+      "kind": "car",
+      "author": "Mave",
+      "version": "v1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:54:02Z",
+      "line": "",
+      "description": "The GT Black Series is a high-performance variant of the Mercedes-AMG GT and was officially revealed on Mercedes-AMG",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-amg-gt-2020-safety-car/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-amg-gt-2020-safety-car.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-amg-gt-2020-safety-car/asw-mercedes-benz-amg-gt-2020-safety-car.7z",
+          "size": 89910145,
+          "sha256": "5c328b0bf395884fd5f357be77d0db8d6feaf38148e7258fde7cf15b5e2e248f"
+        }
+      ],
+      "size": 386447239,
+      "inside": [
+        "mercedes_benz_amg_GT2020"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mclaren-solus-gt-2023-formula",
       "name": "McLaren Solus GT 2023 Formula",
       "kind": "car",
@@ -25617,6 +25644,33 @@
       "size": 206615671,
       "inside": [
         "akatsuki_polestar_one"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "chevrolet-3100-pickup-1950",
+      "name": "Chevrolet 3100 Pickup 1950",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:54:25Z",
+      "line": "",
+      "description": "1950 Chevrolet 3100 half-ton pickup, Advance-Design series, De Luxe five-window cab. 216.5 cu in Thriftmaster valve-in-head six, 6.6:1, 92 bhp at 3400 rpm and 176 lb-ft from 1000 to 2000 (Chevrolet's certified curve); three-speed column shift (2.94/1.68/1.00) on a 4.11 hypoid…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-3100-pickup-1950/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-3100-pickup-1950.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-3100-pickup-1950/asw-chevrolet-3100-pickup-1950.zip",
+          "size": 38750539,
+          "sha256": "e09d967ad663c07e1eee3094443189e179121b21b9e6b84082c4a3d04447d222"
+        }
+      ],
+      "size": 66578129,
+      "inside": [
+        "chevrolet_3100_pickup_1950"
       ],
       "needs_csp": true,
       "permission": "Yes",
