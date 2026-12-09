@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "stena-05-showroom",
+      "name": "Stena 05 ShowRoom",
+      "kind": "track",
+      "author": "Cooperyan",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:21:02Z",
+      "line": "",
+      "description": "Photo ShowRoom amp \"Stena 05\"\nLocation: Dagestan, Mahachkala\n\nTikTok stena 05\n\nOriginal 3D model by Cooperyan\nSpomsor of map moreevillife\n\n------------------------------------------------------------------------",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/stena-05-showroom/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-stena-05-showroom.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/stena-05-showroom/asw-stena-05-showroom.7z",
+          "size": 43723097,
+          "sha256": "4312d805901fab00ea79cb78d3d31ea88a221d38a800afb6c5e02d26c44f86f0"
+        }
+      ],
+      "size": 93179243,
+      "inside": [
+        "dagwall_05"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "yamamae",
       "name": "Yamamae",
       "kind": "track",
