@@ -4,6 +4,34 @@
   "featured": [],
   "mods": [
     {
+      "id": "trackmania-turbo-stadium-car-junior",
+      "name": "Trackmania Turbo - Stadium Car (Junior)",
+      "kind": "car",
+      "author": "theRockettSally",
+      "version": "2.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:06:08Z",
+      "line": "",
+      "description": "Junior variant of the Trackmania Turbo Stadium Car for Assetto Corsa. F4-class mild turbo (~210 bhp, 7500 limiter). Chassis/aero/tyres baseline from LM Stadium Car Junior (soft springs, low aero, mechanical grip), adapted to Turbo Stadium Car wheelbase, track, tyre radii and…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/trackmania-turbo-stadium-car-junior/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-trackmania-turbo-stadium-car.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/trackmania-turbo-stadium-car-junior/asw-pack-trackmania-turbo-stadium-car.zip",
+          "size": 620983832,
+          "sha256": "4d871cb7174b8080c0780aebd1a63536cd4bbcf92f79ef87d01b1b8e90b0fe18"
+        }
+      ],
+      "size": 924726270,
+      "inside": [
+        "rockett_tmt_stadiumcar",
+        "rockett_tmt_stadiumcar_jr"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-corvette-z06-tuned",
       "name": "Chevrolet Corvette Z06 Tuned",
       "kind": "car",
