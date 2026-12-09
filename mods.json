@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ika-baqueano-59-3",
+      "name": "IKA Baqueano ´59",
+      "kind": "car",
+      "author": "Irgam, Glenn Cooke",
+      "version": "Version Final",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:46:37Z",
+      "line": "",
+      "description": "Esta version contiene una fisica mas realista.que se condice con la epoca Aunque popularmente se la asocia al Jeep, la Baqueano tiene sus raíces en la Willys Jeep Truck (la pick-up americana). Se lanzó en 1958, poco después del Jeep y la Estanciera, y se distinguió por su…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ika-baqueano-59-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ika-baqueano-59-3.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ika-baqueano-59-3/asw-ika-baqueano-59-3.rar",
+          "size": 19838487,
+          "sha256": "fbaf52c7f34052de49f77b523d38e9f24179cccf3ace33d533ee16989267adb1"
+        }
+      ],
+      "size": 68076914,
+      "inside": [
+        "IKA_Baqueano_59"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gilera-4-500cc-1",
       "name": "Gilera 4 500cc",
       "kind": "car",
