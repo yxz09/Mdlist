@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "csr-workshop-garage",
+      "name": "CSR Workshop Garage",
+      "kind": "track",
+      "author": "Lu Thua Kien",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:48:06Z",
+      "line": "shit track, but acceptable 3 pits NOTE: go inside the garage to take a shot",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/csr-workshop-garage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-csr-workshop-garage.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/csr-workshop-garage/asw-csr-workshop-garage.7z",
+          "size": 18947280,
+          "sha256": "2c644f9da67b2f3f7557d75bd501a58d335a78975f2f5e91fc52945b44056dc3"
+        }
+      ],
+      "size": 62133584,
+      "inside": [
+        "ltk_csr_garage"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "roure-beuil-downhill",
       "name": "Roure - Beuil [downhill]",
       "kind": "track",
