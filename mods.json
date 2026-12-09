@@ -4,6 +4,36 @@
   "featured": [],
   "mods": [
     {
+      "id": "mitsuoka-viewt-lemons-2024",
+      "name": "Mitsuoka Viewt Lemons 2024",
+      "kind": "car",
+      "author": "Chris Rae",
+      "version": "1.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:34:21Z",
+      "line": "",
+      "description": "1995 Mitsuoka Viewt, as raced by team 'Lost in Translation' in the '24 Hours of Lemons' series in the USA. Modifications: - Bilstein B4 damper kit - HOL 60mm lowering springs - Front and rear sway bars - 195/50R15 Hankook Ventus R-S4 tyres on 15\" wheels Raced at: - Pacific…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mitsuoka-viewt-lemons-2024/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-mitsuoka-viewt.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mitsuoka-viewt-lemons-2024/asw-pack-mitsuoka-viewt.zip",
+          "size": 294656066,
+          "sha256": "e581c24bb418ef323cdf653976d819c221547093118e6578926886f9963904f9"
+        }
+      ],
+      "size": 342326890,
+      "inside": [
+        "mitsuoka_viewt",
+        "mitsuoka_viewt_lemons_2023",
+        "mitsuoka_viewt_lemons_2024",
+        "mitsuoka_viewt_lemons_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mitsuoka-viewt-lemons-2023-1",
       "name": "Mitsuoka Viewt Lemons 2023",
       "kind": "car",
