@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-x5m-f95",
+      "name": "BMW X5M F95",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.6",
+      "added": "2026-12-09",
+      "published": "2026-12-09T14:40:04Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-f95/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-x5m-f95.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-f95/asw-bmw-x5m-f95.zip",
+          "size": 325423015,
+          "sha256": "a43c59b374bee04234ffa46310df83c05d7d3510b4aee9630e60cde1684944b0"
+        }
+      ],
+      "size": 1372570857,
+      "inside": [
+        "bmw_x5_f95_2024"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "stock-car-cup-2026-mustang-rc",
       "name": "Ford Mustang RC Stock Car Cup 2026",
       "kind": "car",
