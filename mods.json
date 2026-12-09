@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "meihan-c-course",
+      "name": "Meihan C course",
+      "kind": "track",
+      "author": "perma",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:26:36Z",
+      "line": "Meihan C course",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/meihan-c-course/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-meihan-c-course.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/meihan-c-course/asw-meihan-c-course.zip",
+          "size": 206167207,
+          "sha256": "f3f4aa715d99343a7e4d5e0b2be95abf2b7c2968bc3e5059fca1aa3aa7e38312"
+        }
+      ],
+      "size": 310280811,
+      "inside": [
+        "pt_meihan_c_course"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nnts-collie-stadium",
       "name": "Collie Stadium NNTS",
       "kind": "track",
