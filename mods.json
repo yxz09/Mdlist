@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dakar-2024-stage-7",
+      "name": "Dakar 2024 Stage 7",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T05:03:58Z",
+      "line": "",
+      "description": "Usa el minimapa para poder orientarse, siguiendo la direcci�n de las flechas verdes y usa las lineas blancas para usar los trazados escondidos, y procura evitar cruzar las lineas rojas, para no colisionar con un muro invisible ademas de perder la direcci�n correcta/Use the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dakar-2024-stage-7/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dakar-2024-stage-7.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dakar-2024-stage-7/asw-dakar-2024-stage-7.rar",
+          "size": 83835323,
+          "sha256": "16d3c743e074804eb15351f09e76139901958e1c8c8cafd160d3a003ecebbe9d"
+        }
+      ],
+      "size": 153566155,
+      "inside": [
+        "rw_dakar_24_ss7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "orr-jamul-valley",
       "name": "ORR Jamul Valley",
       "kind": "track",
