@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-eurofighter-comp-spec-ready-v8",
+      "name": "BMW M2 Eurofighter - COMP SPEC READY - V8",
+      "kind": "car",
+      "author": "SSOFFICIALLY",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:08:17Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add LODs Add data to data.acd Build by: @ssofficially aka Stepkoss (Forza Horizon 5 Convert) ( Don't use it without my permission !!) Instagram: https://www.instagram.com/ssofficially Hood Animation: Extra Button A Trunk animation: Extra Button B Left…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-eurofighter-comp-spec-ready-v8/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-eurofighter-comp-spec-ready-v8.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-eurofighter-comp-spec-ready-v8/asw-bmw-m2-eurofighter-comp-spec-ready-v8.zip",
+          "size": 60782136,
+          "sha256": "26e9908427f4d1efb901392ce57d589af19a0584b92914957b53bd3aa01b3811"
+        }
+      ],
+      "size": 130713593,
+      "inside": [
+        "ss_m2_eurofighter"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-e34-525i-2",
       "name": "BMW E34 525i",
       "kind": "car",
@@ -31159,33 +31186,6 @@
       "size": 259096083,
       "inside": [
         "tgn_ford_focus_rs"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "bmw-x5m-2020-stage-3-tgn-x-prvvy",
-      "name": "BMW X5M 2020 Stage 3 | TGN x Prvvy",
-      "kind": "car",
-      "author": "Prvvy, TGN Modding™",
-      "version": "2.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:18:02Z",
-      "line": "",
-      "description": ";;;;;;;;; BMW X5M LCI By TGN Modding ;;;;;;;;; Conversion: TGN Modding / Origin: Ambient Occlusion: Mr. Suzuki Interior Details: Mr. Suzuzi Physics: Mr. Suzuki Custom Shaders Patch: Mr. Suzuki Encrypted: Yes",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-2020-stage-3-tgn-x-prvvy/screenshot.jpg",
-      "files": [
-        {
-          "name": "695acc5829f1976000de947b0aefb550.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-2020-stage-3-tgn-x-prvvy/695acc5829f1976000de947b0aefb550.7z",
-          "size": 141258936,
-          "sha256": "2a7932132e705128e05544e8a2509abbabcab758e6a0150af8528d3c7f890836"
-        }
-      ],
-      "size": 361283823,
-      "inside": [
-        "tgn_x_prvvy_bmw_x5m_2020"
       ],
       "needs_csp": true,
       "permission": "Yes",
