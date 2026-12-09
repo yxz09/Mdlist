@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-400z-forward-racing",
+      "name": "Nissan 400z Forward Racing",
+      "kind": "car",
+      "author": "Crooked",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T14:48:24Z",
+      "line": "",
+      "description": "Салам алейкум, пацаны. Вы узнали старого гангстера?\n\nБазара нет, я скажу два слова. Сегодня я пьян, но завтра я отрезвею, а они всегда останутся педиками. Надеюсь, вы поняли смысл. Я падаю с пустоты в пустоту, чтобы не потерять высоту.\n\nСкажу: безделье — игрушка…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-400z-forward-racing/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-400z-forward-racing.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-400z-forward-racing/asw-nissan-400z-forward-racing.rar",
+          "size": 56140743,
+          "sha256": "2fc34b302628e627474b6cee1a66ef197b5031456cfda713b098420a8842d627"
+        }
+      ],
+      "size": 700786095,
+      "inside": [
+        "crooked_nissan_400z_gocha"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-cs-g82-4real",
       "name": "BMW M4 CS ( G82 ) 4Real",
       "kind": "car",
