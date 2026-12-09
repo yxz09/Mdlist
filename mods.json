@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dakar-2025-ss0",
+      "name": "Dakar 2025 SS0",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T05:13:00Z",
+      "line": "rallyworld pack, track creado por rallyworld",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dakar-2025-ss0/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dakar-2025-ss0.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dakar-2025-ss0/asw-dakar-2025-ss0.rar",
+          "size": 138800340,
+          "sha256": "e2dc1ce91ad9f63f488a853d3bfd3b032257180ac8d4d440b33b351cc5f35c69"
+        }
+      ],
+      "size": 442848922,
+      "inside": [
+        "rw_dakar25_ss0"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "roc-canarias",
       "name": "ROC Canarias",
       "kind": "track",
