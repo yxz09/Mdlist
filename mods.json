@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-992-turbo-s-hybrid-1200-romainspot",
+      "name": "Porsche 911 (992) Turbo S Hybrid 1200 - Romain.spot",
+      "kind": "car",
+      "author": "Romain.spot",
+      "version": "1.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:14:28Z",
+      "line": "",
+      "description": "Mod par Romain.spot. Version Twin Turbo Hybride 1200 ch / 1400 Nm. Moteur : - Twin turbo hybride - 1200 ch a 6500 tr/min, 1400 Nm de 3250 a 5000 tr/min (turbo a 100%) - Anti-lag (la pression turbo reste en charge au lever de pied) - Gros pops et flammes a l'echappement (lever…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-992-turbo-s-hybrid-1200-romainspot/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-992-turbo-s-hybrid-1200-romainspot.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-992-turbo-s-hybrid-1200-romainspot/asw-porsche-911-992-turbo-s-hybrid-1200-romainspot.zip",
+          "size": 258670174,
+          "sha256": "2e2c08d74b11274a0ed4485d2e128631706c7b3d6fd39b33c5e55c4ae4ecd843"
+        }
+      ],
+      "size": 891490597,
+      "inside": [
+        "romainspot_992_turbo_s_hybrid"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "skyline-gt-r-r-tune-r34-nismo-1",
       "name": "Skyline GT-R R-Tune (R34) NISMO",
       "kind": "car",
