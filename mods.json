@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-350z-espirite",
+      "name": "Nissan 350Z Espirite",
+      "kind": "car",
+      "author": "k36s",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:52:00Z",
+      "line": "",
+      "description": "help; payk. gemini pro 3.1/flash 3.8 (lua) base model; gt7 espirit body, chassis, engine; night runners advan rz df; /// greddy e01; gt7 texture greddy; paykfile:///C:/Users/user/Downloads/Telegram Desktop/akatsuki_avantime.zip extra a: fog light extra c: replace screen for…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-espirite/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-350z-espirite.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-espirite/asw-nissan-350z-espirite.7z",
+          "size": 48906901,
+          "sha256": "b236264c76bbd1fc8f526afcf8794c93a4e2db5a5148afd73eedcf8cf6cfbac8"
+        }
+      ],
+      "size": 139150642,
+      "inside": [
+        "k36s_fairlady_z33_rls"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fuckjeje-525tds-e34",
       "name": "BMW 525TDS E34 FJeJe",
       "kind": "car",
