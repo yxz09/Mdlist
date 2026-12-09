@@ -3396,6 +3396,33 @@
       "classified": 2
     },
     {
+      "id": "1998-auto-produce-boss-lancer-gsr-evolution-v-cp9a",
+      "name": "1998 Auto Produce BOSS Lancer GSR Evolution V (CP9A)",
+      "kind": "car",
+      "author": "Sam, Joshs Lan Evo Pack",
+      "version": "BETA II",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:47:02Z",
+      "line": "",
+      "description": "1998 Auto Produce BOSS Lancer GSR Evolution V (CP9A) EXTRA B: Foglights ---MODIFICATIONS--- - HKS GT2835R Turbine - HKS Special Wastegate - Cusco Cam Pulley - BOSS 660cc injector - BOSS original suction pipe - BOSS Computer LAP - BOSS Exhaust Manifold & Front Pipe - BOSS…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/1998-auto-produce-boss-lancer-gsr-evolution-v-cp9a/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-1998-auto-produce-boss-lancer-gsr-evolution-v-cp9a.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/1998-auto-produce-boss-lancer-gsr-evolution-v-cp9a/asw-1998-auto-produce-boss-lancer-gsr-evolution-v-cp9a.zip",
+          "size": 125910970,
+          "sha256": "916eaa35deae6db8374e6046f526d495376cb92a505b8513f307ece5f7841eaf"
+        }
+      ],
+      "size": 146965093,
+      "inside": [
+        "sjt_lan_evo_v_boss"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gt-r33-v-spec",
       "name": "Nissan Skyline GT-R33 V-Spec",
       "kind": "car",
