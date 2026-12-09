@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-kiryu",
+      "name": "Pagani Zonda Kiryu",
+      "kind": "car",
+      "author": "LaJiao",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:13:30Z",
+      "line": "",
+      "description": "Pagani Zonda 760 Kiryu（“希竜”号）是意大利超跑品牌帕加尼专为日本客户量身定制的全球唯一一台（1 of 1）顶级艺术超跑，属于 Zonda 760 特别定制系列。 The Pagani Zonda 760 Kiryu is a unique, top-tier \"artistic supercar\" 1 of 1 kind vehicle tailor-made by the Italian supercar brand Pagani for a Japanese client as part of the Zonda 760…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-kiryu/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-kiryu.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-kiryu/asw-pagani-zonda-kiryu.rar",
+          "size": 143340868,
+          "sha256": "d60673ef4726e09b245dc4447928f74e5acb652bb4bc62375a76397c800c7aaa"
+        }
+      ],
+      "size": 591347735,
+      "inside": [
+        "LJ_Zonda_Kiryu"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mclaren-720s-2017-carbon",
       "name": "McLaren 720S 2017 Carbon",
       "kind": "car",
@@ -23983,33 +24010,6 @@
       "size": 808743264,
       "inside": [
         "gp_1998_a19"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "aston-martin-dbs-vantage",
-      "name": "Aston Martin DBS Vantage",
-      "kind": "car",
-      "author": "ChatGPT, manico",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:03:22Z",
-      "line": "",
-      "description": "The James Bond Edition DBS Vantage from Forza Horizon 4. The 3,995 cc twin-cam straight-six has three Weber 45 DCOE carburettors and 9.4:1 compression. The five-speed ZF manual drives the rear wheels through a 3.73:1 limited-slip axle. Advertised engine figures are 325 bhp at…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbs-vantage/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-aston-martin-dbs-vantage.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbs-vantage/asw-aston-martin-dbs-vantage.zip",
-          "size": 50353182,
-          "sha256": "8c72d95f1ba26f5802aacd311a88ff27acbdf7b1f3fda2aaa04a29e59f63b326"
-        }
-      ],
-      "size": 259045527,
-      "inside": [
-        "manico_aston_martin_dbs_vantage_69"
       ],
       "needs_csp": true,
       "permission": "Yes",
