@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-s1-hybrid-1s-tune",
+      "name": "Audi S1 Hybrid [1S Tune]",
+      "kind": "car",
+      "author": "Shorzz, 1",
+      "version": "v2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:10:49Z",
+      "line": "",
+      "description": "Audi S1 Hybrid [1S Tune] by: (1)Shorzz This upgraded 2015 Audi S1 has undergone extensive performance testing and has been equipped with top-tier modifications, transforming it into a true driver’s machine. The engine, ECU, and braking system have been significantly enhanced…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-s1-hybrid-1s-tune/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-s1-hybrid-1s-tune.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-s1-hybrid-1s-tune/asw-audi-s1-hybrid-1s-tune.zip",
+          "size": 63864400,
+          "sha256": "02d494cd1babd1fce58098c311ce04320e305d36d1faedb117e5f0ebb24423aa"
+        }
+      ],
+      "size": 120372156,
+      "inside": [
+        "ks_audi_a1s1_1S_Tune_2025"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-sir-ii-dohc-3",
       "name": "Honda Civic SiR-II DOHC",
       "kind": "car",
