@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-polo-gti-stage-4-600-hp",
+      "name": "Volkswagen Polo GTI STAGE 4 | 600 HP",
+      "kind": "car",
+      "author": "AmedPerf, 101Creative",
+      "version": "2.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:39:18Z",
+      "line": "",
+      "description": "v2.0.1 by ACTK Add LODs 3D : 101 Creative Edit : AmedPerf STAGE 4 BY AMED PERF 600 CH 698 NM 300 + INTERCOLER MANUEL 6 1.8 TSI + LAUCH CONTROL",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-polo-gti-stage-4-600-hp/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-polo-gti-stage-4-600-hp.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-polo-gti-stage-4-600-hp/asw-volkswagen-polo-gti-stage-4-600-hp.zip",
+          "size": 92980583,
+          "sha256": "1d6dec0adb3e4771454151da255dac1542d57828563fca9911b434ba6aeaf361"
+        }
+      ],
+      "size": 170237534,
+      "inside": [
+        "vw_polo_gti_2014st4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-s63-2018-coupe",
       "name": "Mercedes Benz S63 2018 Coupe Tuned",
       "kind": "car",
@@ -26643,6 +26670,33 @@
       "size": 808743264,
       "inside": [
         "gp_1998_a19"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "aston-martin-dbs-vantage",
+      "name": "Aston Martin DBS Vantage",
+      "kind": "car",
+      "author": "ChatGPT, manico",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:03:22Z",
+      "line": "",
+      "description": "The James Bond Edition DBS Vantage from Forza Horizon 4. The 3,995 cc twin-cam straight-six has three Weber 45 DCOE carburettors and 9.4:1 compression. The five-speed ZF manual drives the rear wheels through a 3.73:1 limited-slip axle. Advertised engine figures are 325 bhp at…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbs-vantage/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aston-martin-dbs-vantage.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbs-vantage/asw-aston-martin-dbs-vantage.zip",
+          "size": 50353182,
+          "sha256": "8c72d95f1ba26f5802aacd311a88ff27acbdf7b1f3fda2aaa04a29e59f63b326"
+        }
+      ],
+      "size": 259045527,
+      "inside": [
+        "manico_aston_martin_dbs_vantage_69"
       ],
       "needs_csp": true,
       "permission": "Yes",
