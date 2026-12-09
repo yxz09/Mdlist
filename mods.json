@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-rgt3",
+      "name": "Porsche RGT3",
+      "kind": "car",
+      "author": "Apex",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:58:51Z",
+      "line": "",
+      "description": "The first mod for AC from APEX, this model 3D & Textures is From APEX, All skins by Cartman78 and The importation on AC and updates is from ACFL",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-rgt3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-rgt3.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-rgt3/asw-porsche-rgt3.7z",
+          "size": 116043954,
+          "sha256": "59ab28b4db4bd38add455f891d576e694a9758e8c1b620f67e641e093e1d9a32"
+        }
+      ],
+      "size": 242815943,
+      "inside": [
+        "aa_prgt3"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "grand-prix-1998-m198",
       "name": "Minardi M198 - Grand Prix 1998",
       "kind": "car",
