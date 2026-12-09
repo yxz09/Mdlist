@@ -4,6 +4,47 @@
   "featured": [],
   "mods": [
     {
+      "id": "stock-car-cup-2026-camry-i",
+      "name": "Toyota Camry I Stock Car Cup 2026",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:06:58Z",
+      "line": "",
+      "description": "Stock Car Cup 2026 Camry Intermediate The 2026 Stock Car Cup Series is the 78th season for professional stock car racing in the United States and the 55th season for the modern-era Cup Series. The preseason featured the Cook Out Clash exhibition race on February 4 at Bowman…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/stock-car-cup-2026-camry-i/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-stock-car-cup-2026-camry-i.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/stock-car-cup-2026-camry-i/asw-stock-car-cup-2026-camry-i.rar",
+          "size": 1813467322,
+          "sha256": "7ff5cde6fbc99352d503feb8acb4825d65ab285e5d58bd8ecd2cc7f055a67298"
+        }
+      ],
+      "size": 8261139050,
+      "inside": [
+        "stockcar_cup_2026_camaro",
+        "stockcar_cup_2026_camaro_rc",
+        "stockcar_cup_2026_camaro_ss",
+        "stockcar_cup_2026_camaro_st",
+        "stockcar_cup_2026_camry",
+        "stockcar_cup_2026_camry_rc",
+        "stockcar_cup_2026_camry_ss",
+        "stockcar_cup_2026_camry_st",
+        "stockcar_cup_2026_mustang",
+        "stockcar_cup_2026_mustang_rc",
+        "stockcar_cup_2026_mustang_ss",
+        "stockcar_cup_2026_mustang_st",
+        "stockcar_cup_2026_camaro_rc",
+        "stockcar_cup_2026_camry_rc",
+        "stockcar_cup_2026_mustang_rc"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s15-12",
       "name": "Nissan Silvia S15",
       "kind": "car",
