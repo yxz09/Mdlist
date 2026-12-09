@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-viper-gts-2001-fireblade",
+      "name": "Dodge Viper GTS 2001 Fireblade",
+      "kind": "car",
+      "author": "Fireblade",
+      "version": "1.02.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:45:34Z",
+      "line": "Update 1.2.2.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-gts-2001-fireblade/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-viper-gts-2001-fireblade.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-gts-2001-fireblade/asw-dodge-viper-gts-2001-fireblade.7z",
+          "size": 61731587,
+          "sha256": "f2399e1fb1a77bf00b0554731bdff66730f0ecd389b573f74ca219b5c401e5bb"
+        }
+      ],
+      "size": 320434521,
+      "inside": [
+        "dodge_viper_gts_2001"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mini-cooper-hellspec-swap-b16",
       "name": "Mini Cooper Hell Spec (Swap B16)",
       "kind": "car",
@@ -22687,33 +22713,6 @@
       "size": 1747340015,
       "inside": [
         "I5"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "edmonton-city-centre-airport",
-      "name": "Edmonton City Centre Airport",
-      "kind": "track",
-      "author": "FerrariFanatic9, SRW",
-      "version": ".3",
-      "added": "2026-12-08",
-      "published": "2026-12-08T17:37:04Z",
-      "line": "",
-      "description": "The 2.256-mile, 13-turn circuit that incorporates a section of airport runway again will challenge drivers and provide lots of action for spectators. The 90-degree first turn is augmented by a pair of hairpins at the north and south ends of the course. There also are two long…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/edmonton-city-centre-airport/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-edmonton-city-centre-airport.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/edmonton-city-centre-airport/asw-edmonton-city-centre-airport.zip",
-          "size": 115774012,
-          "sha256": "c686ea89cebfbd0e3cc05339035c6d5f35dfe165c73d7f954197428472126384"
-        }
-      ],
-      "size": 238419719,
-      "inside": [
-        "EdmontonCityCentreAirport"
       ],
       "needs_csp": true,
       "permission": "Yes",
