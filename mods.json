@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-escort-van",
+      "name": "Ford escort van",
+      "kind": "car",
+      "author": "Max'dout, Will",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:58:15Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add new LODs Author - Will (Max'dout) Mk4 Ford Escort Van YB Sierra Cosworth Engine CSP REQUIRED Engine Camshaft Animation Hood Animation - Extra Option A Rear Fog light - Extra Option B Left Door Animation - Extra C Right Door…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-escort-van/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-escort-van.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-escort-van/asw-ford-escort-van.zip",
+          "size": 132670996,
+          "sha256": "30c98b72322c2bad9bc3fd297fd8e91dadbd43ad5480f1dc3dd1f7c792114810"
+        }
+      ],
+      "size": 266918225,
+      "inside": [
+        "max'dout_van"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-charger-srt-1000hp",
       "name": "Dodge Charger SRT 1000HP",
       "kind": "car",
