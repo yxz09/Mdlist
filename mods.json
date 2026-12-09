@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-gt-r-gt3-tr-2013",
+      "name": "Nissan GT-R GT3 TR 2013",
+      "kind": "car",
+      "author": "Kunos Steve. S",
+      "version": "V1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:27:51Z",
+      "line": "",
+      "description": "The NISSAN GT-R NISMO GT3, which was developed in line with the FIA GT3 regulations, debuted in 2012. In its first year it competed vigorously in events such as the SUPER GT GT300, the Super Taikyu and the British GT Championship and it attained a number of podium finishes.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-gt3-tr-2013/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-gt-r-gt3-tr-2013.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-gt3-tr-2013/asw-nissan-gt-r-gt3-tr-2013.7z",
+          "size": 46700001,
+          "sha256": "819f031725f03c0ea9959fd308a7b6dc1469cff949efa207f797407b1aaadfad"
+        }
+      ],
+      "size": 211962778,
+      "inside": [
+        "Nissan_GT3_TR_2013"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-1986-grand-prix",
       "name": "Ferrari F1/86 1986",
       "kind": "car",
