@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "photo-lm-re2-raccoon-police-garage",
+      "name": "RE2 Raccoon Police Garage",
+      "kind": "track",
+      "author": "MacedoSTI",
+      "version": "photo",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:00:21Z",
+      "line": "",
+      "description": "This a Remake of 1998 game scenery using RE2 Remake assets by Ubermachine\n\nTips: Change your best filter, on pics i used it was a NFS 2015 ppfilter\n\nTips: Take photos at night hours around 17:45 until 6:00AM\n\nTips: don't forget visit my patreon to find more…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/photo-lm-re2-raccoon-police-garage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-photo-lm-re2-raccoon-police-garage.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/photo-lm-re2-raccoon-police-garage/asw-photo-lm-re2-raccoon-police-garage.zip",
+          "size": 280964900,
+          "sha256": "b9aff7615f1c8382bfb10aec87a2aab9b6adbbfecfb82f9ee1f63ca9602caf74"
+        }
+      ],
+      "size": 286099053,
+      "inside": [
+        "lm_raccoon_police_sts"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fb-hdri-5",
       "name": "FB HDRI 5",
       "kind": "track",
@@ -6408,6 +6435,33 @@
       "size": 3637518898,
       "inside": [
         "fn_nurburgring"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "alto-del-leon-offline",
+      "name": "Alto del León - Offline",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "0.3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:09:38Z",
+      "line": "",
+      "description": "Tramo real por la N-VI de Guadarrama a San Rafael por el Alto del León (1.511 m), para jugar solo: salida en Guadarrama, parciales a 4,4 km y en la cima. Relieve: IGN/CNIG MDT02. Trazado: © colaboradores de OpenStreetMap (ODbL).",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/alto-del-leon-offline/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-alto-del-leon-offline.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/alto-del-leon-offline/asw-alto-del-leon-offline.zip",
+          "size": 320276951,
+          "sha256": "d55e26b1c5e98c7991ce80c973504b2f6a220a687b9297189ef4a8d32036cbe4"
+        }
+      ],
+      "size": 402712069,
+      "inside": [
+        "alto_del_leon"
       ],
       "needs_csp": true,
       "permission": "Yes",
