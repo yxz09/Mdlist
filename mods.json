@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s13-nakamura-spec-onvisu-society",
+      "name": "Nissan Silvia S13 Nakamura Spec | OnVisu! Society",
+      "kind": "car",
+      "author": "OnVisu! Society, Stélian",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:13:13Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Fix tyres.ini (.lut missing) Update COCKPIT_HR Add LODs GT7 CONVERSION 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page : https://www.patreon.com/c/onvisu_society 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s13-nakamura-spec-onvisu-society/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s13-nakamura-spec-onvisu-society.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s13-nakamura-spec-onvisu-society/asw-nissan-silvia-s13-nakamura-spec-onvisu-society.zip",
+          "size": 117940122,
+          "sha256": "df0b439d37ff54468a2d29211d7de6579e5f39f0cfa95e4f13516848e46d66ac"
+        }
+      ],
+      "size": 572660200,
+      "inside": [
+        "onvisu_nakamura_ps13"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-ford-mustang",
       "name": "FORD MUSTANG DCGP 13",
       "kind": "car",
