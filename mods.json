@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "renault-megane-rs-trophy-r-2",
+      "name": "Renault Megane RS Trophy-R",
+      "kind": "car",
+      "author": "Akatsuki",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:57:37Z",
+      "line": "",
+      "description": "Original creator unknown Rework by Akatsuki Changes made to match real car physics and performance: - Suspension complete rebuild - Tyres rebuild - Drivetrain fixed - Power curve fixed and adjusted - Aerodynamics adjusted - New engine sound - Optional slick tyres added for best…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/renault-megane-rs-trophy-r-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-renault-megane-rs-trophy-r-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/renault-megane-rs-trophy-r-2/asw-renault-megane-rs-trophy-r-2.zip",
+          "size": 228275264,
+          "sha256": "a3f4928f9e68574e17f2e2c4903657c4ac60f58e2adfbe1761c610d96103f1ad"
+        }
+      ],
+      "size": 636345664,
+      "inside": [
+        "akatsuki_renault_trophy_r_20"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-360-modena-stage3-tuned",
       "name": "Ferrari 360 Modena stage3 tuned",
       "kind": "car",
