@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "moyka-mperfomance",
+      "name": "Moyka MPERFOMANCE",
+      "kind": "track",
+      "author": "Strax huev",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T04:40:39Z",
+      "line": "by dolboeb",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/moyka-mperfomance/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-moyka-mperfomance.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/moyka-mperfomance/asw-moyka-mperfomance.zip",
+          "size": 46544113,
+          "sha256": "33e0394e4626fa0f049945b1be10fc829b6ff82256604e80e85887bc5c0905ee"
+        }
+      ],
+      "size": 93923264,
+      "inside": [
+        "moykamperfomance"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "public-studio",
       "name": "Public Studio",
       "kind": "track",
