@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-camaro-zl1-1le-redd",
+      "name": "Chevrolet Camaro ZL1 1LE | Redd",
+      "kind": "car",
+      "author": "Redd",
+      "version": "1.2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:58:01Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted) Add COCKPIT_HR Add new LODs Chevrolet Camaro ZL1 1LE 2019 - Stock Features: - Realistic Handling | Braking | Performance - Launch Control (Use: Kers Button) - Adjustable Front Ride Height - Adjustable Alignment - Android Auto Extra Options: - Extra…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-zl1-1le-redd/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-camaro-zl1-1le-redd.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-zl1-1le-redd/asw-chevrolet-camaro-zl1-1le-redd.zip",
+          "size": 74226302,
+          "sha256": "64b1d689f4dac3caae568da7b9427d607b6d9e9479317cb7fa124cffa2c7091e"
+        }
+      ],
+      "size": 162333839,
+      "inside": [
+        "chevrolet_camaro_zl1_1le_redd_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-330-gt-2-2-1965",
       "name": "Ferrari 330 GT 2+2 1965",
       "kind": "car",
