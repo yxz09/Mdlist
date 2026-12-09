@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "sf-90",
+      "name": "Ferrari SF-90 - 𝖈𝖔𝖘𝖜𝖔𝖗𝖙𝖍",
+      "kind": "car",
+      "author": "𝖈𝖔𝖘𝖜𝖔𝖗𝖙𝖍",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:44:39Z",
+      "line": "",
+      "description": "𝖓𝖔 𝖉𝖊𝖏𝖊𝖘 𝖖𝖚𝖊 𝖙𝖊 𝖈𝖆𝖒𝖇𝖎𝖊𝖓 𝖈𝖔𝖘𝖜𝖔𝖗𝖙𝖍 SF-90 extras: extraA air down extraB air up extraC change rim extraD roof anim on/off extraE engine window on/off base model= unknown edit= xi.th https://discord.gg/BT2sn2Vcrw",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sf-90/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-sf-90.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sf-90/asw-sf-90.7z",
+          "size": 199937839,
+          "sha256": "6a13c22c9ef1783cffa53ecfeb015b70bc302eb09e73b2237b6e68c77d829de4"
+        }
+      ],
+      "size": 305868121,
+      "inside": [
+        "cosworth_ferrari_sf90"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s15-godzilla",
       "name": "Nissan Silvia S15 Godzilla",
       "kind": "car",
@@ -11613,6 +11640,33 @@
       "size": 1715009941,
       "inside": [
         "F1_2004_BAR_006"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "f1-2004-jordan-ej14",
+      "name": "Jordan EJ14 - F1 2004",
+      "kind": "car",
+      "author": "The Race Project",
+      "version": "6.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:23:07Z",
+      "line": "",
+      "description": "The Jordan EJ14 was used in the 2004 F1 season and was a major update of the uncompetitive EJ13. It featured a revised chassis, new aero package, and a Ford-badged Cosworth engine. The team reverted to a single keel layout, but limited budget meant minimal testing. As a result…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-jordan-ej14/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2004-jordan-ej14.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-jordan-ej14/asw-f1-2004-jordan-ej14.7z",
+          "size": 410242145,
+          "sha256": "6a9a0503d4174f3bcef4bf4c64023c6c7b7d2e1bdcf85f5c1629c1faa9dea719"
+        }
+      ],
+      "size": 1683167452,
+      "inside": [
+        "F1_2004_Jordan_EJ14"
       ],
       "needs_csp": true,
       "permission": "Yes",
