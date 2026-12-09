@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mitsubishi-lancer-evo-8-1994-time-attack",
+      "name": "Mitsubishi Lancer EVO 8 1994 Time Attack",
+      "kind": "car",
+      "author": "MaVeR",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:18:06Z",
+      "line": "",
+      "description": "This automobile has a 4 door saloon (sedan) body style with a front located engine powering all four wheels. It is powered by a turbocharged engine of 2 litre capacity. This powerplant features double overhead camshaft valve gear, 4 cylinder layout, and 4 valves per cylinder.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evo-8-1994-time-attack/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mitsubishi-lancer-evo-8-1994-time-attack.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evo-8-1994-time-attack/asw-mitsubishi-lancer-evo-8-1994-time-attack.7z",
+          "size": 72113969,
+          "sha256": "cbb7f6671cb635a7e6e0cce74fd1f991bc36023841eedfe4edb5942989957064"
+        }
+      ],
+      "size": 173976238,
+      "inside": [
+        "mitsubishi_evo8_1994_time_attack"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-mk4-a80",
       "name": "Toyota Supra MK4 A80",
       "kind": "car",
