@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-f82-2020-boomer",
+      "name": "BMW M4 F82 2020 Boomer",
+      "kind": "car",
+      "author": "BmBr",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:16:50Z",
+      "line": "Update 1.0.1.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-f82-2020-boomer/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-f82-2020-boomer.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-f82-2020-boomer/asw-bmw-m4-f82-2020-boomer.7z",
+          "size": 125396976,
+          "sha256": "c28d84467abc9f99657cb70536be82597bb436b99bd43eee84a748f372c70399"
+        }
+      ],
+      "size": 612472680,
+      "inside": [
+        "bmw_m4_f82_2020_boomer"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-gt2-rs-nords-trackday-spec",
       "name": "Porsche 911 GT2 RS Nords Trackday Spec",
       "kind": "car",
@@ -4243,6 +4269,33 @@
       "size": 346392595,
       "inside": [
         "os_pagani_zonda_f_stage3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "lamborghini-huracan-evo-1",
+      "name": "Lamborghini Huracan EVO",
+      "kind": "car",
+      "author": "IFSO, Modified, CA44",
+      "version": "0.6",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:16:31Z",
+      "line": "",
+      "description": "The Lamborghini Huracán is a sport car built by Lamborghini, replacing the Gallardo.The name of the Huracan LP 610-4 comes from the fact that this car has 610horsepower and 4 wheel drive. The Huracán's name (huracán being the Spanish word for hurricane) is inspired by a Spanish…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-huracan-evo-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-huracan-evo-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-huracan-evo-1/asw-lamborghini-huracan-evo-1.rar",
+          "size": 99305717,
+          "sha256": "143bee005c2ba8db2d2e204cf0107d0ddb328514aa124424167507923f3bb406"
+        }
+      ],
+      "size": 507974738,
+      "inside": [
+        "Lamborghini_huracan_evo"
       ],
       "needs_csp": true,
       "permission": "Yes",
