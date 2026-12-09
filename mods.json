@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-f82-m4-2020-particle",
+      "name": "BMW F82 M4 2020 Particle",
+      "kind": "car",
+      "author": "P",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:29:30Z",
+      "line": "Nothing SPeciale.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-f82-m4-2020-particle/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-f82-m4-2020-particle.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-f82-m4-2020-particle/asw-bmw-f82-m4-2020-particle.7z",
+          "size": 108565029,
+          "sha256": "98621d675686eecc80e6c59a1bb6232ebe0df35f2e08a3ea8898c8b54d20635c"
+        }
+      ],
+      "size": 489495794,
+      "inside": [
+        "BMW_F82_M4_2020_Particle"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-gt-r-r35-2017-godzilla",
       "name": "Nissan GT-R R35 2017 Godzilla",
       "kind": "car",
