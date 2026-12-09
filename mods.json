@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "raffic-ua-bogdan-a092",
+      "name": "Traffic UA - Bogdan A092",
+      "kind": "car",
+      "author": "myttsside",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:02:11Z",
+      "line": "",
+      "description": "The Bogdan A092 (renamed ATAMAN after 2012) is a 7-meter mid-size bus manufactured in Ukraine. Production began in 2003 at the facilities of JSC Cherkasy Bus in Cherkasy, which at the time was part of the Bogdan Corporation. Due to its large-scale production, the A092 became…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/raffic-ua-bogdan-a092/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-raffic-ua-bogdan-a092.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/raffic-ua-bogdan-a092/asw-raffic-ua-bogdan-a092.7z",
+          "size": 26355845,
+          "sha256": "777f858a3eea11a43c066f45e31bda3c361d486c388cd5c20e003241cc4aaa48"
+        }
+      ],
+      "size": 58043355,
+      "inside": [
+        "traffic_bogdan_a092"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-jazz-2019-15-v-1",
       "name": "Honda Jazz 2019 1.5 V+",
       "kind": "car",
