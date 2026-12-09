@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "renault-sport-clio-v6-phase-ii-5",
+      "name": "Renault Sport Clio V6 Phase II",
+      "kind": "car",
+      "author": "Akatsuki",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:41:04Z",
+      "line": "",
+      "description": "Original creator unknown Previous version by ACCR Rework by Akatsuki All my mods and reworks available here: https://patreon.com/AC_Akatsuki?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink Rework changes: - Suspension rebuild…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/renault-sport-clio-v6-phase-ii-5/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-renault-sport-clio-v6-phase-ii-5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/renault-sport-clio-v6-phase-ii-5/asw-renault-sport-clio-v6-phase-ii-5.zip",
+          "size": 43897922,
+          "sha256": "0955d474230f1abb160bceaf01caae077d131d251d085b2dec37838d798f8b42"
+        }
+      ],
+      "size": 77714097,
+      "inside": [
+        "akatsuki_renault_clio_v6_phase_2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "maruti-suzuki-alto-800-1",
       "name": "Maruti Suzuki Alto 800",
       "kind": "car",
@@ -25673,33 +25700,6 @@
         "superutes_hilux_ak_zEdit"
       ],
       "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "ferrari-dino-308-gt4",
-      "name": "Ferrari Dino 308 GT4",
-      "kind": "car",
-      "author": "GTR2, conversion Claude, Freeracer, SCGT44EVER",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:39:49Z",
-      "line": "",
-      "description": "2+2 a moteur central dessinee par Bertone (1973-1980). V8 2,9 L transversal a 4 carburateurs Weber 40 DCNF, 255 ch a 7700 tr/min, 284 Nm a 5000 tr/min, boite 5 rapports a premiere en baionnette, autobloquant ZF. 0-100 km/h en 6,4 s, 250 km/h.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-dino-308-gt4/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-ferrari-dino-308-gt4.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-dino-308-gt4/asw-ferrari-dino-308-gt4.rar",
-          "size": 39315129,
-          "sha256": "96562b83a6fcb5df3823d9fa5247f19e792feb74654444f3ad7316ef98eb15ef"
-        }
-      ],
-      "size": 55420839,
-      "inside": [
-        "ferrari_dino_308_gt4"
-      ],
-      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
