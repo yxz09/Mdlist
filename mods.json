@@ -4,6 +4,35 @@
   "featured": [],
   "mods": [
     {
+      "id": "akr-supercars-gen3-camaro-2026",
+      "name": "AKR Supercars Gen3 Camaro 2026",
+      "kind": "car",
+      "author": "AK RACING",
+      "version": "2026",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:20:41Z",
+      "line": "",
+      "description": "Gen3 V8 Supercar AK Racing 2026 BASE MODEL --- Sketchfab - model edited by PearCo PHYSICS --- McEwen DASH -- Brayden Moore SOUND MOD --- Matthias Falzon SKIN PACK --- Hoodlum, SlyFox, Zeath FLAMES --- Nathan Hughes Shifter, Doors & Wiper Animations…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/akr-supercars-gen3-camaro-2026/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-akr-supercars-gen3-camaro-2026.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/akr-supercars-gen3-camaro-2026/asw-pack-akr-supercars-gen3-camaro-2026.7z",
+          "size": 1315179109,
+          "sha256": "04801725d03821f477616d349c9b3c3ab321c5aab7b9e466f292f4f51f4ec527"
+        }
+      ],
+      "size": 29839409092,
+      "inside": [
+        "supercars_gen3_camaro_2026",
+        "supercars_gen3_mustang_2026",
+        "supercars_gen3_supra_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-mission-r-2022-mercury",
       "name": "Porsche Mission R 2022 Mercury",
       "kind": "car",
