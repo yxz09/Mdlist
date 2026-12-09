@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "1998-mclaren-mp4-98t",
+      "name": "F1 1998 - McLaren MP4-98T",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:53:24Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/1998-mclaren-mp4-98t/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-1998-mclaren-mp4-98t.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/1998-mclaren-mp4-98t/asw-1998-mclaren-mp4-98t.rar",
+          "size": 68967064,
+          "sha256": "10f1f79482c8d4b3df5ca1ecdb7575a1201ab6543310fdd1ec7bb54269f3f70f"
+        }
+      ],
+      "size": 353575606,
+      "inside": [
+        "f1_1998_mclaren_mp4-98t"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-crown-victoria-neighbor-drift",
       "name": "Ford Crown Victoria (Neighbor - Drift)",
       "kind": "car",
@@ -7358,32 +7384,6 @@
       "size": 377118912,
       "inside": [
         "mercedes_c63_w205_19"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "bmw-m3-comp-stage-3",
-      "name": "BMW M3 Comp. Stage 3",
-      "kind": "car",
-      "author": "rxnd",
-      "version": "1.4",
-      "added": "2026-12-09",
-      "published": "2026-12-09T17:48:47Z",
-      "line": "",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-comp-stage-3/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-bmw-m3-comp-stage-3.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-comp-stage-3/asw-bmw-m3-comp-stage-3.zip",
-          "size": 151796534,
-          "sha256": "437fcc839d093396a65f2214be3d0bd47fb3557cb06c03218b13f5f37d3c8973"
-        }
-      ],
-      "size": 880453960,
-      "inside": [
-        "bmw_m3_comp_stage3_2023"
       ],
       "needs_csp": true,
       "permission": "Yes",
