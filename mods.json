@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cadillac-ats-v-6ae47-serie-1",
+      "name": "Cadillac ATS-V [6AE47] Serie",
+      "kind": "car",
+      "author": "MaidCafe, HSRC",
+      "version": "1.00.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:03:41Z",
+      "line": "",
+      "description": "v1.00.1 by ACTK (Decrypted) Add LODs M4 от мира GM. - Двигатель: GM LF4 (V6 3.6 24v) абсолютно стандартный мотор, со стандартным выхлопом. - Механическая коробка заменена на Tremec TR-6060, по сути это та же стандартная коробка, но выбраны другие передаточные числа, что-бы был…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cadillac-ats-v-6ae47-serie-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cadillac-ats-v-6ae47-serie-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cadillac-ats-v-6ae47-serie-1/asw-cadillac-ats-v-6ae47-serie-1.zip",
+          "size": 85276349,
+          "sha256": "55ed1bf9911413cae5158779fddb66459644b820ad5f15f9c95dcf701e404f6b"
+        }
+      ],
+      "size": 232660164,
+      "inside": [
+        "hsrc_mby_atsv_lowe"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-xm-larte-design-4real-performance-1",
       "name": "BMW XM Larte Design 4Real Performance",
       "kind": "car",
