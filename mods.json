@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx7-fast-and-furious-tokyo-drift-hans",
+      "name": "Mazda Rx7 Fast and Furious Tokyo Drift Han's",
+      "kind": "car",
+      "author": "motanix",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:30:22Z",
+      "line": "",
+      "description": "Mazda Rx7 Fast and Furious Tokyo Drift Han's EXTRA OPTION A : Door EXTRA OPTION B : Hood EXTRA OPTION C : Trunk EXTRA OPTION D : Nos button",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx7-fast-and-furious-tokyo-drift-hans/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx7-fast-and-furious-tokyo-drift-hans.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx7-fast-and-furious-tokyo-drift-hans/asw-mazda-rx7-fast-and-furious-tokyo-drift-hans.7z",
+          "size": 48599083,
+          "sha256": "2b6cd2725629e1142bf5ccbbbab520473c449d04a8dedfc58a780730782f09fa"
+        }
+      ],
+      "size": 488452089,
+      "inside": [
+        "Fnf_tokyo_drift_han's_rx7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fiat-marea-turbo-2",
       "name": "Fiat Marea Turbo 2000HP",
       "kind": "car",
