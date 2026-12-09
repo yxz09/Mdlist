@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-7-fd3s-black-eagle-1",
+      "name": "Mazda RX-7 FD3S BLACK EAGLE",
+      "kind": "car",
+      "author": "𝐀𝐅𝐓𝐄𝐑𝐒𝐇𝐎𝐂𝐊 𝐑𝐚𝐜𝐢𝐧𝐠 𝐓𝐞𝐚𝐦",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:06:58Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add new LODs (all lights work) 𝗕𝗔𝗖𝗞𝗚𝗥𝗢𝗨𝗡𝗗 𝗜𝗡𝗙𝗢𝗥𝗠𝗔𝗧𝗜𝗢𝗡: The RX-7, which is known as a cornering machine and always appears at the top of circuit lap time rankings, has been developed with a boost-up specification to give it a selective look. Naturally…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-fd3s-black-eagle-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-fd3s-black-eagle-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-fd3s-black-eagle-1/asw-mazda-rx-7-fd3s-black-eagle-1.zip",
+          "size": 123636501,
+          "sha256": "6b1ed2810a026be04a080153f0e431494eb4da23ca21d06089f55280263f0705"
+        }
+      ],
+      "size": 603894517,
+      "inside": [
+        "art_mazda_fd3s_rx7_black_eagle"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx-7-fc-pro-am",
       "name": "Mazda RX-7 FC Pro-Am",
       "kind": "car",
