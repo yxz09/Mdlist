@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nnts-atsumaru-sportsland-free",
+      "name": "Atsumaru Sportsland Free NNTS",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:07:38Z",
+      "line": "atsumaru sportsland from @nnts @naokinakamuratechniquestudyy",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nnts-atsumaru-sportsland-free/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nnts-atsumaru_sportsland_free.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nnts-atsumaru-sportsland-free/asw-nnts-atsumaru_sportsland_free.rar",
+          "size": 42595825,
+          "sha256": "fe8456697a4f4df8df4079fcab448fc6156e462701d033aa2f72aa3d89b79f9f"
+        }
+      ],
+      "size": 113107352,
+      "inside": [
+        "atsumaru_sportsland_free"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nnts-mizunami-free",
       "name": "Mizunami Free NNTS",
       "kind": "track",
