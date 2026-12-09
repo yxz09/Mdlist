@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp-13-chevrolet-camaro-zl1",
+      "name": "CHEVROLET CAMARO ZL1 DCGP 13",
+      "kind": "car",
+      "author": "Jack Cliffe",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:05:03Z",
+      "line": "",
+      "description": "CHEVROLET CAMARO ZL1 LS7 Biturbo (800 bhp, 992 nm / 5200rpm) 3D model author: Jack Cliffe. Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-chevrolet-camaro-zl1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-chevrolet-camaro-zl1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-chevrolet-camaro-zl1/asw-dcgp-13-chevrolet-camaro-zl1.7z",
+          "size": 54448545,
+          "sha256": "51d390b08c35f559fff563d0425576cc8edb9d019aa025114948768cdd857e5c"
+        }
+      ],
+      "size": 149066143,
+      "inside": [
+        "dcgp_13_chevrolet_camaro_zl1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "grand-prix-2000-c19",
       "name": "Sauber C19 - Grand Prix 2000",
       "kind": "car",
