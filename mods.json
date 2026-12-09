@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-718-cayman-gt4-2019-style2",
+      "name": "Porsche 718 Cayman GT4 2019 Style2",
+      "kind": "car",
+      "author": "Xzlu1s, Matth",
+      "version": "V1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:39:06Z",
+      "line": "",
+      "description": "718 Cayman GT4 Porsche presented the 718 Cayman GT4 on June 18, 2019. It is powered by a 4.0 L naturally aspirated flat six, derived from the 3.0 L Turbo engine of the recent Porsche 911 (992), bored to 4 liters , providing 420 hp and 420 N m of torque. The six-cylinder 718 is…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-718-cayman-gt4-2019-style2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-718-cayman-gt4-2019-style2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-718-cayman-gt4-2019-style2/asw-porsche-718-cayman-gt4-2019-style2.zip",
+          "size": 197930730,
+          "sha256": "160142e068fc5d6ff543313c7b0634051e5662b3d18242063a4645afbc249cfe"
+        }
+      ],
+      "size": 737549435,
+      "inside": [
+        "mttg_porsche_cayman_718_gt4_Style2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gt-r-r34-v-spec-sunline-racing-n1-iii",
       "name": "Nissan Skyline GT-R R34 V-Spec Sunline Racing N1 III",
       "kind": "car",
