@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-23-myteam-car",
+      "name": "F1 23 Myteam Car",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:34:59Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-23-myteam-car/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-23-myteam-car.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-23-myteam-car/asw-f1-23-myteam-car.zip",
+          "size": 642713805,
+          "sha256": "9784213f3fe78348f7215b2b0bacbdc33dbba1eb8bc2bdfc4a946232f5473c07"
+        }
+      ],
+      "size": 1510057058,
+      "inside": [
+        "f1_23_myteam_car_test"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-r8-lms-gt4-2018",
       "name": "Audi R8 LMS GT4 2018",
       "kind": "car",
