@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "buick-roadmaster-skylark-1953-5",
+      "name": "Buick Roadmaster Skylark 1953",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.6",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:48:15Z",
+      "line": "",
+      "description": "1953 Buick Roadmaster Skylark (model 76X), the 50th-anniversary convertible with the chopped windscreen, notched beltline and open wheel arches: 1,690 built, $5,000 list. 322 cu in Fireball V8 (\"Nailhead\"), 8.5:1, four-barrel, 188 bhp at 4000 rpm and 300 lb-ft at 2400…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/buick-roadmaster-skylark-1953-5/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-buick-roadmaster-skylark-1953-5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/buick-roadmaster-skylark-1953-5/asw-buick-roadmaster-skylark-1953-5.zip",
+          "size": 58154905,
+          "sha256": "8e0cbdfb6b0fb3033ec150663d2c55fd470f1c1a9dfed47756206c3aeb713baa"
+        }
+      ],
+      "size": 106826342,
+      "inside": [
+        "buick_skylark_1953"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-chevitu-tch-1",
       "name": "Chevrolet Chevitu (TCH)",
       "kind": "car",
