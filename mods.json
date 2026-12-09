@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chrysler-300-hellcat-swap-fastlife-nick-edition-1",
+      "name": "Chrysler 300 HELLCAT SWAP | FASTLIFE NICK EDITION",
+      "kind": "car",
+      "author": "swerv",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:36:04Z",
+      "line": "",
+      "description": "Orignal Credits: BWORX Tuning Garage Street+ Tuned Chrysler 300C SRT8 ------------------------------------------------------------------------------------------------------------------------- Car Details: Engine: 6.1 Supercharged V8 Drivetrain: RWD…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chrysler-300-hellcat-swap-fastlife-nick-edition-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chrysler-300-hellcat-swap-fastlife-nick-edition-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chrysler-300-hellcat-swap-fastlife-nick-edition-1/asw-chrysler-300-hellcat-swap-fastlife-nick-edition-1.7z",
+          "size": 87723747,
+          "sha256": "26384acb9720c5fe6393a9b620bbe16e27aed82f33dd25f4d34430ab3018f746"
+        }
+      ],
+      "size": 102448297,
+      "inside": [
+        "swerv_fastlife_nick_chrysler_300_c"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-speedster",
       "name": "Porsche 911 Speedster",
       "kind": "car",
