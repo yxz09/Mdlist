@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-f1-75-carlos-sainz",
+      "name": "Ferrari F1-75 Carlos Sainz",
+      "kind": "car",
+      "author": "Syn",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:18:49Z",
+      "line": "",
+      "description": "The Ferrari F1-75 is a Formula One racing car designed and constructed by Scuderia Ferrari which competed in the 2022 Formula One World Championship. The car was driven by Carlos Sainz Jr. The chassis is Ferrari's first single seater under the 2022 FIA Technical Regulations.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-f1-75-carlos-sainz/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-f1-75-carlos-sainz.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-f1-75-carlos-sainz/asw-ferrari-f1-75-carlos-sainz.7z",
+          "size": 45431492,
+          "sha256": "6fc33a89f50f0ef5497dfab1d70f98b20a2889bf7e73e7dff73f3b19f4a4be93"
+        }
+      ],
+      "size": 274784775,
+      "inside": [
+        "ferrari_sf75_2022_carlos_sainz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-f80-stage3-og-schaefchen-single-turbo",
       "name": "BMW M3 F80 Stage3-OG Schaefchen Single turbo",
       "kind": "car",
@@ -21642,33 +21669,6 @@
       "size": 1043714555,
       "inside": [
         "milpitas_calaveras"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "motopark-torun",
-      "name": "Motopark Toruń",
-      "kind": "track",
-      "author": "@krstgp, Claude",
-      "version": "1.0.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T18:02:23Z",
-      "line": "",
-      "description": "Autorzy: @krstgp oraz Claude. Pomysł wziął się z jazdy po prawdziwym torze MotoPark Toruń. W symulatorze nie dało się go przejechać, więc powstał od zera z danych dostępnych w internecie i jest odwzorowany tak wiernie, jak się dało. Kształt i wysokości pochodzą ze skanowania…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/motopark-torun/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-motopark-torun.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/motopark-torun/asw-motopark-torun.zip",
-          "size": 113499771,
-          "sha256": "cc428b488232c7a563528ee7ffdaf11b483b328ac8fa056b7f35b91e6e083da4"
-        }
-      ],
-      "size": 392218161,
-      "inside": [
-        "motopark_torun"
       ],
       "needs_csp": true,
       "permission": "Yes",
