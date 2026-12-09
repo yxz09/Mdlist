@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-vision-2023-formula-gp",
+      "name": "Mazda RX Vision 2023 Formula GP",
+      "kind": "car",
+      "author": "Asbacq",
+      "version": "1.7",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:20:22Z",
+      "line": "v1.7 Formula GP Concept.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-vision-2023-formula-gp/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-vision-2023-formula-gp.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-vision-2023-formula-gp/asw-mazda-rx-vision-2023-formula-gp.7z",
+          "size": 69183219,
+          "sha256": "887c7c3eb3584ad262a24f5f566aa18bfdb282d0732c725e8f9737c330b6a007"
+        }
+      ],
+      "size": 321459590,
+      "inside": [
+        "mazda_rx_vision_formula_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "alpine-alpenglow-hy6",
       "name": "Alpine Alpenglow HY6",
       "kind": "car",
