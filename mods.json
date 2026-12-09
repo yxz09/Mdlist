@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-330i-2020-sayrx-specs",
+      "name": "BMW 330I 2020 | Sayrx Specs",
+      "kind": "car",
+      "author": "Sayrx Performance",
+      "version": "5.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:40:47Z",
+      "line": "Mod originally by: RXND Edited by: Sayrx Performance",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-330i-2020-sayrx-specs/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-330i-2020-sayrx-specs.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-330i-2020-sayrx-specs/asw-bmw-330i-2020-sayrx-specs.rar",
+          "size": 103444843,
+          "sha256": "a794990dd324d8402cf1291b618889e7e1659b8229436cb9c016362f1f0e8d5e"
+        }
+      ],
+      "size": 401756712,
+      "inside": [
+        "sayrx_bmw_330i_2020"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-cls-63s-amg-mlz-1",
       "name": "Mercedes-Benz CLS 63S AMG | MLZ",
       "kind": "car",
