@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs3-performance-edition-1",
+      "name": "Audi RS3 Performance Edition",
+      "kind": "car",
+      "author": "VR Driving AI Physics, UK Garridge",
+      "version": "v0.9.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:58:03Z",
+      "line": "",
+      "description": "v0.9.1 by ACTK (Decrypted) Add LODs The 2022 Audi RS3 Performance Edition is a remarkable sports sedan that elevates driving dynamics with its innovative engineering and design. Powered by a 2.5-liter turbocharged five-cylinder engine producing 401 horsepower and 369 lb-ft (500…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs3-performance-edition-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs3-performance-edition-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs3-performance-edition-1/asw-audi-rs3-performance-edition-1.zip",
+          "size": 142685087,
+          "sha256": "6afc33c14939a23f3972ebcb08d5347aa9360b6913a1b3d5893836629136d644"
+        }
+      ],
+      "size": 357079458,
+      "inside": [
+        "ukg_audi_rs3_pe"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gt86-gt-hhrc-tuned-1",
       "name": "Toyota GT86 GT HHRC Tuned",
       "kind": "car",
