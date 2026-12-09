@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-veneno-2013",
+      "name": "Lamborghini VENENO 2013",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:53:14Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-veneno-2013/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-veneno-2013.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-veneno-2013/asw-lamborghini-veneno-2013.7z",
+          "size": 36911969,
+          "sha256": "b834ca939052b7cca677abd81cd519b4554ce9ed34bf831fab8050bc4dfb71a4"
+        }
+      ],
+      "size": 157562725,
+      "inside": [
+        "Lamborghini_Veneno_2013"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-g82-2021",
       "name": "BMW M4 G82 2021",
       "kind": "car",
@@ -30076,32 +30102,6 @@
       "size": 247797661,
       "inside": [
         "nohesi_bmw_m3_g80_adro"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "holden-hdt-commodore-vk-burnout-zedit-1",
-      "name": "Holden HDT Commodore VK Burnout zEdit",
-      "kind": "car",
-      "author": "Bruce Kelt, Brucektrain",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:36:08Z",
-      "line": "",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/holden-hdt-commodore-vk-burnout-zedit-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-holden-hdt-commodore-vk-burnout-zedit-1.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/holden-hdt-commodore-vk-burnout-zedit-1/asw-holden-hdt-commodore-vk-burnout-zedit-1.zip",
-          "size": 120852926,
-          "sha256": "6d77f7096c7e459caa5e8cac4bacb25012ff94c871241a2e88f805dffc48717e"
-        }
-      ],
-      "size": 385456669,
-      "inside": [
-        "bk_holden_hdt_commodore_vk_85_burnout_zEdit"
       ],
       "needs_csp": true,
       "permission": "Yes",
