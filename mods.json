@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "onestep-floribaj-m3yehh-x-bmw-m3-f80-2015",
+      "name": "BMW M3 F80 2015 ONESTEP FLORIBAJ M3YEHH X",
+      "kind": "car",
+      "author": "folover1",
+      "version": "1.2 BETA",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:00:52Z",
+      "line": "",
+      "description": "ONESTEP FLORIBAJ M3YEH BMW M3 f80 2015 /////////////////////FEATURES///////////////////// -1:1 Kit From M3Yehs M3 -Rhd swap by Floribaj -Realistic Physics -Starlights/footwell lights /////////////////////EXTRAS///////////////////// -EXTRA A: X -EXTRA B: on/off license plates…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/onestep-floribaj-m3yehh-x-bmw-m3-f80-2015/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-onestep-floribaj-m3yehh-x-bmw-m3-f80-2015.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/onestep-floribaj-m3yehh-x-bmw-m3-f80-2015/asw-onestep-floribaj-m3yehh-x-bmw-m3-f80-2015.zip",
+          "size": 206455863,
+          "sha256": "0088d25a90063a55cff053f0a4e4f27b2a84688f4706f193e14280d64b0b8147"
+        }
+      ],
+      "size": 264021720,
+      "inside": [
+        "m3yehh_floribaj_m3_f80"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-bmw-e46",
       "name": "BMW E46 DCGP 13",
       "kind": "car",
