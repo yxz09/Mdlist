@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "renault-avantime-30-v6-02",
+      "name": "Renault Avantime 3.0 V6 '02",
+      "kind": "car",
+      "author": "Akatsuki",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:15:11Z",
+      "line": "",
+      "description": "2002 Renault Avantime 3.0 V6 Version 1.0 by Akatsuki - Realistic physics - Realistic performance - High quality exterior and interior - High quality engine sound - Official colour - Optional slick tyres You can find all of my mods and reworks here…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/renault-avantime-30-v6-02/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-renault-avantime-30-v6-02.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/renault-avantime-30-v6-02/asw-renault-avantime-30-v6-02.zip",
+          "size": 193145583,
+          "sha256": "02740487a553a5d11b176c7624251fbaeb3aca55eb04d9735680b089bbe0b2fa"
+        }
+      ],
+      "size": 219571563,
+      "inside": [
+        "akatsuki_avantime"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-mustang-dark-horse-redd",
       "name": "Ford Mustang Dark Horse | Redd",
       "kind": "car",
@@ -22381,6 +22408,33 @@
       "size": 222864681,
       "inside": [
         "autocross_consuegra"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "clear-lake-road",
+      "name": "Clear Lake Road",
+      "kind": "track",
+      "author": "DerAdenauer",
+      "version": "0.8",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:39:08Z",
+      "line": "",
+      "description": "Author: Der Adenauer\n\nClear Lake is a small, rural town in Deuel County, South Dakota established in 1885. Known for its surrounding glacial lakes and agricultural, small-town atmosphere, the area gained attention in 2025 due to a significant tornado. It serves as a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/clear-lake-road/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-clear-lake-road.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/clear-lake-road/asw-clear-lake-road.zip",
+          "size": 560346844,
+          "sha256": "7f24d03b841d7a765dd4a0001ae0f939a858d73cd7acf9be4e13ad9b5ce61d24"
+        }
+      ],
+      "size": 965002972,
+      "inside": [
+        "clear_lake"
       ],
       "needs_csp": true,
       "permission": "Yes",
