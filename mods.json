@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "hyundai-elantra-sport-2018",
+      "name": "Hyundai Elantra Sport 2018",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:02:28Z",
+      "line": "",
+      "description": "18' Elantra sport tuned for circuit/twisty road -Stripped rear seats -Turbo from 13' Veloster -Variable range of setup",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hyundai-elantra-sport-2018/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hyundai-elantra-sport-2018.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hyundai-elantra-sport-2018/asw-hyundai-elantra-sport-2018.7z",
+          "size": 58774501,
+          "sha256": "af9edb9b4514cb85cb50e0607a22caa7543ddb2ea28115fd08da3813cd0bdcd1"
+        }
+      ],
+      "size": 171518717,
+      "inside": [
+        "Hyundai_Elantra_Sport_2018"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-type-r-ek9-k20-swapped-hhrc-tuned-1",
       "name": "Honda Civic Type R EK9 K20 Swapped HHRC Tuned",
       "kind": "car",
@@ -21824,33 +21851,6 @@
       "size": 236188709,
       "inside": [
         "dczsandstorm"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "wada-uphill",
-      "name": "Wada uphill",
-      "kind": "track",
-      "author": "Nihon Drift Project",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T19:51:03Z",
-      "line": "",
-      "description": "Yamanashi Prefectural Road 104, which connects the city of Kofu with the mountain villages.\nIt’s a pretty scenic spot with a view of the city.\nStreet drifters used to gather here sometime in the early ’90s.\n\nModeling: Minto\n\nTesting: Menifuro, Tsukiyori…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/wada-uphill/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-wada-uphill.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/wada-uphill/asw-wada-uphill.zip",
-          "size": 122490022,
-          "sha256": "c4a585ac13402193b2110d319e4d26eb327a2af2692862009d4f026a178f1fef"
-        }
-      ],
-      "size": 133252921,
-      "inside": [
-        "ndp_wada"
       ],
       "needs_csp": true,
       "permission": "Yes",
