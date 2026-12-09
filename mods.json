@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs6-2020-hycade",
+      "name": "Audi RS6 2020 Hycade",
+      "kind": "car",
+      "author": "Hycade",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:16:07Z",
+      "line": "v1.1",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-2020-hycade/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs6-2020-hycade.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-2020-hycade/asw-audi-rs6-2020-hycade.7z",
+          "size": 43385507,
+          "sha256": "fe85d9167a29728c0688146820bc7231802fbd1863aca3cdaa1693c01109789a"
+        }
+      ],
+      "size": 147038057,
+      "inside": [
+        "Audi_RS6_2020_Hycade"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-corvette-c7-grand-sport-coupe-2016",
       "name": "Chevrolet Corvette C7 Grand Sport Coupe 2016",
       "kind": "car",
@@ -30026,6 +30052,33 @@
       "size": 167946024,
       "inside": [
         "Stock_Fairlane_1957"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "cefiro-a31-uncle-shah-zedit",
+      "name": "Cefiro A31 Uncle Shah zEdit",
+      "kind": "car",
+      "author": "SWARM || Fluffs",
+      "version": "V3.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:03:16Z",
+      "line": "",
+      "description": "𝔹𝕒𝕤𝕖 𝕔𝕒𝕣: ℂ𝕒𝕣 𝕩 串联 𝔻𝕠𝕣𝕚 | 𝕊𝕡𝕒𝕔𝕖 ℙ𝕒𝕣𝕥𝕤: 串联 𝔻𝕠𝕣𝕚 | 𝕊𝕡𝕒𝕔𝕖, ℕ𝕖𝕝𝕤𝕠𝕟 𝔸𝕝𝕝𝕖𝕟 ℂ𝕠𝕟𝕗𝕚𝕘: 𝕄𝕚𝕥𝕥𝕪27, 串联 𝔻𝕠𝕣𝕚 | 𝕊𝕡𝕒𝕔𝕖 ℙ𝕙𝕪𝕤𝕚𝕔𝕤: 𝕄𝕚𝕥𝕥𝕪27 & 𝕋𝕖𝕒𝕞 𝕊𝕨𝕒𝕣𝕞 𝔻𝕎𝔾 𝔽𝕣𝕠𝕟𝕥 𝕘𝕖𝕠𝕞𝕖𝕥𝕣𝕪 𝔼𝕟𝕘𝕚𝕟𝕖: 4ℝ𝕠𝕥𝕠𝕣 𝕊𝕜𝕚𝕟𝕤: 𝕋𝔹ℤ_𝕊𝕥𝕪𝕝𝕖 ,𝔻𝕐𝕆𝕌𝕂ℕ𝕀𝕋, 𝔽𝕦𝕝𝕝𝕒𝕘𝕒𝕞𝕚𝕟𝕘 𝕊𝕠𝕦𝕟𝕕: 𝕂𝕒𝕨𝕒 𝔼𝕩𝕥𝕣𝕒 𝕆𝕡𝕥𝕚𝕠𝕟 𝔸= 𝕤𝕥𝕣𝕠𝕓𝕖 𝕝𝕚𝕘𝕙𝕥𝕤 discord.gg/teamswarm…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cefiro-a31-uncle-shah-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cefiro-a31-uncle-shah-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cefiro-a31-uncle-shah-zedit/asw-cefiro-a31-uncle-shah-zedit.zip",
+          "size": 123223769,
+          "sha256": "e8404b94a6062a4f69f60726432ba20e2a8ecf56382497c67ddb1ef4d44b05db"
+        }
+      ],
+      "size": 300409352,
+      "inside": [
+        "swarm_mitty_cefiro_beta_zEdit"
       ],
       "needs_csp": true,
       "permission": "Yes",
