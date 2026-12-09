@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-7-series-ii-1969",
+      "name": "Toyota 7 Series II (1969)",
+      "kind": "car",
+      "author": "GodzillaRocks",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:36:20Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Fix flames.ini Add LODs Add data to data.acd Development on the new Toyota 7 began in May 1968 immediately following the Japan Grand Prix.The new Toyota 7 was referred to internally as the 474S, while press material referred to it as the New 7.[3] The first 474S…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-7-series-ii-1969/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-7-series-ii-1969.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-7-series-ii-1969/asw-toyota-7-series-ii-1969.zip",
+          "size": 98010257,
+          "sha256": "01f4cd6f8156f17ddbc6f733994ba4c8501baeef01b9957dc7308334e7c7d076"
+        }
+      ],
+      "size": 178092582,
+      "inside": [
+        "toyota_7_1969"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-urus-abt",
       "name": "Lamborghini Urus ABT",
       "kind": "car",
@@ -21654,6 +21681,33 @@
       "size": 633679122,
       "inside": [
         "kartodromo_aldeia_da_serra_vm"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "technoring-circuit-v25",
+      "name": "Technoring circuit v2.5",
+      "kind": "track",
+      "author": "See NOTICES.txt",
+      "version": "2.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:33:41Z",
+      "line": "",
+      "description": "Technoring circuit v2.5. Circuit for Assetto Corsa. Replay camera sets: F3. Local and personal use; see NOTICES.txt.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/technoring-circuit-v25/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-technoring-circuit-v25.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/technoring-circuit-v25/asw-technoring-circuit-v25.zip",
+          "size": 795357224,
+          "sha256": "7ed8a048669aa12f98a99f98181c6f467ef26894c2e525aa36c55b4cc34aa546"
+        }
+      ],
+      "size": 1601925371,
+      "inside": [
+        "technoring_v2_5"
       ],
       "needs_csp": true,
       "permission": "Yes",
