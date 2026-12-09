@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "oldsmobile-cutlass-supreme-holiday-sedan-1971-4",
+      "name": "Oldsmobile Cutlass Supreme Holiday Sedan 1971",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:05:38Z",
+      "line": "",
+      "description": "1971 Oldsmobile Cutlass Supreme Holiday Sedan (four-door hardtop, 4239) with the standard Rocket 350 V8 four-barrel (L74): 260 hp at 4600 rpm and 360 lb-ft at 3200 (SAE gross), 8.5:1; Turbo Hydra-matic 350 (2.52/1.52/1.00, modelled without a torque converter), 2.56 axle…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/oldsmobile-cutlass-supreme-holiday-sedan-1971-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-oldsmobile-cutlass-supreme-holiday-sedan-1971-4.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/oldsmobile-cutlass-supreme-holiday-sedan-1971-4/asw-oldsmobile-cutlass-supreme-holiday-sedan-1971-4.zip",
+          "size": 49419016,
+          "sha256": "5c259b4f2d0d2e4bfac055a5fe35df279a3b8259fded3feae2cf638cc812e390"
+        }
+      ],
+      "size": 129234832,
+      "inside": [
+        "oldsmobile_cutlass_supreme_1971"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "plymouth-satellite-sebring-383-torqueflite-1971-5",
       "name": "Plymouth Satellite Sebring 383 TorqueFlite 1971",
       "kind": "car",
