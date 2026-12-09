@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-viper-acr-2016-black-zetto",
+      "name": "Dodge Viper ACR 2016 Black Zetto",
+      "kind": "car",
+      "author": "Zett0",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:12:56Z",
+      "line": "Dodge Viper ACR 2016 Black Zetto Trackday Tuned.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-acr-2016-black-zetto/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-viper-acr-2016-black-zetto.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-acr-2016-black-zetto/asw-dodge-viper-acr-2016-black-zetto.7z",
+          "size": 37456540,
+          "sha256": "7c15c7e1793d5489e94f45c9a493b7c4c5675ea7b54804497a0a5200e94ac646"
+        }
+      ],
+      "size": 152721218,
+      "inside": [
+        "dodge_viper_ACR_2016"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pagani-zonda-jc",
       "name": "Pagani Zonda JC",
       "kind": "car",
