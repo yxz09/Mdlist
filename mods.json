@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-jza80-stage-1",
+      "name": "Toyota Supra (JZA80) Stage 1",
+      "kind": "car",
+      "author": "Project Enthusia, Igna15",
+      "version": "1.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:58:14Z",
+      "line": "",
+      "description": "\"Toyota Supra IV (JZA80) Type RZ 1997 Stage 1\" Credits: Base model: Polyphony Digital (GT•7) Convert: Renko (Also parts from jugee8's Supra) Tunning parts by Igna15 and kunos Physics: Arch (V4.5) (Modified by Igna15 with Arch's permission, but not supervision) Sound: SCIBSOUND…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-jza80-stage-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-jza80-stage-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-jza80-stage-1/asw-toyota-supra-jza80-stage-1.zip",
+          "size": 140011383,
+          "sha256": "358e01c93ac520f56c0a6977a079a2b996e211a9e3f63fcaa8e5df870c130000"
+        }
+      ],
+      "size": 618917546,
+      "inside": [
+        "bati_supra"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s15-spec-r-street",
       "name": "Nissan Silvia S15 Spec-R Street",
       "kind": "car",
@@ -3734,33 +3761,6 @@
       "size": 1006142926,
       "inside": [
         "ste_urus_se_4real"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "mitsubishi-lancer-evolution-ii",
-      "name": "Mitsubishi Lancer Evolution II",
-      "kind": "car",
-      "author": "No107064",
-      "version": "0.91",
-      "added": "2026-12-09",
-      "published": "2026-12-09T17:43:21Z",
-      "line": "",
-      "description": "1994-1995 Mitsubishi Lancer Evolution 2 GSR (CE9A) Market: Japan Specification: Engine: 4G63T (inline4, 16v, DOHC) Fuel: petrol Engine Capacity: 2.0L (1997ccm) Aspiration: Turbocharged Power: 256bhp @ 6000rpm Torque: 309Nm @ 3000rpm Weight: 1250kg (with driver: 1325kg)…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution-ii/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-mitsubishi-lancer-evolution-ii.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution-ii/asw-mitsubishi-lancer-evolution-ii.zip",
-          "size": 120229360,
-          "sha256": "d7790fca61fbc7a5934f5b6dd760a8370de08e2e31a6467fe63f7270c2a1dc08"
-        }
-      ],
-      "size": 197034441,
-      "inside": [
-        "no_evo2"
       ],
       "needs_csp": true,
       "permission": "Yes",
