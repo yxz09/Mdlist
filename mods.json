@@ -3767,6 +3767,33 @@
       "classified": 2
     },
     {
+      "id": "mitsubishi-lancer-evolution-ii",
+      "name": "Mitsubishi Lancer Evolution II",
+      "kind": "car",
+      "author": "No107064",
+      "version": "0.91",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:43:21Z",
+      "line": "",
+      "description": "1994-1995 Mitsubishi Lancer Evolution 2 GSR (CE9A) Market: Japan Specification: Engine: 4G63T (inline4, 16v, DOHC) Fuel: petrol Engine Capacity: 2.0L (1997ccm) Aspiration: Turbocharged Power: 256bhp @ 6000rpm Torque: 309Nm @ 3000rpm Weight: 1250kg (with driver: 1325kg)…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution-ii/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mitsubishi-lancer-evolution-ii.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution-ii/asw-mitsubishi-lancer-evolution-ii.zip",
+          "size": 120229360,
+          "sha256": "d7790fca61fbc7a5934f5b6dd760a8370de08e2e31a6467fe63f7270c2a1dc08"
+        }
+      ],
+      "size": 197034441,
+      "inside": [
+        "no_evo2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f10-lci-sr-1",
       "name": "BMW M5 F10 LCI SR",
       "kind": "car",
