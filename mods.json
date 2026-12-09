@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-288-gto-3",
+      "name": "Ferrari 288 GTO",
+      "kind": "car",
+      "author": "finn.bot",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T15:49:34Z",
+      "line": "",
+      "description": "1984 Ferrari 288 GTO EXTRA_A = Pop Up Headlights EXTRA_B = Foglights Credits: Model - Polyphony Digital, finn.bot Convert - finn.bot Config - finn.bot, kdircan Paints - Stroomper Animations - oLandscape Encryption - x4fab",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-288-gto-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-288-gto-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-288-gto-3/asw-ferrari-288-gto-3.zip",
+          "size": 91793993,
+          "sha256": "926982d18d71587b7df76c99da769c0bdf36251771532029a0bf29f40bb2dbc3"
+        }
+      ],
+      "size": 267806032,
+      "inside": [
+        "ft_ferrari_288_gto"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "holden-vk-atcc-group-c-1984",
       "name": "Holden VK ATCC Group C 1984",
       "kind": "car",
