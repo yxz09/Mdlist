@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "aston-martin-vantage-gt4-2019",
+      "name": "Aston Martin Vantage GT4 2019",
+      "kind": "car",
+      "author": "League Racing Studios",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:29:21Z",
+      "line": "",
+      "description": "Aston Martin has long used the Vantage as its entry into GT4-spec racing, putting the car through multiple revisions and decades worth of racing history. The current-spec GT4 made its debut in the 2019 24 Hours of Nurburgring, where a factory-prepared entry took the SP8T class…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-vantage-gt4-2019/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aston-martin-vantage-gt4-2019.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-vantage-gt4-2019/asw-aston-martin-vantage-gt4-2019.zip",
+          "size": 106437208,
+          "sha256": "fb080a49805b08f5553a73f0cea50b8bf046dd177c22e21f173e873f44ba3a90"
+        }
+      ],
+      "size": 257960523,
+      "inside": [
+        "amr_v8_vantage_gt4_2019"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-gt3-evo-1",
       "name": "BMW M4 GT3 EVO",
       "kind": "car",
