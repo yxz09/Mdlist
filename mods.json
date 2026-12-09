@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m6-e63-lci-2",
+      "name": "BMW M6 E63 LCI",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.4",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:19:46Z",
+      "line": "",
+      "description": "● EXTRA A: Head-up display on/off ● EXTRA B: Hide front license plates -EXTRA C: Change wheels ● EXTRA D: Engine on/off ● EXTRA E: Rear fog lights on/off ● EXTRA F: \"STOP HAM\" sticker ● EXTRA G: Interior lighting ● EXTRA H: Open/close left door ● EXTRA I: Open/close right door…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m6-e63-lci-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m6-e63-lci-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m6-e63-lci-2/asw-bmw-m6-e63-lci-2.zip",
+          "size": 105640892,
+          "sha256": "998541addf2625e36b9774054aff1a18275cbdb90f8b7cd632ec551ec8da9277"
+        }
+      ],
+      "size": 321084208,
+      "inside": [
+        "bmw_m6_e63_lci"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-s2000-diablo-2005",
       "name": "Honda S2000 Diablo 2005",
       "kind": "car",
