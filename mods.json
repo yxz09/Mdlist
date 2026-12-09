@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-g80-2021-shelby",
+      "name": "BMW M3 G80 2021 SHELBY",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "v1.8",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:56:05Z",
+      "line": "BMW M3 Competition G80",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-g80-2021-shelby/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-g80-2021-shelby.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-g80-2021-shelby/asw-bmw-m3-g80-2021-shelby.7z",
+          "size": 84528762,
+          "sha256": "5043b0958d0c52ac7d4897b903fb94f6e76ea2a92c3f98bd1644228b4018fb46"
+        }
+      ],
+      "size": 272548274,
+      "inside": [
+        "BMW_G80_2021_Shelby"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "s2000",
       "name": "Honda S2000 𝖈𝖔𝖘𝖜𝖔𝖗𝖙𝖍",
       "kind": "car",
@@ -11045,6 +11071,32 @@
       "size": 600615476,
       "inside": [
         "porsche_cayman_718_gt4_2022_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "mercedes-benz-c63s-brabus-1",
+      "name": "Mercedes-Benz C63s Brabus",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:24:08Z",
+      "line": "v1.2.1 by ACTK (Decrypted) Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63s-brabus-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-c63s-brabus-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63s-brabus-1/asw-mercedes-benz-c63s-brabus-1.zip",
+          "size": 263716450,
+          "sha256": "e8bd200173bb17fa6a9768705e11d46ff600d2605509036b0587b0d54323d625"
+        }
+      ],
+      "size": 466006773,
+      "inside": [
+        "mercedes_c63s_brabus"
       ],
       "needs_csp": true,
       "permission": "Yes",
@@ -26553,32 +26605,6 @@
       "size": 756883749,
       "inside": [
         "cielo_vista"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "detroit-street-circuit-1985-1",
-      "name": "Detroit Street Circuit 1985",
-      "kind": "track",
-      "author": "shin956, dmarques, Carrera.4, AC",
-      "version": "1.2",
-      "added": "2026-12-08",
-      "published": "2026-12-08T13:24:04Z",
-      "line": "1985 Detroit Grand Prix",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1985-1/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-detroit-street-circuit-1985-1.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1985-1/asw-detroit-street-circuit-1985-1.zip",
-          "size": 54396158,
-          "sha256": "20d18f0b9f95234f2e8948aeb8185cff27dbbbd513aeb83ac4f277dbcf79bab2"
-        }
-      ],
-      "size": 160882029,
-      "inside": [
-        "detroit_1985"
       ],
       "needs_csp": true,
       "permission": "Yes",
