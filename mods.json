@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp-13-bmw-e46",
+      "name": "BMW E46 DCGP 13",
+      "kind": "car",
+      "author": "Ömer Bağdatlı",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:59:02Z",
+      "line": "",
+      "description": "BMW Sedan E46 M50B29 Turbo (800 bhp, 946 nm /5000rpm) 3D model author: Ömer Bağdatlı. @rahvanr1 Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-bmw-e46/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-bmw-e46.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-bmw-e46/asw-dcgp-13-bmw-e46.7z",
+          "size": 137642588,
+          "sha256": "12d29f355d1e092560890d66ce92d6addecb79f6aef94dbea8303df627ffa5a2"
+        }
+      ],
+      "size": 280187975,
+      "inside": [
+        "dcgp_13_bmw_e46"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ktm-x-bow-gt4-2018",
       "name": "KTM X-Bow GT4 2018",
       "kind": "car",
