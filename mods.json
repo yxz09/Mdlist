@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp-13-ford-mustang",
+      "name": "FORD MUSTANG DCGP 13",
+      "kind": "car",
+      "author": "Jack Cliffe",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:12:29Z",
+      "line": "",
+      "description": "FORD MUSTANG LSX (800 bhp, 967 nm / 4500rpm) 3D model author:Jack Cliffe interior: Lukasz Jarecki. Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-ford-mustang/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-ford-mustang.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-ford-mustang/asw-dcgp-13-ford-mustang.7z",
+          "size": 43312637,
+          "sha256": "f1b2c6d45e84ae67ac946ac31129595a70a86a721b1ac164378cdced6ae9efc0"
+        }
+      ],
+      "size": 136410533,
+      "inside": [
+        "dcgp_13_ford_mustang"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-e92-assist-kyoto",
       "name": "BMW M3 ( E92 ) Assist Kyoto",
       "kind": "car",
