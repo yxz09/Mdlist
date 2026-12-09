@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-7-gto-imsa",
+      "name": "Mazda RX-7 GTO IMSA",
+      "kind": "car",
+      "author": "F302",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T14:06:48Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-gto-imsa/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-gto-imsa.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-gto-imsa/asw-mazda-rx-7-gto-imsa.zip",
+          "size": 150336418,
+          "sha256": "12a3c7308e757c172583426be1245a16e91d54b6d70412e2e8c9c0f0de014c54"
+        }
+      ],
+      "size": 279972143,
+      "inside": [
+        "f302_mazda_rx7_gto"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "2019-lamborghini-aventador-svj-gintani",
       "name": "Lamborghini Aventador SVJ Gintani 2019",
       "kind": "car",
