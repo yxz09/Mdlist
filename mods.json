@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-r8-coupe-v10-quattro-2018",
+      "name": "Audi R8 Coupé V10 Quattro 2018",
+      "kind": "car",
+      "author": "777, CWXDJ ™, SWRVN",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:54:08Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Update COCKPIT_HR Add LODs ------------ SWRVN X SPARKO Audi R8 Quattro 2018! ----------- -Animations -mirrors , Customization -FULLY AO MAP (sparko) -Lightcast Use 1.78+ preview to see my lighting -SHP tune x sparko -1 : 1…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-coupe-v10-quattro-2018/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-r8-coupe-v10-quattro-2018.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-coupe-v10-quattro-2018/asw-audi-r8-coupe-v10-quattro-2018.zip",
+          "size": 133137925,
+          "sha256": "053b851f28d1693efa82ed039925673e2853c6f2dec9d6c2e69ba481e6a898d7"
+        }
+      ],
+      "size": 296884291,
+      "inside": [
+        "swrvnxdjxcky_audi_r8"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-cs-touring-stage-3-mlz-1",
       "name": "BMW M3 CS Touring Stage 3 | MLZ",
       "kind": "car",
