@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lola-t70-mkii-spyder-chevrolet-59",
+      "name": "Lola T70 MkII Spyder Chevrolet 5.9",
+      "kind": "car",
+      "author": "aphidgod",
+      "version": "20250614",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:44:20Z",
+      "line": "",
+      "description": "By far the most successful of the T70 series cars, the MkII Spyder debuted in 1966 and quickly earned a reputation as the fastest car in the world by scoring several lap records ahead of contemporary F1 machinery. It dominated the Can-Am series in 1966, winning 5 of 6 races…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lola-t70-mkii-spyder-chevrolet-59/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lola-t70-mkii-spyder-chevrolet-59.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lola-t70-mkii-spyder-chevrolet-59/asw-lola-t70-mkii-spyder-chevrolet-59.rar",
+          "size": 67746461,
+          "sha256": "006064f9819813c8a21a69ed041b1af517c95d39e342e3ed610c2035861a8474"
+        }
+      ],
+      "size": 306666257,
+      "inside": [
+        "canam66_lola_t70_mk2_chevrolet"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-nsx-r-gt-na2-2022",
       "name": "Honda NSX-R-GT (NA2) 2022",
       "kind": "car",
