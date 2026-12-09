@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s13-10",
+      "name": "Nissan Silvia S13",
+      "kind": "car",
+      "author": "nightdro4",
+      "version": "2.2.8",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:37:45Z",
+      "line": "3d - gt7 base - azuane метал - дмодс",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s13-10/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s13-10.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s13-10/asw-nissan-silvia-s13-10.zip",
+          "size": 229652393,
+          "sha256": "a24d9b156eb4859f0060e4fef491c2b8d118f742bf054b36871338a5f2fc6ff5"
+        }
+      ],
+      "size": 283839730,
+      "inside": [
+        "srtv_nissan_silvia_s13_missle"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-x5m-f95-ofast-unmarked-4real",
       "name": "BMW X5M F95 O.F.A.S.T Unmarked 4REAL",
       "kind": "car",
