@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-competition",
+      "name": "BMW M4 Competition",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:40:50Z",
+      "line": "",
+      "description": "-EXTRA A: Change interior ambient light -EXTRA_B: Hide/show subwoofer -EXTRA_C: 2WD/4WD -EXTRA_D: ///M-Power mode + change gauge clusters (RPM) + lowering + stiffer anti-roll bars + body kit + move front plate to trunk -EXTRA_E: Interior light -EXTRA_F: Rear fog lights…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-competition/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-competition.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-competition/asw-bmw-m4-competition.zip",
+          "size": 204193716,
+          "sha256": "c9640299f1e8cee3a60ac1b3244d40919468c3d78c556fac481166fd68d29720"
+        }
+      ],
+      "size": 462729705,
+      "inside": [
+        "bmw_m4_g82_mp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "stock-car-cup-2026-camry-rc",
       "name": "Toyota Camry RC Stock Car Cup 2026",
       "kind": "car",
