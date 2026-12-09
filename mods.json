@@ -15933,6 +15933,33 @@
       "classified": 2
     },
     {
+      "id": "maserati-quattroporte-gts-zedit",
+      "name": "Maserati Quattroporte GTS zEdit",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:24:46Z",
+      "line": "",
+      "description": "The Maserati Quattroporte is part of a story that dates back over 100 years. It's a story of endurance. Of embracing challenge. Of going the distance and winning. And doing it all in audacious Italian style. Automotive luxury means something different with the Quattroporte.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/maserati-quattroporte-gts-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-maserati-quattroporte-gts-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/maserati-quattroporte-gts-zedit/asw-maserati-quattroporte-gts-zedit.zip",
+          "size": 86902809,
+          "sha256": "7e85e1478d58e40585b49d715de1419b6b017d0248c0c27e889ee4d41a8ecb2b"
+        }
+      ],
+      "size": 171898532,
+      "inside": [
+        "ks_maserati_quattroporte_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pontiac-solstice-gxp-coupe-2009",
       "name": "Pontiac Solstice GXP Coupe 2009",
       "kind": "car",
