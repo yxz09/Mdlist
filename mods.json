@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nnts-collie-stadium",
+      "name": "Collie Stadium NNTS",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:25:46Z",
+      "line": "",
+      "description": "another crazy remix idea by @nnts @naokinakamuratechniquestudyy born from modifying ebisu minami into a backie land",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nnts-collie-stadium/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nnts_collie_stadium.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nnts-collie-stadium/asw-nnts_collie_stadium.rar",
+          "size": 81060970,
+          "sha256": "280ceea4b755719f6649bc7bfe1aff8b83a04fc480c08c3448a06ccd7b539e88"
+        }
+      ],
+      "size": 142411882,
+      "inside": [
+        "nnts_collie_stadium"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "orr-outback",
       "name": "ORR Outback",
       "kind": "track",
