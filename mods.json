@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-e39-3",
+      "name": "BMW M5 E39",
+      "kind": "car",
+      "author": "Akatsuki, PedroBLR",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:58:02Z",
+      "line": "",
+      "description": "Original by PedroBLR Rework by Akatsuki Latest Version of Custom Shaders Patch is required for proper working of the car's materials and other related stuff. Make sure you have Stereo's PerPixelMultiMap with Emissive map , or the game won't load. Rework changes: - Suspension…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-e39-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-e39-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-e39-3/asw-bmw-m5-e39-3.zip",
+          "size": 69541743,
+          "sha256": "d16915cedcc35dc43ae8bedbf4abbd3e866df52b549ef4281f841f35c51684ea"
+        }
+      ],
+      "size": 203614027,
+      "inside": [
+        "akatsuki_bmw_m5_e39"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "renault-megane-rs-trophy-r-2",
       "name": "Renault Megane RS Trophy-R",
       "kind": "car",
