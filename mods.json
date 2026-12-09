@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-ae86-levin-circuit-street",
+      "name": "Toyota AE86 Levin Circuit Street",
+      "kind": "car",
+      "author": "r_gruzk0v",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:54:34Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add new LODs (all lights work) Features: Extra A - Side lights Extra B - Aero grill Extra C - Interior dome light Credits: Base: GT7 | jugee8 Plates - RiZe/C13/Drifty Joe J-blood kit by Night Runners Edit: r_gruzk0v",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-ae86-levin-circuit-street/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-ae86-levin-circuit-street.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-ae86-levin-circuit-street/asw-toyota-ae86-levin-circuit-street.zip",
+          "size": 81731232,
+          "sha256": "c36a856e2940275eb9686c2a3026b9fd2b6033ea65d984df0aed68c29531d3ab"
+        }
+      ],
+      "size": 297316950,
+      "inside": [
+        "gruzkovgarage_ae86_levin_cir"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-s6-c7",
       "name": "Audi S6 C7",
       "kind": "car",
