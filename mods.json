@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-e34-525i-5er",
+      "name": "BMW E34 525i 5er",
+      "kind": "car",
+      "author": "5er!",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:17:02Z",
+      "line": "BmW Power!",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-e34-525i-5er/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-e34-525i-5er.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-e34-525i-5er/asw-bmw-e34-525i-5er.7z",
+          "size": 54386817,
+          "sha256": "20f96f133307c5bb68393067e9104815f57195752ffa752303ec1bbc70d52403"
+        }
+      ],
+      "size": 234200294,
+      "inside": [
+        "bmw_e34_1993_5er"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lexus-rc-f-gt3-2019",
       "name": "Lexus RC F GT3 2019",
       "kind": "car",
