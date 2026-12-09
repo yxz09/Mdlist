@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mitsubishi-lancer-evolution-vi-tommi-maekinen-1999",
+      "name": "Mitsubishi Lancer Evolution VI Tommi Mäkinen 1999",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:56:35Z",
+      "line": "",
+      "description": "Yet another special edition Evolution VI was released in December 1999: the Tommi Mäkinen Edition, named after Finnish rally driver Tommi Mäkinen who had won Mitsubishi four WRC drivers championships.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution-vi-tommi-maekinen-1999/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mitsubishi-lancer-evolution-vi-tommi-maekinen-1999.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution-vi-tommi-maekinen-1999/asw-mitsubishi-lancer-evolution-vi-tommi-maekinen-1999.7z",
+          "size": 78836476,
+          "sha256": "20e744bee3913520f42d51241c2d31c31c5a254c7c00090dca4c4e548930786b"
+        }
+      ],
+      "size": 196729940,
+      "inside": [
+        "mitsubishi_evo6_1999_tommi_makinen"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "shelby-supersnake",
       "name": "Shelby SuperSnake",
       "kind": "car",
@@ -25140,6 +25167,33 @@
       "classified": 2
     },
     {
+      "id": "mclaren-720s-zacoe-galaxy",
+      "name": "McLaren 720S ZACOE Galaxy",
+      "kind": "car",
+      "author": "ZACOE, conversion",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:11:21Z",
+      "line": "",
+      "description": "McLaren 720S préparée par ZACOE Performance : kit carrosserie large « Galaxy » en carbone sec sergé 2x2 (lame avant 3 pièces, ailes élargies, bas de caisse, diffuseur 2 pièces, aileron 2 pièces), échappement central quadruple façon 765LT (Fi EXHAUST). V8 4,0 l biturbo M840T de…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-zacoe-galaxy/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-720s-zacoe-galaxy.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-zacoe-galaxy/asw-mclaren-720s-zacoe-galaxy.rar",
+          "size": 41803714,
+          "sha256": "5d1d5646293e56167707b97cc0407a10fde394b83ab7628e3e0f731a32942929"
+        }
+      ],
+      "size": 70485391,
+      "inside": [
+        "mclaren_720s_zacoe_galaxy"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cizeta-moroder-v16t-1991",
       "name": "Cizeta Moroder V16T 1991",
       "kind": "car",
@@ -25671,32 +25725,6 @@
       "size": 1646394122,
       "inside": [
         "2026_nascar_mustang"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "chevrolet-camaro-nascar-cup-series",
-      "name": "Chevrolet Camaro NASCAR Cup Series",
-      "kind": "car",
-      "author": "Loganmanex",
-      "version": "1.0.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:56:21Z",
-      "line": "v1.0.1 by ACTK Add COCKPIT_HR Add LODs Add main_geometry.vao-patch",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-nascar-cup-series/screenshot.jpg",
-      "files": [
-        {
-          "name": "2026_nascar_camaro.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-nascar-cup-series/2026_nascar_camaro.zip",
-          "size": 360833983,
-          "sha256": "717593adb7f4846ca77accb8d79178959eca69b549d641ed28eeb32146b61bd3"
-        }
-      ],
-      "size": 1672329558,
-      "inside": [
-        "2026_nascar_camaro"
       ],
       "needs_csp": true,
       "permission": "Yes",
