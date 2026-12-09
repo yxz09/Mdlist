@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-gt63-s-e",
+      "name": "Mercedes-Benz GT63 S E",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "0.9",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:11:37Z",
+      "line": "Base model = Nohesi",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63-s-e/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-gt63-s-e.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63-s-e/asw-mercedes-benz-gt63-s-e.7z",
+          "size": 114808318,
+          "sha256": "9c0c05dee175a05bb7f1f9f890981a4bce1a844f64d259ca9f2974aa9541291b"
+        }
+      ],
+      "size": 154425247,
+      "inside": [
+        "mercedes_gt63se_edit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aiopods-nissan-370z",
       "name": "Nissan 370Z - AiO.Pods",
       "kind": "car",
