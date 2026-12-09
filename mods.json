@@ -4,6 +4,44 @@
   "featured": [],
   "mods": [
     {
+      "id": "idm-formula-nacional",
+      "name": "IDM Formula Nacional",
+      "kind": "car",
+      "author": "IDM",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:30:28Z",
+      "line": "",
+      "description": "La croos es un SUV fabricado por toyota y comercializado bajo la marca cross. Actualmente se produce en Brasil y Argentina para el mercado latinoamericano y en China por SAIC-GM-Wuling para el mercado asiático",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/idm-formula-nacional/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-idm-cross-gazoo-suv-tc2000.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/idm-formula-nacional/asw-pack-idm-cross-gazoo-suv-tc2000.rar",
+          "size": 1891642353,
+          "sha256": "a2abc14435bb9fd35c996574c9013df96a8ef0747c2fd7764291fd98742d2983"
+        }
+      ],
+      "size": 5687620980,
+      "inside": [
+        "idm_cross_gazoo_suv",
+        "idm_cross_suv",
+        "idm_fnacional",
+        "idm_honda_zr_suv",
+        "idm_nissan_kiks_suv",
+        "idm_nivus_suv",
+        "idm_tr_series",
+        "idm_tr_v6_fiat",
+        "idm_tr_v6_ford",
+        "idm_tr_v6_lexus",
+        "idm_tr_v6_mercedes",
+        "idm_trucker_suv"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f90-5",
       "name": "BMW M5 F90",
       "kind": "car",
