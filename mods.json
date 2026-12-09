@@ -15098,6 +15098,32 @@
       "classified": 2
     },
     {
+      "id": "hungaroring-5",
+      "name": "Hungaroring",
+      "kind": "track",
+      "author": "Fenryr",
+      "version": "2.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:37:12Z",
+      "line": "Assetto Corsa track — Budapest, Hungary | 4.4 km | 40 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hungaroring-5/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-hungaroring-5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hungaroring-5/asw-hungaroring-5.zip",
+          "size": 491494691,
+          "sha256": "2d8df33ed98a7354b7a44e4f676ffd2bda902533b3b7327b8e770b05cf1d6e65"
+        }
+      ],
+      "size": 1135877246,
+      "inside": [
+        "fn_hungaroring"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "san-francisco-alley",
       "name": "San Francisco Alley",
       "kind": "track",
