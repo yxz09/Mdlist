@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-evo2-gt1",
+      "name": "Porsche 911 EVO2 GT1",
+      "kind": "car",
+      "author": "Assettoland, Assettogarage",
+      "version": "v270120",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:40:50Z",
+      "line": "",
+      "description": "1998 Le Mans 24-hour race In the 1998 jubilee year, the Porsche team celebrated its 16th overall victory in Le Mans with a double win for the 911 GT1 98. On 6th/7th June, the winning car was driven by Laurent Aiello, Allan McNish and St�phane Ortelli. It was almost 50 years to…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-evo2-gt1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-evo2-gt1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-evo2-gt1/asw-porsche-911-evo2-gt1.7z",
+          "size": 67482568,
+          "sha256": "8ceecd77ce98d1a465d7924b87b447440304a33047eb87ff854f9257507e65a3"
+        }
+      ],
+      "size": 314977818,
+      "inside": [
+        "ag_porsche_911evo2_gt1"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f90-lci-22-1",
       "name": "BMW M5 F90 LCI '22",
       "kind": "car",
