@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-corvette-c8-z07-2023",
+      "name": "Chevrolet Corvette C8 Z07 2023",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:44:43Z",
+      "line": "2023 Chevrolet Corvette C8 Z07 2023 Track Performance",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c8-z07-2023/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-corvette-c8-z07-2023.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c8-z07-2023/asw-chevrolet-corvette-c8-z07-2023.7z",
+          "size": 108898441,
+          "sha256": "27fc491ce084162885351d7e9e1c4e2ba550dddc530968b8da0419e2297249cc"
+        }
+      ],
+      "size": 308275255,
+      "inside": [
+        "corvette_c8_z07_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "supradestroked",
       "name": "Supra Destroked",
       "kind": "car",
