@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "red-bull-rb6-2010-mark-webber",
+      "name": "Red Bull RB6 2010 Mark Webber",
+      "kind": "car",
+      "author": "Nocte",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T16:03:37Z",
+      "line": "Mark Webber's 2010 RB6.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/red-bull-rb6-2010-mark-webber/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-red-bull-rb6-2010-mark-webber.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/red-bull-rb6-2010-mark-webber/asw-red-bull-rb6-2010-mark-webber.7z",
+          "size": 53568801,
+          "sha256": "6f4793ccca37abbdc1a26000d9e6635a7dd89a7b6a4e72ee61ab2af61d63147e"
+        }
+      ],
+      "size": 234744036,
+      "inside": [
+        "redbull_RB6_2010_mark_webber"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m6-e63-lci-st3",
       "name": "BMW M6 E63 LCI ST.3",
       "kind": "car",
