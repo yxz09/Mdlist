@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-ps13-326-power-3d-star-lsd-spec",
+      "name": "NISSAN SILVIA (PS13) 326 Power 3D-STAR (LSD SPEC)",
+      "kind": "car",
+      "author": "uyutnenko racing",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:15:41Z",
+      "line": "",
+      "description": "NISSAN SILVIA (PS13) 326 Power 3D-STAR (LSD SPEC) Specs: Base model - slapav (gt7) Edit model - lxds w0_orksh2p Seat - Bride VIOS III Steering Wheel - OMP Floor Carpets - Custom by lxds w0_orksh2p Bodykit - 326 power \"3D-STAR\" + DMAX Fenders Exhaust - Reinhard Takumi Muffler…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-ps13-326-power-3d-star-lsd-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-ps13-326-power-3d-star-lsd-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-ps13-326-power-3d-star-lsd-spec/asw-nissan-silvia-ps13-326-power-3d-star-lsd-spec.7z",
+          "size": 171257607,
+          "sha256": "9e5556287628989868d9c19697aa72150a0fd6cf83ea7ebe59947389575a93f3"
+        }
+      ],
+      "size": 278695005,
+      "inside": [
+        "lxds_ps13_gt7_326power(3dstar)_encrypt"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aiopods-chevrolet-corvette-c6",
       "name": "AiO.Pods - Chevrolet Corvette C6",
       "kind": "car",
