@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercury-54-hrp-2",
+      "name": "Mercury 54 (HRP)",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "4",
+      "added": "2026-12-09",
+      "published": "2026-12-09T16:29:32Z",
+      "line": "",
+      "description": "El Hot Rod Patagónico es una de las categorías más tradicionales y espectaculares del automovilismo zonal en el sur de Argentina, con un fuerte arraigo en ciudades como Comodoro Rivadavia. En este caso me base en una epoca mas actual de la categoria, donde se mezclan las…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercury-54-hrp-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercury-54-hrp-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercury-54-hrp-2/asw-mercury-54-hrp-2.rar",
+          "size": 58680024,
+          "sha256": "524bf2f27a5de4a633d8a7ba4a97cb69b13d2599f136092053b63c1d62162032"
+        }
+      ],
+      "size": 144784520,
+      "inside": [
+        "Stock_Mercury_54"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "keisuke-takahashis-mazda-rx-7-spec-iii",
       "name": "Mazda RX-7 Spec III Keisuke Takahashi's",
       "kind": "car",
