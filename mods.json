@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "orr-lower-otay-lake",
+      "name": "ORR Lower Otay Lake",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T05:00:40Z",
+      "line": "off road racing pack",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/orr-lower-otay-lake/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-orr-lower-otay-lake.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/orr-lower-otay-lake/asw-orr-lower-otay-lake.rar",
+          "size": 19821634,
+          "sha256": "871cb945f467c53148bb75ab8014e19786f419627456f1f8aa2602c6f75315cc"
+        }
+      ],
+      "size": 42377061,
+      "inside": [
+        "rw_lower_otay_lake"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "centro-sperimentale-balocco",
       "name": "Centro Sperimentale Balocco",
       "kind": "track",
