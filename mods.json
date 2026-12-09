@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-f90-cs-egcu-spec-2",
+      "name": "BMW M5 F90 CS | EGCU Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "5.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:17:46Z",
+      "line": "",
+      "description": "v5.0.1 by ACTK (Decrypted) Fix tyres.ini (.lut missing) Update dds to BC3/DXT5 Add new LODs (all light/anim work) 🔊 The 2022 BMW M5 CS delivers a thunderous, mechanical roar from its precision-tuned 4.4L Twin-Turbo V8. Experience the ultimate expression of M power with an…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-cs-egcu-spec-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "bmw_m5_f90_cs_egcu_spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-cs-egcu-spec-2/bmw_m5_f90_cs_egcu_spec.zip",
+          "size": 163635038,
+          "sha256": "3e0183ca3fa074d7d8772cf61eb199eafc91be5337f81a6f9356122c58ce4e8f"
+        }
+      ],
+      "size": 410266211,
+      "inside": [
+        "bmw_m5_f90_cs_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-ae86-3",
       "name": "Toyota AE86",
       "kind": "car",
