@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "byd-yangwang-u9-xtreme-1",
+      "name": "BYD Yangwang U9 Xtreme",
+      "kind": "car",
+      "author": "Juice",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:59:49Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Update dds to BC3/DXT5 Add LODs KERS = BOOST加力模式，1600hp加力到3019hp，建议在200kmh后使用 EXTRA_A = 开启左门 EXTRA_B = 开启右门 EXTRA_C = 开启机盖 EXTRA_D = 开启后备箱 EXTRA_E = 开启示廓灯（仅推荐静态使用） EXTRA_F = 切换赛道模式/极速模式外观 EXTRA_G = 开启内饰阅读灯 EXTRA_H = 开启内饰氛围灯 仰望U9 Xtreme自诞生起，便承载着中国汽车工业向核心技术高地探索的期许…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/byd-yangwang-u9-xtreme-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-byd-yangwang-u9-xtreme-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/byd-yangwang-u9-xtreme-1/asw-byd-yangwang-u9-xtreme-1.zip",
+          "size": 113379022,
+          "sha256": "5ecf059c470c7f564f2135fb7bee4b726e7163be185772a7ae7deedc71b892b9"
+        }
+      ],
+      "size": 383605578,
+      "inside": [
+        "yangwang_ultimate9_xtreme"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-mustang-dark-horse-4real-1",
       "name": "Ford Mustang Dark Horse 4REAL",
       "kind": "car",
