@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "tehuelche-125-cc",
+      "name": "Tehuelche 125 cc",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:01:06Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Tehuelche — Industria argentina sobre dos ruedas Nacida en 1957, la Tehuelche fue una motocicleta de diseño y fabricación argentinos, creada por los inmigrantes italianos Giovanni Raffaldi…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tehuelche-125-cc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-tehuelche-125-cc.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tehuelche-125-cc/asw-tehuelche-125-cc.rar",
+          "size": 55818176,
+          "sha256": "ea7a277c92445eebd3fee205bff7f9c898615e5cb12c4905a6f29d86a403ce6e"
+        }
+      ],
+      "size": 266015752,
+      "inside": [
+        "Tehuelche_125"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "vgdc-nissan-silvia-s15-slxw-scott-2026",
       "name": "Nissan Silvia S15 Slxw Scott 2026 VGDC",
       "kind": "car",
