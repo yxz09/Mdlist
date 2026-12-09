@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "maruti-suzuki-alto-800-1",
+      "name": "Maruti Suzuki Alto 800",
+      "kind": "car",
+      "author": "ASKHD11",
+      "version": "v1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:40:42Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Fix tyres.ini (SHORT_NAME) Add LODs Add main_geometry.vao-patch The Maruti Suzuki Alto is a city car manufactured and marketed by Suzuki through its subsidiary Maruti Suzuki primarily for the Indian market since 2000. The first generation was…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/maruti-suzuki-alto-800-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-maruti-suzuki-alto-800-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/maruti-suzuki-alto-800-1/asw-maruti-suzuki-alto-800-1.7z",
+          "size": 35674361,
+          "sha256": "bc4bdff9510f35754a7d0a1b28e9da4a162df2f40c1cb044adb1a3e6fe70d1d0"
+        }
+      ],
+      "size": 110454663,
+      "inside": [
+        "ask_alto800"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-z8-2",
       "name": "BMW Z8",
       "kind": "car",
@@ -24845,33 +24872,6 @@
       "classified": 2
     },
     {
-      "id": "proton-s70-cup-2023",
-      "name": "Proton S70 CUP 2023",
-      "kind": "car",
-      "author": "SSmithS",
-      "version": "v1.3",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:04:30Z",
-      "line": "",
-      "description": "After years of spyshots and speculations on the name, Proton has officially announced that its newest sedan model is called the Proton S70 at a line-off ceremony at P1’s plant in Tanjung Malim. The Proton S70 (Previously S50[1]) is a compact C-segment sedan[2] produced by…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/proton-s70-cup-2023/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-proton-s70-cup-2023.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/proton-s70-cup-2023/asw-proton-s70-cup-2023.7z",
-          "size": 111155930,
-          "sha256": "746c41cd815c34b9d87953f99df7124df8078484458921c9c4d868cf81c2b2a8"
-        }
-      ],
-      "size": 215033208,
-      "inside": [
-        "Proton_S70_Cup_2023"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "grand-prix-1998-a19",
       "name": "Arrows A19",
       "kind": "car",
@@ -25673,6 +25673,33 @@
         "superutes_hilux_ak_zEdit"
       ],
       "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "ferrari-dino-308-gt4",
+      "name": "Ferrari Dino 308 GT4",
+      "kind": "car",
+      "author": "GTR2, conversion Claude, Freeracer, SCGT44EVER",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:39:49Z",
+      "line": "",
+      "description": "2+2 a moteur central dessinee par Bertone (1973-1980). V8 2,9 L transversal a 4 carburateurs Weber 40 DCNF, 255 ch a 7700 tr/min, 284 Nm a 5000 tr/min, boite 5 rapports a premiere en baionnette, autobloquant ZF. 0-100 km/h en 6,4 s, 250 km/h.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-dino-308-gt4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-dino-308-gt4.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-dino-308-gt4/asw-ferrari-dino-308-gt4.rar",
+          "size": 39315129,
+          "sha256": "96562b83a6fcb5df3823d9fa5247f19e792feb74654444f3ad7316ef98eb15ef"
+        }
+      ],
+      "size": 55420839,
+      "inside": [
+        "ferrari_dino_308_gt4"
+      ],
+      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
