@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "roure-beuil-downhill",
+      "name": "Roure - Beuil [downhill]",
+      "kind": "track",
+      "author": "SuperStage",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:47:32Z",
+      "line": "Le Col de la Couillole, a stage commonly driven in the French Antibes Rally.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/roure-beuil-downhill/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-roure-beuil-downhill.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/roure-beuil-downhill/asw-roure-beuil-downhill.rar",
+          "size": 453245006,
+          "sha256": "8989c8d8a2bbf6dbd6267393be5b754159c19295daf079de0e1bc6570c730ec5"
+        }
+      ],
+      "size": 756979553,
+      "inside": [
+        "ss_roure"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "molla-2020",
       "name": "Molla 2020",
       "kind": "track",
