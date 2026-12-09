@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "homespace-loading-scene",
+      "name": "Homespace Loading Scene",
+      "kind": "track",
+      "author": "RiZe",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:50:38Z",
+      "line": "Loading scene from Forza Motorsport 7.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/homespace-loading-scene/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-homespace-loading-scene.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/homespace-loading-scene/asw-homespace-loading-scene.7z",
+          "size": 24286152,
+          "sha256": "de2c26b4e014e9e29a9a97fca9e9029c330eb26a5d0eab003c8fb60cac6bba81"
+        }
+      ],
+      "size": 33137791,
+      "inside": [
+        "rize_homespace_loading_scene"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "syotengai",
       "name": "Syotengai",
       "kind": "track",
