@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-gt3-rs-992-2022-manthey-racing-kit",
+      "name": "Porsche 911 GT3 RS (992) 2022 Manthey Racing Kit",
+      "kind": "car",
+      "author": "Bimanga",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:34:22Z",
+      "line": "v1.1",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-992-2022-manthey-racing-kit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-gt3-rs-992-2022-manthey-racing-kit.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-992-2022-manthey-racing-kit/asw-porsche-911-gt3-rs-992-2022-manthey-racing-kit.7z",
+          "size": 120521572,
+          "sha256": "5fbed36575f1d7348e67d9c1023640004f71813dfadcbbfbf9e56be3a257e7f0"
+        }
+      ],
+      "size": 435974685,
+      "inside": [
+        "porsche_911(992)_gt3_rs_2022"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "stock-car-cup-2026-mustang-i",
       "name": "Ford Mustang I Stock Car Cup 2026",
       "kind": "car",
@@ -1590,33 +1616,6 @@
       "size": 187777548,
       "inside": [
         "mercedes_g63_amg"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "audi-rs6-c8-6",
-      "name": "Audi RS6 C8",
-      "kind": "car",
-      "author": "rxnd",
-      "version": "0.3",
-      "added": "2026-12-09",
-      "published": "2026-12-09T15:35:39Z",
-      "line": "",
-      "description": "ADDITIONAL FEATURES: - EXTRA A: Change interior ambient light color (30 colors) - EXTRA B: Change dashboard mode (3 types) - EXTRA C: Interior lighting - EXTRA D: Performance mode (Stage 3) - EXTRA E: Shut off/Start engine - EXTRA F: Remove license plates front and rear - EXTRA…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-c8-6/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-audi-rs6-c8-6.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-c8-6/asw-audi-rs6-c8-6.zip",
-          "size": 138831957,
-          "sha256": "9784118a34520978d8a34ca218dc8b15df98835a2ace6654d2d46ee6fccdad97"
-        }
-      ],
-      "size": 346513724,
-      "inside": [
-        "audi_rs6_2025"
       ],
       "needs_csp": true,
       "permission": "Yes",
