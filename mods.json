@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-r33-gt-r-v-spec-2",
+      "name": "Nissan Skyline R33 GT-R V-spec",
+      "kind": "car",
+      "author": "Ma7heus, Arch",
+      "version": "1.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:30:19Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK Add LODs Add CSP wipers Series III V-spec with lower, stiffer springs and dampers, ATTESA E-TS Pro, rear A-LSD, reprogrammed ABS, minorly improved aerodynamics and Bridgestone Expedia S-07 performance tires. Boost restrictor has been removed.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-r33-gt-r-v-spec-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-r33-gt-r-v-spec-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-r33-gt-r-v-spec-2/asw-nissan-skyline-r33-gt-r-v-spec-2.zip",
+          "size": 59242568,
+          "sha256": "6645a53fa9e0ef6da5c8cd4c7a37a49251a379a99d4f3dee9e3226cbd784fb56"
+        }
+      ],
+      "size": 156778170,
+      "inside": [
+        "m7_nissan_r33_1997_gtr_vspec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "panhard-levassor-1894-1",
       "name": "Panhard Levassor 1894",
       "kind": "car",
@@ -19523,33 +19550,6 @@
       "size": 600523377,
       "inside": [
         "lincoln"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "bathurst-mount-panorama-gravel",
-      "name": "Bathurst (Mount Panorama) Gravel",
-      "kind": "track",
-      "author": "Reboot Team",
-      "version": "1.1.2",
-      "added": "2026-12-08",
-      "published": "2026-12-08T18:43:27Z",
-      "line": "",
-      "description": "Laser Scanned ACC Conversion.\n\nMount Panorama Circuit is a motor racing track located in Bathurst, New South Wales, Australia. It is situated on a hill with the dual official names of Mount Panorama and Wahluu and is best known as the home of the Bathurst 12 Hour event…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/bathurst-mount-panorama-gravel/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-bathurst-mount-panorama-gravel.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/bathurst-mount-panorama-gravel/asw-bathurst-mount-panorama-gravel.7z",
-          "size": 244788830,
-          "sha256": "fd76e2289ace0c8453deec0b09994ec24cf0d0579123b0a45e6b4da366b524ee"
-        }
-      ],
-      "size": 879024184,
-      "inside": [
-        "bathurst_gravel"
       ],
       "needs_csp": true,
       "permission": "Yes",
