@@ -4,6 +4,58 @@
   "featured": [],
   "mods": [
     {
+      "id": "fb-hdri-11",
+      "name": "FB HDRI 11",
+      "kind": "track",
+      "author": "FB Studio",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:54:57Z",
+      "line": "HDRI Berlin Photoscape",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-11/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fb-hdri-11.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-11/asw-fb-hdri-11.7z",
+          "size": 7960526,
+          "sha256": "72162a52e592a44fd9ceb76f79d6acfe590b51089d4b7576b94fde0c47b517df"
+        }
+      ],
+      "size": 44414059,
+      "inside": [
+        "fb_hdri11"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "fb-island",
+      "name": "FB Island",
+      "kind": "track",
+      "author": "FB Studio",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:54:41Z",
+      "line": "Platform in the Water with sum rocks Map by finn.bot#1629",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-island/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fb-island.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-island/asw-fb-island.zip",
+          "size": 92474806,
+          "sha256": "c5bd6e5fe571c651fca1cf0c44762952244dcf3b69725c862d0fa59dc51b01e3"
+        }
+      ],
+      "size": 112597747,
+      "inside": [
+        "fb_island"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "syouwadori",
       "name": "Syouwadori",
       "kind": "track",
