@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "kgpaberdare",
+      "name": "KGPAberdare",
+      "kind": "track",
+      "author": "Cool Studios",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:43:18Z",
+      "line": "KGP Aberdare",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kgpaberdare/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kgpaberdare.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kgpaberdare/asw-kgpaberdare.zip",
+          "size": 260724765,
+          "sha256": "4fa96abeeb64a16804f94620c7433fe7264cc41cb7326213009d1ae41b557aee"
+        }
+      ],
+      "size": 610831289,
+      "inside": [
+        "kgpaberdare"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mt-senkoji-observatory",
       "name": "Mt. Senkoji Observatory",
       "kind": "track",
@@ -13474,6 +13500,33 @@
       "size": 200725328,
       "inside": [
         "holden_vy_clubsport_r8_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "audi-r8-gt-no-hesi-spec",
+      "name": "Audi R8 GT | No Hesi Spec",
+      "kind": "car",
+      "author": "No Hesi, TimTheSpy, Hugo",
+      "version": "2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:39:09Z",
+      "line": "",
+      "description": "EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. The No Hesi Spec Audi R8 GT, 3D modeled by TimTheSpy, brings one of Audi’s most special V10 send-offs into the No Hesi lineup with the restraint turned way down. Tuned by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-gt-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-r8-gt-no-hesi-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-gt-no-hesi-spec/asw-audi-r8-gt-no-hesi-spec.7z",
+          "size": 65889116,
+          "sha256": "266e7c383b3cde4ed74a5fa0726abb2f35bdac6139deffa68e5f24dde7a19711"
+        }
+      ],
+      "size": 284997774,
+      "inside": [
+        "nohesi_audi_r8_gt"
       ],
       "needs_csp": true,
       "permission": "Yes",
