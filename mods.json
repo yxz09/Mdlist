@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "tsubaki",
+      "name": "Tsubaki",
+      "kind": "track",
+      "author": "Beast",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:53:21Z",
+      "line": "",
+      "description": "This content belongs to beast patrons, have fun!\n\nhttps://www.patreon.com/beastyboost\n\nhttps://discord.gg/ehrAUnxVxp",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tsubaki/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-tsubaki.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tsubaki/asw-tsubaki.zip",
+          "size": 81520137,
+          "sha256": "f6d290632e0596f119ada5c1a197385a8dfb5c09ddf03d4c9242e8f67c2017c5"
+        }
+      ],
+      "size": 101421848,
+      "inside": [
+        "bst_tsubaki"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "homespace-loading-scene",
       "name": "Homespace Loading Scene",
       "kind": "track",
