@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "scg-003s-2017",
+      "name": "SCG 003S 2017",
+      "kind": "car",
+      "author": "Claudio et Nico63",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:50:27Z",
+      "line": "",
+      "description": "Modèle 3D : Modele GLB. SCG 003S (Stradale) : hypercar homologuee pour la route, derivee de la SCG 003C des 24 Heures du Nurburgring. Monocoque carbone, V8 4,4 L biturbo (derive du BMW S63) de 750 ch a 7 000 tr/min et 800 Nm a 5 900 tr/min, boite sequentielle 7 rapports, moteur…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/scg-003s-2017/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-scg-003s-2017.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/scg-003s-2017/asw-scg-003s-2017.rar",
+          "size": 20771892,
+          "sha256": "ab7cb9f163651821f3db59980655b46c43a498031656ff5608eb6efc8763bef7"
+        }
+      ],
+      "size": 36887730,
+      "inside": [
+        "scg_003s_2017"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "1968-honda-ra301",
       "name": "Honda RA301",
       "kind": "car",
