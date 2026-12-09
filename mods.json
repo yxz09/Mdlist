@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-cs-g82-4real",
+      "name": "BMW M4 CS ( G82 ) 4Real",
+      "kind": "car",
+      "author": "4REAL©",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T14:47:06Z",
+      "line": "",
+      "description": "*****4REAL vehicles are exclusively authorized for use on official 4REAL© servers. Any attempt to use these vehicles on other servers is strictly forbidden *** *****JOIN THE #1 REALISTIC TRAFFIC SERVER ON ASSETTO CORSA -- https://discord.gg/FhJhBFYaHV -- ----BMW M4 CS G82 4Real…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-cs-g82-4real/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-cs-g82-4real.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-cs-g82-4real/asw-bmw-m4-cs-g82-4real.rar",
+          "size": 245964518,
+          "sha256": "121aa0875b6ba60230c54f5a31f6e6d47a5c8cb893af7cc99312b9c140c09a46"
+        }
+      ],
+      "size": 554187747,
+      "inside": [
+        "bmw_m4cs_2025_4real"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-f80-m-power",
       "name": "BMW M3 F80 ///M-Power",
       "kind": "car",
