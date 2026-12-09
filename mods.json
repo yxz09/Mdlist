@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "grand-prix-1998-mp413",
+      "name": "McLaren MP4/13",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.00",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:42:01Z",
+      "line": "",
+      "description": "The 1998 FIA Formula One World Championship was the 52nd season of FIA Formula One motor racing. It featured the 1998 Formula One World Championship for Drivers and the 1998 Formula One World Championship for Constructors, which were contested concurrently over a sixteen-race…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-mp413/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-grand-prix-1998-mp413.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-mp413/asw-grand-prix-1998-mp413.7z",
+          "size": 90223323,
+          "sha256": "f94401aecc5cb8dce8f828a1eb318b131549961b951a070b50c87ddc1d6de7fe"
+        }
+      ],
+      "size": 800572697,
+      "inside": [
+        "gp_1998_mp4_13"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-evo2-gt1",
       "name": "Porsche 911 EVO2 GT1",
       "kind": "car",
