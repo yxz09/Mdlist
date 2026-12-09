@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s14-spec",
+      "name": "Nissan Silvia S14 Spec",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:59:36Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s14-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-spec/asw-nissan-silvia-s14-spec.zip",
+          "size": 95710514,
+          "sha256": "95da518f30e66fb7a70dd0dd292794429deb4177d8e1744626f84029982fe409"
+        }
+      ],
+      "size": 213027084,
+      "inside": [
+        "nissan_s14_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-escort-van",
       "name": "Ford escort van",
       "kind": "car",
