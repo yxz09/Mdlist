@@ -4,6 +4,47 @@
   "featured": [],
   "mods": [
     {
+      "id": "stock-car-cup-2026-camry-st",
+      "name": "Toyota Camry ST Stock Car Cup 2026",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T16:55:17Z",
+      "line": "",
+      "description": "Stock Car Cup 2026 Camry Short Track The 2026 Stock Car Cup Series is the 78th season for professional stock car racing in the United States and the 55th season for the modern-era Cup Series. The preseason featured the Cook Out Clash exhibition race on February 4 at Bowman Gray…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/stock-car-cup-2026-camry-st/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-stock-car-cup-2026-camry-st.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/stock-car-cup-2026-camry-st/asw-stock-car-cup-2026-camry-st.rar",
+          "size": 1813467322,
+          "sha256": "7ff5cde6fbc99352d503feb8acb4825d65ab285e5d58bd8ecd2cc7f055a67298"
+        }
+      ],
+      "size": 8261139050,
+      "inside": [
+        "stockcar_cup_2026_camaro",
+        "stockcar_cup_2026_camaro_rc",
+        "stockcar_cup_2026_camaro_ss",
+        "stockcar_cup_2026_camaro_st",
+        "stockcar_cup_2026_camry",
+        "stockcar_cup_2026_camry_rc",
+        "stockcar_cup_2026_camry_ss",
+        "stockcar_cup_2026_camry_st",
+        "stockcar_cup_2026_mustang",
+        "stockcar_cup_2026_mustang_rc",
+        "stockcar_cup_2026_mustang_ss",
+        "stockcar_cup_2026_mustang_st",
+        "stockcar_cup_2026_camaro_rc",
+        "stockcar_cup_2026_camry_rc",
+        "stockcar_cup_2026_mustang_rc"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercury-54-hrp-2",
       "name": "Mercury 54 (HRP)",
       "kind": "car",
@@ -17145,6 +17186,32 @@
         "lake_afton"
       ],
       "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "lake-como-reverse",
+      "name": "Lake Como Reverse",
+      "kind": "track",
+      "author": "shin956",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:24:28Z",
+      "line": "Fictional Street Circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lake-como-reverse/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-lake-como-reverse.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lake-como-reverse/asw-lake-como-reverse.zip",
+          "size": 70491766,
+          "sha256": "18afc160638a8cd4b4af3ebe3e10eabc4bc8fa3cc0d24df366813e23b1cd8ded"
+        }
+      ],
+      "size": 149012409,
+      "inside": [
+        "lake_como"
+      ],
+      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
