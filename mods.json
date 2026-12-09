@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-mr2-hell-spec-4real-tuned-1",
+      "name": "Toyota MR2 hell-spec 4Real Tuned",
+      "kind": "car",
+      "author": "D1ablO, 4Real",
+      "version": "1.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:32:36Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs *****4REAL vehicles are exclusively authorized for use on official 4REAL© servers. Any attempt to modify these vehicles or use it on other servers is strictly forbidden *** *****JOIN THE #1 REALISTIC TRAFFIC SERVERS ON ASSETTO…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-mr2-hell-spec-4real-tuned-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-mr2-hell-spec-4real-tuned-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-mr2-hell-spec-4real-tuned-1/asw-toyota-mr2-hell-spec-4real-tuned-1.zip",
+          "size": 135223276,
+          "sha256": "3fffd410b3df74c9be79b8a70e8ea82725e382cd1956c4d30aa9a8038724d0b2"
+        }
+      ],
+      "size": 220842943,
+      "inside": [
+        "toyota_mr2_hell-spec_4real"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-718-cayman-gt4-2022-egcu-spec-1",
       "name": "Porsche 718 Cayman GT4 2022 | EGCU Spec",
       "kind": "car",
