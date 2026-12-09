@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "moto-guzzi-v8-1",
+      "name": "Moto Guzzi V8",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:01:55Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/moto-guzzi-v8-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-moto-guzzi-v8-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/moto-guzzi-v8-1/asw-moto-guzzi-v8-1.rar",
+          "size": 84182270,
+          "sha256": "00f39eb2b3f9af21932c714d469f97378cc7c9aabfb60410eb8b93d55f0879da"
+        }
+      ],
+      "size": 262546333,
+      "inside": [
+        "Moto_Guzzi_V8"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rsq3-sportback-2021",
       "name": "Audi RSQ3 Sportback 2021",
       "kind": "car",
@@ -1604,33 +1631,6 @@
       "size": 115905425,
       "inside": [
         "honda_s2000_diablo_2005"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "bmw-m2-cs-g87-police",
-      "name": "BMW M2 CS (G87) Police",
-      "kind": "car",
-      "author": "rxnd",
-      "version": "0.2",
-      "added": "2026-12-09",
-      "published": "2026-12-09T17:16:18Z",
-      "line": "",
-      "description": "-EXTRA A: Driver door -EXTRA B: Passenger door -EXTRA C: Trunk -EXTRA D: ///M-Power + change dashboard + hide head-up display -EXTRA E: Rear fog lights -EXTRA F: Hide license plates -EXTRA G: Beacons on/off Launch Control activation: -Disable TC -Brake+throttle",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-cs-g87-police/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-bmw-m2-cs-g87-police.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-cs-g87-police/asw-bmw-m2-cs-g87-police.zip",
-          "size": 130260205,
-          "sha256": "b9454d93a6d5db3aa619a0a18c94da0b7aa0886bc508da4faf11434145c46010"
-        }
-      ],
-      "size": 242610766,
-      "inside": [
-        "bmw_m2_2026_cs_police"
       ],
       "needs_csp": true,
       "permission": "Yes",
