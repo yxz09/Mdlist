@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-legends-car-1934",
+      "name": "Ford Legends Car 1934",
+      "kind": "car",
+      "author": "PCari",
+      "version": "1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:13:46Z",
+      "line": "",
+      "description": "Legends was created in 1992 in USA as an affordable racing class and it offers close and exiting racing experience as all the cars are equal. Engine: Yamaha MT-09 Tuned 140HP Tires: Nankang NA-1 Tread camber cut to outside edge Body / Chassis: Glassfiber with steel tube frame…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-legends-car-1934/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-legends-car-1934.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-legends-car-1934/asw-ford-legends-car-1934.7z",
+          "size": 148164545,
+          "sha256": "992965f180370415204e0189083d00e3576aecad467aaf785d1a4fd658685288"
+        }
+      ],
+      "size": 897980672,
+      "inside": [
+        "Ford_Triumph_Concept_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kia-sportage-2023-gt-line",
       "name": "Kia Sportage 2023 GT Line",
       "kind": "car",
