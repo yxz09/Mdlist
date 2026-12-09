@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "holden-vk-atcc-group-c-1984",
+      "name": "Holden VK ATCC Group C 1984",
+      "kind": "car",
+      "author": "Assettomods",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T15:46:35Z",
+      "line": "",
+      "description": "Update 1.0.1 by ModsPalace: • Added COCKPIT_HR • Added LODs • Added CSP Wipers • Added ksWindscreen • Added main_geometry.vao-patch ModsPalace Website For More Mods: https://modspalace.carcitysharing.workers.dev ---------------------------------------------- The 1984 James…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/holden-vk-atcc-group-c-1984/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-holden-vk-atcc-group-c-1984.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/holden-vk-atcc-group-c-1984/asw-holden-vk-atcc-group-c-1984.zip",
+          "size": 39498555,
+          "sha256": "182d5ca4bbb5d59048673d95bcae9099a431ee83e734f3706c3253565da11ace"
+        }
+      ],
+      "size": 144254446,
+      "inside": [
+        "atcc_holden_vk_grpc_84"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-gt-r-nismo-3",
       "name": "Nissan GT-R NISMO",
       "kind": "car",
