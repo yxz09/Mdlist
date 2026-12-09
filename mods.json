@@ -3015,6 +3015,32 @@
       "classified": 2
     },
     {
+      "id": "lamborghini-aventador-gt-evo-2011-lbwk-kit",
+      "name": "Lamborghini Aventador GT EVO 2011 LBWK Kit",
+      "kind": "car",
+      "author": "Gunzel",
+      "version": "0.01",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:51:59Z",
+      "line": "LBWK Aventador",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-gt-evo-2011-lbwk-kit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-aventador-gt-evo-2011-lbwk-kit.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-gt-evo-2011-lbwk-kit/asw-lamborghini-aventador-gt-evo-2011-lbwk-kit.7z",
+          "size": 67845611,
+          "sha256": "7bf033e173b5bd8b5281afb6a321ee4be5b856623df188ebaf946c9ea7fda54e"
+        }
+      ],
+      "size": 133926476,
+      "inside": [
+        "lamborghini_aventador_widebody_2011"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-c63s-amg",
       "name": "Mercedes-Benz C63S AMG",
       "kind": "car",
