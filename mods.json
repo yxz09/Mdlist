@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dtdw-flanker-f-300",
+      "name": "Flanker F 300",
+      "kind": "car",
+      "author": "O&S, jo�o victor",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:18:06Z",
+      "line": "",
+      "description": "Sergei Kabargin is a mainstay of the Russian drifting scene, having co-founded the oldest Russian drift team in existence, Evil Empire, back in 2009. For years, Kabargin campaigned custom-built Toyota Supras and a C6 Chevrolet Corvette Z06 in drifting competition; but in 2017…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dtdw-flanker-f-300/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dtdw-flanker-f-300.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dtdw-flanker-f-300/asw-dtdw-flanker-f-300.7z",
+          "size": 57672144,
+          "sha256": "ba445d4bb45b75841d4363a8e67c3533372cfa2747a9544ad26490c07222298c"
+        }
+      ],
+      "size": 111299689,
+      "inside": [
+        "o&s_flanker_f_dtdw_old"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dtdw-flanker-f",
       "name": "Flanker F",
       "kind": "car",
