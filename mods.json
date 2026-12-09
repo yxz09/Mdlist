@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "1923-gec-chenard-walcker-3l-sport-s30",
+      "name": "1923 - GEC - Chenard & Walcker 3l Sport - S3.0",
+      "kind": "car",
+      "author": "Garamond247, Marguek",
+      "version": "3.4.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:20:53Z",
+      "line": "",
+      "description": "CHENARD & WALCKER ------------------------------------------------------------ Car: Chenard & Walcker 3L Sport Origin: France Year: 1923 Class: 3.0L Sport Class (S2.0) ------------------------------------------------------------ 3D Model: Marguek42 Physics: Garamond247 Skins…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/1923-gec-chenard-walcker-3l-sport-s30/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-1923-gec-chenard-walcker-3l-sport-s30.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/1923-gec-chenard-walcker-3l-sport-s30/asw-1923-gec-chenard-walcker-3l-sport-s30.rar",
+          "size": 82636041,
+          "sha256": "9cb97cb8adcb62a996a9d85f552898c6c996b8b5f76c0a1b99b86f179fbb7e96"
+        }
+      ],
+      "size": 261598685,
+      "inside": [
+        "gec_lm23_chenard_walker_sport-3.4.3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "grand-prix-1998-sf2",
       "name": "Grand Prix 1998 SF2",
       "kind": "car",
