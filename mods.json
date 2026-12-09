@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lexus-rc-f-gt3-2019",
+      "name": "Lexus RC F GT3 2019",
+      "kind": "car",
+      "author": "Beyond",
+      "version": "1.6",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:16:38Z",
+      "line": "",
+      "description": "No numberplate Lexus has raced before, but most people still associate the Toyota luxury brand’s products more with country clubs and shopping malls than racetracks. So for 2017, Lexus enlisted Michigan-based 3GT Racing to put its cars up against the best the sports-car world…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-rc-f-gt3-2019/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-rc-f-gt3-2019.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-rc-f-gt3-2019/asw-lexus-rc-f-gt3-2019.7z",
+          "size": 40122763,
+          "sha256": "08476922d042e69c0abbb8c810f06a9a81545b61b653bdc75763e30dfaf61f79"
+        }
+      ],
+      "size": 176736901,
+      "inside": [
+        "Lexus_RFC_GT3_2019"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aston-martin-valkyrie-2023-trackday",
       "name": "Aston Martin Valkyrie 2023 Trackday",
       "kind": "car",
@@ -15384,32 +15411,6 @@
       "size": 143361961,
       "inside": [
         "vdm_ferropolis_2025"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "drift-only-course",
-      "name": "愛好家Drift-only course",
-      "kind": "track",
-      "author": "走り屋愛好家AC",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T23:10:26Z",
-      "line": "走り屋愛好家AC",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/drift-only-course/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-drift-only-course.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/drift-only-course/asw-drift-only-course.zip",
-          "size": 177952532,
-          "sha256": "53069c8b64b758663ad4407b848f935de1f669360dfcc1b105345d5b4569aa71"
-        }
-      ],
-      "size": 385976687,
-      "inside": [
-        "Made in Japan Drift Only"
       ],
       "needs_csp": true,
       "permission": "Yes",
