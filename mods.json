@@ -9631,6 +9631,33 @@
       "classified": 2
     },
     {
+      "id": "1996-toyota-mark-ii-jzx100-zenki-beater",
+      "name": "Toyota Mark II JZX100 1996 Zenki Beater",
+      "kind": "car",
+      "author": "Moonshine",
+      "version": "1.4.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:01:44Z",
+      "line": "",
+      "description": "Extra A - Hide Front Bumper Extra B - Hide Rear Bumper Extra C - All Daytime Running Lights",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/1996-toyota-mark-ii-jzx100-zenki-beater/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-1996-toyota-mark-ii-jzx100-zenki-beater.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/1996-toyota-mark-ii-jzx100-zenki-beater/asw-1996-toyota-mark-ii-jzx100-zenki-beater.7z",
+          "size": 98948061,
+          "sha256": "1f16f6c93eaf37364b3cc8531374cb1eb45fedbf038e3e64016614116ff83a5a"
+        }
+      ],
+      "size": 255664749,
+      "inside": [
+        "1996_Toyota_Mark_II_JZX1100_Zenki"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "wild-stallions-dodge-charger-rt-general-lee-zedit",
       "name": "Wild Stallions Dodge Charger R/T - General Lee zEdit",
       "kind": "car",
@@ -11003,6 +11030,32 @@
       "size": 42377061,
       "inside": [
         "rw_lower_otay_lake"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "centro-sperimentale-balocco",
+      "name": "Centro Sperimentale Balocco",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T05:00:10Z",
+      "line": "Created by Motorsimitaly",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/centro-sperimentale-balocco/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-centro-sperimentale-balocco.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/centro-sperimentale-balocco/asw-centro-sperimentale-balocco.zip",
+          "size": 473917609,
+          "sha256": "333780978e5576d9e269be617313965865948caa054fbaee66f103995dcf3fb0"
+        }
+      ],
+      "size": 473914561,
+      "inside": [
+        "centro_sperimentale_balocco"
       ],
       "needs_csp": true,
       "permission": "Yes",
