@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "maserati-mc12-hellspec",
+      "name": "Maserati MC12 Hellspec 😈",
+      "kind": "car",
+      "author": "D1ablO",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:42:13Z",
+      "line": "",
+      "description": "Maserati MC12 Hellspec 😈 -Base mods : Kunos -Physics ,tyres, Engine and drivetrain ,,adjustable final ratio :D1ablO -new textures or reworked -New 3d parts -Base driver :Joao Simoes -sound: FFF789 -Extra A: car audio -patreon.com/HellspecAssettocorsa",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/maserati-mc12-hellspec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-maserati-mc12-hellspec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/maserati-mc12-hellspec/asw-maserati-mc12-hellspec.7z",
+          "size": 59335564,
+          "sha256": "fb75cea6536610cb6b4bf2592435d3334c098ca866b7be4bbbe4973912c3005b"
+        }
+      ],
+      "size": 174355466,
+      "inside": [
+        "maserati_mc12_hellspec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-tracker-tc2000",
       "name": "Chevrolet Tracker TC2000",
       "kind": "car",
@@ -20913,32 +20940,6 @@
       "size": 483230286,
       "inside": [
         "B-track-II"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "tor-gokartowy-szczecin",
-      "name": "Tor Gokartowy Szczecin",
-      "kind": "track",
-      "author": "unknown",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T20:05:11Z",
-      "line": "track",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/tor-gokartowy-szczecin/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-tor-gokartowy-szczecin.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/tor-gokartowy-szczecin/asw-tor-gokartowy-szczecin.zip",
-          "size": 120480393,
-          "sha256": "8b98da7ae56e60460baedb5e64fc6bc530ab3c5d114092301ca8970b19407310"
-        }
-      ],
-      "size": 140227507,
-      "inside": [
-        "tor_gokartowy_szczecin"
       ],
       "needs_csp": true,
       "permission": "Yes",
