@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "xiaomi-su7-max-police-2024",
+      "name": "Xiaomi SU7 Max Police 2024",
+      "kind": "car",
+      "author": "SoybeanMilk, VR Driving AI Physics, 17693",
+      "version": "1.5.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:28:16Z",
+      "line": "",
+      "description": "v1.5.1 by ACTK Fix windows cast shadows Add COCKPIT_HR Add LODs Add main_geometry.vao-patch Original: SoybeanMilk/御坂17693 物理:玩车日志-SoybeanMilk 车壳:新世纪纯爱战士-御坂17693 车漆、刹车系统模型提供、后尾灯订正、车轮Mi等Dakar版本提供:Stewart Wu 轮胎字:HenTaiMu 警车涂装ExtraF开启警笛 VR Driving AI Physics EV Components Xiaomi…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/xiaomi-su7-max-police-2024/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-xiaomi-su7-max-police-2024.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/xiaomi-su7-max-police-2024/asw-xiaomi-su7-max-police-2024.7z",
+          "size": 66529575,
+          "sha256": "08cc7cf326989f33df26d30110de412073b422d6615ed5f8fd5e0b193201a577"
+        }
+      ],
+      "size": 266926880,
+      "inside": [
+        "bm_xiaomi_su7_max_Police_2024"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-gt-r-gt3-tr-2013",
       "name": "Nissan GT-R GT3 TR 2013",
       "kind": "car",
