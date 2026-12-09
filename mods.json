@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-turbo-s-abriolet-2020",
+      "name": "Porsche 911 Turbo S Сabriolet 2020",
+      "kind": "car",
+      "author": "TsTTR",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:07:34Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-turbo-s-abriolet-2020/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-turbo-s-abriolet-2020.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-turbo-s-abriolet-2020/asw-porsche-911-turbo-s-abriolet-2020.7z",
+          "size": 164026097,
+          "sha256": "38552fb469f10b6f17791f655e14d67d9f1d1269a22104a7b531df83843391f3"
+        }
+      ],
+      "size": 377215924,
+      "inside": [
+        "Porsche_911_Turbo_S_Cabriolet_2020"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ber-bog-pickup-3",
       "name": "Ber - Bog Pickup",
       "kind": "car",
