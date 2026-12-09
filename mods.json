@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-gt3-rs-992-4real-1",
+      "name": "Porsche 911 GT3 RS (992) 4REAL",
+      "kind": "car",
+      "author": "Stélian, 4REAL",
+      "version": "1.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:05:27Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add LODs *****4REAL vehicles are exclusively authorized for use on official 4REAL© servers. Any attempt to modify these vehicles or use it on other servers is strictly forbidden *** *****JOIN THE #1 REALISTIC TRAFFIC SERVERS ON…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-992-4real-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "ste_992_gt3rs_4real.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-992-4real-1/ste_992_gt3rs_4real.zip",
+          "size": 206470511,
+          "sha256": "aa013c6b1ce7e8b67102e728d50bc0b81e81936b03a7ea0d2239f9a521e44a9d"
+        }
+      ],
+      "size": 352936188,
+      "inside": [
+        "ste_992_gt3rs_4real"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-gt-r-liberty-walk-3",
       "name": "Nissan GT-R Liberty Walk",
       "kind": "car",
