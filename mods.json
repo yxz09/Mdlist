@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "shanghai-gp-sm",
+      "name": "Shanghai GP SM",
+      "kind": "track",
+      "author": "Junshen WU",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T06:14:23Z",
+      "line": "Shanghai International Circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/shanghai-gp-sm/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-shanghai-gp-sm.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/shanghai-gp-sm/asw-shanghai-gp-sm.rar",
+          "size": 331456972,
+          "sha256": "ec173572413fa71de271e2c20dc85f5fe6b65456a36fd0e24eb5a9821dfb117d"
+        }
+      ],
+      "size": 682333410,
+      "inside": [
+        "shanghai_v2_26"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "manfeild-back-track-drift",
       "name": "Manfeild Back-Track Drift",
       "kind": "track",
