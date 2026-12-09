@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-g65-amg",
+      "name": "Mercedes-Benz G65 AMG",
+      "kind": "car",
+      "author": "sameR",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:27:30Z",
+      "line": "",
+      "description": "Mercedes-Benz G65 W463 mod by sameR LOCKED BY NIXWARECODER & YRONATA https://t.me/samercorsa https://t.me/nix_ac https://t.me/yronataa BASE MODEL = TDU: Solar Crown FEAUTURES: -BAKED LIGHTS (CORONING) -BAKED ALL AROUND -PBR MATERIALS -GENUINE AMG AND DESIGNO MANUFAKTUR COLORS…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-g65-amg/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-g65-amg.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-g65-amg/asw-mercedes-benz-g65-amg.zip",
+          "size": 114951770,
+          "sha256": "96d064adea96b92a6bc22732850ba1c36ff10c7848411c519bb635fa8ea59f7d"
+        }
+      ],
+      "size": 252443931,
+      "inside": [
+        "samer_mercedesbenz_g65amg_td"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-2004-bar-006",
       "name": "BAR 006",
       "kind": "car",
