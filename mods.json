@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-f-stage3",
+      "name": "Pagani Zonda F Stage 3",
+      "kind": "car",
+      "author": "OS, G-FORCE488",
+      "version": "1.05",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:17:10Z",
+      "line": "",
+      "description": "Credit: 3D Convert and Animation: OS Ext Config and Car Paint: G-FORCE488, OS Car Physics: Kunos, G-FORCE488 Sound: GabelS300 Extra A = Front fog lights Extra B = Rear fog light Extra C = Marker lamps Extra D = Interior Lights Extra E = Left Door Anim Extra F = Right Door Anim…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-stage3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-f-stage3.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-stage3/asw-pagani-zonda-f-stage3.7z",
+          "size": 78641274,
+          "sha256": "a5209bdc0e6331d493c3e8e7683390b2f4100a1a907e0535ea13d9a0dffd0adb"
+        }
+      ],
+      "size": 346392595,
+      "inside": [
+        "os_pagani_zonda_f_stage3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-huracan-evo-1",
       "name": "Lamborghini Huracan EVO",
       "kind": "car",
