@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-f80-m3-competition-lci-4n-motorsports-hhrc-tuned-1",
+      "name": "BMW F80 M3 Competition LCI 4N Motorsports HHRC Tuned",
+      "kind": "car",
+      "author": "Hell.Hound.Racing.Clan_HHRC",
+      "version": "V1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:11:38Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs Add data to data.acd Base Model Original Credits: LCI | TGA x Navva INSTAGRAM: https://www.instagram.com/hell.hound.racing.clan_hhrc?igsh=dzczbzV6d3ZhMm05&utm_source=qr DISCORD: https://discord.gg/bte2HCzg…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-f80-m3-competition-lci-4n-motorsports-hhrc-tuned-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-f80-m3-competition-lci-4n-motorsports-hhrc-tuned-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-f80-m3-competition-lci-4n-motorsports-hhrc-tuned-1/asw-bmw-f80-m3-competition-lci-4n-motorsports-hhrc-tuned-1.zip",
+          "size": 421583962,
+          "sha256": "1551739a32777c930da1da91729de03404e636094d2485cf3f9f412cda6ece48"
+        }
+      ],
+      "size": 631102374,
+      "inside": [
+        "hhrc_f80_m3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-e90-supercharged-6mt-pre-lci-hhrc-tuned-1",
       "name": "BMW M3 E90 Supercharged 6MT Pre-LCI HHRC Tuned",
       "kind": "car",
