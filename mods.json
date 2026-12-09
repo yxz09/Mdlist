@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "2019-lamborghini-aventador-svj-gintani",
+      "name": "Lamborghini Aventador SVJ Gintani 2019",
+      "kind": "car",
+      "author": "Bhong",
+      "version": "V1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T14:03:49Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/2019-lamborghini-aventador-svj-gintani/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-2019-lamborghini-aventador-svj-gintani.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/2019-lamborghini-aventador-svj-gintani/asw-2019-lamborghini-aventador-svj-gintani.7z",
+          "size": 102130386,
+          "sha256": "7150027dbbfe7e6d25178b7e51f4dd5ec750993124c0661eaba8a52c1db67264"
+        }
+      ],
+      "size": 266115930,
+      "inside": [
+        "lamborghini_aventador_svj_gintani_2019"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-cls-63s-amg-4",
       "name": "Mercedes-Benz CLS 63S AMG",
       "kind": "car",
