@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-ae86-3",
+      "name": "Toyota AE86",
+      "kind": "car",
+      "author": "PIB",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:16:27Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add LODs Add data to data.acd AE86 Stripped interior Bride Seats SSR wheels 4age engine with ITB's Cusco Close Ratio Transmission & Final Gear",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-ae86-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "pib_ae86.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-ae86-3/pib_ae86.zip",
+          "size": 98740559,
+          "sha256": "08fbfb987929ce1d22aa43d7cbec38893df74cdb478973dc3433811307f7e57a"
+        }
+      ],
+      "size": 317955203,
+      "inside": [
+        "pib_ae86"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aston-martin-dbs-superleggera-2022-egcu-spec-1",
       "name": "Aston Martin DBS Superleggera 2022 | EGCU Spec",
       "kind": "car",
