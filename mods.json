@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-nsx-r-8",
+      "name": "Honda NSX-R",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:16:00Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-nsx-r-8/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-nsx-r-8.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-nsx-r-8/asw-honda-nsx-r-8.zip",
+          "size": 68835716,
+          "sha256": "603c3cdcc5804dd543c2a43b1cdbd8dd4103c75be63b9cf32c34b985fcdb03ae"
+        }
+      ],
+      "size": 174575446,
+      "inside": [
+        "honda_nsx_r"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-718-cayman-gt4-rs-4",
       "name": "Porsche 718 Cayman GT4 RS",
       "kind": "car",
