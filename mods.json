@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "yamamae",
+      "name": "Yamamae",
+      "kind": "track",
+      "author": "Beast",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:20:30Z",
+      "line": "",
+      "description": "This content belongs to beast patrons, have fun!\n\nhttps://www.patreon.com/beastyboost\n\nhttps://discord.gg/ehrAUnxVxp",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/yamamae/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-yamamae.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/yamamae/asw-yamamae.zip",
+          "size": 39081966,
+          "sha256": "4f65f93e7ca5daa4d4dd58b17a52234874102d47b41c10172e814bf8f3423fd6"
+        }
+      ],
+      "size": 47819506,
+      "inside": [
+        "bst_yamamae"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "snow-old-garage",
       "name": "Snow Old Garage",
       "kind": "track",
