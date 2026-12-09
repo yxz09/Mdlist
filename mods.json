@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fb-rf2-photoscape",
+      "name": "FB RF2 Photoscape",
+      "kind": "track",
+      "author": "FB Studio",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:10:40Z",
+      "line": "RF2 Photoscape",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-rf2-photoscape/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fb-rf2-photoscape.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-rf2-photoscape/asw-fb-rf2-photoscape.zip",
+          "size": 80259602,
+          "sha256": "4772b2843df7f1874d7b20e10d190d00da2906324b5d8c484342ffefce7ccacb"
+        }
+      ],
+      "size": 160162636,
+      "inside": [
+        "fb_rf2_photoscape"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fugging-gathering",
       "name": "Fugging Gathering",
       "kind": "track",
