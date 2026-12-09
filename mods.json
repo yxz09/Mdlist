@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-2018-mercedes-w09",
+      "name": "F1 2018 - Mercedes W09",
+      "kind": "car",
+      "author": "SPMod",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:30:40Z",
+      "line": "",
+      "description": "The Mercedes AMG F1 W09 EQ Power+ is a Mercedes-Benz Formula One racing car designed and developed under the direction of James Allison, Aldo Costa, Mark Ellis, John Owen, Loïc Serra, Mike Elliott, Jarrod Murphy and Eric Blandin to compete during the 2018 Formula One World…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2018-mercedes-w09/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2018-mercedes-w09.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2018-mercedes-w09/asw-f1-2018-mercedes-w09.rar",
+          "size": 59718847,
+          "sha256": "e0a5497d19539c0e81d3b6e1b50df940661090c7cb5d5f8925fdfb1de8f2a543"
+        }
+      ],
+      "size": 357406412,
+      "inside": [
+        "f1_2018_w09"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-r34-gt-r-rhd-terpilla",
       "name": "Nissan Skyline R34 GT-R RHD Terpilla",
       "kind": "car",
@@ -27958,33 +27985,6 @@
       "size": 336285054,
       "inside": [
         "Mercedes_AMG_GT_2020_Renntech"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "golf-7-r-egcu-spec",
-      "name": "Golf 7 R | EGCU Spec",
-      "kind": "car",
-      "author": "EGCU",
-      "version": "1.0.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:16:09Z",
-      "line": "",
-      "description": "v1.0.1 by ACTK (Decrypted) Fix tyres.ini (.lut broken) Add new LODs (all lights work) //==============================================// VOLKSWAGEN GOLF 7 R [2014-2019] //==============================================// BY: EGCU REQUIRED: CSP 0.2.6+ //--- POWERTRAIN & COMFORT…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/golf-7-r-egcu-spec/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-golf-7-r-egcu-spec.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/golf-7-r-egcu-spec/asw-golf-7-r-egcu-spec.zip",
-          "size": 107721286,
-          "sha256": "523b3c03bcec06b7386feed2bc2d29b2a6db64f6f46ff10bda9408d8bed04df2"
-        }
-      ],
-      "size": 271514380,
-      "inside": [
-        "golf_7_r_vw_egcu_spec"
       ],
       "needs_csp": true,
       "permission": "Yes",
