@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "ducati-panigale-v4-p-spec",
+      "name": "Ducati Panigale V4 | P Spec",
+      "kind": "car",
+      "author": "PxW",
+      "version": "0.99",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:05:13Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ducati-panigale-v4-p-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ducati-panigale-v4-p-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ducati-panigale-v4-p-spec/asw-ducati-panigale-v4-p-spec.7z",
+          "size": 40461870,
+          "sha256": "1c769612f4862f4e9804756bac3ccf1ef9bfdb64590da9d7f5a0d6d33641b2bc"
+        }
+      ],
+      "size": 51463552,
+      "inside": [
+        "pxw_sl_v4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "yamaha-yzf-r6-p-spec",
       "name": "Yamaha YZF-R6 | P Spec",
       "kind": "car",
@@ -18011,33 +18037,6 @@
       "size": 2495691761,
       "inside": [
         "furka"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "dczsandstorm",
-      "name": "DCZSandStorm",
-      "kind": "track",
-      "author": "DeadEndReece",
-      "version": "1.1a",
-      "added": "2026-12-08",
-      "published": "2026-12-08T19:51:53Z",
-      "line": "",
-      "description": "Made with love for the community!\n\nStay tuned for more, I attempted some extra stuff so i hope yall enjoy!!\n\nhttps://www.twitch.tv/deadendreece\nhttps://discord.com/invite/WDeb9fxuhq",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/dczsandstorm/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-dczsandstorm.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/dczsandstorm/asw-dczsandstorm.zip",
-          "size": 131174875,
-          "sha256": "87ddf6a6d1a237d2ff723ca1a3d05477751adb5cc090ffd853e661f75a84cbfe"
-        }
-      ],
-      "size": 236188709,
-      "inside": [
-        "dczsandstorm"
       ],
       "needs_csp": true,
       "permission": "Yes",
