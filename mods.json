@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-prelude-hev-2025-sayrx-specs",
+      "name": "Honda Prelude HEV 2025 | Sayrx Specs",
+      "kind": "car",
+      "author": "Sayrx Performance",
+      "version": "5.01",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:10:03Z",
+      "line": "",
+      "description": "The Honda Prelude HEV is a two-door sports liftback coupe that marks the nameplate's return with an electrified powertrain. ---Information--- + RainFX Support. + Mapping Inside/Out. + Refractive Headlights. + LODs for Low-End PC's. + Wipers Animation. + PBR Materials In/Out. +…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-prelude-hev-2025-sayrx-specs/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-prelude-hev-2025-sayrx-specs.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-prelude-hev-2025-sayrx-specs/asw-honda-prelude-hev-2025-sayrx-specs.rar",
+          "size": 131313281,
+          "sha256": "bae8052310d7140a6c7bad4a10434732bd8b3ddec1b28f8c8d0f6dbeb97c1fae"
+        }
+      ],
+      "size": 290803327,
+      "inside": [
+        "sayrx_honda_prelude_hev_2025"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "leyat-helica-1",
       "name": "Leyat Helica",
       "kind": "car",
