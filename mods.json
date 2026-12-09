@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-f-roadster",
+      "name": "Pagani Zonda F Roadster",
+      "kind": "car",
+      "author": "G-FORCE488, OS",
+      "version": "1.5.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:52:15Z",
+      "line": "",
+      "description": "v1.5.1 by ACTK Add COCKPIT_HR Add new LODs Credit: Roadster model from: Lajiao, GTA mod 3D Convert and Animation: OS Ext Config and Car Paint: G-FORCE488, OS Car Physics: Kunos, G-FORCE488, OS Sound: GabelS300 Driver Animation: Darth Angelo Special Thanks to: Ryu, LRAC-taKum1…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-roadster/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-f-roadster.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-roadster/asw-pagani-zonda-f-roadster.zip",
+          "size": 107590492,
+          "sha256": "cabacbd64a850a11cfdf8bdb93a6568de5e09f2c9ed7d269837f61d0a39da0b1"
+        }
+      ],
+      "size": 309156226,
+      "inside": [
+        "os_pagani_zonda_f_roadster"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "scg-003s-2017",
       "name": "SCG 003S 2017",
       "kind": "car",
