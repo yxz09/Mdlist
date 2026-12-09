@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lexus-rc-f-rocket-bunny-realistic",
+      "name": "Lexus RC F Rocket Bunny (Realistic)",
+      "kind": "car",
+      "author": "matvei",
+      "version": "Realistic",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:41:04Z",
+      "line": "",
+      "description": "A GOOD CAR, SUITED FOR RACING AND STREETS 1_extra_A (interior light/подцветка салона) 2_extra_B (music display/музыкальный дисплей) 3_extra_C (Put a spoiler/Поставить спойлер) 4_extra_D (hide numbers/скрыть номера) 5_extra_E (disk change/смена дисков) 6_extra_F…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-rc-f-rocket-bunny-realistic/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-rc-f-rocket-bunny-realistic.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-rc-f-rocket-bunny-realistic/asw-lexus-rc-f-rocket-bunny-realistic.zip",
+          "size": 78387475,
+          "sha256": "d2b4736b05deb2fc8d14b67a173403acc1b7af68c67b0209a3f9e9fbea6f946f"
+        }
+      ],
+      "size": 160918851,
+      "inside": [
+        "lexus_rc_f_rocket_bunny_kybic_Realistic"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pagani-zonda-by-mileson",
       "name": "Pagani Zonda by mileson",
       "kind": "car",
