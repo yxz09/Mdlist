@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "trieste-kart-raceway",
+      "name": "Trieste kart raceway",
+      "kind": "track",
+      "author": "Twinprojectz",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T04:39:18Z",
+      "line": "a kart racetrack where aboundened stuff was growing",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/trieste-kart-raceway/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-trieste-kart-raceway.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/trieste-kart-raceway/asw-trieste-kart-raceway.zip",
+          "size": 238657765,
+          "sha256": "dcd0cff7c8f786cd9773a80d32c21084e3168c6b46368cb52a83c8b7c46ea792"
+        }
+      ],
+      "size": 378297169,
+      "inside": [
+        "ac_kartrack"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "13",
       "name": "Uncle Grisha's Garage",
       "kind": "track",
