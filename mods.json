@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gr-yaris",
+      "name": "Toyota GR Yaris",
+      "kind": "car",
+      "author": "Stélian, OnVisu! Society",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:44:32Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add COCKPIT_HR Add LODs Add data to data.acd 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page : https://www.patreon.com/c/onvisu_society 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-yaris/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr-yaris.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-yaris/asw-toyota-gr-yaris.zip",
+          "size": 65166417,
+          "sha256": "dc5e049e890d6c2151e776f7b5b434b3ab17e5296c68e108213f8702e6466402"
+        }
+      ],
+      "size": 155054592,
+      "inside": [
+        "onvisu_yaris_gr"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-ps13-2",
       "name": "NISSAN SILVIA PS13",
       "kind": "car",
@@ -23555,33 +23582,6 @@
       "classified": 2
     },
     {
-      "id": "florianopolis-street-track",
-      "name": "Florianópolis Street Track",
-      "kind": "track",
-      "author": "nulla",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:42:15Z",
-      "line": "",
-      "description": "Florianópolis Street Circuit is a hybrid race track blending permanent sections with public streets, located right in the heart of Santa Catarina, Brazil. Set between the lush hills and the iconic Lagoa da Conceição area in Florianópolis, this demanding layout was specially…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/florianopolis-street-track/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-florianopolis-street-track.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/florianopolis-street-track/asw-florianopolis-street-track.zip",
-          "size": 238405073,
-          "sha256": "5c583e854111739bdf1f58665fcd15a41d6449c55c596d3eff50bcc3ec16cca6"
-        }
-      ],
-      "size": 516101113,
-      "inside": [
-        "nulla_florianopolis"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "ford-f100-56-2",
       "name": "Ford F100 ´56",
       "kind": "car",
@@ -25725,6 +25725,33 @@
       "size": 325788890,
       "inside": [
         "Ferrari_Daytona_SP3_RHD_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "lexus-is500-f-sport-1",
+      "name": "Lexus IS500 F Sport",
+      "kind": "car",
+      "author": "OnVisu! Society, Stélian",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:42:45Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add AO skins Add LODs Add data to data.acd Basemod - B_SK Original Works ( https://www.patreon.com/B_SK ) IS500 Conversion - Stélian ( OnVisu! Society Owner ) 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-is500-f-sport-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-is500-f-sport-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-is500-f-sport-1/asw-lexus-is500-f-sport-1.zip",
+          "size": 111291144,
+          "sha256": "80da698da678302a54e9e3bdf58371978edc34158320f059a24e5da81c4e7e81"
+        }
+      ],
+      "size": 256125509,
+      "inside": [
+        "onvisu_is500_fsport_21"
       ],
       "needs_csp": true,
       "permission": "Yes",
