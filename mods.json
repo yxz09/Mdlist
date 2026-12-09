@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mini-cooper-hellspec-swap-b16",
+      "name": "Mini Cooper Hell Spec (Swap B16)",
+      "kind": "car",
+      "author": "D1ablO",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:45:09Z",
+      "line": "",
+      "description": "Mini Cooper hellspec (swap B16)😈 -Base model : Unknow -Physics and tyres :D1ablO -Engine and drivetrain :D1ablO -new textures or improvements -new 3D parts D1ablO -Sound by :KCMIRO -gearbox adjustable -Steering wheel,rpm indicator ,Android Car ,etc...: D1ablO --Base driver…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mini-cooper-hellspec-swap-b16/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mini-cooper-hellspec-swap-b16.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mini-cooper-hellspec-swap-b16/asw-mini-cooper-hellspec-swap-b16.7z",
+          "size": 152105811,
+          "sha256": "bfa5daf677ed79c254492111f0308d8a75b65bb57a1ef2664b4306868a4acbdc"
+        }
+      ],
+      "size": 483501521,
+      "inside": [
+        "Mini_Cooper_hellspec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-s63-coupe-2018",
       "name": "Mercedes Benz S63 Coupe 2018",
       "kind": "car",
@@ -22660,6 +22687,33 @@
       "size": 1747340015,
       "inside": [
         "I5"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "edmonton-city-centre-airport",
+      "name": "Edmonton City Centre Airport",
+      "kind": "track",
+      "author": "FerrariFanatic9, SRW",
+      "version": ".3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:37:04Z",
+      "line": "",
+      "description": "The 2.256-mile, 13-turn circuit that incorporates a section of airport runway again will challenge drivers and provide lots of action for spectators. The 90-degree first turn is augmented by a pair of hairpins at the north and south ends of the course. There also are two long…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/edmonton-city-centre-airport/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-edmonton-city-centre-airport.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/edmonton-city-centre-airport/asw-edmonton-city-centre-airport.zip",
+          "size": 115774012,
+          "sha256": "c686ea89cebfbd0e3cc05339035c6d5f35dfe165c73d7f954197428472126384"
+        }
+      ],
+      "size": 238419719,
+      "inside": [
+        "EdmontonCityCentreAirport"
       ],
       "needs_csp": true,
       "permission": "Yes",
