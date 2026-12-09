@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "acura-nsx-lbwk-2017-carbon",
+      "name": "Acura NSX LBWK 2017 Carbon",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "5.0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:18:19Z",
+      "line": "Carbon LBWK Acura NSX",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/acura-nsx-lbwk-2017-carbon/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-acura-nsx-lbwk-2017-carbon.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/acura-nsx-lbwk-2017-carbon/asw-acura-nsx-lbwk-2017-carbon.7z",
+          "size": 67187075,
+          "sha256": "4ae82e104035f74fe180e25a45f218d636a6918b3181a2ba11adb5912c8dcd88"
+        }
+      ],
+      "size": 293339051,
+      "inside": [
+        "acura_nsx_lbwk_2017_full_Carbon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-e34-525i-5er",
       "name": "BMW E34 525i 5er",
       "kind": "car",
