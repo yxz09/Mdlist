@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "torino-lutteral-liebre",
+      "name": "Torino Lutteral (Liebre)",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:36:43Z",
+      "line": "",
+      "description": "Torino Lutteral TC (1968) El Torino Lutteral es una de las piezas más exóticas y revolucionarias de la era dorada del Turismo Carretera. Nacido en 1967 bajo la estructura del Team Lutteral Competición (creado por el visionario empresario Juan Carlos Lutteral), este auto…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/torino-lutteral-liebre/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-torino-lutteral-liebre.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/torino-lutteral-liebre/asw-torino-lutteral-liebre.rar",
+          "size": 40066677,
+          "sha256": "06ca929135abf3d8975dfbf6862cb24dd56c7f4af45df97d2dd59e67df9f6b20"
+        }
+      ],
+      "size": 133417576,
+      "inside": [
+        "Torino_Lutteral_69"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-ek4-vti-dohc",
       "name": "Honda Civic (EK4) VTi DOHC",
       "kind": "car",
@@ -20288,6 +20315,33 @@
       "classified": 2
     },
     {
+      "id": "provo-canyon-orem-to-charleston",
+      "name": "Provo Canyon - Orem to Charleston",
+      "kind": "track",
+      "author": "Assetto Corsa Track Workshop",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T11:05:18Z",
+      "line": "",
+      "description": "27.8 km of US-189 down Provo Canyon, Utah. Map data © OpenStreetMap contributors (ODbL).",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/provo-canyon-orem-to-charleston/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-provo-canyon-orem-to-charleston.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/provo-canyon-orem-to-charleston/asw-provo-canyon-orem-to-charleston.zip",
+          "size": 385559776,
+          "sha256": "003c71c8da81c1c272dc646f88e0934b36527b58a3052e0e2c6a7cbff91b883b"
+        }
+      ],
+      "size": 1108651190,
+      "inside": [
+        "provo_canyon_preconstruction_charleston_workshop"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "grilla-mar-del-plata-2026",
       "name": "Grilla | Mar del Plata 2026",
       "kind": "track",
@@ -22829,33 +22883,6 @@
       "size": 2571653573,
       "inside": [
         "gp_2000_m02"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "ferrari-daytona-sp3-rhd-2023",
-      "name": "Ferrari Daytona SP3 RHD 2023",
-      "kind": "car",
-      "author": "Bart",
-      "version": "1.4",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:43:41Z",
-      "line": "",
-      "description": "The Ferrari Daytona SP3 0–60 time clocks in at 2.85 seconds—and with the ability to go from 0 to 124 mph in 7.4 seconds flat, it’s safe to say that this model is truly exceptional. The Prancing Horse’s Icona Series combines classic Ferrari styling elements with the very latest…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-daytona-sp3-rhd-2023/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-ferrari-daytona-sp3-rhd-2023.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-daytona-sp3-rhd-2023/asw-ferrari-daytona-sp3-rhd-2023.7z",
-          "size": 149466916,
-          "sha256": "b9d07141e3ed5705561c4d8f8f0dd90bf598e85348a69c15a319fe5aa9742f68"
-        }
-      ],
-      "size": 325788890,
-      "inside": [
-        "Ferrari_Daytona_SP3_RHD_2023"
       ],
       "needs_csp": true,
       "permission": "Yes",
