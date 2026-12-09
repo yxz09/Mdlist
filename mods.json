@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "suzuki-rt63",
+      "name": "Suzuki RT63",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:42:59Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam La Suzuki RT63 Es una de las motos de competición de dos tiempos más icónicas y técnicamente avanzadas de su era, famosa por ganar el Campeonato Mundial de Motociclismo de 125cc en 1963 a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/suzuki-rt63/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-suzuki-rt63.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/suzuki-rt63/asw-suzuki-rt63.rar",
+          "size": 52352088,
+          "sha256": "80d1f04b5136b87d9224f644714add2551ad6d0b1592db54afb3ce137aa33928"
+        }
+      ],
+      "size": 280736459,
+      "inside": [
+        "Suzuki_RT63"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-ruf-evo2-cup",
       "name": "Porsche RUF EVO2 Cup",
       "kind": "car",
