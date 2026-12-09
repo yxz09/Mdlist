@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs-3-sedan-mlz",
+      "name": "Audi RS 3 Sedan | MLZ",
+      "kind": "car",
+      "author": "TakumiMLZ",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:05:49Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs-3-sedan-mlz/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs-3-sedan-mlz.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs-3-sedan-mlz/asw-audi-rs-3-sedan-mlz.7z",
+          "size": 103828021,
+          "sha256": "5f298d5512e372dba8188f218821570a9c8b17ea2e1c90a493a19a49cdd1bb80"
+        }
+      ],
+      "size": 183637260,
+      "inside": [
+        "audi_rs3_mlzz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-chevrolet-camaro-zl1",
       "name": "CHEVROLET CAMARO ZL1 DCGP 13",
       "kind": "car",
@@ -17902,32 +17928,6 @@
       "size": 284997774,
       "inside": [
         "nohesi_audi_r8_gt"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "mitsubishi-lancer-evolution-2015-wild-racing-team",
-      "name": "Mitsubishi Lancer Evolution 2015 Wild Racing Team",
-      "kind": "car",
-      "author": "WRT",
-      "version": "2.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:38:28Z",
-      "line": "Version 2.2",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution-2015-wild-racing-team/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-mitsubishi-lancer-evolution-2015-wild-racing-team.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution-2015-wild-racing-team/asw-mitsubishi-lancer-evolution-2015-wild-racing-team.7z",
-          "size": 57465288,
-          "sha256": "642790db131e6af0a24d70a38b2f93a4c3d9c1a9582874ff5583fb1e6ee5dc66"
-        }
-      ],
-      "size": 287742832,
-      "inside": [
-        "Mitsubishi_EVOX_2015"
       ],
       "needs_csp": true,
       "permission": "Yes",
