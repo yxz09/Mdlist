@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "zc-90s-nissan-silvia-s13",
+      "name": "Nissan Silvia S13 #ZC",
+      "kind": "car",
+      "author": "Winters, MUTINY",
+      "version": "2.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:02:23Z",
+      "line": "",
+      "description": "Nissan Silvia PS13 for MUTINY | Touge and Drifting community - https://discord.gg/hTvVF9TEGG We have Assetto Corsa servers! Custom Shader Patch 0.2.0+ Required! EXTRAS: - Windows and fog lights bound to extra buttons NOTES: - Set steering degrees (steer lock) to 1116° - Enable…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zc-90s-nissan-silvia-s13/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-zc-90s-nissan-silvia-s13.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zc-90s-nissan-silvia-s13/asw-zc-90s-nissan-silvia-s13.7z",
+          "size": 51534291,
+          "sha256": "a0d513c5273d8ebba23db25b14ac33dc21dbd45ddb4d463e0215058646191fdf"
+        }
+      ],
+      "size": 343314059,
+      "inside": [
+        "mutiny_zc_nissan_silvia_ps13"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "1996-toyota-mark-ii-jzx100-zenki-beater",
       "name": "Toyota Mark II JZX100 1996 Zenki Beater",
       "kind": "car",
