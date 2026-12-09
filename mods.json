@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "port-newark-nj-reverse-1",
+      "name": "Port Newark, NJ - Reverse",
+      "kind": "track",
+      "author": "Reboot Team",
+      "version": "1.1 various tweaks & fixes",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:35:08Z",
+      "line": "Dockland Street Circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/port-newark-nj-reverse-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-port-newark-nj-reverse-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/port-newark-nj-reverse-1/asw-port-newark-nj-reverse-1.7z",
+          "size": 149767988,
+          "sha256": "adac1770a377181202708e496b5a20ccb4e232529a3809bd234ccf7e3bbf5703"
+        }
+      ],
+      "size": 432775018,
+      "inside": [
+        "rt_port_newark"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "motopark-raceway",
       "name": "Motopark Raceway",
       "kind": "track",
