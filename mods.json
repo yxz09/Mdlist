@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-512bb-lm-gtx",
+      "name": "Ferrari 512BB LM GTX",
+      "kind": "car",
+      "author": "Legion",
+      "version": "20190916",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:55:45Z",
+      "line": "4.9l NA",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-512bb-lm-gtx/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-512bb-lm-gtx.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-512bb-lm-gtx/asw-ferrari-512bb-lm-gtx.zip",
+          "size": 54745650,
+          "sha256": "36c112674258b2ac6a82ea6f6b9f1c18b15189d05c246aa9c3f7486604f212ea"
+        }
+      ],
+      "size": 204408282,
+      "inside": [
+        "legion_ferrari_512bb_lm"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-ae86-levin-circuit-street",
       "name": "Toyota AE86 Levin Circuit Street",
       "kind": "car",
