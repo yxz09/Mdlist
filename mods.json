@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lando-noris-2025-mclaren-mcl39",
+      "name": "McLaren MCL39 Lando Norris",
+      "kind": "car",
+      "author": "Mercury",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:57:49Z",
+      "line": "",
+      "description": "The McLaren MCL39 is a Formula One car constructed by McLaren and designed under the direction of Rob Marshall to compete in the 2025 Formula One World Championship. It is being driven by Lando Norris, in their seventh and third seasons with the team respectively. The MCL39…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lando-noris-2025-mclaren-mcl39/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lando-noris-2025-mclaren-mcl39.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lando-noris-2025-mclaren-mcl39/asw-lando-noris-2025-mclaren-mcl39.7z",
+          "size": 222006825,
+          "sha256": "ae2ee18c5d4bf43eb94c3e34c698bb6d36c25c5450aba81a72e2807480fd5c95"
+        }
+      ],
+      "size": 1515883301,
+      "inside": [
+        "f1_mclaren_2025_lando_noris"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-charger-police-patrol-2019",
       "name": "Dodge Charger Police Patrol 2019",
       "kind": "car",
@@ -535,33 +562,6 @@
       "size": 482715705,
       "inside": [
         "nissan_ps13_street_sexy"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "nissan-silvia-ps13-1",
-      "name": "NISSAN SILVIA PS13",
-      "kind": "car",
-      "author": "PowerSlide",
-      "version": "1.0",
-      "added": "2026-12-09",
-      "published": "2026-12-09T21:43:01Z",
-      "line": "",
-      "description": "You can't hide the drivers! Model: slapav Edit Model: uyutnenko racing Physics: LXDS - Livery Design VQ37VHR Body: - Front Bumper \"Aero BodyKit\" - Skirts \" Aero BodyKit\" - Front Wings \"D-MAX TYPE 1\" - Rear Wings \"D-MAX TYPE 1\" - Rear Bumper \" Uras Type S\" - Rims \"SSR Agle…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-ps13-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-nissan-silvia-ps13-1.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-ps13-1/asw-nissan-silvia-ps13-1.zip",
-          "size": 203641959,
-          "sha256": "0c964aed17749b35aee494904f807635190d39845e650bc6aa47d7c754050b8e"
-        }
-      ],
-      "size": 482715490,
-      "inside": [
-        "nissan_ps13_street"
       ],
       "needs_csp": true,
       "permission": "Yes",
