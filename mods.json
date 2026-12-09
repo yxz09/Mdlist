@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "uds-s2-bmw-e30-rb28dett",
+      "name": "BMW E30 RB28DETT | UDS S2",
+      "kind": "car",
+      "author": "UPALACZE",
+      "version": "v.1.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:54:48Z",
+      "line": "",
+      "description": "BMW E30 in custom body kit with RB28DETT 2.8L Twin turbo inline-six engine !! THIS CAR REQUIRES 0.2.3 or lastest CSP VERSION !! Check 'Use extended physics' option in Drive menu before load the game. EXTRA A: Anti-Lag System Performance stats include 13% loss: 1 031 WHP @ 7 200…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/uds-s2-bmw-e30-rb28dett/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-uds-s2-bmw-e30-rb28dett.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/uds-s2-bmw-e30-rb28dett/asw-uds-s2-bmw-e30-rb28dett.7z",
+          "size": 50140246,
+          "sha256": "f771f7579c60a04382490deaae6bffff2ec86d8dbe750d1415c7f0b53513a026"
+        }
+      ],
+      "size": 132803936,
+      "inside": [
+        "uds_s2_bmw_e30"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-bmw-m4-f82",
       "name": "BMW M4 F82 DCGP 13",
       "kind": "car",
