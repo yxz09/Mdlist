@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-7-spirit-r-venom-x4c-v2",
+      "name": "Mazda RX-7 Spirit R Venom X4C V2",
+      "kind": "car",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:39:43Z",
+      "line": "",
+      "description": "The third-generation RX-7, first launched in 1991, has a particularly distinctive exterior design. Its lightweight, compact and high-output rotary engine enables the driver to feel superb driving pleasure. Epitomizing Mazda's spirit of sports car, the RX-7 has won popularity…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-r-venom-x4c-v2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-spirit-r-venom-x4c-v2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-r-venom-x4c-v2/asw-mazda-rx-7-spirit-r-venom-x4c-v2.rar",
+          "size": 37073473,
+          "sha256": "a78efacdc245c075e49bd67d0a119941fafdfc989c9b07aec6f66b7051759db2"
+        }
+      ],
+      "size": 111354590,
+      "inside": [
+        "ks_mazda_rx7_spirit_r_venom_x4c_v2"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "volkswagen-polo-gti-stage-4-600-hp",
       "name": "Volkswagen Polo GTI STAGE 4 | 600 HP",
       "kind": "car",
@@ -26670,33 +26697,6 @@
       "size": 808743264,
       "inside": [
         "gp_1998_a19"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "aston-martin-dbs-vantage",
-      "name": "Aston Martin DBS Vantage",
-      "kind": "car",
-      "author": "ChatGPT, manico",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:03:22Z",
-      "line": "",
-      "description": "The James Bond Edition DBS Vantage from Forza Horizon 4. The 3,995 cc twin-cam straight-six has three Weber 45 DCOE carburettors and 9.4:1 compression. The five-speed ZF manual drives the rear wheels through a 3.73:1 limited-slip axle. Advertised engine figures are 325 bhp at…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbs-vantage/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-aston-martin-dbs-vantage.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbs-vantage/asw-aston-martin-dbs-vantage.zip",
-          "size": 50353182,
-          "sha256": "8c72d95f1ba26f5802aacd311a88ff27acbdf7b1f3fda2aaa04a29e59f63b326"
-        }
-      ],
-      "size": 259045527,
-      "inside": [
-        "manico_aston_martin_dbs_vantage_69"
       ],
       "needs_csp": true,
       "permission": "Yes",
