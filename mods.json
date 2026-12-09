@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "orr-outback",
+      "name": "ORR Outback",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:23:22Z",
+      "line": "off road racing pack",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/orr-outback/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-orr-outback.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/orr-outback/asw-orr-outback.rar",
+          "size": 23147779,
+          "sha256": "61963381be6384f684144f29a0cc7032e192059998e2c025f5aff38ec649d98d"
+        }
+      ],
+      "size": 32578400,
+      "inside": [
+        "orr_outback"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "1-hexa-led-garage",
       "name": "Hexa LED Garage",
       "kind": "track",
