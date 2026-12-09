@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-cr93",
+      "name": "Honda CR93 Benly",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:46:42Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Honda CR93 (1962-1963) La CR93 fue la moto de carreras de 125 cc que Honda puso a la venta para pilotos privados, una evolución de la Benly Super Sport CB92 construida con la misma calidad…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-cr93/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-cr93.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-cr93/asw-honda-cr93.rar",
+          "size": 71910101,
+          "sha256": "b5d1a55f4c4014141fffbef1f2bc0ff38e6d3e7ee1b8ac66612870c87e994ff6"
+        }
+      ],
+      "size": 210742835,
+      "inside": [
+        "Honda_CR93"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "zanella-rk-125-cc",
       "name": "Zanella RK 125 cc",
       "kind": "car",
