@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "plymouth-satellite-sebring-383-torqueflite-1971-5",
+      "name": "Plymouth Satellite Sebring 383 TorqueFlite 1971",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:04:51Z",
+      "line": "",
+      "description": "1971 Plymouth Satellite Sebring two-door hardtop (RH23) with the optional 383 cu in V8 four-barrel, the Satellite's top engine: 300 hp at 4800 rpm and 410 lb-ft at 3400 (SAE gross); three-speed TorqueFlite A727 (2.45/1.45/1.00, modelled without a torque converter), 2.76 axle…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/plymouth-satellite-sebring-383-torqueflite-1971-5/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-plymouth-satellite-sebring-383-torqueflite-1971-5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/plymouth-satellite-sebring-383-torqueflite-1971-5/asw-plymouth-satellite-sebring-383-torqueflite-1971-5.zip",
+          "size": 49266217,
+          "sha256": "5c07cf7f45cac76cad70f00ced49c1e10c56e05466b898112805b5774e5d43dc"
+        }
+      ],
+      "size": 82082298,
+      "inside": [
+        "plymouth_satellite_sebring_1971"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s14-5",
       "name": "Nissan Silvia S14",
       "kind": "car",
