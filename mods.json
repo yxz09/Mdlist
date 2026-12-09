@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-gt3-mlz",
+      "name": "Porsche 911 GT3 | MLZ",
+      "kind": "car",
+      "author": "TakumiMLZ",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T14:11:49Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-mlz/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-gt3-mlz.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-mlz/asw-porsche-911-gt3-mlz.7z",
+          "size": 93761093,
+          "sha256": "ffd68c87acc55d6aa9ca7576747c3d8772896f7c34686275b3f08f64bb9e6f94"
+        }
+      ],
+      "size": 171501190,
+      "inside": [
+        "porscha_gt3_mlz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "alfa-romeo-75-turbo-evoluzione-imsa-group-a",
       "name": "Alfa Romeo 75 Turbo Evoluzione IMSA (Group A)",
       "kind": "car",
