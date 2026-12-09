@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lexus-copa-top-race-2025",
+      "name": "Lexus Copa Top Race 2025",
+      "kind": "car",
+      "author": "RR, IDM Studio",
+      "version": "1.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:16:23Z",
+      "line": "",
+      "description": "Toyota \"Lexus\" Copa Top Race 2025 Chasis Tubular Motor Monomarca V6 3.5L Caja de 6 velocidades Aleron trasero regulable Splitter delantero Fondo plano parcial con difusor trasero IDM STUDIO®",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-copa-top-race-2025/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-copa-top-race-2025.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-copa-top-race-2025/asw-lexus-copa-top-race-2025.zip",
+          "size": 210711106,
+          "sha256": "11a81573d817e5685fcccd70f81600dcc5576658ca8305043992be774f1a83ad"
+        }
+      ],
+      "size": 704829610,
+      "inside": [
+        "idm_tr_v6_lexus"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fiat-tipo-copa-top-race-2025",
       "name": "Fiat Tipo Copa Top Race 2025",
       "kind": "car",
