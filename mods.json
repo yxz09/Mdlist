@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "x2b-s15-ps-duce-kiira",
+      "name": "Nissan Silvia S15 X2B Ps duce Kiira",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:22:03Z",
+      "line": "",
+      "description": "base old uyutneko s15 ⡏⠉⠉⠉⠉⠉⠉⠋⠉⠉⠉⠉⠉⠉⠋⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠙⠉⠉⠉⠹ ⡇⢸⣿⡟⠛⢿⣷⠀⢸⣿⡟⠛⢿⣷⡄⢸⣿⡇⠀⢸⣿⡇⢸⣿⡇⠀⢸⣿⡇⠀ ⡇⢸⣿⣧⣤⣾⠿⠀⢸⣿⣇⣀⣸⡿⠃⢸⣿⡇⠀⢸⣿⡇⢸⣿⣇⣀⣸⣿⡇⠀ ⡇⢸⣿⡏⠉⢹⣿⡆⢸⣿⡟⠛⢻⣷⡄⢸⣿⡇⠀⢸⣿⡇⢸⣿⡏⠉⢹⣿⡇⠀ ⡇⢸⣿⣧⣤⣼⡿⠃⢸⣿⡇⠀⢸⣿⡇⠸⣿⣧⣤⣼⡿⠁⢸⣿⡇⠀⢸⣿⡇⠀ ⣇⣀⣀⣀⣀⣀⣀⣄⣀⣀⣀⣀⣀⣀⣀⣠⣀⡈⠉⣁⣀⣄⣀⣀⣀⣠⣀⣀⣀⣰ ⣇⣿⠘⣿⣿⣿⡿⡿⣟⣟⢟⢟⢝⠵⡝⣿⡿⢂⣼⣿⣷⣌⠩⡫⡻⣝⠹⢿⣿⣷ ⡆⣿⣆⠱⣝⡵⣝⢅⠙⣿⢕⢕⢕⢕⢝⣥⢒⠅⣿⣿⣿⡿⣳⣌⠪⡪⣡⢑⢝⣇…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/x2b-s15-ps-duce-kiira/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-x2b-s15-ps-duce-kiira.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/x2b-s15-ps-duce-kiira/asw-x2b-s15-ps-duce-kiira.rar",
+          "size": 209894959,
+          "sha256": "5092f60067b1436a6dd3d5831b7548a36d3072f2edce66fb8327c1f7edb671eb"
+        }
+      ],
+      "size": 870176296,
+      "inside": [
+        "X2B_S15 Ps duce Kiira"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dtdw-flanker-f-300",
       "name": "Flanker F 300",
       "kind": "car",
