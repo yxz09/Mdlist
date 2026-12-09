@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bristol-motor-speedway-dirt-1",
+      "name": "Bristol Motor Speedway (Dirt)",
+      "kind": "track",
+      "author": "13x",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:08:08Z",
+      "line": "Bristol Motor Speedway (Dirt)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bristol-motor-speedway-dirt-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-bristol-motor-speedway-dirt-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bristol-motor-speedway-dirt-1/asw-bristol-motor-speedway-dirt-1.zip",
+          "size": 53335032,
+          "sha256": "7dc52f2578428c9b40609a567f5cfeb074506b28cfb0fed3bf5e50ce9150e3d4"
+        }
+      ],
+      "size": 134626096,
+      "inside": [
+        "aa_bristol_dirt"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nnts-atsumaru-sportsland-free",
       "name": "Atsumaru Sportsland Free NNTS",
       "kind": "track",
