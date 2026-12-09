@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-v8-pickup-1932-3",
+      "name": "Ford V8 Pickup 1932",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.4",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:48:36Z",
+      "line": "",
+      "description": "1932 Ford V8 closed-cab pickup: the Model B pickup body (82-B steel-top cab, type 78 box) on the 106 in V8 commercial chassis. 221 cu in flathead V8, 5.5:1, Detroit Lubricator downdraft, 65 bhp at 3400 rpm and about 130 lb-ft; three-speed (2.82/1.60/1.00) on a 4.11 axle…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-v8-pickup-1932-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-v8-pickup-1932-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-v8-pickup-1932-3/asw-ford-v8-pickup-1932-3.zip",
+          "size": 101755374,
+          "sha256": "dd2d66c27fc53d579148fb4806e60aef88300cf1c37ed91a1a3a0617e92e0f0f"
+        }
+      ],
+      "size": 216352698,
+      "inside": [
+        "ford_v8_pickup_1932"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-535d-xdrive-mrndes",
       "name": "BMW 535D XDrive | MRNDES",
       "kind": "car",
