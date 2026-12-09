@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "colors-street-legal-nissan-180sx-zenki-bn-sports",
+      "name": "Colors' Street-Legal Nissan 180SX Zenki BN-Sports",
+      "kind": "car",
+      "author": "@edf_colors",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:52:26Z",
+      "line": "",
+      "description": "INSTAGRAM: @edf_colors MOD SHOP FOR CARS AND 3D PARTS: https://vosan.co/user/Colors%20Mod%20Workshop TEAM: @eskukodrift ----------------------------------------------------------------------------------------- Intended to emulate the kind of street legal machines available in…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/colors-street-legal-nissan-180sx-zenki-bn-sports/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-colors-street-legal-nissan-180sx-zenki-bn-sports.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/colors-street-legal-nissan-180sx-zenki-bn-sports/asw-colors-street-legal-nissan-180sx-zenki-bn-sports.7z",
+          "size": 50396521,
+          "sha256": "44be037eef97a8623b4b1d7c56a7228dbbd3bb1ece18d528e0378cda691c9ed2"
+        }
+      ],
+      "size": 85981519,
+      "inside": [
+        "csl_nissan_180sx"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "colors-street-legal-nissan-onevia-origin-agressive-line",
       "name": "Colors' Street-Legal Nissan Onevia Origin Agressive-Line",
       "kind": "car",
@@ -10670,32 +10697,6 @@
       "size": 146965093,
       "inside": [
         "sjt_lan_evo_v_boss"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "nissan-skyline-gt-r33-v-spec",
-      "name": "Nissan Skyline GT-R33 V-Spec",
-      "kind": "car",
-      "author": "rxnd",
-      "version": "1.2",
-      "added": "2026-12-09",
-      "published": "2026-12-09T11:45:09Z",
-      "line": "",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r33-v-spec/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-nissan-skyline-gt-r33-v-spec.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r33-v-spec/asw-nissan-skyline-gt-r33-v-spec.zip",
-          "size": 80545979,
-          "sha256": "5b585b3f23acdf79d436813b3e851f20a77b26f9ed2b8b40fe846d43f77b1206"
-        }
-      ],
-      "size": 185016923,
-      "inside": [
-        "nissan_r33_gtr_vspec"
       ],
       "needs_csp": true,
       "permission": "Yes",
