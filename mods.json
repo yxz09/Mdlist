@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cgm-ambient-showroom",
+      "name": "Ambient Showroom CGM",
+      "kind": "track",
+      "author": "Cotton",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T03:23:43Z",
+      "line": "",
+      "description": "Ambient Showroom Photo Map\n\nOriginal Model: https://sketchfab.com/3d-models/virtual-reality-meta-room-2022-3ds-max-corona-65c9eb97d7de47fe9d475d76f02d6b26",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cgm-ambient-showroom/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-cgm-ambient-showroom.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cgm-ambient-showroom/asw-cgm-ambient-showroom.rar",
+          "size": 562718106,
+          "sha256": "b5525ac4c8f13a86cabe4eb22966e78cacc5a5f3f010ccd71b84e81110a2529e"
+        }
+      ],
+      "size": 1708106089,
+      "inside": [
+        "CGM_AmbientShowroom"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "noly-garage",
       "name": "Noly Garage",
       "kind": "track",
