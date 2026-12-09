@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "opel-astra-gsi-16v-gra",
+      "name": "Opel Astra GSi 16v Gr.A",
+      "kind": "car",
+      "author": "Kronos Simracing",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:58:33Z",
+      "line": "",
+      "description": "--------------------------------------------------------------------------------------------------------------------------------------------------- La distribución de cualquiera de los contenidos realizados por Kronos Simracing está estrictamente prohibida y penalizada. No está…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/opel-astra-gsi-16v-gra/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-opel-astra-gsi-16v-gra.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/opel-astra-gsi-16v-gra/asw-opel-astra-gsi-16v-gra.rar",
+          "size": 51799039,
+          "sha256": "23cd2180a8a2fabc8fce5b68ab0f02bf40c6711051598c5f2c3c1de30bbd68fd"
+        }
+      ],
+      "size": 115055606,
+      "inside": [
+        "rfc_opel_astra_gsi_gra"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "stock-car-cup-2026-camaro-rc",
       "name": "Chevrolet Camaro RC Stock Car Cup 2026",
       "kind": "car",
@@ -12985,32 +13012,6 @@
       "size": 216231758,
       "inside": [
         "Vulk Graffiti Alley"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "alva-delivery-bay",
-      "name": "Alva Delivery Bay",
-      "kind": "track",
-      "author": "Danzy",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T22:35:38Z",
-      "line": "first Photo Showroom test.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/alva-delivery-bay/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-alva-delivery-bay.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/alva-delivery-bay/asw-alva-delivery-bay.zip",
-          "size": 104366061,
-          "sha256": "a88335a8922ffc474d23fa2edcb11395ccaf0cd69ea8f08369e3d83720c1b7cf"
-        }
-      ],
-      "size": 129591193,
-      "inside": [
-        "danzy_alva"
       ],
       "needs_csp": true,
       "permission": "Yes",
