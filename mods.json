@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-carrera-rs-901-1",
+      "name": "Porsche 911 Carrera RS (901)",
+      "kind": "car",
+      "author": "KP",
+      "version": "1.2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:32:47Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK Add new LODs (all lights work) Add main_geometry.vao-patch The first Porsche 911 to carry the RS badge was the 911 Carrera RS 2.7, released in 1973. The \"RS\" stood for Rennsport, meaning racing sport in German. Developed to meet FIA Group 4 homologation…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-carrera-rs-901-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-carrera-rs-901-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-carrera-rs-901-1/asw-porsche-911-carrera-rs-901-1.zip",
+          "size": 85726360,
+          "sha256": "98b7e5cf59450bc53e4e25512ca4b4cd8f44c9b44616dcb4c495548053b552ca"
+        }
+      ],
+      "size": 248901616,
+      "inside": [
+        "kp_porsche_911_carrera_rs_901"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-s2000-spoon-super-taikyu-2001-1",
       "name": "Honda S2000 SPOON Super Taikyu 2001",
       "kind": "car",
