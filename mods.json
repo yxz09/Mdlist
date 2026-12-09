@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-supercars-gen3-2026",
+      "name": "Toyota Supra Supercars Gen3 2026",
+      "kind": "car",
+      "author": "AK RACING",
+      "version": "v1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:00:44Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add LODs Gen3 V8 Supercar AK Racing 2026 BASE MODEL --- Mogra - Model edited by R15KY PHYSICS --- McEwen DASH -- Brayden Moore SOUND MOD --- Matthias Falzon SKIN PACK --- Hoodlum, SlyFox, Zeath FLAMES --- Nathan Hughes Shifter, Doors & Wiper…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-supercars-gen3-2026/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-supercars-gen3-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-supercars-gen3-2026/asw-toyota-supra-supercars-gen3-2026.zip",
+          "size": 154120545,
+          "sha256": "55f45f6bb925a16e23d4c58c8569d2d76ae5b564459406abc80b7b97a4fa4635"
+        }
+      ],
+      "size": 1640110727,
+      "inside": [
+        "supercars_gen3_supra_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-mustang-supercars-gen3-2026",
       "name": "Ford Mustang Supercars Gen3 2026",
       "kind": "car",
