@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "tobeka-1",
+      "name": "Tobeka",
+      "kind": "track",
+      "author": "Frasie, C10R",
+      "version": "1.9",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:52:24Z",
+      "line": "Tobeka Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tobeka-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-tobeka-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tobeka-1/asw-tobeka-1.rar",
+          "size": 92444652,
+          "sha256": "9043b8ccd9fe24fd4c96890fdc430e374ad0ec4b5dcfdad96f0da917359eba0c"
+        }
+      ],
+      "size": 226860821,
+      "inside": [
+        "fra_tobeka"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ginza",
       "name": "Ginza",
       "kind": "track",
