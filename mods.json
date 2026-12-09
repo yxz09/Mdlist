@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "arch-parking-1",
+      "name": "Arch Parking 1",
+      "kind": "track",
+      "author": "SF90",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:04:38Z",
+      "line": "Arch Parking by SF90#5431",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/arch-parking-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-arch-parking-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/arch-parking-1/asw-arch-parking-1.rar",
+          "size": 95141270,
+          "sha256": "3af9c22696a82908300ae5eeaedcba87dd56e384eeb1222e95f44ab0084f02d2"
+        }
+      ],
+      "size": 98894150,
+      "inside": [
+        "sf90_parking_1_public"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "abbey-of-san-galgano",
       "name": "Abbey of San Galgano",
       "kind": "track",
