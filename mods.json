@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s14-bn-sports-type-4-onvisu-society",
+      "name": "Nissan Silvia S14 BN Sports Type 4 | OnVisu! Society",
+      "kind": "car",
+      "author": "Stélian, OnVisu! Society",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:46:11Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Fix tyres.ini (.lut missing) Update COCKPIT_HR Add AO skins Add LODs Add ksWindscreen GT7 CONVERSION 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page : https://www.patreon.com/c/onvisu_society 𝙊𝙣𝙑𝙞𝙨𝙪!…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-bn-sports-type-4-onvisu-society/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s14-bn-sports-type-4-onvisu-society.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-bn-sports-type-4-onvisu-society/asw-nissan-silvia-s14-bn-sports-type-4-onvisu-society.zip",
+          "size": 156509006,
+          "sha256": "40ec07819b70c88e56ba5846a11d556144c0522e899d9ef9d4060c539ad2f824"
+        }
+      ],
+      "size": 854696447,
+      "inside": [
+        "onvisu_s14_bnsports_type4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-nissan-180sx",
       "name": "NISSAN 180sx DCGP 13",
       "kind": "car",
