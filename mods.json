@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-cayenne-gts-4real",
+      "name": "Porsche Cayenne GTS 4REAL",
+      "kind": "car",
+      "author": "Stélian, 4REAL",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:47:17Z",
+      "line": "",
+      "description": "Mod commandé par Cobra212 pour 4Real Mod comissionned by Cobra212 for 4Real *****4REAL vehicles are exclusively authorized for use on official 4REAL© servers. Any attempt to modify these vehicles or use it on other servers is strictly forbidden *** *****JOIN THE #1 REALISTIC…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-cayenne-gts-4real/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-cayenne-gts-4real.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-cayenne-gts-4real/asw-porsche-cayenne-gts-4real.zip",
+          "size": 280511797,
+          "sha256": "aa4ad84eecb30b165a0588decae6cde31e536a314f078e32b0cf5fb9f9952fa7"
+        }
+      ],
+      "size": 293897667,
+      "inside": [
+        "ste_cayenne_gts_4real"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-urus-se-4real",
       "name": "Lamborghini Urus SE 4REAL",
       "kind": "car",
