@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "yamaha-yzf-r6-p-spec",
+      "name": "Yamaha YZF-R6 | P Spec",
+      "kind": "car",
+      "author": "PxW",
+      "version": "0.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:04:50Z",
+      "line": "Very Much A Beta.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/yamaha-yzf-r6-p-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-yamaha-yzf-r6-p-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/yamaha-yzf-r6-p-spec/asw-yamaha-yzf-r6-p-spec.7z",
+          "size": 52085562,
+          "sha256": "61f2f8df6fc3f008f07491ff6456f6612ff076dd293ac16a8c4a399e09f1acbb"
+        }
+      ],
+      "size": 71744458,
+      "inside": [
+        "pxw_r6"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m340i-g20-pre-lci-4real",
       "name": "BMW M340i (G20) Pre-LCI 4REAL",
       "kind": "car",
@@ -17985,6 +18011,33 @@
       "size": 2495691761,
       "inside": [
         "furka"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "dczsandstorm",
+      "name": "DCZSandStorm",
+      "kind": "track",
+      "author": "DeadEndReece",
+      "version": "1.1a",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:51:53Z",
+      "line": "",
+      "description": "Made with love for the community!\n\nStay tuned for more, I attempted some extra stuff so i hope yall enjoy!!\n\nhttps://www.twitch.tv/deadendreece\nhttps://discord.com/invite/WDeb9fxuhq",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dczsandstorm/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dczsandstorm.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dczsandstorm/asw-dczsandstorm.zip",
+          "size": 131174875,
+          "sha256": "87ddf6a6d1a237d2ff723ca1a3d05477751adb5cc090ffd853e661f75a84cbfe"
+        }
+      ],
+      "size": 236188709,
+      "inside": [
+        "dczsandstorm"
       ],
       "needs_csp": true,
       "permission": "Yes",
