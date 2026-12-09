@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-competition-m3-g80-2023",
+      "name": "BMW M3 Competition M3 G80 2023",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:54:45Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-competition-m3-g80-2023/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-competition-m3-g80-2023.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-competition-m3-g80-2023/asw-bmw-m3-competition-m3-g80-2023.7z",
+          "size": 138362149,
+          "sha256": "9de22c6a82475d1db0a76b0c24b031e048505624791eee30fcca5a37c5b4a475"
+        }
+      ],
+      "size": 951493371,
+      "inside": [
+        "BMW_M3_Competition_G80_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "jaguar-xfr-4",
       "name": "Jaguar XFR",
       "kind": "car",
