@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gt-r-32-spec",
+      "name": "Nissan Skyline GT-R 32 Spec",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:43:01Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r-32-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gt-r-32-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r-32-spec/asw-nissan-skyline-gt-r-32-spec.zip",
+          "size": 58827794,
+          "sha256": "02d605b45fa3528bba8a7f236573a8308787a117034b8ffea9dd7787a7028a53"
+        }
+      ],
+      "size": 144911254,
+      "inside": [
+        "nissan_skyline_gtr_r32_nismo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lexus-lfa-spyder-2011-cab",
       "name": "Lexus LFA Spyder 2011 Cab",
       "kind": "car",
