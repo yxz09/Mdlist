@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fernando-alonso-2003-f1-renault",
+      "name": "Fernando Alonso 2003 F1 Renault",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:37:29Z",
+      "line": "Fernando Alonso 2003 F1 Renault.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fernando-alonso-2003-f1-renault/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-fernando-alonso-2003-f1-renault.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fernando-alonso-2003-f1-renault/asw-fernando-alonso-2003-f1-renault.7z",
+          "size": 45887721,
+          "sha256": "44faceaab08607d756fc6c4f9d31076c27a7e148ee04a8e59d3a6d52f95458af"
+        }
+      ],
+      "size": 139737557,
+      "inside": [
+        "2003_Fernando_Alonso_Renault_F1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-camaro-z28-1971",
       "name": "Chevrolet Camaro Z28 1971",
       "kind": "car",
@@ -29554,38 +29580,6 @@
       "classified": 2
     },
     {
-      "id": "techspeed-rental-v1-13hp",
-      "name": "Techspeed Rental v1 13hp",
-      "kind": "car",
-      "author": "Unknown",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:34:49Z",
-      "line": "",
-      "description": "Techspeed Rental v1 13hp (Honda GX390, 13hp), as run at Velopark. Built from photos of the real ones; physics adapted from the GoKart 0.5c mod and Honda data.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/techspeed-rental-v1-13hp/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-pack-techspeed-rental-v2-11hp.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/techspeed-rental-v1-13hp/asw-pack-techspeed-rental-v2-11hp.7z",
-          "size": 54113317,
-          "sha256": "17691b8ac78323ea0067766328aa2da14767fbce23f427ba5ebcc82c0ccba33c"
-        }
-      ],
-      "size": 306437556,
-      "inside": [
-        "techspeed_rental_11hp",
-        "techspeed_rental_13hp",
-        "techspeed_rental_9hp",
-        "techspeed_rental_v1_11hp",
-        "techspeed_rental_v1_13hp",
-        "techspeed_rental_v1_9hp"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "ferrari-f12-2025-drift-beast",
       "name": "Ferrari F12 2025 Drift Beast",
       "kind": "car",
@@ -29688,6 +29682,33 @@
         "ga_vgt_hyundai_n_2025"
       ],
       "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "honda-civic-sir-ii-dohc-fog-lights",
+      "name": "Honda Civic SiR-II DOHC FOG LIGHTS",
+      "kind": "car",
+      "author": "evadelsol",
+      "version": "REV29",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:32:21Z",
+      "line": "",
+      "description": "Backed by Yokai Features: Extra A - Interior dome lights Extra B - Fold rear seats Credits: Plates - RiZe/C13/Drifty Joe Physics - Raptor Jeezus Base model - GT7 Sound - JakubP Lua - Yokai Newest CSP recommended",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-sir-ii-dohc-fog-lights/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-sir-ii-dohc-fog-lights.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-sir-ii-dohc-fog-lights/asw-honda-civic-sir-ii-dohc-fog-lights.rar",
+          "size": 134198246,
+          "sha256": "f4432d2441a938a17266bfc8dc126319357a44489bcddc570faa6b27bff31ef6"
+        }
+      ],
+      "size": 630763361,
+      "inside": [
+        "honda_eg6_SIR_DOHC_1994 FOG LIGHTS"
+      ],
+      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
