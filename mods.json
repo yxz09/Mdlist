@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-g99-mansory-2024-sayrx-specs-2",
+      "name": "BMW M5 G99 Mansory 2024 | Sayrx Specs",
+      "kind": "car",
+      "author": "Sayrx Performance",
+      "version": "5.08",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:33:40Z",
+      "line": "",
+      "description": "The BMW M5 Touring (G99) is the third-generation high-performance sports estate built by BMW M GmbH in Dingolfing, Germany. ---Information--- + RainFX Support. + Mapping Inside/Out. + Refractive Headlights. + LODs for Low-End PC's. + Wipers Animation. + PBR Materials In/Out. +…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-g99-mansory-2024-sayrx-specs-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-g99-mansory-2024-sayrx-specs-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-g99-mansory-2024-sayrx-specs-2/asw-bmw-m5-g99-mansory-2024-sayrx-specs-2.zip",
+          "size": 211840260,
+          "sha256": "c48ed3d77b0c8869b95b2ab02292ed1171bb70825f099ecf62f2798a3d3ad293"
+        }
+      ],
+      "size": 748678421,
+      "inside": [
+        "sayrx_bmw_m5_g99_mansory"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rsq3-sportback-2021-mlgz-1",
       "name": "Audi RSQ3 Sportback 2021 | MLGZ",
       "kind": "car",
