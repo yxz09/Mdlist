@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-amg-gt4-2019",
+      "name": "Mercedes AMG GT4 2019",
+      "kind": "car",
+      "author": "League Racing Studios",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:58:59Z",
+      "line": "",
+      "description": "The Mercedes-AMG GT4 is powered by an AMG 4.0 litre V8 biturbo engine that stands out for long intervals and performance reserves. An optimised cooling concept complements the proven technology from the production model. The digital heart is a competition ECU to ensure an…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-gt4-2019/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-amg-gt4-2019.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-gt4-2019/asw-mercedes-amg-gt4-2019.zip",
+          "size": 143481529,
+          "sha256": "3086a587f3f3cb3795a7fcb899804325887eb13236bccd79fd4e37451f0b3751"
+        }
+      ],
+      "size": 366737405,
+      "inside": [
+        "mercedes_amg_gt4_2019"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-a90-gt4-2019",
       "name": "Toyota Supra A90 GT4 2019",
       "kind": "car",
