@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "aiopods-nissan-laurel-c33",
+      "name": "Nissan Laurel C33 - AiO.Pods",
+      "kind": "car",
+      "author": "Podcast Primate",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:12:16Z",
+      "line": "",
+      "description": "Truly All In One Car 5 Physics and Multiple Tire Choices In Setup Menu. Run any Car w/ Any Physics You Want! - VDC - Gravy Garage - Deathwish Garage - Arch - Pod's Mods Engine Tune Options - 300whp - 500whp - 1000whp Original Mod: World Drift Tour_MOD By IamRog1",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aiopods-nissan-laurel-c33/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aiopods-nissan-laurel-c33.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aiopods-nissan-laurel-c33/asw-aiopods-nissan-laurel-c33.7z",
+          "size": 60861100,
+          "sha256": "d732457c7d443e32600fcf2d1bc1fb7aec6a6e1a73dd621453a8c603b1d05503"
+        }
+      ],
+      "size": 199977140,
+      "inside": [
+        "+AiO.Pods+Nissan Laurel C33"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aiopods-mazda-rx7",
       "name": "Mazda RX7 - AiO.Pods",
       "kind": "car",
@@ -9598,33 +9625,6 @@
       "size": 343314059,
       "inside": [
         "mutiny_zc_nissan_silvia_ps13"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "1996-toyota-mark-ii-jzx100-zenki-beater",
-      "name": "Toyota Mark II JZX100 1996 Zenki Beater",
-      "kind": "car",
-      "author": "Moonshine",
-      "version": "1.4.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T08:01:44Z",
-      "line": "",
-      "description": "Extra A - Hide Front Bumper Extra B - Hide Rear Bumper Extra C - All Daytime Running Lights",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/1996-toyota-mark-ii-jzx100-zenki-beater/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-1996-toyota-mark-ii-jzx100-zenki-beater.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/1996-toyota-mark-ii-jzx100-zenki-beater/asw-1996-toyota-mark-ii-jzx100-zenki-beater.7z",
-          "size": 98948061,
-          "sha256": "1f16f6c93eaf37364b3cc8531374cb1eb45fedbf038e3e64016614116ff83a5a"
-        }
-      ],
-      "size": 255664749,
-      "inside": [
-        "1996_Toyota_Mark_II_JZX1100_Zenki"
       ],
       "needs_csp": true,
       "permission": "Yes",
