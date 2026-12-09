@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-type-r-2007-fn2-dohc",
+      "name": "Honda Civic Type-R 2007 (FN2) DOHC",
+      "kind": "car",
+      "author": "evadelsol",
+      "version": "REV7a",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:41:40Z",
+      "line": "",
+      "description": "v1.1 by ACTK Add news LODs Add data to data.acd The European and international market Civic Type R is offered only as a three-door hatchback and uses a different chassis and internal layout (notably tank placement below the driver's seat), which will serve as the base for the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-2007-fn2-dohc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-type-r-2007-fn2-dohc.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-2007-fn2-dohc/asw-honda-civic-type-r-2007-fn2-dohc.rar",
+          "size": 129905561,
+          "sha256": "5a7f2f076d5429e6546f01a3d53a9725ac5c49694587bb6ecca97585f2d0d7dc"
+        }
+      ],
+      "size": 563059945,
+      "inside": [
+        "honda_civic_fn2_DOHC"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "renault-sport-clio-v6-phase-ii-5",
       "name": "Renault Sport Clio V6 Phase II",
       "kind": "car",
