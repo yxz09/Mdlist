@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-mx-5-time-attack-2001",
+      "name": "Mazda MX-5 Time Attack 2001",
+      "kind": "car",
+      "author": "PIB",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:02:23Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs Add data to data.acd Mazda MX-5 2001 Time Attack spec: TA Aero Kit Advan A052 tires Advan RGD2 Wheels Big Turbo setup Garage Vary + GTE bodykit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-mx-5-time-attack-2001/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-mx-5-time-attack-2001.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-mx-5-time-attack-2001/asw-mazda-mx-5-time-attack-2001.zip",
+          "size": 82482004,
+          "sha256": "6e6624792e0683eddb38366d2ed779b71c81aad3a284c975e056eba844053c62"
+        }
+      ],
+      "size": 152492497,
+      "inside": [
+        "pib_mx5_nb_track"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "moto-guzzi-v8-1",
       "name": "Moto Guzzi V8",
       "kind": "car",
