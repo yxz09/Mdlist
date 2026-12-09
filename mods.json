@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-718-gt4-clubsport-mr-2019",
+      "name": "Porsche 718 GT4 Clubsport MR 2019",
+      "kind": "car",
+      "author": "League Racing Studios",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:22:54Z",
+      "line": "",
+      "description": "Three years after the premiere of the first Cayman GT4 Clubsport, Porsche unveils its successor: The 718 Cayman GT4 Clubsport represents a consequent further development of the successful model from Weissach. In developing the new 718 Cayman GT4 Clubsport, the focus was put not…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-718-gt4-clubsport-mr-2019/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-718-gt4-clubsport-mr-2019.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-718-gt4-clubsport-mr-2019/asw-porsche-718-gt4-clubsport-mr-2019.zip",
+          "size": 94064491,
+          "sha256": "f6c371e34835dee184c5015ff6e5cb1c6f9858f9646ebdb41492dc078638c9a7"
+        }
+      ],
+      "size": 313218407,
+      "inside": [
+        "porsche_718_cayman_gt4_mr_2019"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lewis-hamilton-2023-f1-mercedes",
       "name": "Lewis Hamilton 2023 F1 Mercedes",
       "kind": "car",
