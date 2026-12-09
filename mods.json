@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-nismo-r37-concept",
+      "name": "Nissan Skyline Nismo R37 Concept",
+      "kind": "car",
+      "author": "AcM",
+      "version": "2.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:12:04Z",
+      "line": "Features: Extra A - Daylights Extra B - Fog Lights Extra C - Rear Fog Lights .",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-nismo-r37-concept/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-nismo-r37-concept.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-nismo-r37-concept/asw-nissan-skyline-nismo-r37-concept.7z",
+          "size": 63377386,
+          "sha256": "1165b197a8144eb9c5c6c380350fd7c5206c2af9ec1e92a251d75d1fb6ae956d"
+        }
+      ],
+      "size": 194752200,
+      "inside": [
+        "Nissan_GTR_R37_Nismo_Concept"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "grand-prix-2000-fw22",
       "name": "Grand Prix 2000 FW22",
       "kind": "car",
