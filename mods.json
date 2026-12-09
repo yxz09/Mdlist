@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m340i-sedan-635-racing-g20",
+      "name": "BMW M340i Sedan 635 Racing (G20)",
+      "kind": "car",
+      "author": "Ceky 635 Racing",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:13:12Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add new LODs 2023 BMW M340i and M340i xDrive Sedans A spirited sports sedan with stunning style, pulse-racing performance, and the perfected engineering of BMW M. The 3.0-liter M TwinPower Turbo inline 6-cylinder engine is enhanced with 48V mild…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340i-sedan-635-racing-g20/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m340i-sedan-635-racing-g20.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340i-sedan-635-racing-g20/asw-bmw-m340i-sedan-635-racing-g20.zip",
+          "size": 184455875,
+          "sha256": "bc1f6589efa3d7bf49bf7f07f5b43de7f5d1480ef90350aee5a65295e571376f"
+        }
+      ],
+      "size": 696333307,
+      "inside": [
+        "cky_bmw_m340i_635racing"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mclaren-650s-2014",
       "name": "McLaren 650s 2014",
       "kind": "car",
@@ -16813,6 +16840,32 @@
       "size": 24341523,
       "inside": [
         "arm_sagano_gt4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "fb-rf2-photoscape",
+      "name": "FB RF2 Photoscape",
+      "kind": "track",
+      "author": "FB Studio",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:10:40Z",
+      "line": "RF2 Photoscape",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-rf2-photoscape/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fb-rf2-photoscape.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-rf2-photoscape/asw-fb-rf2-photoscape.zip",
+          "size": 80259602,
+          "sha256": "4772b2843df7f1874d7b20e10d190d00da2906324b5d8c484342ffefce7ccacb"
+        }
+      ],
+      "size": 160162636,
+      "inside": [
+        "fb_rf2_photoscape"
       ],
       "needs_csp": true,
       "permission": "Yes",
