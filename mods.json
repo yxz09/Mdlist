@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-250-tr-v8-1962",
+      "name": "Ferrari 250 TR V8 1962",
+      "kind": "car",
+      "author": "Legion",
+      "version": "20230910",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:08:38Z",
+      "line": "",
+      "description": "Between 1962 and 1972, serial number 0718TR had a Chev' V8 installed for racing in America. Update by FrustratedUse: - Added LODs (Didn't have it so i just added it cause it was needed)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-250-tr-v8-1962/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-250-tr-v8-1962.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-250-tr-v8-1962/asw-ferrari-250-tr-v8-1962.rar",
+          "size": 33165778,
+          "sha256": "c827a95177e4157463b38b0bd987c5c1bcdee4b93b225c05f7871839926570f5"
+        }
+      ],
+      "size": 71125089,
+      "inside": [
+        "ferrari_250_testarossa_v8"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-cs-g87-1",
       "name": "BMW M2 CS (G87)",
       "kind": "car",
@@ -7302,6 +7329,33 @@
       "size": 207579925,
       "inside": [
         "2021_Mazda_RTP24P"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "pagani-zonda-f-roadster",
+      "name": "Pagani Zonda F Roadster",
+      "kind": "car",
+      "author": "G-FORCE488, OS",
+      "version": "1.5.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:52:15Z",
+      "line": "",
+      "description": "v1.5.1 by ACTK Add COCKPIT_HR Add new LODs Credit: Roadster model from: Lajiao, GTA mod 3D Convert and Animation: OS Ext Config and Car Paint: G-FORCE488, OS Car Physics: Kunos, G-FORCE488, OS Sound: GabelS300 Driver Animation: Darth Angelo Special Thanks to: Ryu, LRAC-taKum1…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-roadster/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-f-roadster.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-roadster/asw-pagani-zonda-f-roadster.zip",
+          "size": 107590492,
+          "sha256": "cabacbd64a850a11cfdf8bdb93a6568de5e09f2c9ed7d269837f61d0a39da0b1"
+        }
+      ],
+      "size": 309156226,
+      "inside": [
+        "os_pagani_zonda_f_roadster"
       ],
       "needs_csp": true,
       "permission": "Yes",
