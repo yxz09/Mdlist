@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dakar-2025-ss3",
+      "name": "Dakar 2025 SS3",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T04:05:03Z",
+      "line": "rallyworld pack, track creado por rallyworld",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dakar-2025-ss3/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dakar-2025-ss3.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dakar-2025-ss3/asw-dakar-2025-ss3.rar",
+          "size": 270321334,
+          "sha256": "07ab3a25cceb521994556688646bfe0968c9e238f318347b0eac63023b6c737b"
+        }
+      ],
+      "size": 722424079,
+      "inside": [
+        "rw_dakar25_ss3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "desaf-o-ruta-40-argentina-ss2",
       "name": "Desafio Ruta 40 Argentina SS2",
       "kind": "track",
