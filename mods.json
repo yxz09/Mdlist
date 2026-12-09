@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-nivus-suv-tc2000",
+      "name": "Volkswagen nivus suv TC2000",
+      "kind": "car",
+      "author": "IDM",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:08:32Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Fix tyres.ini (.lut missing) Fix aero LUT Update dds to BC3/DXT5 Add COCKPIT_HR Add new LODs La vw nivus es un SUV fabricado por vw y comercializado bajo la marca vw. Actualmente se produce en Brasil y Argentina para el mercado latinoamericano y en…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-nivus-suv-tc2000/screenshot.jpg",
+      "files": [
+        {
+          "name": "idm_nivus_suv.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-nivus-suv-tc2000/idm_nivus_suv.zip",
+          "size": 142547216,
+          "sha256": "ff1526fafa55b0d671ef2e0986ae697a04ed3d36490e96a3bcb83025f176ff11"
+        }
+      ],
+      "size": 393007723,
+      "inside": [
+        "idm_nivus_suv"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-tracker-suv-tc2000",
       "name": "Chevrolet tracker suv TC2000",
       "kind": "car",
