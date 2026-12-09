@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-s63-2018-coupe",
+      "name": "Mercedes Benz S63 2018 Coupe Tuned",
+      "kind": "car",
+      "author": "Frisk",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:38:50Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-s63-2018-coupe/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-s63-2018-coupe.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-s63-2018-coupe/asw-mercedes-benz-s63-2018-coupe.7z",
+          "size": 109896432,
+          "sha256": "b1d8277babc0a3c978bdd29ea48dfdb9608c7bd1b7862d836564b785993795f6"
+        }
+      ],
+      "size": 484869862,
+      "inside": [
+        "Mercedes_Benz_S63_Coupe_2018_Tuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-i8-2014-blaze",
       "name": "BMW i8 2014 Blaze",
       "kind": "car",
