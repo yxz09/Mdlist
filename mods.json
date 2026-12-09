@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ika-estanciera-1",
+      "name": "IKA Estanciera",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:19:18Z",
+      "line": "",
+      "description": "IKA Estanciera (1957–1970) La Estanciera es un vehículo utilitario rural que se convirtió en sinónimo de robustez, campo y familia en Argentina. Fue fabricada por Industrias Kaiser Argentina (IKA) a partir de 1957. Basada en el diseño del Willys Jeep Station Wagon…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ika-estanciera-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "0489cf4fe15c458bb2c545a2f83451d9.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ika-estanciera-1/0489cf4fe15c458bb2c545a2f83451d9.rar",
+          "size": 62479019,
+          "sha256": "d4d665f8cfa4aecdbc41a2f89427dc773589dda9f240da3455339623ee09d16d"
+        }
+      ],
+      "size": 109789596,
+      "inside": [
+        "IKA_Estanciera_65"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "baufer-chevrolet-1",
       "name": "Baufer - Chevrolet",
       "kind": "car",
