@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "miller-91",
+      "name": "Miller 91",
+      "kind": "car",
+      "author": "Velo",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:10:34Z",
+      "line": "",
+      "description": "All front wheel drive cars built today can trace their roots to this car. Henry Miller has been called \"America's most important designer and builder of racing cars\". This is one of two front wheel drive Miller 91s that competed in the 1929 Indy 500. Sponsored by Packard Cable…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/miller-91/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-miller-91.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/miller-91/asw-miller-91.zip",
+          "size": 181804223,
+          "sha256": "3b3a55d3f3601bfc852c90ce8ad03d27c3a45c3f730f290cd01b0076fd306de7"
+        }
+      ],
+      "size": 388770598,
+      "inside": [
+        "miller_91"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-200sx-s15",
       "name": "Nissan 200SX s15",
       "kind": "car",
