@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nnts-shokuji-free",
+      "name": "nnts shokuji free",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:37:39Z",
+      "line": "another crazy idea by @nnts @naokinakamuratechniquestudyy",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nnts-shokuji-free/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nnts_shokuji_free.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nnts-shokuji-free/asw-nnts_shokuji_free.rar",
+          "size": 59298559,
+          "sha256": "82c8569e66eba64208ee6907b3d7389d3efe9112be0b8aac5ddebba80d72cc42"
+        }
+      ],
+      "size": 146400398,
+      "inside": [
+        "nnts_shokuji_free"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "turkiye",
       "name": "Turkiye",
       "kind": "track",
