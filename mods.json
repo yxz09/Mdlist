@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-urus-se-4real",
+      "name": "Lamborghini Urus SE 4REAL",
+      "kind": "car",
+      "author": "Stélian, 4REAL",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:44:37Z",
+      "line": "",
+      "description": "Mod Comissioned by Cobra212 for 4REAL© Mod commandé par Cobra212 pour 4REAL© *****4REAL vehicles are exclusively authorized for use on official 4REAL© servers. Any attempt to modify these vehicles or use it on other servers is strictly forbidden *** *****JOIN THE #1 REALISTIC…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-urus-se-4real/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-urus-se-4real.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-urus-se-4real/asw-lamborghini-urus-se-4real.zip",
+          "size": 214866388,
+          "sha256": "33aca87b7aeace777b909ebf5182f9872a4fc5d77f71ff7d5cfe33faac11664c"
+        }
+      ],
+      "size": 1006142926,
+      "inside": [
+        "ste_urus_se_4real"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mitsubishi-lancer-evolution-ii",
       "name": "Mitsubishi Lancer Evolution II",
       "kind": "car",
