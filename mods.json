@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-488-gt3-2020",
+      "name": "Ferrari 488 GT3 2020",
+      "kind": "car",
+      "author": "MaveR",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:14:43Z",
+      "line": "",
+      "description": "The new 488 GT3 Evo 2020 is the result of Ferrari’s desire to further refine certain aspects of one of the most successful cars in the marque’s history. This has been achieved using innovative concepts derived from its track experience and feedback from the teams competing with…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-488-gt3-2020/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-488-gt3-2020.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-488-gt3-2020/asw-ferrari-488-gt3-2020.7z",
+          "size": 91196434,
+          "sha256": "802a410456d2d5af3cb688867d0552e40086522a5497aba32d4da037e19e8621"
+        }
+      ],
+      "size": 512438262,
+      "inside": [
+        "ferrari_488_gt3_2020"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-legends-car-1934",
       "name": "Ford Legends Car 1934",
       "kind": "car",
