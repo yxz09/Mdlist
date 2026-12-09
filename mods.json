@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-f10-5",
+      "name": "BMW M5 F10",
+      "kind": "car",
+      "author": "Fazani",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:45:29Z",
+      "line": "",
+      "description": "В сотрудничестве с сервером CIS и Fazani Желательно использовать CSP 0.2.0 не выше иначе ломается на приборке отображение передач! EXTRA_A (Numpad 7) = Запуск Двигателя EXTRA_B (Numpad 8) = Люк EXTRA_C (Numpad 9) = Свет в салоне EXTRA_D (Numpad 4) = Задние противотаманные фары…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f10-5/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-f10-5.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f10-5/asw-bmw-m5-f10-5.rar",
+          "size": 121743783,
+          "sha256": "d161b391042d4534145e63b3aed35a041181dce3c68d9cc5f5da1629bccdc7ad"
+        }
+      ],
+      "size": 533337649,
+      "inside": [
+        "delic_bmw_m5_f10"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-e36-318i-itb",
       "name": "BMW E36 318i ITB",
       "kind": "car",
