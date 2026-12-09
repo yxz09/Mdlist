@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "legazpi-gabiria-2004",
+      "name": "Legazpi - Gabiria 2004",
+      "kind": "track",
+      "author": "SuperStage",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T06:22:48Z",
+      "line": "Rallysprint Gabiria: a fast, twisty rally stage in the Spanish Basque Country",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/legazpi-gabiria-2004/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-legazpi-gabiria-2004.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/legazpi-gabiria-2004/asw-legazpi-gabiria-2004.zip",
+          "size": 467073487,
+          "sha256": "87c17f3421e535bd03d82ee062be5a78ec9793e639cf7dbbc33d33202b4eab35"
+        }
+      ],
+      "size": 1036023506,
+      "inside": [
+        "ss_gabiria"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ef26-nurburgring",
       "name": "eF26 Nurburgring",
       "kind": "track",
