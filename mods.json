@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "2021-mazda-rt24-p",
+      "name": "Mazda RT24-P",
+      "kind": "car",
+      "author": "Claire",
+      "version": "1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:52:58Z",
+      "line": "",
+      "description": "The Mazda RT24-P, also known as the Mazda Road to 24 – Prototype, is a Daytona Prototype International (DPi) racing car built to the 2017 IMSA DPi regulations.[2] The car is designed and built by Mazda Motorsports in collaboration with Multimatic Motorsports, and is based on…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/2021-mazda-rt24-p/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-2021-mazda-rt24-p.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/2021-mazda-rt24-p/asw-2021-mazda-rt24-p.7z",
+          "size": 44865761,
+          "sha256": "95f89d4eec321ecfd84022c069f0c3d30c0fb9e133ae781d6b06bbec71be6d2f"
+        }
+      ],
+      "size": 207579925,
+      "inside": [
+        "2021_Mazda_RTP24P"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pagani-zonda-f-roadster",
       "name": "Pagani Zonda F Roadster",
       "kind": "car",
