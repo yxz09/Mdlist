@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-master-deluxe-coupe-1937-4",
+      "name": "Chevrolet Master DeLuxe Coupe 1937",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.4",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:06:20Z",
+      "line": "",
+      "description": "1937 Chevrolet Master DeLuxe Business Coupe (series GA): 216.5 cu in overhead-valve \"Blue Flame\" six, 85 bhp at 3200 rpm and 170 lb-ft at 900-2000, 3-speed Syncro-Mesh floor shift, 4.22 axle, Knee-Action front suspension, four-wheel hydraulic drums, 6.00-16 tyres on body-colour…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-master-deluxe-coupe-1937-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-master-deluxe-coupe-1937-4.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-master-deluxe-coupe-1937-4/asw-chevrolet-master-deluxe-coupe-1937-4.zip",
+          "size": 24631748,
+          "sha256": "04fa4cc5dbd6f8a3ccae5da7c42de5bfde26f08247846e116c41fbb5705033a3"
+        }
+      ],
+      "size": 37565699,
+      "inside": [
+        "chevrolet_master_deluxe_1937"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "oldsmobile-cutlass-supreme-holiday-sedan-1971-4",
       "name": "Oldsmobile Cutlass Supreme Holiday Sedan 1971",
       "kind": "car",
