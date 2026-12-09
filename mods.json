@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-f80-7",
+      "name": "BMW M3 F80",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.6",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:39:54Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-f80-7/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-f80-7.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-f80-7/asw-bmw-m3-f80-7.zip",
+          "size": 262972587,
+          "sha256": "73e44a5835e44c4fa657feb56c3444fa50a46a44e309ef7065fd13f525852afc"
+        }
+      ],
+      "size": 758126173,
+      "inside": [
+        "bmw_m3_f80"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-991-9972-gt2-2-rs-1",
       "name": "Porsche 991 (997.2) GT2 2 RS",
       "kind": "car",
@@ -19527,6 +19553,32 @@
       "size": 110784153,
       "inside": [
         "Cupecita_Chevrolet_Tarducci"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "cupecita-chevrolet-de-malnatti-1",
+      "name": "Cupecita Chevrolet de Malnatti",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:35:05Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cupecita-chevrolet-de-malnatti-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cupecita-chevrolet-de-malnatti-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cupecita-chevrolet-de-malnatti-1/asw-cupecita-chevrolet-de-malnatti-1.rar",
+          "size": 41234727,
+          "sha256": "67e2bdaf75ce913ef0562bc14808c03881b7a0c1768b2a97f037a6adfda4b505"
+        }
+      ],
+      "size": 76608534,
+      "inside": [
+        "Cupecita_Chevrolet_Malnatti"
       ],
       "needs_csp": false,
       "permission": "Yes",
