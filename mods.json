@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-gtr-2021-xgt",
+      "name": "Nissan GTR 2021 XGT",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "v1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:45:00Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-gtr-2021-xgt/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-gtr-2021-xgt.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-gtr-2021-xgt/asw-nissan-gtr-2021-xgt.7z",
+          "size": 43844965,
+          "sha256": "e563405a7420323d21b1e9daa95c19e39fe05745ef4baf24753a61978fb004c1"
+        }
+      ],
+      "size": 179132860,
+      "inside": [
+        "Nissan_GTR_2021_XGT"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sf-90",
       "name": "Ferrari SF-90 - 𝖈𝖔𝖘𝖜𝖔𝖗𝖙𝖍",
       "kind": "car",
@@ -11640,33 +11666,6 @@
       "size": 1715009941,
       "inside": [
         "F1_2004_BAR_006"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "f1-2004-jordan-ej14",
-      "name": "Jordan EJ14 - F1 2004",
-      "kind": "car",
-      "author": "The Race Project",
-      "version": "6.0",
-      "added": "2026-12-09",
-      "published": "2026-12-09T12:23:07Z",
-      "line": "",
-      "description": "The Jordan EJ14 was used in the 2004 F1 season and was a major update of the uncompetitive EJ13. It featured a revised chassis, new aero package, and a Ford-badged Cosworth engine. The team reverted to a single keel layout, but limited budget meant minimal testing. As a result…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-jordan-ej14/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-f1-2004-jordan-ej14.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-jordan-ej14/asw-f1-2004-jordan-ej14.7z",
-          "size": 410242145,
-          "sha256": "6a9a0503d4174f3bcef4bf4c64023c6c7b7d2e1bdcf85f5c1629c1faa9dea719"
-        }
-      ],
-      "size": 1683167452,
-      "inside": [
-        "F1_2004_Jordan_EJ14"
       ],
       "needs_csp": true,
       "permission": "Yes",
