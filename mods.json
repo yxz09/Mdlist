@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-amg-a45s-egcu-spec",
+      "name": "Mercedes-Benz AMG A45s | EGCU Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "5.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:23:27Z",
+      "line": "",
+      "description": "Mercedes-Benz AMG A45 S 2024 | EGCU Spec – Detailed Feature Report Aerodynamic Bodykit 🛠️ AMG-exclusive aerodynamic package crafted for the A45 S, featuring an aggressive Panamericana grille, enlarged front air intakes, sculpted side skirts, and a performance rear diffuser with…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-amg-a45s-egcu-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-amg-a45s-egcu-spec.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-amg-a45s-egcu-spec/asw-mercedes-benz-amg-a45s-egcu-spec.rar",
+          "size": 101563583,
+          "sha256": "728ece54c48a736dfd53db926d3ae7a7b2c09ec1a543e3953a47538f3eba2b0f"
+        }
+      ],
+      "size": 336206861,
+      "inside": [
+        "mercedes_benz_a45s_2024_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-ram-trx-1500-2021",
       "name": "Dodge RAM TRX 1500 2021",
       "kind": "car",
