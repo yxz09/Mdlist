@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "donatini-mb8-1",
+      "name": "Donatini MB8",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:21:05Z",
+      "line": "",
+      "description": "Donatini MB8: El Octociclo con Corazón V8 El Donatini MB8 es una de las piezas más audaces de la ingeniería artesanal argentina. Creado por Pedro Donatini, este prototipo no solo rompió moldes por su estética, sino por una configuración mecánica y de rodaje que parece salida de…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/donatini-mb8-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-donatini-mb8-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/donatini-mb8-1/asw-donatini-mb8-1.rar",
+          "size": 57708228,
+          "sha256": "51d0f4e6c26c955a531d45539568a01e3c30638c91098a4343d41dc65ce585b1"
+        }
+      ],
+      "size": 99364953,
+      "inside": [
+        "Donatini_MB8"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-3100-57-4",
       "name": "Chevrolet 3100 ´57",
       "kind": "car",
