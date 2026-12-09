@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s15-vertex-lang-1",
+      "name": "Nissan Silvia S15 Vertex Lang",
+      "kind": "car",
+      "author": "wing21",
+      "version": "v1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:38:13Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add LODs Add data to data.acd Credits: Base model - Gran Turismo 7 Base mod/converter - jugee8 Sound - DW S15 Physics - Dingo",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-vertex-lang-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s15-vertex-lang-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-vertex-lang-1/asw-nissan-silvia-s15-vertex-lang-1.zip",
+          "size": 120541749,
+          "sha256": "b96aab794d01c7e17adc888604e7308d927a05ebd087c21ab9545996a1cd82c1"
+        }
+      ],
+      "size": 453600712,
+      "inside": [
+        "w21_nissan_s15_vertex_lang"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pagani-zonda-uno",
       "name": "Pagani Zonda Uno",
       "kind": "car",
