@@ -31,33 +31,6 @@
       "classified": 2
     },
     {
-      "id": "drift-unity-x-cpd-jaguar-f-type-raman-kandratsenka",
-      "name": "Jaguar F-TYPE - Raman Kandratsenka | DRIFT UNITY x CPD",
-      "kind": "car",
-      "author": "Unknown",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T10:08:33Z",
-      "line": "",
-      "description": "| Drift Unity CPD Car Pack V2 - PRO 800hp | DRIVER : RAMAN KANDRATSENKA ------- Credits ------- Base model : Flores Bruno 3d : Revinrynaou Livery : Baxdoxdubs Extras : DR ------- Unity Socials ------- https://discord.gg/nZJK4uh www.instagram.com/drift.unity…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/drift-unity-x-cpd-jaguar-f-type-raman-kandratsenka/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-drift-unity-x-cpd-jaguar-f-type-raman-kandratsenka.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/drift-unity-x-cpd-jaguar-f-type-raman-kandratsenka/asw-drift-unity-x-cpd-jaguar-f-type-raman-kandratsenka.7z",
-          "size": 52824975,
-          "sha256": "4e1161c712d6f859cc01e7db575ea55acecf2cc414fc47fdb2fc93d9aad977d7"
-        }
-      ],
-      "size": 183475094,
-      "inside": [
-        "driftunity_cpd_jaguar_f_type"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "nissan-silvia-s14-origin-labo-onvius-society",
       "name": "Nissan Silvia S14 Origin Labo | OnVius! Society",
       "kind": "car",
@@ -5823,6 +5796,33 @@
       "size": 90635971,
       "inside": [
         "bst_ginza"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "m-tower-2",
+      "name": "M Tower",
+      "kind": "track",
+      "author": "Beast",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:49:47Z",
+      "line": "",
+      "description": "This content belongs to beast patron, have fun!\n\nhttps://www.patreon.com/beastyboost\n\nhttps://discord.gg/ehrAUnxVxp",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/m-tower-2/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-m-tower-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/m-tower-2/asw-m-tower-2.zip",
+          "size": 110085058,
+          "sha256": "c49dbe2cfe1edbf1cf145df81230bb85f8a7a12d1b92981485973cb15645acaa"
+        }
+      ],
+      "size": 146947523,
+      "inside": [
+        "bst_mtower"
       ],
       "needs_csp": true,
       "permission": "Yes",
