@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-sf90-spider-trackday",
+      "name": "Ferrari SF90 Spider Trackday",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:45:44Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-sf90-spider-trackday/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-sf90-spider-trackday.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-sf90-spider-trackday/asw-ferrari-sf90-spider-trackday.7z",
+          "size": 53087346,
+          "sha256": "f91f5b7ebec2afb188d1e8f6121fe8d43b8ea3a7ad47db19a7a5263a98a09986"
+        }
+      ],
+      "size": 182579363,
+      "inside": [
+        "SF90_Ferrari_2020_Trackday_Hypercar"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-gtr-2021-xgt",
       "name": "Nissan GTR 2021 XGT",
       "kind": "car",
