@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-mustang-dark-horse-redd",
+      "name": "Ford Mustang Dark Horse | Redd",
+      "kind": "car",
+      "author": "Redd",
+      "version": "1.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:14:24Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK (Decrypted) Add new LODs (all lights work) Ford Mustang Dark Horse Handling Package 2024 - Stock Features: - Realistic Handling | Braking | Performance - Adjustable Alignment - Adjustable Suspension - Android Auto Extra Options: - Extra Option A: Open/Close Hood…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-dark-horse-redd/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-mustang-dark-horse-redd.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-dark-horse-redd/asw-ford-mustang-dark-horse-redd.zip",
+          "size": 203962369,
+          "sha256": "0cf0feb0d0664cdcefa9c1384e0bf970e62f65e5bdd9859f656c54df09d4a378"
+        }
+      ],
+      "size": 334397930,
+      "inside": [
+        "ford_mustang_dark_horse_redd_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "subaru-impreza-wrx-sti2004",
       "name": "Subaru Impreza WRX STI2004",
       "kind": "car",
