@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lewis-hamilton-2023-f1-mercedes",
+      "name": "Lewis Hamilton 2023 F1 Mercedes",
+      "kind": "car",
+      "author": "Shawty",
+      "version": "1.6",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:21:16Z",
+      "line": "",
+      "description": "The Mercedes W14, officially Mercedes-AMG F1 W14 E Performance, is a Formula One racing car designed and constructed by the Mercedes-AMG Petronas Formula One Team competing in the 2023 Formula One World Championship. The W14 is driven by 7-time Formula One World Champion Lewis…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lewis-hamilton-2023-f1-mercedes/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lewis-hamilton-2023-f1-mercedes.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lewis-hamilton-2023-f1-mercedes/asw-lewis-hamilton-2023-f1-mercedes.7z",
+          "size": 32312004,
+          "sha256": "370e53466ad2ae3cab6c9c0a0f9d189b0f186ca9ace6231ad0526027a10c1e65"
+        }
+      ],
+      "size": 160702328,
+      "inside": [
+        "Mercedes_W14_Lewis_Hamilton_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "1923-gec-chenard-walcker-3l-sport-s30",
       "name": "1923 - GEC - Chenard & Walcker 3l Sport - S3.0",
       "kind": "car",
