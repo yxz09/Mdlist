@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-aventador-gt-evo-2011-lbwk-kit",
+      "name": "Lamborghini Aventador GT EVO 2011 LBWK Kit",
+      "kind": "track",
+      "author": "Gunzel",
+      "version": "0.01",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:51:59Z",
+      "line": "LBWK Aventador",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-gt-evo-2011-lbwk-kit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-aventador-gt-evo-2011-lbwk-kit.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-gt-evo-2011-lbwk-kit/asw-lamborghini-aventador-gt-evo-2011-lbwk-kit.7z",
+          "size": 357349384,
+          "sha256": "7b4a1013b8454b0d8cab5b8ecfb43125c5f573d3973e937c7308e5806bc8bba7"
+        }
+      ],
+      "size": 828463610,
+      "inside": [
+        "nukedrop_rainier_raceway"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-c63s-amg",
       "name": "Mercedes-Benz C63S AMG",
       "kind": "car",
@@ -3365,33 +3391,6 @@
         "MRNDES_Bmw_535D-F10_2013"
       ],
       "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "1998-auto-produce-boss-lancer-gsr-evolution-v-cp9a",
-      "name": "1998 Auto Produce BOSS Lancer GSR Evolution V (CP9A)",
-      "kind": "car",
-      "author": "Sam, Joshs Lan Evo Pack",
-      "version": "BETA II",
-      "added": "2026-12-09",
-      "published": "2026-12-09T11:47:02Z",
-      "line": "",
-      "description": "1998 Auto Produce BOSS Lancer GSR Evolution V (CP9A) EXTRA B: Foglights ---MODIFICATIONS--- - HKS GT2835R Turbine - HKS Special Wastegate - Cusco Cam Pulley - BOSS 660cc injector - BOSS original suction pipe - BOSS Computer LAP - BOSS Exhaust Manifold & Front Pipe - BOSS…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/1998-auto-produce-boss-lancer-gsr-evolution-v-cp9a/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-1998-auto-produce-boss-lancer-gsr-evolution-v-cp9a.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/1998-auto-produce-boss-lancer-gsr-evolution-v-cp9a/asw-1998-auto-produce-boss-lancer-gsr-evolution-v-cp9a.zip",
-          "size": 125910970,
-          "sha256": "916eaa35deae6db8374e6046f526d495376cb92a505b8513f307ece5f7841eaf"
-        }
-      ],
-      "size": 146965093,
-      "inside": [
-        "sjt_lan_evo_v_boss"
-      ],
-      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
