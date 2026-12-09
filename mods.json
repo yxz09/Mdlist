@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "rimac-nevera-concept-2021",
+      "name": "Rimac Nevera Concept 2021",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:35:26Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rimac-nevera-concept-2021/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rimac-nevera-concept-2021.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rimac-nevera-concept-2021/asw-rimac-nevera-concept-2021.7z",
+          "size": 56207345,
+          "sha256": "8c14708ab991d9aeb7c2608408a4d0e2a1a0c8335cb7d3f1ca1be6c10813416e"
+        }
+      ],
+      "size": 299678842,
+      "inside": [
+        "Rimac_nevera_Concept_2021"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gt-r-r34-nismo-bodykit",
       "name": "Nissan Skyline GT-R R34 Nismo Bodykit",
       "kind": "car",
