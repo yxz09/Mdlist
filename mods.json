@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "proton-saga-r3-cup",
+      "name": "Proton Saga R3 Cup",
+      "kind": "car",
+      "author": "Danzy",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:55:00Z",
+      "line": "",
+      "description": "v1.1 by ACTK Update tyres to v10 Add COCKPIT_HR in 3d model Add LODs The third generation Saga is based on the outgoing Saga FLX platform, and is powered by the Iriz's 1.3-litre VVT engine producing 94 Hp .[3] Proton has completely re-engineered the exterior design of the new…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/proton-saga-r3-cup/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-proton-saga-r3-cup.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/proton-saga-r3-cup/asw-proton-saga-r3-cup.zip",
+          "size": 117978020,
+          "sha256": "a4d88b11344782dafa0040600c018ac8c93288c497eda948f9cab1e4b096e828"
+        }
+      ],
+      "size": 242070726,
+      "inside": [
+        "danzy_saga_r3_cup"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-312pb-2",
       "name": "Ferrari 312PB",
       "kind": "car",
@@ -7608,33 +7635,6 @@
       "size": 1431136415,
       "inside": [
         "gp_2000_fw22"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "miller-91",
-      "name": "Miller 91",
-      "kind": "car",
-      "author": "Velo",
-      "version": "1.0",
-      "added": "2026-12-09",
-      "published": "2026-12-09T11:10:34Z",
-      "line": "",
-      "description": "All front wheel drive cars built today can trace their roots to this car. Henry Miller has been called \"America's most important designer and builder of racing cars\". This is one of two front wheel drive Miller 91s that competed in the 1929 Indy 500. Sponsored by Packard Cable…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/miller-91/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-miller-91.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/miller-91/asw-miller-91.zip",
-          "size": 181804223,
-          "sha256": "3b3a55d3f3601bfc852c90ce8ad03d27c3a45c3f730f290cd01b0076fd306de7"
-        }
-      ],
-      "size": 388770598,
-      "inside": [
-        "miller_91"
       ],
       "needs_csp": true,
       "permission": "Yes",
