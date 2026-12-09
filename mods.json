@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "sakura",
+      "name": "タンポポ Sakura",
+      "kind": "track",
+      "author": "Kier.",
+      "version": "Preview 1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:23:09Z",
+      "line": "Assetto Corsa track — Unknown, Japan | N/A | 4 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sakura/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-sakura.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sakura/asw-sakura.rar",
+          "size": 30856881,
+          "sha256": "1b6d7b6bd04edbe930c3ef5825dedc18a816dd7af245e7bf184415f01f6a4ceb"
+        }
+      ],
+      "size": 35103035,
+      "inside": [
+        "js_sakura"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tarragona",
       "name": "Tarragona",
       "kind": "track",
