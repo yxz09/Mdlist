@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-2004-bar-006",
+      "name": "BAR 006",
+      "kind": "car",
+      "author": "The Race Project",
+      "version": "6.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:26:36Z",
+      "line": "",
+      "description": "The BAR 006 was a Formula One car that competed in the 2004 Formula One season. The car was driven by Jenson Button and Takuma Sato, and the official test driver was Anthony Davidson. The car scored 11 podiums and a single pole position, with the BAR-Honda team finishing second…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-bar-006/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2004-bar-006.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-bar-006/asw-f1-2004-bar-006.7z",
+          "size": 413232360,
+          "sha256": "89e3a43a76bcf3657b14ced3c42e09d2db8c95e72f476612bee88a47d770a079"
+        }
+      ],
+      "size": 1715009941,
+      "inside": [
+        "F1_2004_BAR_006"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-2004-jordan-ej14",
       "name": "Jordan EJ14 - F1 2004",
       "kind": "car",
