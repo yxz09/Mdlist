@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "kawasaki-ninja-h2-2020-p-spec",
+      "name": "Kawasaki Ninja H2 2020 | P Spec",
+      "kind": "car",
+      "author": "PxW",
+      "version": "0.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:05:44Z",
+      "line": "Very Much A Beta.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kawasaki-ninja-h2-2020-p-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-kawasaki-ninja-h2-2020-p-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kawasaki-ninja-h2-2020-p-spec/asw-kawasaki-ninja-h2-2020-p-spec.7z",
+          "size": 59979052,
+          "sha256": "08877aacb63b76731f3f96df5f992f2d0b59ed91b79c8110023b63d6d25e5e6b"
+        }
+      ],
+      "size": 74760759,
+      "inside": [
+        "pxw_h2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ducati-panigale-v4-p-spec",
       "name": "Ducati Panigale V4 | P Spec",
       "kind": "car",
