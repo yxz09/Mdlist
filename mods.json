@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-535i-e34-turbo-tune",
+      "name": "BMW 535I E34 [Turbo Tune]",
+      "kind": "car",
+      "author": "PowerSlide",
+      "version": "2.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T16:57:26Z",
+      "line": "",
+      "description": "Credit for Re-design/re-worked/Tuned: Mrn Desings. Update by PowerSlide EMISSIVE_LIGHTS Projector_headlights EXTRA_A EMISSIVE_LIGHTS Full_Main_headlights EXTRA_B ANIMATION Bumper_foglights EXTRA_C BMW_535I_E34-1994_Fun_facts: The 1994 BMW 535i was the last year for the 535i…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-535i-e34-turbo-tune/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-535i-e34-turbo-tune.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-535i-e34-turbo-tune/asw-bmw-535i-e34-turbo-tune.zip",
+          "size": 60701719,
+          "sha256": "7ee6e77e22295e5b0d02e31a6068fb42a3e8a041a2dbe4ef9cb73b24c3fdf403"
+        }
+      ],
+      "size": 189468696,
+      "inside": [
+        "BMW_535I _E34"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aiopods-chevrolet-chevette",
       "name": "Chevrolet Chevette - AiO.Pods",
       "kind": "car",
