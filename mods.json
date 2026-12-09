@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "orr-harleigh",
+      "name": "ORR Harleigh",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:10:20Z",
+      "line": "off road racing pack",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/orr-harleigh/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-orr-harleigh.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/orr-harleigh/asw-orr-harleigh.rar",
+          "size": 18023461,
+          "sha256": "3405c8e26c25484cea55e7536b103f39f18c79b5cbe822fc35bb7967c4af76d6"
+        }
+      ],
+      "size": 29293549,
+      "inside": [
+        "orr_harleigh"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "malaga-street-circuit",
       "name": "Malaga Street Circuit",
       "kind": "track",
