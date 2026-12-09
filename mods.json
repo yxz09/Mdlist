@@ -31,33 +31,6 @@
       "classified": 2
     },
     {
-      "id": "mercedes-amg-e-53-4matic",
-      "name": "Mercedes-AMG E 53 4MATIC+",
-      "kind": "car",
-      "author": "OnVisu! Society",
-      "version": "1.0.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T22:42:38Z",
-      "line": "",
-      "description": "v1.0.1 by ACTK Add COCKPIT_HR Add LODs Add data to data.acd Extra B = Drift Mode 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page : https://www.patreon.com/c/onvisu_society 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-e-53-4matic/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-mercedes-amg-e-53-4matic.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-e-53-4matic/asw-mercedes-amg-e-53-4matic.zip",
-          "size": 78112387,
-          "sha256": "d95b0aa0fcaa0233b3197301a9bde675c4e764819eea8d7ebbbfdfdf4bf5f9bf"
-        }
-      ],
-      "size": 140597160,
-      "inside": [
-        "onvisu_amg_e53_2021"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "maserati-mc12-hellspec",
       "name": "Maserati MC12 Hellspec 😈",
       "kind": "car",
@@ -7427,6 +7400,32 @@
       "size": 594651618,
       "inside": [
         "mercedes_e55_amg_wagon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "sebastian-vettel-2010-red-bull-rb6",
+      "name": "Red Bull RB6 Sebastian Vettel",
+      "kind": "car",
+      "author": "BieBieq",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T16:59:07Z",
+      "line": "Sebastian Vettel's 2010 RB6.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sebastian-vettel-2010-red-bull-rb6/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-sebastian-vettel-2010-red-bull-rb6.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sebastian-vettel-2010-red-bull-rb6/asw-sebastian-vettel-2010-red-bull-rb6.7z",
+          "size": 51769777,
+          "sha256": "55ce90a29e5855c07c5473e5044bf6d14a56c9d7d5ba72023728d47957d91453"
+        }
+      ],
+      "size": 213772000,
+      "inside": [
+        "redbull_RB6_2010_sebastian_vettel"
       ],
       "needs_csp": true,
       "permission": "Yes",
