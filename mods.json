@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "alfa-romeo-stelvio-qv-stage-2-by-amed",
+      "name": "Alfa Romeo Stelvio QV STAGE 2 + BY AMED",
+      "kind": "car",
+      "author": "Mesa",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:41:39Z",
+      "line": "",
+      "description": "The Stelvio Quadrifoglio Comes with a 8 speed ZF transmission and mananges 0-100 in 3.8 seconds.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeo-stelvio-qv-stage-2-by-amed/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-alfa-romeo-stelvio-qv-stage-2-by-amed.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeo-stelvio-qv-stage-2-by-amed/asw-alfa-romeo-stelvio-qv-stage-2-by-amed.rar",
+          "size": 88061615,
+          "sha256": "67cb48bb88c3cb124a3b3c4347341d0f7b0bd05fba0b5ba77e74a383ebc6dd45"
+        }
+      ],
+      "size": 205018478,
+      "inside": [
+        "alfa_romeo_stelvio_qv_STAGE_2_+_BY_AMED_"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "subaru-impreza-wrx-sti-16",
       "name": "Subaru Impreza WRX STi '16 Tuned",
       "kind": "car",
