@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "adams-bridge",
+      "name": "Adams Bridge",
+      "kind": "track",
+      "author": "Zaentyt",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T02:02:00Z",
+      "line": "",
+      "description": "a bridge, tron bridge vibes\nMap released in: https://discord.gg/JAbcbyYNxG by !Zaentツ #3753\nDo not share outside the server\n\nCredits go to DomiPromi #8475 for providing the dome\nTextures: https://polyhaven.com/a/adams_place_bridge",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/adams-bridge/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-adams-bridge.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/adams-bridge/asw-adams-bridge.zip",
+          "size": 42497242,
+          "sha256": "2762b0567d2402dfb866e0bd5e81ce36f76300ebde7f695136b503f6080496f9"
+        }
+      ],
+      "size": 52606333,
+      "inside": [
+        "Z_adams_bridge"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "studio-grunge",
       "name": "Studio Grunge",
       "kind": "track",
@@ -7780,32 +7807,6 @@
       "size": 240214959,
       "inside": [
         "barcelona_1994"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "detroit-street-circuit-1983-1",
-      "name": "Detroit Street Circuit 1983",
-      "kind": "track",
-      "author": "dmarques, shin956, AC, Carrera.4",
-      "version": "1.2",
-      "added": "2026-12-08",
-      "published": "2026-12-08T13:12:05Z",
-      "line": "1983 Detroit Grand Prix",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1983-1/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-detroit-street-circuit-1983-1.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1983-1/asw-detroit-street-circuit-1983-1.zip",
-          "size": 52387271,
-          "sha256": "6f610ad92e9236123c0d2fa245cf275a3acfa57397440e34e2094294f09d6bcc"
-        }
-      ],
-      "size": 155879780,
-      "inside": [
-        "detroit_1983"
       ],
       "needs_csp": true,
       "permission": "Yes",
