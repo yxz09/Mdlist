@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "13",
+      "name": "Uncle Grisha's Garage",
+      "kind": "track",
+      "author": "MOLOD",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T04:16:44Z",
+      "line": "",
+      "description": "Author: MOLOD Contacts----->VK: https://vk.com/p095ax95 / TG: https://t.me/schumacher_m5 / DS: m777mm777\n\nпристрелочный. промежуточный. впроцессе.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/13/screenshot.webp",
+      "files": [
+        {
+          "name": "asw--13.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/13/asw--13.rar",
+          "size": 48094176,
+          "sha256": "561030d28d860cc675ede603072d4a3555fc82822c0fc00298bf07f3754baf55"
+        }
+      ],
+      "size": 66010701,
+      "inside": [
+        "md_garage"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "onestep-x-gr31g",
       "name": "ONESTEP x GR31G",
       "kind": "track",
