@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-908-k",
+      "name": "Porsche 908 K",
+      "kind": "car",
+      "author": "GodzillaRocks",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:06:41Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Fix mirrors.ini Fix windows Update COCKPIT_HR Add LODs Add data to data.acd This car is not associated with WSC legends! The 908 debut came in the Monza 1000km race on April 25 1968. In September of the same year it was driven at the 24 Hours of Le Mans: here the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-908-k/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-908-k.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-908-k/asw-porsche-908-k.zip",
+          "size": 125919196,
+          "sha256": "051c4660727672b079d425241406077b9678783948f78572f56391a618be27ca"
+        }
+      ],
+      "size": 257041993,
+      "inside": [
+        "wnw_porsche_908k"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "peugeot-l76-1912",
       "name": "Peugeot L76 1912",
       "kind": "car",
