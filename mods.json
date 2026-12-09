@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "1-hexa-led-garage",
+      "name": "Hexa LED Garage",
+      "kind": "track",
+      "author": "Jake Grafton, Silvercross",
+      "version": "0.3.4",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:22:04Z",
+      "line": "Assetto Corsa track — no where, Unknown | N/A | 40 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/1-hexa-led-garage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-1-hexa-led-garage.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/1-hexa-led-garage/asw-1-hexa-led-garage.rar",
+          "size": 12291641,
+          "sha256": "12208e78164d74c1e48f68dfaddb181666fd45eeba612ef90e2adac0425a095c"
+        }
+      ],
+      "size": 21854370,
+      "inside": [
+        "showrooms_1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "z-turkgarage",
       "name": "Z TurkGarage",
       "kind": "track",
