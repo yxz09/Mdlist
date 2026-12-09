@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "peugeot-106-gti-s16-copa-1",
+      "name": "Peugeot 106 GTI S16 COPA",
+      "kind": "car",
+      "author": "El Dembo, Davz",
+      "version": "1.4",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:58:00Z",
+      "line": "",
+      "description": "Peugeot 106 GTI COPA. Un pequeño guerrero vuelve a la vida en Assetto Corsa. Este Peugeot 106 GTI de copa está creado para ofrecer carreras igualadas, conducción pura y sensaciones reales de un coche ligero, atmosférico y peleón. Nada de aerodinámica exagerada, nada de frenos…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/peugeot-106-gti-s16-copa-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-peugeot-106-gti-s16-copa-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/peugeot-106-gti-s16-copa-1/asw-peugeot-106-gti-s16-copa-1.zip",
+          "size": 309739045,
+          "sha256": "8cdab3cda421b0604bb51c902870b446780eab76e0310244395c5c66a1624087"
+        }
+      ],
+      "size": 752275958,
+      "inside": [
+        "peugeot_106_copa"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "subaru-impreza-wrx-sti-gdb-c",
       "name": "Subaru Impreza WRX STi [GDB-C]",
       "kind": "car",
