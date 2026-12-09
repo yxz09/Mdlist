@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "zanella-rk-125-cc-1",
+      "name": "Zanella RK 125 cc",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:10:20Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Zanella RK 125 (1963) Nacida de la sociedad entre RK y Zanella a partir de 1963, la RK 125 fue una máquina construida en Argentina para competir en los torneos de 125 cc, y se enfrentó a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zanella-rk-125-cc-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-zanella-rk-125-cc-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zanella-rk-125-cc-1/asw-zanella-rk-125-cc-1.rar",
+          "size": 81745792,
+          "sha256": "6eff1002c3790a832026f23e2f7410d657bff5f7119c9817405f43fe24a5feb9"
+        }
+      ],
+      "size": 365389011,
+      "inside": [
+        "Zanella_RK125"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dkw-rt-125cc",
       "name": "DKW RT 125cc",
       "kind": "car",
@@ -18098,6 +18125,33 @@
       "size": 228308629,
       "inside": [
         "Indianapolis_60s"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "sierra-de-cadiz-drift",
+      "name": "Sierra de Cadiz - Drift",
+      "kind": "track",
+      "author": "CarbonTNT, lux3y",
+      "version": "v0.932",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:10:06Z",
+      "line": "",
+      "description": "Just 4 Fun.\nBased on mainly real roads and partially fictional roads.\nWork in progress...\n!! Delete old version every update !!",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sierra-de-cadiz-drift/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-sierra-de-cadiz-drift.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sierra-de-cadiz-drift/asw-sierra-de-cadiz-drift.rar",
+          "size": 1371421279,
+          "sha256": "82616298d8e032a46df5b34e2fd79f0f4d63e8e31bb7defde254aa6a1bf5f195"
+        }
+      ],
+      "size": 2552277553,
+      "inside": [
+        "sierra_de_cadiz"
       ],
       "needs_csp": true,
       "permission": "Yes",
