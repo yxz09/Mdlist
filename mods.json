@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-mustang-supercars-gen3-2026",
+      "name": "Ford Mustang Supercars Gen3 2026",
+      "kind": "car",
+      "author": "AK RACING",
+      "version": "v1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:00:03Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add LODs Gen3 V8 Supercar AK Racing 2026 BASE MODEL --- 3DMODELS.ORG - Model edited by PearCo PHYSICS --- McEwen DASH -- Brayden Moore SOUND MOD --- Matthias Falzon SKIN PACK --- Hoodlum, SlyFox, Zeath FLAMES --- Nathan Hughes Shifter, Doors & Wiper…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-supercars-gen3-2026/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-mustang-supercars-gen3-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-supercars-gen3-2026/asw-ford-mustang-supercars-gen3-2026.zip",
+          "size": 579855909,
+          "sha256": "4fa28d1a8d647f803bb8ca7dd0bfb96ac3e085b51738c05a40f7f17b76e7fbbb"
+        }
+      ],
+      "size": 14120688218,
+      "inside": [
+        "supercars_gen3_mustang_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs3-performance-edition-1",
       "name": "Audi RS3 Performance Edition",
       "kind": "car",
