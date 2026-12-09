@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "baufer-chevrolet-1",
+      "name": "Baufer - Chevrolet",
+      "kind": "car",
+      "author": "Glenn Cooke, Irgam",
+      "version": "3.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:18:49Z",
+      "line": "corregido error en lel instrumental",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/baufer-chevrolet-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "0c4ab18c1a1d41fdff86c5a1dbb1a4b7.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/baufer-chevrolet-1/0c4ab18c1a1d41fdff86c5a1dbb1a4b7.rar",
+          "size": 40554537,
+          "sha256": "411c64651bd691b8e37453f6dffee0cde7c3a11e65610077bdcc42bc7929d1f2"
+        }
+      ],
+      "size": 104410430,
+      "inside": [
+        "Baufer_Chevrolet"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cupecita-ford-galera-1",
       "name": "Cupecita Ford \"Galera\"",
       "kind": "car",
