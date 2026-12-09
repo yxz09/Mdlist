@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dcgp-13-nissan-s14",
+      "name": "DCGP 13 NISSAN S14",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:48:11Z",
+      "line": "",
+      "description": "NISSAN S14 LSX (800 bhp, 857 nm/ 6000rpm) DCGP PRIVATE CAR. Engine, suspension and tyre physics provided by DCGP / Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-nissan-s14/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-nissan-s14.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-nissan-s14/asw-dcgp-13-nissan-s14.7z",
+          "size": 43847083,
+          "sha256": "124faac15c4c6b7e8f0882ca3f51ebeb29a751aac27f7e65bcf73a94521537a4"
+        }
+      ],
+      "size": 132671385,
+      "inside": [
+        "dcgp_13_nissan_s14"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "red-bull-peugeot-208-t16-pikes-peak-2013",
       "name": "Red Bull Peugeot 208 T16 Pikes Peak 2013",
       "kind": "car",
