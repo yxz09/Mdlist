@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nnts-testing-facility",
+      "name": "NNTS Testing Facility",
+      "kind": "track",
+      "author": "Drew Harrell",
+      "version": "v.1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:46:22Z",
+      "line": "Naoki Nakamura Technique Study Track converted from RFactor by Drew Harrell",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nnts-testing-facility/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nnts-testing-facility.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nnts-testing-facility/asw-nnts-testing-facility.rar",
+          "size": 27931148,
+          "sha256": "33defa33181297ad9bf2e1eec218167c73905eaa785896b88afab630d68d5e0f"
+        }
+      ],
+      "size": 78783982,
+      "inside": [
+        "NNTS_test_facility"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nnts-skid-pad-complex",
       "name": "NNTS skid pad complex",
       "kind": "track",
