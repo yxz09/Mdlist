@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-z-gt4-2023",
+      "name": "Nissan Z GT4 2023",
+      "kind": "car",
+      "author": "LRS",
+      "version": "0.9",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:56:55Z",
+      "line": "",
+      "description": "The Nissan Z GT4 2023, a NISMO-tuned race car, brings thrilling GT4 performance to the racetrack. Based on the RZ34 Nissan Z, it features a lightweight chassis, full roll cage, and aerodynamic kit with a front splitter, canards, and GT-style rear wing. Powered by a twin-turbo…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-z-gt4-2023/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-z-gt4-2023.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-z-gt4-2023/asw-nissan-z-gt4-2023.zip",
+          "size": 67293053,
+          "sha256": "d9ba293ec0dd9505a9096ad916d9d012607d5ffa96b3e7830d00ecfb27cabd05"
+        }
+      ],
+      "size": 185839584,
+      "inside": [
+        "nissan_z_gt4_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tcc-renault-laguna-st",
       "name": "Renault Laguna ST",
       "kind": "car",
