@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-mustang-mach-1-turismo-carretera",
+      "name": "Ford Mustang Mach 1 Turismo Carretera",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "0.8.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:46:44Z",
+      "line": "",
+      "description": "v0.8.1 by ACTK (Decrypted) Fix tyres.ini (SHORT_NAME) Update shaders Update dds to BC3/DXT5 Add COCKPIT_HR Add LODs Add CSP wipers Add main_geometry.vao-patch La temporada 2024 de Turismo Carretera es la 81.ª edicion del citado campeonato argentino de automovilismo. Para esta…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-mach-1-turismo-carretera/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-mustang-mach-1-turismo-carretera.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-mach-1-turismo-carretera/asw-ford-mustang-mach-1-turismo-carretera.zip",
+          "size": 149509221,
+          "sha256": "808b33ecb3ab8473e9605c014f1bc956e72d59753d623be5ebf35b83f151b843"
+        }
+      ],
+      "size": 1662040509,
+      "inside": [
+        "24tc_mustang_premiun_rabiptv"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-corvette-c8-z07-2023",
       "name": "Chevrolet Corvette C8 Z07 2023",
       "kind": "car",
