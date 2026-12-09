@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "taupo-motorsport-park-short",
+      "name": "Taupo Motorsport Park - Short",
+      "kind": "track",
+      "author": "AllAlongTheRacetrack",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:17:54Z",
+      "line": "Formula 1 Spark NZ New Zealander Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/taupo-motorsport-park-short/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-taupo-motorsport-park-short.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/taupo-motorsport-park-short/asw-taupo-motorsport-park-short.7z",
+          "size": 342643894,
+          "sha256": "15fcf6d6e7b2e2486620eccf9b43844e06fd58f25c0cd63aecb70de6d8ae1eca"
+        }
+      ],
+      "size": 686500879,
+      "inside": [
+        "taupopark"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mont-tremblant-gp-reverse",
       "name": "Mont Tremblant GP (Reverse)",
       "kind": "track",
