@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-e90-320d",
+      "name": "BMW E90 320D",
+      "kind": "car",
+      "author": "Szyvkiseba",
+      "version": "0.2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:16:46Z",
+      "line": "",
+      "description": "v0.2.1 by ACTK Fix tyres.ini (RADIUS) Fix driver3d.ini (HIDE_OBJECT) Update dds to BC3/DXT5 Update COCKPIT_HR Add LODs this is my vision for my bmw e90 i own irl. https://discord.gg/pjqRJ2uXvA oaf. (Converting,texturing,headlights,pbrs,extension) ATAMER & krsterdgn ACTR…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-e90-320d/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-e90-320d.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-e90-320d/asw-bmw-e90-320d.zip",
+          "size": 127777314,
+          "sha256": "8bcc8ccf7b7ab85d6f3393cd685f685f1a33ff5d051f682935cb8fc8e0fa2f16"
+        }
+      ],
+      "size": 230971124,
+      "inside": [
+        "ss_e90_320d"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-488-gt3-2020",
       "name": "Ferrari 488 GT3 2020",
       "kind": "car",
