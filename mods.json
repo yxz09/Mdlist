@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-r34-gt-r-rhd-terpilla",
+      "name": "Nissan Skyline R34 GT-R RHD Terpilla",
+      "kind": "car",
+      "author": "Pilla",
+      "version": "1.11",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:30:17Z",
+      "line": "Tuned By: Pilla",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-r34-gt-r-rhd-terpilla/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-r34-gt-r-rhd-terpilla.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-r34-gt-r-rhd-terpilla/asw-nissan-skyline-r34-gt-r-rhd-terpilla.7z",
+          "size": 177154362,
+          "sha256": "7e8798f3bfe8caef0c9f027462a443d6bc1b55829d4faebd70dd52f93983fa7f"
+        }
+      ],
+      "size": 398879872,
+      "inside": [
+        "Nissan_Skyline_R34_Terpilla"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-f82-m4-2020-particle",
       "name": "BMW F82 M4 2020 Particle",
       "kind": "car",
@@ -27932,6 +27958,33 @@
       "size": 336285054,
       "inside": [
         "Mercedes_AMG_GT_2020_Renntech"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "golf-7-r-egcu-spec",
+      "name": "Golf 7 R | EGCU Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:16:09Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Fix tyres.ini (.lut broken) Add new LODs (all lights work) //==============================================// VOLKSWAGEN GOLF 7 R [2014-2019] //==============================================// BY: EGCU REQUIRED: CSP 0.2.6+ //--- POWERTRAIN & COMFORT…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/golf-7-r-egcu-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-golf-7-r-egcu-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/golf-7-r-egcu-spec/asw-golf-7-r-egcu-spec.zip",
+          "size": 107721286,
+          "sha256": "523b3c03bcec06b7386feed2bc2d29b2a6db64f6f46ff10bda9408d8bed04df2"
+        }
+      ],
+      "size": 271514380,
+      "inside": [
+        "golf_7_r_vw_egcu_spec"
       ],
       "needs_csp": true,
       "permission": "Yes",
