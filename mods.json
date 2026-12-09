@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dakar-2025-ss5",
+      "name": "Dakar 2025 SS5",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T05:51:54Z",
+      "line": "rallyworld pack, track creado por rallyworld",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dakar-2025-ss5/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dakar-2025-ss5.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dakar-2025-ss5/asw-dakar-2025-ss5.rar",
+          "size": 194148331,
+          "sha256": "76b842fd63b47dd48e8c3cf107c3e299d81fa33e4fe3119af49ab716c816cd04"
+        }
+      ],
+      "size": 563773201,
+      "inside": [
+        "rw_dakar25_ss5"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dakar-2024-power-stage",
       "name": "Dakar 2024 Power Stage",
       "kind": "track",
