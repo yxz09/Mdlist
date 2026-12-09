@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-512s-2",
+      "name": "Ferrari 512S",
+      "kind": "car",
+      "author": "Legion",
+      "version": "20200416",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:15:36Z",
+      "line": "",
+      "description": "1970 Ferrari 512 S 550hp@8000 840kg 120l 1970 Le Mans top speed 331 kph (Porsche)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-512s-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-512s-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-512s-2/asw-ferrari-512s-2.zip",
+          "size": 116982144,
+          "sha256": "541a47bb46b8436fc56e6a718415da5a46f3b557ed9962b9424409cf5e915ebb"
+        }
+      ],
+      "size": 467908252,
+      "inside": [
+        "legion_ferrari_512s"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-valvetronic-gt",
       "name": "Porsche Valvetronic GT",
       "kind": "car",
