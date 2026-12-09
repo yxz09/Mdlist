@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-cls55-1",
+      "name": "Mercedes Benz CLS55",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:13:46Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cls55-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-cls55-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cls55-1/asw-mercedes-benz-cls55-1.zip",
+          "size": 94800378,
+          "sha256": "1b0ad33dbf108df29d0c6e722c8223bd5d0d559bcedd2e3dcdcff39e9cc10200"
+        }
+      ],
+      "size": 433148824,
+      "inside": [
+        "mercedes_cls55_219"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f10-lci-sr-spec",
       "name": "BMW M5 F10 LCI SR (Spec)",
       "kind": "car",
@@ -13264,33 +13290,6 @@
       "size": 99105085,
       "inside": [
         "okdrive_mijen_v2"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "garuda-wisnu-kencana-drift-circuit",
-      "name": "Garuda Wisnu Kencana Drift Circuit",
-      "kind": "track",
-      "author": "OKDrive",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T20:56:33Z",
-      "line": "",
-      "description": "Designed by Team OKDrive.\n\n A modernized homage to the abandoned Garuda Wisnu Kencana track in Bali, Indonesia.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/garuda-wisnu-kencana-drift-circuit/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-garuda-wisnu-kencana-drift-circuit.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/garuda-wisnu-kencana-drift-circuit/asw-garuda-wisnu-kencana-drift-circuit.7z",
-          "size": 28407643,
-          "sha256": "79e3c009701010fe73c0ba93ba643879dacaae2e510055b02826c10200e37001"
-        }
-      ],
-      "size": 43096099,
-      "inside": [
-        "okdrive_gwk"
       ],
       "needs_csp": true,
       "permission": "Yes",
