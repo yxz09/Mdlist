@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-ek4-vti-dohc-ek9-body-1",
+      "name": "Honda Civic (EK4) VTi DOHC EK9 Body",
+      "kind": "car",
+      "author": "evadelsol, Honda Civic Ek4 VTi DOHC 1995",
+      "version": "REV21",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:02:11Z",
+      "line": "",
+      "description": "1995 Honda Civic (EK4) Trim: PS+ABS+SRS Layout: FF Engine/Configuration: B16A / L4 Displacement/Aspiration: 1595cc / NA Transmission/Final Drive: 5MT / 4.25 Differential: Torsen Tires: Bridgestone Potenza RE010 195/55R15 Performance: 0-100kph - 8:62s 0-160kph - 21:70s 0-400m…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-ek4-vti-dohc-ek9-body-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-ek4-vti-dohc-ek9-body-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-ek4-vti-dohc-ek9-body-1/asw-honda-civic-ek4-vti-dohc-ek9-body-1.rar",
+          "size": 134858111,
+          "sha256": "dcb52948ba111012b746ebfff5b28608bf0a01dbe8fc091396e2d17d5a462aaf"
+        }
+      ],
+      "size": 294337700,
+      "inside": [
+        "Honda Civic (EK4) VTi DOHC EK9 Body"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "onestep-floribaj-m3yehh-x-bmw-m3-f80-2015",
       "name": "BMW M3 F80 2015 ONESTEP FLORIBAJ M3YEHH X",
       "kind": "car",
