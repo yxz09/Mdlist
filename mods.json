@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-artura-gt4-2022",
+      "name": "McLaren Artura GT4 2022",
+      "kind": "car",
+      "author": "LRS",
+      "version": "v1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:39:31Z",
+      "line": "",
+      "description": "McLaren Artura 2022 The McLaren Artura is a high-performance supercar that was first introduced in February 2021. It is the supercar from McLaren, featuring a new carbon fiber monocoque chassis and an all-new powertrain with V6 bi-turbo engine The Artura's 3.0-liter…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-artura-gt4-2022/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-artura-gt4-2022.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-artura-gt4-2022/asw-mclaren-artura-gt4-2022.zip",
+          "size": 257770009,
+          "sha256": "9b199ac95697c22dd43b5ae9a189087e3e44560ee2036ff60b929f7c9bb63931"
+        }
+      ],
+      "size": 557059574,
+      "inside": [
+        "mclaren_artura_gt4_2022"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "drift-unity-x-cpd-jaguar-f-type-raman-kandratsenka",
       "name": "Jaguar F-TYPE - Raman Kandratsenka | DRIFT UNITY x CPD",
       "kind": "car",
