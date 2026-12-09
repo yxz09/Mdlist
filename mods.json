@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-mondeo-copa-top-race-2025",
+      "name": "Ford Mondeo Copa Top Race 2025",
+      "kind": "car",
+      "author": "RR, IDM Studio",
+      "version": "1.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:22:50Z",
+      "line": "",
+      "description": "Ford \"Mondeo\" Copa Top Race 2025 Chasis Tubular Motor Monomarca V6 3.5L Caja de 6 velocidades Aleron trasero regulable Splitter delantero Fondo plano parcial con difusor trasero IDM STUDIO®",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-mondeo-copa-top-race-2025/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-mondeo-copa-top-race-2025.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-mondeo-copa-top-race-2025/asw-ford-mondeo-copa-top-race-2025.zip",
+          "size": 159117515,
+          "sha256": "5b84863287a72dddaae1ee3096ada867a77e993ecfbf5fa610d9998356cf9ca4"
+        }
+      ],
+      "size": 511314375,
+      "inside": [
+        "idm_tr_v6_ford"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-copa-top-race-2025",
       "name": "Mercedes Copa Top Race 2025",
       "kind": "car",
