@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dakar-2024-stage-1",
+      "name": "Dakar 2024 Stage 1",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T03:57:00Z",
+      "line": "",
+      "description": "Usa el minimapa para poder orientarse, siguiendo la direcci�n de las flechas verdes y usa las lineas blancas para usar los trazados escondidos, y procura evitar cruzar las lineas rojas, para no colisionar con un muro invisible ademas de perder la direcci�n correcta/Use the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dakar-2024-stage-1/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dakar-2024-stage-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dakar-2024-stage-1/asw-dakar-2024-stage-1.rar",
+          "size": 232142592,
+          "sha256": "70b0a1b2b91e7680d2cfc0c5b8fe4c834bb2bc9554f8531b0498bbc8594d093a"
+        }
+      ],
+      "size": 623720302,
+      "inside": [
+        "rw_dakar_24_ss1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "desaf-o-ruta-40-argentina-ss1",
       "name": "Desafio Ruta 40 Argentina SS1",
       "kind": "track",
