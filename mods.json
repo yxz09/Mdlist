@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-e92-12",
+      "name": "BMW M3 E92",
+      "kind": "car",
+      "author": "DxnKor",
+      "version": "3.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:19:10Z",
+      "line": "",
+      "description": "v3.0.1 by ACTK (Decrypted) Add AO skins Add COCKPIT_HR Add LODs Add main_geometry.vao-patch",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e92-12/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-e92-12.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e92-12/asw-bmw-m3-e92-12.zip",
+          "size": 41287329,
+          "sha256": "198df41d1ca9ace4f58d00f28bde4ce1eec771057897464c5d09758d364800fd"
+        }
+      ],
+      "size": 101808492,
+      "inside": [
+        "ivdc_bmw_m3_e92"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-altezza-trd-4",
       "name": "Toyota Altezza TRD",
       "kind": "car",
