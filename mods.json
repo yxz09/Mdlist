@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-x6m-f86-lci-2",
+      "name": "BMW X6M F86 LCI",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T14:54:27Z",
+      "line": "",
+      "description": "-EXTRA A: Head-up display -EXTRA B: Front fog lights -EXTRA C: Rear fog lights -EXTRA D: Engine off/on -EXTRA E: Move plates into interior -EXTRA F: Sunroof -EXTRA G: Change interior ambient light color -EXTRA H: Interior light -EXTRA I: Left driver door -EXTRA J: Right…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-x6m-f86-lci-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-x6m-f86-lci-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-x6m-f86-lci-2/asw-bmw-x6m-f86-lci-2.zip",
+          "size": 160695943,
+          "sha256": "88939480f96a3b3ed0469f19a1ae39cdb000097048353bac3b3bae0849666f2f"
+        }
+      ],
+      "size": 363428943,
+      "inside": [
+        "bmw_x6m_f86_lci"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-400z-forward-racing",
       "name": "Nissan 400z Forward Racing",
       "kind": "car",
