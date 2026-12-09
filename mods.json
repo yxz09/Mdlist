@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-e46-luisz",
+      "name": "BMW E46 Luis.Z",
+      "kind": "car",
+      "author": "LZTuned",
+      "version": "3.2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T15:52:01Z",
+      "line": "",
+      "description": "Luis Zavoianu' E46 v3.2.1 by LZTuned Motorsport Latest Version of CSP is required to use this mod! Physics: VDC 6.0 Base Car & SFLA Kit: Turn 10 Studios AO Mapping: OTE Strix & Bobbos Garage Livery: LZTuned Motorsport Forgestar F14 Wheels: Mamiya Motors GT Radial Tires: Phani…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-e46-luisz/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-e46-luisz.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-e46-luisz/asw-bmw-e46-luisz.zip",
+          "size": 204692548,
+          "sha256": "3db288e73d749563bab973581442524a265754f01b65609009652bda9abca7a4"
+        }
+      ],
+      "size": 348917863,
+      "inside": [
+        "luisz_2026_public"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-288-gto-3",
       "name": "Ferrari 288 GTO",
       "kind": "car",
