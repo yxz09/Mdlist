@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "tehuelche-100-cc",
+      "name": "Tehuelche 100 cc",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:25:34Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Tehuelche — Industria argentina sobre dos ruedas Nacida en 1957, la Tehuelche fue una motocicleta de diseño y fabricación argentinos, creada por los inmigrantes italianos Giovanni Raffaldi…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tehuelche-100-cc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-tehuelche-100-cc.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tehuelche-100-cc/asw-tehuelche-100-cc.rar",
+          "size": 263156767,
+          "sha256": "2d1293bcb0db600cd5c73c8da84a2f1b6a97bcd5831081209ad98a35add0024f"
+        }
+      ],
+      "size": 656267761,
+      "inside": [
+        "Tehuelche_100"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ramonot-100-cc",
       "name": "Ramonot 100 cc",
       "kind": "car",
