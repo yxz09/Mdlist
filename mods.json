@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "wuling-cortez-2019-black-mamba",
+      "name": "Wuling Cortez 2019 Black Mamba",
+      "kind": "car",
+      "author": "Cortes",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:38:47Z",
+      "line": "",
+      "description": "The Wuling Cortez is a multi-purpose vehicle (MPV) produced by SAIC-GM-Wuling—a joint venture between Shanghai Automotive Industry Corporation, Liuzhou Wuling Motor Co., and GM China. In 2017, the vehicle was marketed by Baojun as the second generation of the Baojun 730. In…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/wuling-cortez-2019-black-mamba/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-wuling-cortez-2019-black-mamba.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/wuling-cortez-2019-black-mamba/asw-wuling-cortez-2019-black-mamba.7z",
+          "size": 59560781,
+          "sha256": "0358a1fc2df410106eeed466eaae3100fe6a37070479c50af8295f39faed404b"
+        }
+      ],
+      "size": 217603776,
+      "inside": [
+        "wuling_cortez_2019"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s15-vertex-lang-1",
       "name": "Nissan Silvia S15 Vertex Lang",
       "kind": "car",
