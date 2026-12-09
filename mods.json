@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "aston-martin-dbs-superleggera-2022-egcu-spec-1",
+      "name": "Aston Martin DBS Superleggera 2022 | EGCU Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "5.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:15:52Z",
+      "line": "",
+      "description": "v5.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add new LODs (all lights work) Aston Martin DBS Superleggera 2022 | EGCU Spec Experience the zenith of British grand touring with the Aston Martin DBS Superleggera 2022, meticulously crafted for Assetto Corsa by Egypt Cut Up…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbs-superleggera-2022-egcu-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "aston_martin_dbs_2022_egcu.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbs-superleggera-2022-egcu-spec-1/aston_martin_dbs_2022_egcu.zip",
+          "size": 155756975,
+          "sha256": "bac8c62f062c6dec55e4793ea25b1ce4b28029ae4f6bc828a342efeda306e4a8"
+        }
+      ],
+      "size": 459072266,
+      "inside": [
+        "aston_martin_dbs_2022_egcu"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-e60-egcu-spec-1",
       "name": "BMW M5 E60 | EGCU Spec",
       "kind": "car",
