@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "fb-hdri-4",
+      "name": "FB HDRI 4",
+      "kind": "track",
+      "author": "FB Studio",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T03:26:11Z",
+      "line": "HDRI Berlin Photoscape",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-4/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fb-hdri-4.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-4/asw-fb-hdri-4.7z",
+          "size": 11183810,
+          "sha256": "88f976308553b064e4341ebe4aeab3c3d161a1f47ef5b50885a2ac0b6d4a7eb7"
+        }
+      ],
+      "size": 46013537,
+      "inside": [
+        "fb_hdri4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fb-hdri-1",
       "name": "FB HDRI 1",
       "kind": "track",
