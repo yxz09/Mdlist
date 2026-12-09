@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-passat-b8-egcu-spec",
+      "name": "Volkswagen Passat B8 | EGCU SPEC",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:06:47Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add new LODs (all lights work) Add CSP wipers //==============================================// Volkswagen Passat B8 [2019] //==============================================// BY: EGCU REQUIRED: CSP 0.2.6+ //--- ENGINE & DRIVE…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-passat-b8-egcu-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-passat-b8-egcu-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-passat-b8-egcu-spec/asw-volkswagen-passat-b8-egcu-spec.zip",
+          "size": 76623889,
+          "sha256": "08e7304bd262dfdb89f563397af8b45c2f4b74dbb408e2fa3a10b4d8b8b58b9c"
+        }
+      ],
+      "size": 180949982,
+      "inside": [
+        "passat_2019_vw_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "holden-colorado-superute-zedit",
       "name": "Holden Colorado Superute zEdit",
       "kind": "car",
