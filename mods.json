@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-f80-m-power",
+      "name": "BMW M3 F80 ///M-Power",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.8",
+      "added": "2026-12-09",
+      "published": "2026-12-09T14:45:48Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-f80-m-power/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-f80-m-power.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-f80-m-power/asw-bmw-m3-f80-m-power.zip",
+          "size": 259299350,
+          "sha256": "659e957570396328881596ef5ef942123b27f499e2167854ee6871f3f952a091"
+        }
+      ],
+      "size": 743108055,
+      "inside": [
+        "bmw_m3_f80_mp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-x5m-f95",
       "name": "BMW X5M F95",
       "kind": "car",
