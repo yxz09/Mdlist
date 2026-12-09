@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "aiopods-mazda-rx7",
+      "name": "Mazda RX7 - AiO.Pods",
+      "kind": "car",
+      "author": "Podcast Primate",
+      "version": "0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:11:47Z",
+      "line": "",
+      "description": "Truly All In One Car 5 Physics and Multiple Tire Choices In Setup Menu. Run any Car w/ Any Physics You Want! - VDC - Gravy Garage - Deathwish Garage - Arch - Pod's Mods Engine Tune Options - 300whp - 500whp - 1000whp",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aiopods-mazda-rx7/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aiopods-mazda-rx7.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aiopods-mazda-rx7/asw-aiopods-mazda-rx7.7z",
+          "size": 55354221,
+          "sha256": "3056dd9d10033f6380be7fce668be85665b086f1976376ea70437c118c2d64d5"
+        }
+      ],
+      "size": 179608321,
+      "inside": [
+        "+Pods.AIO+Mazda_rx7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lm-corsa-toyota-gr-supra-gt-gt300-2022",
       "name": "Toyota GR Supra GT GT300 2022 LM CORSA",
       "kind": "car",
@@ -10976,32 +11003,6 @@
       "size": 42377061,
       "inside": [
         "rw_lower_otay_lake"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "centro-sperimentale-balocco",
-      "name": "Centro Sperimentale Balocco",
-      "kind": "track",
-      "author": "unknown",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T05:00:10Z",
-      "line": "Created by Motorsimitaly",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/centro-sperimentale-balocco/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-centro-sperimentale-balocco.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/centro-sperimentale-balocco/asw-centro-sperimentale-balocco.zip",
-          "size": 473917609,
-          "sha256": "333780978e5576d9e269be617313965865948caa054fbaee66f103995dcf3fb0"
-        }
-      ],
-      "size": 473914561,
-      "inside": [
-        "centro_sperimentale_balocco"
       ],
       "needs_csp": true,
       "permission": "Yes",
