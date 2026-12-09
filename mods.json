@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-charger-srt-2024-widebody",
+      "name": "Dodge Charger SRT 2024 Widebody",
+      "kind": "car",
+      "author": "Rynae",
+      "version": "4.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:13:53Z",
+      "line": "A heavily upgraded version of the Hellcat",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-charger-srt-2024-widebody/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-charger-srt-2024-widebody.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-charger-srt-2024-widebody/asw-dodge-charger-srt-2024-widebody.7z",
+          "size": 55197218,
+          "sha256": "1f7d7a2c825369887595840fe7d4beb893c4bbfc507a2904429ad22cd96fedf5"
+        }
+      ],
+      "size": 173975407,
+      "inside": [
+        "dodge_charger_SRT_2024_widebody"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-gtr-r35-2018-drag-king",
       "name": "Nissan GTR-R35 2018 Drag King",
       "kind": "car",
@@ -4976,33 +5002,6 @@
       "size": 360254905,
       "inside": [
         "ktm_xbow_gt2_endurance_2023"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "bmw-m4-cs-2025-100000ch",
-      "name": "BMW M4 CS (2025) 100000ch",
-      "kind": "car",
-      "author": "Xzlu1s, Free_workshop",
-      "version": "0.9 LCI",
-      "added": "2026-12-09",
-      "published": "2026-12-09T11:51:07Z",
-      "line": "",
-      "description": "----BMW M4 CS G82 ---- The BMW M4 CS (G82) is a high-performance, track-focused version of the M4, blending daily usability with motorsport DNA. It features a 3.0L twin-turbo inline-6 engine with 543 hp, all-wheel drive, and a lightweight design with carbon fiber elements…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-cs-2025-100000ch/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-bmw-m4-cs-2025-100000ch.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-cs-2025-100000ch/asw-bmw-m4-cs-2025-100000ch.zip",
-          "size": 380833552,
-          "sha256": "9ddb5e699386bd0de380f0ba148b78263544260c324795f10fabb02a76da8032"
-        }
-      ],
-      "size": 1865364323,
-      "inside": [
-        "bmw_m4cs_2025_100000ch"
       ],
       "needs_csp": true,
       "permission": "Yes",
