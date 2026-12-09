@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-32-mondial-1987",
+      "name": "Ferrari 3.2 Mondial 1987",
+      "kind": "car",
+      "author": "conversion Claude, Mod GTR2",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:07:12Z",
+      "line": "",
+      "description": "Coupe 2+2 a moteur central dessine par Pininfarina. Version 3.2 (1985-1989) : V8 3,2 L a 32 soupapes en position centrale transversale, injection Bosch K-Jetronic, 270 ch a 7000 tr/min et 304 Nm a 5500 tr/min, boite 5 rapports, ABS a partir de 1987. Pare-chocs couleur caisse.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-32-mondial-1987/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-32-mondial-1987.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-32-mondial-1987/asw-ferrari-32-mondial-1987.rar",
+          "size": 38874181,
+          "sha256": "585d22bcba197dbcb1fa289d3d847d1b4c1c60214fb9bafc97fd3ef9988174de"
+        }
+      ],
+      "size": 68964495,
+      "inside": [
+        "ferrari_mondial_32_1987"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "volkswagen-passat-b8-egcu-spec",
       "name": "Volkswagen Passat B8 | EGCU SPEC",
       "kind": "car",
