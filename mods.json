@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-cs-2025-100000ch",
+      "name": "BMW M4 CS (2025) 100000ch",
+      "kind": "car",
+      "author": "Xzlu1s, Free_workshop",
+      "version": "0.9 LCI",
+      "added": "2026-12-09",
+      "published": "2026-12-09T11:51:07Z",
+      "line": "",
+      "description": "----BMW M4 CS G82 ---- The BMW M4 CS (G82) is a high-performance, track-focused version of the M4, blending daily usability with motorsport DNA. It features a 3.0L twin-turbo inline-6 engine with 543 hp, all-wheel drive, and a lightweight design with carbon fiber elements…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-cs-2025-100000ch/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-cs-2025-100000ch.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-cs-2025-100000ch/asw-bmw-m4-cs-2025-100000ch.zip",
+          "size": 380833552,
+          "sha256": "9ddb5e699386bd0de380f0ba148b78263544260c324795f10fabb02a76da8032"
+        }
+      ],
+      "size": 1865364323,
+      "inside": [
+        "bmw_m4cs_2025_100000ch"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-gtr-nfsmw-1",
       "name": "BMW M3 GTR (NFSMW)",
       "kind": "car",
