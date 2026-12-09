@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-7-fc-pro-am",
+      "name": "Mazda RX-7 FC Pro-Am",
+      "kind": "car",
+      "author": "Assetto Drift League",
+      "version": "1.3.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:04:57Z",
+      "line": "",
+      "description": "v1.3.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs Add CSP wipers ***************************PLEASE READ*************************** The Assetto Drift League Pro Am Pack is a competitive drift pack where each chassis is meant to offer a realistic feeling as well as variation…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-fc-pro-am/screenshot.jpg",
+      "files": [
+        {
+          "name": "adl_proam_fc.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-fc-pro-am/adl_proam_fc.zip",
+          "size": 147235084,
+          "sha256": "066e1fc2c805971081ef38e1083645a7a0d098f2223aa937a5aeba54f3132289"
+        }
+      ],
+      "size": 347310892,
+      "inside": [
+        "adl_proam_fc"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mz-re-125",
       "name": "MZ RE 125",
       "kind": "car",
