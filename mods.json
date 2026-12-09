@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-jazz-2019-15-v-1",
+      "name": "Honda Jazz 2019 1.5 V+",
+      "kind": "car",
+      "author": "Armgarage",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:01:34Z",
+      "line": "",
+      "description": "ฮอนด้า แจ๊ซ (อังกฤษ: Honda Jazz) เป็นรถยนต์นั่งแบบแฮทช์แบ็ก 5 ประตู ผลิตโดยฮอนด้า ได้เริ่มมีการแนะนำครั้งแรกในเดือนมิถุนายน พ.ศ. 2544 โดยในประเทศญี่ปุ่น ประเทศจีน และประเทศในแถบทวีปอเมริกาเหนือและใต้ จะเรียกว่า ฮอนด้า ฟิต (Honda FIT) ส่วนคำว่า ฮอนด้า แจ๊ซ จะใช้ใน ยุโรป…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-jazz-2019-15-v-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-jazz-2019-15-v-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-jazz-2019-15-v-1/asw-honda-jazz-2019-15-v-1.rar",
+          "size": 51375863,
+          "sha256": "1dbf5468449d2a6031743a59330c884063d779ef04e4112b54f3cda57c427e37"
+        }
+      ],
+      "size": 190960687,
+      "inside": [
+        "honda_jazz_2019_v+"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-hsv-010-gt-drift",
       "name": "Honda HSV-010 GT DRIFT",
       "kind": "car",
