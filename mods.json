@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-g80-tuned-2021-rubisco",
+      "name": "BMW M3 G80 Tuned 2021 Rubisco",
+      "kind": "car",
+      "author": "Rubi",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:50:16Z",
+      "line": "",
+      "description": "The BMW M3 does not need an introduction. It has been setting the benchmark for performance cars since 1986, and although the newer models are a far cry from the lightweight homologation model that was the E30 M3, they are still some of the most praised driver’s cars. With the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-g80-tuned-2021-rubisco/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-g80-tuned-2021-rubisco.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-g80-tuned-2021-rubisco/asw-bmw-m3-g80-tuned-2021-rubisco.7z",
+          "size": 86339218,
+          "sha256": "20c2397bed36fc4b6cfc8cfe6d845f4a5d8c2625a3f243bceb4df55abafa6cc0"
+        }
+      ],
+      "size": 295789109,
+      "inside": [
+        "BMW_M3_G80_2021_Rubisco"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gt-r-r32-touge-king",
       "name": "Nissan Skyline GT-R R32 Touge King",
       "kind": "car",
@@ -6913,6 +6940,33 @@
       "size": 71125089,
       "inside": [
         "ferrari_250_testarossa_v8"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "bmw-m2-cs-g87-1",
+      "name": "BMW M2 CS (G87)",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:08:18Z",
+      "line": "",
+      "description": "-EXTRA A: Driver door -EXTRA B: Passenger door -EXTRA C: Trunk -EXTRA D: ///M-Power + change dashboard + hide head-up display -EXTRA E: Rear fog lights -EXTRA F: Hide license plates Launch Control activation: -Disable TC -Brake+throttle",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-cs-g87-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-cs-g87-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-cs-g87-1/asw-bmw-m2-cs-g87-1.zip",
+          "size": 130260205,
+          "sha256": "b9454d93a6d5db3aa619a0a18c94da0b7aa0886bc508da4faf11434145c46010"
+        }
+      ],
+      "size": 242610766,
+      "inside": [
+        "bmw_m2_2026_cs_police"
       ],
       "needs_csp": true,
       "permission": "Yes",
