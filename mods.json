@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-z8-2",
+      "name": "BMW Z8",
+      "kind": "car",
+      "author": "Akatsuki, EX Mods",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:40:21Z",
+      "line": "",
+      "description": "Original by EX-Mods Rework by Akatsuki All my mods and reworks available here: https://patreon.com/AC_Akatsuki?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink Rework changes: - Suspension rebuild - Tyres rebuild - Drivetrain fixed…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-z8-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-z8-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-z8-2/asw-bmw-z8-2.zip",
+          "size": 102620632,
+          "sha256": "e0bb75ac210d8aeb77759bff930b734491a304cc5fccff778b75aa096a826734"
+        }
+      ],
+      "size": 190605352,
+      "inside": [
+        "akatsuki_bmw_z8"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "abarth-punto-evo-supersport-2",
       "name": "Abarth Punto Evo Supersport",
       "kind": "car",
@@ -24785,6 +24812,33 @@
       "size": 293129993,
       "inside": [
         "Nissan_sileighty_s13_pickup_1992"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "proton-s70-cup-2023",
+      "name": "Proton S70 CUP 2023",
+      "kind": "car",
+      "author": "SSmithS",
+      "version": "v1.3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:04:30Z",
+      "line": "",
+      "description": "After years of spyshots and speculations on the name, Proton has officially announced that its newest sedan model is called the Proton S70 at a line-off ceremony at P1’s plant in Tanjung Malim. The Proton S70 (Previously S50[1]) is a compact C-segment sedan[2] produced by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/proton-s70-cup-2023/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-proton-s70-cup-2023.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/proton-s70-cup-2023/asw-proton-s70-cup-2023.7z",
+          "size": 111155930,
+          "sha256": "746c41cd815c34b9d87953f99df7124df8078484458921c9c4d868cf81c2b2a8"
+        }
+      ],
+      "size": 215033208,
+      "inside": [
+        "Proton_S70_Cup_2023"
       ],
       "needs_csp": true,
       "permission": "Yes",
