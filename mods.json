@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "turkiye",
+      "name": "Turkiye",
+      "kind": "track",
+      "author": "Blach",
+      "version": "0.8",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:35:50Z",
+      "line": "Assetto Corsa Edirne-KapıKule Gümrük Kapısı",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/turkiye/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-turkiye.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/turkiye/asw-turkiye.rar",
+          "size": 1032265113,
+          "sha256": "cb14ab01043c2d3ce143d350bd8ad6bc3f97993bc6a2e1034133aa82d6196d15"
+        }
+      ],
+      "size": 1424338391,
+      "inside": [
+        "blach_turkiye_kapikule"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "z-showroom1",
       "name": "Z Showroom 1",
       "kind": "track",
