@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "grand-prix-2000-ej10",
+      "name": "Jordan EJ10",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.00",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:31:29Z",
+      "line": "",
+      "description": "The 2000 FIA Formula One World Championship was the 54th season of FIA Formula One motor racing. It commenced on 12 March and ended on 22 October after seventeen races. Michael Schumacher became Ferrari's first World Drivers' Champion in 21 years, having clinched the Drivers'…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-2000-ej10/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-grand-prix-2000-ej10.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-2000-ej10/asw-grand-prix-2000-ej10.7z",
+          "size": 151566504,
+          "sha256": "d4a841157b08b4092003790973a31af8278a605bef160b18e468273422f9a82a"
+        }
+      ],
+      "size": 1623074836,
+      "inside": [
+        "gp_2000_ej10"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dcgp-13-nissan-370z",
       "name": "NISSAN 370z DCGP 13",
       "kind": "car",
@@ -15900,33 +15927,6 @@
       "size": 158139753,
       "inside": [
         "Stock_Chevy_400"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "maserati-quattroporte-gts-zedit",
-      "name": "Maserati Quattroporte GTS zEdit",
-      "kind": "car",
-      "author": "Unknown",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:24:46Z",
-      "line": "",
-      "description": "The Maserati Quattroporte is part of a story that dates back over 100 years. It's a story of endurance. Of embracing challenge. Of going the distance and winning. And doing it all in audacious Italian style. Automotive luxury means something different with the Quattroporte.…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/maserati-quattroporte-gts-zedit/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-maserati-quattroporte-gts-zedit.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/maserati-quattroporte-gts-zedit/asw-maserati-quattroporte-gts-zedit.zip",
-          "size": 86902809,
-          "sha256": "7e85e1478d58e40585b49d715de1419b6b017d0248c0c27e889ee4d41a8ecb2b"
-        }
-      ],
-      "size": 171898532,
-      "inside": [
-        "ks_maserati_quattroporte_zEdit"
       ],
       "needs_csp": true,
       "permission": "Yes",
