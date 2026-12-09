@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "island",
+      "name": "Island",
+      "kind": "track",
+      "author": "gr31g",
+      "version": "0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:26:19Z",
+      "line": "shiiiiite",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/island/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-island.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/island/asw-island.rar",
+          "size": 550702316,
+          "sha256": "152495601812e7971ed5ce4d3fdaf0fbcdfa400f13347bde8a4d2cea6a1808e5"
+        }
+      ],
+      "size": 833316103,
+      "inside": [
+        "island"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sakura",
       "name": "タンポポ Sakura",
       "kind": "track",
