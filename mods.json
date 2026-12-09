@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-ps13-1",
+      "name": "NISSAN SILVIA PS13",
+      "kind": "car",
+      "author": "PowerSlide",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:43:01Z",
+      "line": "",
+      "description": "You can't hide the drivers! Model: slapav Edit Model: uyutnenko racing Physics: LXDS - Livery Design VQ37VHR Body: - Front Bumper \"Aero BodyKit\" - Skirts \" Aero BodyKit\" - Front Wings \"D-MAX TYPE 1\" - Rear Wings \"D-MAX TYPE 1\" - Rear Bumper \" Uras Type S\" - Rims \"SSR Agle…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-ps13-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-ps13-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-ps13-1/asw-nissan-silvia-ps13-1.zip",
+          "size": 203641959,
+          "sha256": "0c964aed17749b35aee494904f807635190d39845e650bc6aa47d7c754050b8e"
+        }
+      ],
+      "size": 482715490,
+      "inside": [
+        "nissan_ps13_street"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "hyundai-elantra-n-tcr-2018-performance",
       "name": "Hyundai Elantra N TCR 2018 Performance",
       "kind": "car",
