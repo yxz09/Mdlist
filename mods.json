@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-puma-rally1-2022-gravel-1",
+      "name": "Ford Puma Rally1 2022 Gravel",
+      "kind": "car",
+      "author": "AssettoCorsaMods",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:48:36Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Fix tyres.ini (.lut missing) Add COCKPIT_HR Add LODs Add data to data.acd Add main_geometry.vao-patch Si te gustan mis trabajos y quieres donar algo para un cafe, se agradece! Link paypal: paypal.me/assettocorsamods Link instragram…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-puma-rally1-2022-gravel-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-puma-rally1-2022-gravel-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-puma-rally1-2022-gravel-1/asw-ford-puma-rally1-2022-gravel-1.zip",
+          "size": 149101832,
+          "sha256": "7914ddbc6fb10ed6bd54b3816958be64a7f0366770754e4f7c4afc2306e23cb0"
+        }
+      ],
+      "size": 660595882,
+      "inside": [
+        "acme_ford_puma_rally1_22_gravel"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "zanella-100cc",
       "name": "Zanella 100cc",
       "kind": "car",
@@ -22219,33 +22246,6 @@
       "classified": 2
     },
     {
-      "id": "zheleznitsa-business-park-sofia",
-      "name": "Zheleznitsa - Business Park Sofia",
-      "kind": "track",
-      "author": "Claude",
-      "version": "1.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T13:46:00Z",
-      "line": "",
-      "description": "Real road 181 from the Lukoil station at Business Park Sofia (Mladost 4) through Bistritsa to Zheleznitsa. 14.0 km, climbs 422 m.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/zheleznitsa-business-park-sofia/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-zheleznitsa-business-park-sofia.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/zheleznitsa-business-park-sofia/asw-zheleznitsa-business-park-sofia.zip",
-          "size": 72735553,
-          "sha256": "61c8a700e8cc4cc3558ca7594320c01811fd3db96f4cda37a9fd6cde376fdd1a"
-        }
-      ],
-      "size": 167599799,
-      "inside": [
-        "bp_zheleznitsa"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "rc-hobby-shop-arena-open-drift",
       "name": "RC Hobby Shop Arena - Open Drift",
       "kind": "track",
@@ -26182,6 +26182,33 @@
       "size": 385456669,
       "inside": [
         "bk_holden_hdt_commodore_vk_85_burnout_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "ford-falcon-ba-xr6-turbo-zeditt",
+      "name": "Ford Falcon BA XR6 Turbo zEditt",
+      "kind": "car",
+      "author": "RJE",
+      "version": "v1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:35:24Z",
+      "line": "",
+      "description": "AC Content Manager / CSP Features: (assign buttons for features to work) - working wipers - blinkers - hazard lights - number plate light - Sat Nav GPS",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-falcon-ba-xr6-turbo-zeditt/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-falcon-ba-xr6-turbo-zeditt.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-falcon-ba-xr6-turbo-zeditt/asw-ford-falcon-ba-xr6-turbo-zeditt.zip",
+          "size": 100213666,
+          "sha256": "d6f79a7d6c04bcdf209af6ad1ef6619dbbc65a2f537c62f6e957cd2f854796b6"
+        }
+      ],
+      "size": 442254189,
+      "inside": [
+        "ford_falcon_ba_xr6_turbo_zEditt"
       ],
       "needs_csp": true,
       "permission": "Yes",
