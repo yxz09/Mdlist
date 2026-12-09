@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-by-mileson",
+      "name": "Pagani Zonda by mileson",
+      "kind": "car",
+      "author": "LaJiao",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:40:34Z",
+      "line": "",
+      "description": "Zondamileson是全球仅一辆的帕加尼 Zonda 760 “One-off”的车主专属代号——车主是华人郭姓富豪之子 Mileson Guo。2016 年，他以个人英文名向帕加尼工厂定制了这辆独一无二的 Zonda，车身采用裸露的蓝色碳纤维，搭配黑色碳纤套件、蓝色中心锁锻造轮圈和巨大“鲨鱼鳍”尾翼，整车外观极具攻击性。 - 真车身份：Pagani Zonda 760 “by Mileson”，7.3 L AMG V12，760 PS，6 速手动，全球仅此一辆。 - 估值：若上市，成交价预计 1 000 万美元以上。 - 现状：2025 年 6…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-by-mileson/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-by-mileson.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-by-mileson/asw-pagani-zonda-by-mileson.rar",
+          "size": 145832443,
+          "sha256": "4ec4e66d65e80e91ff4cd88335c21824694083726470f9ad1b773257b1032285"
+        }
+      ],
+      "size": 578383622,
+      "inside": [
+        "LJ_Zonda_by_mileson"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-asco",
       "name": "BMW M5 ASCO",
       "kind": "car",
