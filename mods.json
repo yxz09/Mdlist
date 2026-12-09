@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs4-b7-tuned-8-speed-conversion-9000rpm-700hp-1",
+      "name": "Audi RS4 B7 Tuned 8-Speed Conversion 9000RPM 700HP",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:41:41Z",
+      "line": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs4-b7-tuned-8-speed-conversion-9000rpm-700hp-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs4-b7-tuned-8-speed-conversion-9000rpm-700hp-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs4-b7-tuned-8-speed-conversion-9000rpm-700hp-1/asw-audi-rs4-b7-tuned-8-speed-conversion-9000rpm-700hp-1.zip",
+          "size": 275898200,
+          "sha256": "38e1136101246b7fa52a0a3693553f5632ad6c834e01a6b381196f9d13ec6ce4"
+        }
+      ],
+      "size": 393831327,
+      "inside": [
+        "audi_rs4_2006_b7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-f87-cs-stage-3-mlz-1",
       "name": "BMW M2 F87 CS Stage 3 | MLZ",
       "kind": "car",
