@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cat04",
+      "name": "CAT04",
+      "kind": "car",
+      "author": "Izan Ballobar",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:51:11Z",
+      "line": "",
+      "description": "The CAT04 marked the end of the combustion era for ETSEIB Motorsport, as the team switched to an electric powertrain the following year. The car featured a major redesign compared to its predecessor, achieving a substantial weight reduction of 20 kg. For the first time, the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cat04/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cat04.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cat04/asw-cat04.rar",
+          "size": 76824069,
+          "sha256": "6025172c49670767a603f44fe433dd59ce3fd31de5cda9bc43f0a52177d50f5d"
+        }
+      ],
+      "size": 135553517,
+      "inside": [
+        "etseibmotorsport_cat04"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "moto-manx-500cc-dustbin",
       "name": "Moto Manx 500cc Dustbin",
       "kind": "car",
