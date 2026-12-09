@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-cs-g87-police",
+      "name": "BMW M2 CS (G87) Police",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:16:18Z",
+      "line": "",
+      "description": "-EXTRA A: Driver door -EXTRA B: Passenger door -EXTRA C: Trunk -EXTRA D: ///M-Power + change dashboard + hide head-up display -EXTRA E: Rear fog lights -EXTRA F: Hide license plates -EXTRA G: Beacons on/off Launch Control activation: -Disable TC -Brake+throttle",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-cs-g87-police/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-cs-g87-police.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-cs-g87-police/asw-bmw-m2-cs-g87-police.zip",
+          "size": 130260205,
+          "sha256": "b9454d93a6d5db3aa619a0a18c94da0b7aa0886bc508da4faf11434145c46010"
+        }
+      ],
+      "size": 242610766,
+      "inside": [
+        "bmw_m2_2026_cs_police"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-992-turbo-s-hybrid-1200-romainspot",
       "name": "Porsche 911 (992) Turbo S Hybrid 1200 - Romain.spot",
       "kind": "car",
