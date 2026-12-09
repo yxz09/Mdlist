@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ivdc-bmw-m3-e92-public-20",
+      "name": "BMW M3 E92 Public 2.0 IVDC",
+      "kind": "car",
+      "author": "DxnKor",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:19:43Z",
+      "line": "",
+      "description": "IVDC BMW M3 E92 VDC 3.0 Data Credits: Car Model - DxnKor (https://linktr.ee/dxnkor) Livery - (https://www.instagram.com/ink3y.dsgn/?utm_source=ig_web_button_share_sheet)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ivdc-bmw-m3-e92-public-20/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ivdc-bmw-m3-e92-public-20.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ivdc-bmw-m3-e92-public-20/asw-ivdc-bmw-m3-e92-public-20.7z",
+          "size": 34385394,
+          "sha256": "3ef6e831637d20945d4476aeae6ac8c6919b8a23bb8f7b0f9ca385a0be4795f0"
+        }
+      ],
+      "size": 43388352,
+      "inside": [
+        "ivdc_bmw_m3_e92_public_2.0"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m8-f92-2020-dark-knight-rwd",
       "name": "BMW M8 F92 2020 Dark Knight RWD",
       "kind": "car",
@@ -17038,6 +17065,33 @@
       "size": 292179004,
       "inside": [
         "js_bridge_jp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "nukedrop-zombies",
+      "name": "Nukedrop Zombies",
+      "kind": "track",
+      "author": "Nukedrop",
+      "version": "0.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T21:16:28Z",
+      "line": "",
+      "description": "Nukedrop Zombies!\n\nThink of it as an autocross track with no fixed route. The obstacles are chasing you, your car has guns, and your objective isn’t to set a lap time, you have to survive (and set a high score)\n\nThis is heavily inspired by games such as Vampire…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nukedrop-zombies/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nukedrop-zombies.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nukedrop-zombies/asw-nukedrop-zombies.7z",
+          "size": 916843781,
+          "sha256": "7509bfb448710f4c47ee9dc43e4a8105c83373b972ed0397b03772c8759d54bb"
+        }
+      ],
+      "size": 2267063013,
+      "inside": [
+        "nd_zombies"
       ],
       "needs_csp": true,
       "permission": "Yes",
