@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-amg-gt63se-facelift-2025-4real-1",
+      "name": "Mercedes-AMG GT63SE (Facelift) 2025 4REAL",
+      "kind": "car",
+      "author": "Stélian, 4REAL",
+      "version": "1.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:11:35Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs Add main_geometry.vao-patch Mod commandé par Cobra212 pour 4Real Mod comissioned by Cobra212 for 4Real *****4REAL vehicles are exclusively authorized for use on official 4REAL© servers. Any attempt to modify these vehicles or…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-gt63se-facelift-2025-4real-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-amg-gt63se-facelift-2025-4real-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-gt63se-facelift-2025-4real-1/asw-mercedes-amg-gt63se-facelift-2025-4real-1.zip",
+          "size": 149933599,
+          "sha256": "ea5150681bb83cd51c5d48193311615259dba888ad3f5384566d5386a23a9421"
+        }
+      ],
+      "size": 285478908,
+      "inside": [
+        "ste_amg_gt63se_x290_lci_4real"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "volkswagen-golf-r-mk85-unmarked-2025",
       "name": "Volkswagen Golf R ( MK8.5 ) Unmarked 2025",
       "kind": "car",
