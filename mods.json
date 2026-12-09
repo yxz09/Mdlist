@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "subaru-impreza-wrx-sti2004",
+      "name": "Subaru Impreza WRX STI2004",
+      "kind": "car",
+      "author": "SoKo",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:13:34Z",
+      "line": "V1.1",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/subaru-impreza-wrx-sti2004/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-subaru-impreza-wrx-sti2004.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/subaru-impreza-wrx-sti2004/asw-subaru-impreza-wrx-sti2004.7z",
+          "size": 28344785,
+          "sha256": "c1db2c8ae9553ac126b289a528382f2f61d007607eb57273e07a859f729232b5"
+        }
+      ],
+      "size": 92452806,
+      "inside": [
+        "subaru_impreza_wrx_2004"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m340i-sedan-635-racing-g20",
       "name": "BMW M340i Sedan 635 Racing (G20)",
       "kind": "car",
@@ -16840,32 +16866,6 @@
       "size": 24341523,
       "inside": [
         "arm_sagano_gt4"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "fb-rf2-photoscape",
-      "name": "FB RF2 Photoscape",
-      "kind": "track",
-      "author": "FB Studio",
-      "version": "1.0",
-      "added": "2026-12-09",
-      "published": "2026-12-09T00:10:40Z",
-      "line": "RF2 Photoscape",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-rf2-photoscape/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-fb-rf2-photoscape.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-rf2-photoscape/asw-fb-rf2-photoscape.zip",
-          "size": 80259602,
-          "sha256": "4772b2843df7f1874d7b20e10d190d00da2906324b5d8c484342ffefce7ccacb"
-        }
-      ],
-      "size": 160162636,
-      "inside": [
-        "fb_rf2_photoscape"
       ],
       "needs_csp": true,
       "permission": "Yes",
