@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-type-r-ek9-3",
+      "name": "Honda Civic Type R EK9",
+      "kind": "car",
+      "author": "Jugee8",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:55:25Z",
+      "line": "",
+      "description": "Commissioned by Michalin Features: Extra A - Parking lights Extra B - Interior dome light Credits: Plates - RiZe/C13/Drifty Joe Base model - Gran Turismo 7 Physics - Raptor Jeezus Sound - Vilau Newest CSP recommended",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-ek9-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-type-r-ek9-3.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-ek9-3/asw-honda-civic-type-r-ek9-3.7z",
+          "size": 37988914,
+          "sha256": "b628518dca1349483848a1b3ff665f9fbcfbf4daa3ccf815f35e7838d180095f"
+        }
+      ],
+      "size": 98350877,
+      "inside": [
+        "j8_honda_civic_ek9_type_r_98"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "legends-car-1934-ford-sedan",
       "name": "Ford Sedan 1934 Legends Car",
       "kind": "car",
