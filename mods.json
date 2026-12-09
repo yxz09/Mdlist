@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-mkiv-1400hp-1993",
+      "name": "Toyota Supra mkiv 1400hp 1993",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:24:12Z",
+      "line": "",
+      "description": "Toyota Supra SP1200 TURBO SET DEFAULT 70% In 1979 the Supra's 2.6-liter inline-6 engine was the first Toyota production engine to be equipped with electronic fuel injection. The Supra was available with both a manual and automatic transmission, and came standard with…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mkiv-1400hp-1993/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-mkiv-1400hp-1993.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mkiv-1400hp-1993/asw-toyota-supra-mkiv-1400hp-1993.7z",
+          "size": 103569267,
+          "sha256": "697588bbda418b6f90f04a300d36f6c829566175e7687197c334081fb6b0318d"
+        }
+      ],
+      "size": 286256784,
+      "inside": [
+        "Toyota_Supra_MKIV_1993_1400hp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-amg-a45s-egcu-spec",
       "name": "Mercedes-Benz AMG A45s | EGCU Spec",
       "kind": "car",
