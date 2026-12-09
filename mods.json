@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-c12r-shcc",
+      "name": "Pagani Zonda C12R SHCC",
+      "kind": "car",
+      "author": "Exzzeria",
+      "version": "0.2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:19:31Z",
+      "line": "v0.2.1 by ACTK Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-c12r-shcc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-c12r-shcc.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-c12r-shcc/asw-pagani-zonda-c12r-shcc.zip",
+          "size": 134844923,
+          "sha256": "9558344bebdde61755155b81cf2f364cbdeb8e07f29d66b7aedac804f6089bea"
+        }
+      ],
+      "size": 158869268,
+      "inside": [
+        "exzzeria_shcc_pagani_zonda_c12r"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-gr-a90-2023",
       "name": "Toyota Supra GR A90 2023",
       "kind": "car",
