@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "williams-fx-gt-shcc",
+      "name": "Williams FX GT SHCC",
+      "kind": "car",
+      "author": "Exzzeria",
+      "version": "0.2.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:47:10Z",
+      "line": "v0.2.1 by ACTK Add LODs Sillhoutte Hyper Car Championship",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/williams-fx-gt-shcc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-williams-fx-gt-shcc.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/williams-fx-gt-shcc/asw-williams-fx-gt-shcc.zip",
+          "size": 122722769,
+          "sha256": "c86534cf4faa1dfdd8a4e20bfc60e542ee15a325730e0c160cc0648b35b64018"
+        }
+      ],
+      "size": 147967281,
+      "inside": [
+        "exzzeria_shcc_williams_fx_gt"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "stock-car-cup-2026-camaro-ss",
       "name": "Chevrolet Camaro SS Stock Car Cup 2026",
       "kind": "car",
