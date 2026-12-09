@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-mustang-shelby-gt500-track-package-redd",
+      "name": "Ford Mustang Shelby GT500 Track Package | Redd",
+      "kind": "car",
+      "author": "Redd",
+      "version": "1.1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:31:11Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK (Decrypted) Add new LODs (all lights work) Ford Mustang Shelby GT500 2020 Track Package - Stock Features: - Realistic Handling | Braking | Performance - Launch Control (Use: Kers Button) - Adjustable Alignment - Android Auto Extra Options: - Extra Option A…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-shelby-gt500-track-package-redd/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-mustang-shelby-gt500-track-package-redd.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-shelby-gt500-track-package-redd/asw-ford-mustang-shelby-gt500-track-package-redd.zip",
+          "size": 199541809,
+          "sha256": "d3a899fefe47e4bb31bd8564f5f17e8e66827998a856b57ad48c78b3a67320e3"
+        }
+      ],
+      "size": 313222781,
+      "inside": [
+        "ford_mustang_shelby_gt500_2020_redd_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-rc146",
       "name": "Honda RC146",
       "kind": "car",
@@ -23784,6 +23811,32 @@
       "size": 155879780,
       "inside": [
         "detroit_1983"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "gulf-of-fonseca-international-circuit-f1-layout",
+      "name": "Gulf of Fonseca International Circuit - F1 layout",
+      "kind": "track",
+      "author": "AllAlongTheRacetrack",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:10:30Z",
+      "line": "Formula 1 Tegu Honduran Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gulf-of-fonseca-international-circuit-f1-layout/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-gulf-of-fonseca-international-circuit-f1-layout.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gulf-of-fonseca-international-circuit-f1-layout/asw-gulf-of-fonseca-international-circuit-f1-layout.7z",
+          "size": 312653539,
+          "sha256": "34951e82c80af6935a40a00738d56a9c2e4f33c826d5ca5e9ad85becfe5cf5e1"
+        }
+      ],
+      "size": 641401938,
+      "inside": [
+        "fonseca"
       ],
       "needs_csp": true,
       "permission": "Yes",
