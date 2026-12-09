@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-e92-assist-kyoto",
+      "name": "BMW M3 ( E92 ) Assist Kyoto",
+      "kind": "car",
+      "author": "Stélian, OnVisu! Society",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:11:51Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add COCKPTI_HR Add LODs Add data to data.acd Base : Gran Turismo 7 Physics + Model Edit : Stélian 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page : https://www.patreon.com/c/onvisu_society 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e92-assist-kyoto/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-e92-assist-kyoto.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e92-assist-kyoto/asw-bmw-m3-e92-assist-kyoto.zip",
+          "size": 141424482,
+          "sha256": "480b30ce7e01481c12a66a5543f49603d186bb1485f643be5b5c3549aad45d89"
+        }
+      ],
+      "size": 565938775,
+      "inside": [
+        "onvisu_m3_e92_assist"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "grand-prix-1998-f300",
       "name": "Ferrari F300",
       "kind": "car",
