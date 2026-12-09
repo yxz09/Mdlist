@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-bcnr33r700-private-team",
+      "name": "Nissan Skyline BCNR33/R700",
+      "kind": "car",
+      "author": "Gregs ing",
+      "version": "1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:46:07Z",
+      "line": "1998 Nissan Skyline R700 GT-R.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-bcnr33r700-private-team/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-bcnr33r700-private-team.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-bcnr33r700-private-team/asw-nissan-skyline-bcnr33r700-private-team.zip",
+          "size": 57975100,
+          "sha256": "4a13f58fdc44d274b283b7404ee718db267de709c240a9a2324b9949d873dbb9"
+        }
+      ],
+      "size": 125864681,
+      "inside": [
+        "nissan_skyline_bcnr33_private"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ycc",
       "name": "yccもどき",
       "kind": "track",
