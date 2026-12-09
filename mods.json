@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-mx5-2020-street",
+      "name": "Mazda MX5 2020 Street",
+      "kind": "car",
+      "author": "JCKZR",
+      "version": "0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:36:50Z",
+      "line": "",
+      "description": "The Mazda MX-5 Miata is famous to be a highly capable racing platform; it's known to be the best-selling roadster in the world, buts some even claim that this model is the most road-raced car in the world. Mazda seems to seriously agree with them so, starting in 2016, there…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-mx5-2020-street/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-mx5-2020-street.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-mx5-2020-street/asw-mazda-mx5-2020-street.7z",
+          "size": 38622231,
+          "sha256": "fcc268516e03014701cc06713abee8eb93c500a2162cb4ce06160a7709e936c8"
+        }
+      ],
+      "size": 100296393,
+      "inside": [
+        "mazda_mx5_cup_2022_street"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "alfa-romeo-giulia-zf8-veloce-q2-280ch",
       "name": "Alfa Romeo Giulia ZF8 Veloce Q2 280ch",
       "kind": "car",
