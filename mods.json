@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-330-gt-2-2-1965",
+      "name": "Ferrari 330 GT 2+2 1965",
+      "kind": "car",
+      "author": "Claudio et Nico63",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:56:13Z",
+      "line": "",
+      "description": "Modèle 3D : Modele GLB. Ferrari 330 GT 2+2 serie I (1964-1965), carrosserie Pininfarina aux doubles phares. V12 Colombo 4,0 L (tipo 209) de 300 ch a 6 600 tr/min, boite manuelle 4 rapports avec overdrive, propulsion, roues a rayons Borrani. Environ 1 450 kg, 245 km/h.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-330-gt-2-2-1965/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-330-gt-2-2-1965.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-330-gt-2-2-1965/asw-ferrari-330-gt-2-2-1965.rar",
+          "size": 42565089,
+          "sha256": "ba3e24aa0f7f536934d27e95499b8917093996ce81aad3d3b3962a50636f6e14"
+        }
+      ],
+      "size": 89350992,
+      "inside": [
+        "ferrari_330_gt_2plus2_1965"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "2021-mazda-rt24-p",
       "name": "Mazda RT24-P",
       "kind": "car",
