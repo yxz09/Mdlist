@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-992-gt3-rs-wp-1",
+      "name": "Porsche 911 (992) GT3 RS WP",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.5",
+      "added": "2026-12-09",
+      "published": "2026-12-09T15:29:52Z",
+      "line": "",
+      "description": "-EXTRA A: DRL -EXTRA B: Passenger door -EXTRA C: Driver door -EXTRA D: Rear-axle steering off/on Launch Control activation: -Disable TC -Brake+throttle⠀",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-992-gt3-rs-wp-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-992-gt3-rs-wp-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-992-gt3-rs-wp-1/asw-porsche-911-992-gt3-rs-wp-1.zip",
+          "size": 149438660,
+          "sha256": "88419a960cc31935a3ff9e7c6f7ed33e954bc551ead2cb14279d3a4827bf536d"
+        }
+      ],
+      "size": 431791261,
+      "inside": [
+        "porsche_911_gt3_rs_992_wp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "alfa-romeo-se-048sp-90-group-c",
       "name": "Alfa Romeo SE 048SP '90 - Group C",
       "kind": "car",
