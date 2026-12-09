@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-r8-2023-p-spec-rich-ac",
+      "name": "Audi R8 2023 | P Spec | RICH AC",
+      "kind": "car",
+      "author": "TGN, P",
+      "version": "v1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:09:07Z",
+      "line": "",
+      "description": "Extra A : Swap Front Bumper Extra B : Enable RGB Flowing Tails Extra C : Enable AWD Extra D : Put Rear Bumper On (spawns off) + Animated Plate Extra E : Show 360 Recording Camera Extra F : Remove Spoiler",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-2023-p-spec-rich-ac/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-r8-2023-p-spec-rich-ac.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-2023-p-spec-rich-ac/asw-audi-r8-2023-p-spec-rich-ac.zip",
+          "size": 94362230,
+          "sha256": "599449cbf017d4e75969b7c144c278c0cfbfbf26738b8baf2466a52733624699"
+        }
+      ],
+      "size": 190960208,
+      "inside": [
+        "pxh_5"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-250-tr-v8-1962",
       "name": "Ferrari 250 TR V8 1962",
       "kind": "car",
@@ -7329,33 +7356,6 @@
       "size": 207579925,
       "inside": [
         "2021_Mazda_RTP24P"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "pagani-zonda-f-roadster",
-      "name": "Pagani Zonda F Roadster",
-      "kind": "car",
-      "author": "G-FORCE488, OS",
-      "version": "1.5.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T07:52:15Z",
-      "line": "",
-      "description": "v1.5.1 by ACTK Add COCKPIT_HR Add new LODs Credit: Roadster model from: Lajiao, GTA mod 3D Convert and Animation: OS Ext Config and Car Paint: G-FORCE488, OS Car Physics: Kunos, G-FORCE488, OS Sound: GabelS300 Driver Animation: Darth Angelo Special Thanks to: Ryu, LRAC-taKum1…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-roadster/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-pagani-zonda-f-roadster.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-roadster/asw-pagani-zonda-f-roadster.zip",
-          "size": 107590492,
-          "sha256": "cabacbd64a850a11cfdf8bdb93a6568de5e09f2c9ed7d269837f61d0a39da0b1"
-        }
-      ],
-      "size": 309156226,
-      "inside": [
-        "os_pagani_zonda_f_roadster"
       ],
       "needs_csp": true,
       "permission": "Yes",
@@ -23299,6 +23299,33 @@
       "size": 630763361,
       "inside": [
         "honda_eg6_SIR_DOHC_1994 FOG LIGHTS"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "chevrolet-corvette-c8-zr1-no-hesi-realistic-1",
+      "name": "Chevrolet Corvette C8 ZR1 | No Hesi Realistic",
+      "kind": "car",
+      "author": "TimTheSpy, Hugo, No Hesi",
+      "version": "20.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:31:41Z",
+      "line": "",
+      "description": "v20.0.1 by ACTK (Decrypted and Unlocked) Mid-engine balance, American power, and European composure. The C8 ZR1 takes everything the standard Stingray got right and turns it up to eleven. Ini-F’s Realistic Physics give the car a razor-sharp response through the front end and…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c8-zr1-no-hesi-realistic-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-corvette-c8-zr1-no-hesi-realistic-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c8-zr1-no-hesi-realistic-1/asw-chevrolet-corvette-c8-zr1-no-hesi-realistic-1.zip",
+          "size": 100904060,
+          "sha256": "dd6877f1bfb64f2d6694dd4fcdfacfd7a8a9b165e34e743cb2ff0b158f1f99ba"
+        }
+      ],
+      "size": 250243085,
+      "inside": [
+        "nohesi_realistic_chevrolet_c8_zr1"
       ],
       "needs_csp": true,
       "permission": "Yes",
