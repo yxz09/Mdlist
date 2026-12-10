@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-2002-tti-mrndes",
+      "name": "BMW 2002 TTi MRNDES",
+      "kind": "car",
+      "author": "MRN designs",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:56:24Z",
+      "line": "",
+      "description": "Credit for Design/Materials/Tunnig: Mrn Desings. (DECRYPTED MOD) ------------------------------------------------------IMPORTANT IMFORMATION---------------------------------------------------------- -------------------------------THIS MOD IS NOT FOR COMMERCIAL USE OUTSIDE : MRN…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-2002-tti-mrndes/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw_2002_tti_mrndes.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-2002-tti-mrndes/asw-bmw_2002_tti_mrndes.zip",
+          "size": 67015168,
+          "sha256": "e621d3bf7de386a9d4f475fe2c8eeaf9e3fcf5b537b13dd95fe5782dc6f31204"
+        }
+      ],
+      "size": 299089612,
+      "inside": [
+        "MRNDES_Bmw_2002_TTI_74"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dpc-bmw-f33-430i-cabrio-m-sport",
       "name": "BMW F33 430i Cabrio M sport DPC",
       "kind": "car",
