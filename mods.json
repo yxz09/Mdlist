@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "renault-torino-tcmouras",
+      "name": "Renault Torino TC Mouras",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:51:39Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/renault-torino-tcmouras/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-renault-torino-tcmouras.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/renault-torino-tcmouras/asw-renault-torino-tcmouras.zip",
+          "size": 231878529,
+          "sha256": "e6ddbd82b7a6091cbcc46765ceaedcefc0f010f11dd1a42a13a1c4683edd1933"
+        }
+      ],
+      "size": 1209378588,
+      "inside": [
+        "aguila_tcmouras_torino"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "abarth-124-rgt-2018",
       "name": "Abarth 124 RGT 2018",
       "kind": "car",
@@ -29298,6 +29324,32 @@
       "size": 74310111,
       "inside": [
         "place_des_jacobins"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "gt4-garage",
+      "name": "GT4 Garage",
+      "kind": "track",
+      "author": "shin956",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:30:47Z",
+      "line": "Showroom",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gt4-garage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-gt4-garage.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gt4-garage/asw-gt4-garage.zip",
+          "size": 16990067,
+          "sha256": "8648f516581b7a8230f1c7b2adbb3f512835ffed440790e2939e74c8d34f68d1"
+        }
+      ],
+      "size": 38723960,
+      "inside": [
+        "sh_gt4_garage"
       ],
       "needs_csp": true,
       "permission": "Yes",
