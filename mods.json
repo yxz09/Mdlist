@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "straddle-carrier",
+      "name": "Straddle Carrier",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:58:49Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/straddle-carrier/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-straddle-carrier.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/straddle-carrier/asw-straddle-carrier.rar",
+          "size": 48835913,
+          "sha256": "f6cb30cceb958c914ee155a147ffcd30b333d80ac5791bdc60d1f3c79db54b65"
+        }
+      ],
+      "size": 85735553,
+      "inside": [
+        "Straddle_carrier"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cis-porsche-panamera-asco",
       "name": "Porsche Panamera ASCO CIS",
       "kind": "car",
