@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-rc116",
+      "name": "Honda RC116",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:33:49Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Honda RC116 (1966) La obra maestra del bicilíndrico de 50 cc La Honda RC116 representa la cúspide de la ingeniería japonesa en las categorías de ultra-baja cilindrada dentro del Campeonato…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-rc116/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-rc116.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-rc116/asw-honda-rc116.rar",
+          "size": 135254584,
+          "sha256": "f051304c8d06d9669ac95b2fe3cec88c700a5b572495da1caff91dfe8eafe6bf"
+        }
+      ],
+      "size": 326811516,
+      "inside": [
+        "Honda_RC116"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-cr110-1",
       "name": "Honda CR110",
       "kind": "car",
