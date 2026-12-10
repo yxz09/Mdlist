@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dpc-mazda-rx-8-2012",
+      "name": "Mazda RX-8 2012 DPC",
+      "kind": "car",
+      "author": "dpcgrouptr, www.instagram.com, https:",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:46:51Z",
+      "line": "",
+      "description": "DPC Group [TR] Base Mode: Mana Wankel BRAP BRAP Stage 2 Dereceli Komple 76'lik krom boru egzoz Nissan R35 GTR Fren Extralar Extra A : Sis farı Farları yaktığınızda uzunlarınız yanmaktadır. Uzunları kontrol etmek için Content Manager'in ayarlar bölümünden sol üstten Assetto…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dpc-mazda-rx-8-2012/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dpc-mazda-rx-8-2012.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dpc-mazda-rx-8-2012/asw-dpc-mazda-rx-8-2012.rar",
+          "size": 763596852,
+          "sha256": "abd25b8ab5ad9d1c3d7c421f8a446e5f83150cc5c1c4405bb1c58c717ef37182"
+        }
+      ],
+      "size": 1010955570,
+      "inside": [
+        "dpc_mazda_rx8_2012"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dpc-honda-civic-ies-16",
       "name": "Honda Civic IES 1.6 DPC",
       "kind": "car",
