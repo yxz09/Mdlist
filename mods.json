@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-golf-r-2022-stage-3-by-amed",
+      "name": "Volkswagen Golf R 2022 STAGE 3  BY AMED",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:35:50Z",
+      "line": "Volkswagen Golf R 2022",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-r-2022-stage-3-by-amed/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-golf-r-2022-stage-3-by-amed.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-r-2022-stage-3-by-amed/asw-volkswagen-golf-r-2022-stage-3-by-amed.rar",
+          "size": 107433962,
+          "sha256": "d716a9c2f75d6576b0886e2b0de829284beae6e158e84351bccfe7ce82693c29"
+        }
+      ],
+      "size": 316680734,
+      "inside": [
+        "vw_golf_r_2022_STAGE_3__BY_AMED_"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-f82-lci-vlct-no-hesi-realistic",
       "name": "BMW M4 F82 LCI VLCT | No Hesi Realistic",
       "kind": "car",
