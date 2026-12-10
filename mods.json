@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-pista-488-hypekiddo",
+      "name": "Ferrari Pista 488 HypeKiddo",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:08:26Z",
+      "line": "v1.2",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-pista-488-hypekiddo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-pista-488-hypekiddo.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-pista-488-hypekiddo/asw-ferrari-pista-488-hypekiddo.7z",
+          "size": 66857185,
+          "sha256": "01150ac80a1fd6b1b5f38818e11740b7cdc75fa41411210435de0680d2febebf"
+        }
+      ],
+      "size": 477215988,
+      "inside": [
+        "Ferrari_Pista_488_Hypekid"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-963-lmh-2023",
       "name": "Porsche 963 LMH 2023",
       "kind": "car",
