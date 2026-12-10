@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-aventador-lp750-4-superveloce-fujita-1",
+      "name": "Lamborghini Aventador LP750-4 Superveloce \"FUJITA\"",
+      "kind": "car",
+      "author": "YuMeX",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:47:46Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Update dds to BC3/DXT5 Add LODs Add data to data.acd Features: Extra A - DRL Credits: Base model - Gran Turismo 7 Base mod - 8k Parts - HentaiMU Plates - RiZe/C13/Drifty Joe Newest CSP recommended",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-lp750-4-superveloce-fujita-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-aventador-lp750-4-superveloce-fujita-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-lp750-4-superveloce-fujita-1/asw-lamborghini-aventador-lp750-4-superveloce-fujita-1.zip",
+          "size": 131957042,
+          "sha256": "3f740beefc3986f8bb9c208a5349ac7f27a3781ae79723376998099952197236"
+        }
+      ],
+      "size": 282762361,
+      "inside": [
+        "yumex_lamborghini_aventador_sv"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dpc-mazda-rx-8-2012",
       "name": "Mazda RX-8 2012 DPC",
       "kind": "car",
