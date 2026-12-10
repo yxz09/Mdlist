@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bugatti-veyron-164-grand-sport-vitesse-jpr",
+      "name": "Bugatti Veyron 16.4 Grand Sport Vitesse JPR",
+      "kind": "car",
+      "author": "jpr",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:20:01Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bugatti-veyron-164-grand-sport-vitesse-jpr/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bugatti-veyron-164-grand-sport-vitesse-jpr.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bugatti-veyron-164-grand-sport-vitesse-jpr/asw-bugatti-veyron-164-grand-sport-vitesse-jpr.7z",
+          "size": 50655321,
+          "sha256": "b76213cfd2771779aa3e4757a08fa9892c4d6461a46bf2bad4d15acfc6995e54"
+        }
+      ],
+      "size": 189442130,
+      "inside": [
+        "bugatti_veyron_vitesse_jpr"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs6-r-2020-bangboo",
       "name": "Audi RS6-R 2020 BangBoo",
       "kind": "car",
