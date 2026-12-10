@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-polo-gti-2014-beta-stage-2-by-amed",
+      "name": "Volkswagen Polo GTI 2014 BETA STAGE 2 BY AMED",
+      "kind": "car",
+      "author": "101Creative",
+      "version": "0.8",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:41:37Z",
+      "line": "",
+      "description": "The Polo GTI was presented together with the CrossPolo at the Geneva Motor Show in early March 2010 and was available since the end of May 2010. Styling-wise, the Polo GTI differs from the standard Polo with its redesigned front and rear bumpers, widened side skirts, roof…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-polo-gti-2014-beta-stage-2-by-amed/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-polo-gti-2014-beta-stage-2-by-amed.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-polo-gti-2014-beta-stage-2-by-amed/asw-volkswagen-polo-gti-2014-beta-stage-2-by-amed.rar",
+          "size": 54998047,
+          "sha256": "229c8a350fac97c51841919b4c849a8c6ff9aaa3f8e67acbb71e469630ef7923"
+        }
+      ],
+      "size": 107638184,
+      "inside": [
+        "vw_polo_gti_2014_STAGE_2_BY_AMED_"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-mx5-nc",
       "name": "Mazda MX5 NC",
       "kind": "car",
