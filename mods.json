@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "infiniti-g35-no-hesi-x-slaptrain-1",
+      "name": "Infiniti G35 | No Hesi X SlapTrain",
+      "kind": "car",
+      "author": "Hugo, No Hesi",
+      "version": "1.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:38:06Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted and Unlocked) Update aero.ini Extra Option A - Interior Dome Light Extra Option B - Indepent Throttle Bodys (ITB's) - (more aggressive throttle/acceleration) Extra Option C - Underglow VQ35 NA V6 - 391whp | 272ft/lbs -Link ECU N350X -Adjustable Engine…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/infiniti-g35-no-hesi-x-slaptrain-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-infiniti-g35-no-hesi-x-slaptrain-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/infiniti-g35-no-hesi-x-slaptrain-1/asw-infiniti-g35-no-hesi-x-slaptrain-1.zip",
+          "size": 54300857,
+          "sha256": "c235a06888c7f8e48cd85dca000c210738e1b9875c138c2759311794a9d03395"
+        }
+      ],
+      "size": 120509456,
+      "inside": [
+        "nohesi_slap_g35"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-competition-g82-no-hesi-tuned",
       "name": "BMW M4 Competition G82 | No Hesi Tuned",
       "kind": "car",
