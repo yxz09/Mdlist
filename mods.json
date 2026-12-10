@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs3-sportback-2018-1",
+      "name": "Audi RS3 Sportback 2018",
+      "kind": "car",
+      "author": "BOOOSTED UK",
+      "version": "5.4.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:56:35Z",
+      "line": "",
+      "description": "v5.4.2 by ACTK (Decrypted and Unlocked) Update drivetrain.ini Update engine.ini (damage) Add COCKPIT_HR Add LODs Add CSP wipers ---------------------------------------------- BOOSTED UK || Audi RS3 Sportback 2018",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs3-sportback-2018-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs3-sportback-2018-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs3-sportback-2018-1/asw-audi-rs3-sportback-2018-1.zip",
+          "size": 93736357,
+          "sha256": "78932f8bbf14cc7475d99ac57196f0e2d7f651a04ab81fe3912b48e2acfe79d5"
+        }
+      ],
+      "size": 223033396,
+      "inside": [
+        "boosteduk_audi_rs3_sportback"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-corolla-cross-stock-car-concept",
       "name": "Toyota Corolla Cross Stock Car Concept",
       "kind": "car",
@@ -27028,33 +27055,6 @@
       "size": 633679122,
       "inside": [
         "kartodromo_aldeia_da_serra_vm"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "technoring-circuit-v25",
-      "name": "Technoring circuit v2.5",
-      "kind": "track",
-      "author": "See NOTICES.txt",
-      "version": "2.5",
-      "added": "2026-12-08",
-      "published": "2026-12-08T18:33:41Z",
-      "line": "",
-      "description": "Technoring circuit v2.5. Circuit for Assetto Corsa. Replay camera sets: F3. Local and personal use; see NOTICES.txt.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/technoring-circuit-v25/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-technoring-circuit-v25.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/technoring-circuit-v25/asw-technoring-circuit-v25.zip",
-          "size": 795357224,
-          "sha256": "7ed8a048669aa12f98a99f98181c6f467ef26894c2e525aa36c55b4cc34aa546"
-        }
-      ],
-      "size": 1601925371,
-      "inside": [
-        "technoring_v2_5"
       ],
       "needs_csp": true,
       "permission": "Yes",
