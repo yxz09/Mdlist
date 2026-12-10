@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "itom-50-astor-super-sport",
+      "name": "ITOM  50 Astor Super Sport",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:51:43Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Beryl Swain y la Itom 50cc (Isle of Man TT 1962) En junio de 1962, una secretaria de 26 años originaria de Walthamstow, Londres, hizo historia en el automovilismo mundial al convertirse en…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/itom-50-astor-super-sport/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-itom-50-astor-super-sport.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/itom-50-astor-super-sport/asw-itom-50-astor-super-sport.rar",
+          "size": 165827290,
+          "sha256": "ab12eda80ee88a642db85319eb4169eca739960c82d402f28f7bc823e7b6817f"
+        }
+      ],
+      "size": 318653928,
+      "inside": [
+        "ITom_50_Astor_BS"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-corvette-c8-z06-3lz-coupe-2023-eu-tuned-s2",
       "name": "Chevrolet Corvette C8 Z06 3LZ Coupe 2023 (EU) tuned s2",
       "kind": "car",
