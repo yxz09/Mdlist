@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-corvette-z06-2006-track-build",
+      "name": "Chevrolet Corvette Z06 2006 TRACK build",
+      "kind": "car",
+      "author": "101 Creative",
+      "version": "0.99",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:55:34Z",
+      "line": "",
+      "description": "The Z06 arrived for the 2006 model year as a homologation vehicle in the third quarter of 2005 and is the lightest of all Corvette models. The Z06 was equipped with the largest-displacement small-block engine ever produced, a new 7,011 cc (7.0 L; 427.8 cu in) V8 engine…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-z06-2006-track-build/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-corvette-z06-2006-track-build.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-z06-2006-track-build/asw-chevrolet-corvette-z06-2006-track-build.7z",
+          "size": 56288443,
+          "sha256": "80a6d1a3d6b602692f25944eb299a64e02254dbd44b688b42360a70e02d8ef6b"
+        }
+      ],
+      "size": 143165847,
+      "inside": [
+        "corvette_z06_track_build"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m1-gr5-march-diablo",
       "name": "BMW M1 Gr.5 March diablo",
       "kind": "car",
@@ -3171,6 +3198,33 @@
       "size": 109482863,
       "inside": [
         "tunermnrcars_acme_ford_escort_drift"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "shelby-mustang-gt350r-1000r-hhrc-tuned-1",
+      "name": "Shelby Mustang GT350r 1000R HHRC Tuned",
+      "kind": "car",
+      "author": "Hell.Hound.Racing.Clan_HHRC",
+      "version": "V1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:33:38Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Update COCKPIT_HR Add LODs Whippled 2015 Shelby 350R 1000R Base Model Credits: ?(didnt have any author when downloaded) NSTAGRAM: https://www.instagram.com/hell.hound.racing.clan_hhrc?igsh=dzczbzV6d3ZhMm05&utm_source=qr DISCORD…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/shelby-mustang-gt350r-1000r-hhrc-tuned-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-shelby-mustang-gt350r-1000r-hhrc-tuned-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/shelby-mustang-gt350r-1000r-hhrc-tuned-1/asw-shelby-mustang-gt350r-1000r-hhrc-tuned-1.zip",
+          "size": 207503497,
+          "sha256": "450e48b2c3e051e4d9969766e2cc292be4746945bc3d744db1f4328ac64b9d93"
+        }
+      ],
+      "size": 291853656,
+      "inside": [
+        "hhrc_shelby_gt350r_track"
       ],
       "needs_csp": true,
       "permission": "Yes",
@@ -30087,32 +30141,6 @@
       "size": 202727276,
       "inside": [
         "CotterCatchment_FrostiesUnited"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "sydney-motorsport-park-easterncreek",
-      "name": "Sydney Motorsport Park Easterncreek",
-      "kind": "track",
-      "author": "psijunkies, RMi re",
-      "version": "2.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:53:04Z",
-      "line": "Eastern Creek",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/sydney-motorsport-park-easterncreek/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-sydney_motorsport_park_easterncreek.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/sydney-motorsport-park-easterncreek/asw-sydney_motorsport_park_easterncreek.zip",
-          "size": 270063582,
-          "sha256": "63445f1d7990fa87e81d49274e4e63053cd6f5ec47f99d287aac016237ee85a8"
-        }
-      ],
-      "size": 537192421,
-      "inside": [
-        "sydney_motorsport_park_easterncreek"
       ],
       "needs_csp": true,
       "permission": "Yes",
