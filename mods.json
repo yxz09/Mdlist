@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lotus-exige-cup-430-c13-spec-2021",
+      "name": "Lotus Exige CUP 430 C13 Spec 2021",
+      "kind": "car",
+      "author": "C13 Publishing, Yankel",
+      "version": "1.02.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:12:15Z",
+      "line": "",
+      "description": "v1.02.2 by ACTK (Decrypted) Update dds to BC3/DXT5 Based on the Lotus Exige 430 Cup, the C13 spec of the car is a missile on track and winding road alike. Peak lotus lightweight performance, sporting a supercharged 3.5L V6, you better hold on to your pants because this thing is…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lotus-exige-cup-430-c13-spec-2021/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lotus-exige-cup-430-c13-spec-2021.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lotus-exige-cup-430-c13-spec-2021/asw-lotus-exige-cup-430-c13-spec-2021.zip",
+          "size": 127000151,
+          "sha256": "5ad5ed52195f331c3e40e6b991a0e36569bee65d5b78751a086c9eba9a298317"
+        }
+      ],
+      "size": 483677819,
+      "inside": [
+        "c13_lotus_exige_cup_430"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gt-r-r34-v-spec-no-hesi-tuned",
       "name": "Nissan Skyline GT-R R34 V-Spec | No Hesi Tuned",
       "kind": "car",
