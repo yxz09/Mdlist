@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-integra-dc2r-turbo-sakai-spec",
+      "name": "Honda Integra DC2R Turbo (Sakai-Spec)",
+      "kind": "car",
+      "author": "SGT_G00GLE",
+      "version": "1.01",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:10:58Z",
+      "line": "",
+      "description": "A semi-accurate recreation of the Honda Integra from Initial D 4th Stage, only missing the accurate SSR rims. The alt skin is based off a panel from the manga depicting the integra with an alternate set of wheels. CSP 0.2.5+ required! Latest stable CSP public/preview…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-integra-dc2r-turbo-sakai-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-integra-dc2r-turbo-sakai-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-integra-dc2r-turbo-sakai-spec/asw-honda-integra-dc2r-turbo-sakai-spec.7z",
+          "size": 199304511,
+          "sha256": "58ecf88bd0ec72dbf10522e96641ada4ee1d8dd8273b00a5488659dcacc1ebdf"
+        }
+      ],
+      "size": 199302788,
+      "inside": [
+        "sg_honda_integra_dc2_sakai_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-c63-amg-w204-prvvy-spec-1",
       "name": "Mercedes-Benz C63 AMG W204 | Prvvy Spec",
       "kind": "car",
