@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gr86-premium-metal-gear-1",
+      "name": "Toyota GR86 Premium Metal Gear",
+      "kind": "car",
+      "author": "Jugee8, VR Driving AI Physics",
+      "version": "2.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:05:55Z",
+      "line": "",
+      "description": "v2.0.1 Add new LODs 2023 USDM Toyota GR86 Premium GR86 Premium spec equiped with OE crash bolts. Hydrocarbon filter in airbox has not been removed. Features: Extra A - Day lights Extra B - Interior lights Extra C - Rear fog light Credits: Base model - Polyphony Digital/Toyota…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr86-premium-metal-gear-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr86-premium-metal-gear-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr86-premium-metal-gear-1/asw-toyota-gr86-premium-metal-gear-1.7z",
+          "size": 101426720,
+          "sha256": "eea061dbb2368a201c398eeb7f29e08ade8b9e9d1fec274196f9b5dec1b1b4fb"
+        }
+      ],
+      "size": 219365624,
+      "inside": [
+        "toyota_gr86_premium_metal_gear"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rbms-toyota-gt86-kouki-s2",
       "name": "Toyota GT86 Kouki S2 RBMS",
       "kind": "car",
@@ -16815,32 +16842,6 @@
       "classified": 2
     },
     {
-      "id": "nissan-350z-espirits-2007",
-      "name": "Nissan 350z Espirits 2007",
-      "kind": "car",
-      "author": "Rls02",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T08:36:27Z",
-      "line": "release!",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-espirits-2007/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-nissan-350z-espirits-2007.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-espirits-2007/asw-nissan-350z-espirits-2007.7z",
-          "size": 43271942,
-          "sha256": "21e08aca7a728ad05a2a013dca3cf4077f9bf809389b04fc9e6b303f83d0f659"
-        }
-      ],
-      "size": 137947121,
-      "inside": [
-        "nissan_fairlady_z33_2007"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "volvo-s90-d5-awd-inscription-polestar",
       "name": "Volvo S90 D5 AWD Inscription Polestar",
       "kind": "car",
@@ -27546,6 +27547,33 @@
       "size": 64137359,
       "inside": [
         "fernando_s_dream_track"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "zheleznitsa-business-park-sofia",
+      "name": "Zheleznitsa - Business Park Sofia",
+      "kind": "track",
+      "author": "Claude",
+      "version": "1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:46:00Z",
+      "line": "",
+      "description": "Real road 181 from the Lukoil station at Business Park Sofia (Mladost 4) through Bistritsa to Zheleznitsa. 14.0 km, climbs 422 m.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zheleznitsa-business-park-sofia/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-zheleznitsa-business-park-sofia.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zheleznitsa-business-park-sofia/asw-zheleznitsa-business-park-sofia.zip",
+          "size": 72735553,
+          "sha256": "61c8a700e8cc4cc3558ca7594320c01811fd3db96f4cda37a9fd6cde376fdd1a"
+        }
+      ],
+      "size": 167599799,
+      "inside": [
+        "bp_zheleznitsa"
       ],
       "needs_csp": true,
       "permission": "Yes",
