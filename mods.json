@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-r8-lms-evo-2",
+      "name": "Audi R8 LMS EVO",
+      "kind": "car",
+      "author": "Barrikad Krew, vityaz35",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:24:02Z",
+      "line": "",
+      "description": "The Audi R8 LMS Evo I is a GT3 race car from Audi Sport, introduced in 2019 as an evolution of the R8 LMS, featuring a 5.2-liter naturally aspirated V10 engine producing around 585 hp at 8250 rpm and 550 Nm of torque, paired with a six-speed sequential gearbox and rear-wheel…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-lms-evo-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-r8-lms-evo-2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-lms-evo-2/asw-audi-r8-lms-evo-2.7z",
+          "size": 90929493,
+          "sha256": "5268d2357516da747cd90d05031af393997cf2b5f5158f46b1aa817fa4e22136"
+        }
+      ],
+      "size": 337881581,
+      "inside": [
+        "9nepe_bk_audi_r8_lms_2019"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "yangwang-u9-2024",
       "name": "YangWang U9 2024",
       "kind": "car",
