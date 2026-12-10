@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-cs-g80",
+      "name": "BMW M3 CS G80",
+      "kind": "car",
+      "author": "PowerSlide",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:06:08Z",
+      "line": "",
+      "description": "-Physique by EGCU -Moteur by AC_SPEED -Son by PRVVY Update by PowerSlide The BMW M3 is a high-performance version of the BMW 3 Series, developed by BMW's in-house motorsport division, BMW M GmbH. M3 models have been produced for every generation of 3 Series since the E30 M3 was…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-cs-g80/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-cs-g80.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-cs-g80/asw-bmw-m3-cs-g80.zip",
+          "size": 81483545,
+          "sha256": "8428f6ad538cbe0ace42687826013824be235abda37afc39348efed03befd03f"
+        }
+      ],
+      "size": 178944512,
+      "inside": [
+        "BMW_M3_G80_CS"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mclaren-senna-elite",
       "name": "McLaren Senna Elite",
       "kind": "car",
@@ -30101,6 +30128,32 @@
       "classified": 2
     },
     {
+      "id": "interlagos-1999",
+      "name": "Interlagos 1999",
+      "kind": "track",
+      "author": "F1-S-R, ASR, AC, MMG, shin956",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:24:01Z",
+      "line": "1999 Brazilian Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/interlagos-1999/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-interlagos-1999.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/interlagos-1999/asw-interlagos-1999.zip",
+          "size": 59927328,
+          "sha256": "cf09afd9c8bd6ed04d28998d4452745c3bf2eeb2e6b51ceeffd21e8f206408fa"
+        }
+      ],
+      "size": 160877826,
+      "inside": [
+        "interlagos_1999"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "sanya-eprix-season5",
       "name": "Sanya ePrix Season5",
       "kind": "track",
@@ -34838,33 +34891,6 @@
       "size": 261360602,
       "inside": [
         "porsche_919_2017_street_demon"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "audi-r8-gt-no-hesi-realistic",
-      "name": "Audi R8 GT | No Hesi Realistic",
-      "kind": "car",
-      "author": "No Hesi, TimTheSpy, Hugo",
-      "version": "2.0.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:43:23Z",
-      "line": "",
-      "description": "v2.0.1 by ACTK (Decrypted and Unlocked) EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. Audi saved one of the best R8s for last. The R8 V10 GT sends 620 PS from its naturally aspirated 5.2-liter V10 exclusively to the…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-gt-no-hesi-realistic/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-audi-r8-gt-no-hesi-realistic.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-gt-no-hesi-realistic/asw-audi-r8-gt-no-hesi-realistic.zip",
-          "size": 74916980,
-          "sha256": "bcd904a0cda108647f1cb73f4b9e4178b477c4d6b13456627dce40f48e95834f"
-        }
-      ],
-      "size": 229222401,
-      "inside": [
-        "nohesi_realistic_audi_r8_gt"
       ],
       "needs_csp": true,
       "permission": "Yes",
