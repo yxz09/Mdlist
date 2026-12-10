@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-golf-gti-2021-3",
+      "name": "Volkswagen Golf GTI 2021",
+      "kind": "car",
+      "author": "101 Creative",
+      "version": "1.0.3",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:07:12Z",
+      "line": "",
+      "description": "v1.0.3 by ACTK Fix windows Fix collider.kn5 Add new LODs (all lights work) Add CSP wipers ---------------------------------------------- The Golf GTI is a hot hatchback version that is powered by a 2.0-litre turbocharged direct-injection petrol engine (TSI) producing 245 PS…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-gti-2021-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-golf-gti-2021-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-gti-2021-3/asw-volkswagen-golf-gti-2021-3.zip",
+          "size": 60261178,
+          "sha256": "2204d60c6562c10b4b99659caea5f4c193bc66cc6da5d00ad532c016cc78f8b6"
+        }
+      ],
+      "size": 122825522,
+      "inside": [
+        "golf_vw_gti_2021"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-viper-gts-3",
       "name": "Dodge Viper GTS",
       "kind": "car",
