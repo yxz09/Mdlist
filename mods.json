@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gtr-r33-s3-n1-track-nords-spec",
+      "name": "Nissan Skyline GTR R33 (S3 N1) Track nords spec",
+      "kind": "car",
+      "author": "Remco, abbo90, CM-M",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:05:11Z",
+      "line": "",
+      "description": "Important upgrade in N1 Series 3 has a good carbonfiber undertray coverage that improved the wind separation and so the aerodynamic performaces. This N1 has had been bored out, single turbo converted, making 850bhp at the crank. It also has carbon aero parts, that produce a lot…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gtr-r33-s3-n1-track-nords-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gtr-r33-s3-n1-track-nords-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gtr-r33-s3-n1-track-nords-spec/asw-nissan-skyline-gtr-r33-s3-n1-track-nords-spec.7z",
+          "size": 42039908,
+          "sha256": "b8bdba9e2403b9dd635cea7c1347554412a5b86338613013543ab7f396ad1d2f"
+        }
+      ],
+      "size": 254347758,
+      "inside": [
+        "nissan_r33_gtr_nords_spec"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx-7-spirit-r-type-a-911-gt3-2002",
       "name": "Mazdorsche RX-7 Spirit R Type A 911 GT3 2002",
       "kind": "car",
@@ -27382,6 +27409,32 @@
       "classified": 2
     },
     {
+      "id": "nord-norsk-trafikksenter",
+      "name": "Nord-Norsk Trafikksenter",
+      "kind": "track",
+      "author": "AizixS",
+      "version": "1.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:30:30Z",
+      "line": "v1.4 06/11/26",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nord-norsk-trafikksenter/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nord-norsk_trafikksenter.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nord-norsk-trafikksenter/asw-nord-norsk_trafikksenter.rar",
+          "size": 238283173,
+          "sha256": "30fee4584108dc46dd37ba6f4b010b909b721b213bfaa2279b7960de45eafaf0"
+        }
+      ],
+      "size": 423956258,
+      "inside": [
+        "Nord-Norsk_Trafikksenter"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "eko-sim-racing-phoenix-f1-street-circuit",
       "name": "EKO Sim-Racing: Phoenix F1 Street Circuit",
       "kind": "track",
@@ -33415,33 +33468,6 @@
       "size": 320104271,
       "inside": [
         "acra_skoda_octavia_proto"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "toyota-gr-yaris-rz-no-hesi-realistic-x-adro",
-      "name": "Toyota GR Yaris RZ | No Hesi Realistic x ADRO",
-      "kind": "car",
-      "author": "TimTheSpy, No Hesi, Hugo",
-      "version": "30.0.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:28:09Z",
-      "line": "",
-      "description": "v30.0.1 by ACTK (Decrypted and Unlocked) EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. The GR Yaris RZ feels like Toyota built a rally homologation special and accidentally gave it license plates. Its turbocharged…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-yaris-rz-no-hesi-realistic-x-adro/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-toyota-gr-yaris-rz-no-hesi-realistic-x-adro.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-yaris-rz-no-hesi-realistic-x-adro/asw-toyota-gr-yaris-rz-no-hesi-realistic-x-adro.zip",
-          "size": 56781508,
-          "sha256": "8d81aae74f69de8fbe9b5c6abacf773f74c5a7a3744c9a131581af4359c0bfce"
-        }
-      ],
-      "size": 164192169,
-      "inside": [
-        "nohesi_realistic_toyota_yaris_gr"
       ],
       "needs_csp": true,
       "permission": "Yes",
