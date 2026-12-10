@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "alpine-a424-lmh",
+      "name": "Alpine A424 LMH",
+      "kind": "car",
+      "author": "Exodus",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:07:39Z",
+      "line": "!",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/alpine-a424-lmh/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-alpine-a424-lmh.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/alpine-a424-lmh/asw-alpine-a424-lmh.7z",
+          "size": 47973781,
+          "sha256": "b7d42a592027980c8b70aaa6475286ce2f0c8562a079494719fe59259a1885cd"
+        }
+      ],
+      "size": 323541808,
+      "inside": [
+        "alpine_a424_lmh"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mclaren-p1-hc-hyper",
       "name": "McLaren P1 HC Hyper",
       "kind": "car",
