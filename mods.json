@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-amg-gt-r-1",
+      "name": "2019 Mercedes-Benz AMG GT R",
+      "kind": "car",
+      "author": "myttsside",
+      "version": "v1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:59:27Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add LODs Born on the racetrack, built for the road. The 2019 Mercedes-AMG GT R combines aggressive aerodynamics, precise handling, and brutal V8 performance in one uncompromising package. Powered by a 4.0-liter twin-turbocharged V8 producing 585 HP, the GT R…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-amg-gt-r-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-amg-gt-r-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-amg-gt-r-1/asw-mercedes-benz-amg-gt-r-1.zip",
+          "size": 190634355,
+          "sha256": "f29cabb2f9f041f90a1b454282b14efad17d6886932cf0fdc2570f1afec9bfd4"
+        }
+      ],
+      "size": 416834719,
+      "inside": [
+        "myttsside_mb_gt_r_19"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mclaren-675lt-spider-carbon",
       "name": "McLaren 675LT Spider Carbon",
       "kind": "car",
@@ -26647,6 +26674,32 @@
         "simtraxx_monte_erice_0.82"
       ],
       "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "wixhausen-grand-prix",
+      "name": "Wixhausen Grand Prix",
+      "kind": "track",
+      "author": "Nekso",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:43:35Z",
+      "line": "With DRS, Track Info and a Map",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/wixhausen-grand-prix/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-wixhausen-grand-prix.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/wixhausen-grand-prix/asw-wixhausen-grand-prix.zip",
+          "size": 76921931,
+          "sha256": "d8ef92b7317a771a399a39dfc79d4d1835ee628586f59e4c74f9f031731fb375"
+        }
+      ],
+      "size": 161000264,
+      "inside": [
+        "wixitown"
+      ],
+      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
