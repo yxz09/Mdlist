@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "rks-2000-nissan-skyline-gt-r-series-ii-v-spec-ii-r34-stage-1",
+      "name": "2000 Nissan Skyline GT-R Series II V-Spec II (R34) Stage 1 RK's",
+      "kind": "car",
+      "author": "RyuKyu316",
+      "version": "0.02 BETA",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:27:36Z",
+      "line": "",
+      "description": "2002 Nissan Skyline GT-R Series II V-Spec II Nür (R34) EXTRA B: Rear Foglight Modifications: Nismo Front Intercooler Nismo Gauge Cluster Nismo Front Bumper Tow Hook Aftermarket Exhaust Aftermarket Sideskirts Aftermarket Carbon Rear Diffuser Ultra Racing Rear ARB 25mm TE37s…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rks-2000-nissan-skyline-gt-r-series-ii-v-spec-ii-r34-stage-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rks-2000-nissan-skyline-gt-r-series-ii-v-spec-ii-r34-stage-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rks-2000-nissan-skyline-gt-r-series-ii-v-spec-ii-r34-stage-1/asw-rks-2000-nissan-skyline-gt-r-series-ii-v-spec-ii-r34-stage-1.rar",
+          "size": 78104943,
+          "sha256": "9600547e3d49e6c578fa1c2d94237f11531b4aa070314125d49b0f399b277766"
+        }
+      ],
+      "size": 107901541,
+      "inside": [
+        "rk_nissan_skyline_gtr_r34_vspecii_touge"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-tahoe",
       "name": "Chevrolet Tahoe",
       "kind": "car",
