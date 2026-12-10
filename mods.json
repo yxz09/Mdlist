@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gr86-pandem-daigo-saito",
+      "name": "Toyota GR86 Pandem Daigo Saito",
+      "kind": "car",
+      "author": "Luke Veersma",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:43:08Z",
+      "line": "",
+      "description": "Private Car made by Luke Veersma Specs: 2JZ-GTE 1000hp @2.4bar 930hp / 945Nm 6 Dog Box Wintersquick Change Diff Credits: Model : Hum3D Body Kit : crooked#6396 Interior: Luke Veersma Wheels : ACMP Model Work : Luke Veersma Physics : Luke Veersma Design : Luke Veersma Sound…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr86-pandem-daigo-saito/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr86-pandem-daigo-saito.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr86-pandem-daigo-saito/asw-toyota-gr86-pandem-daigo-saito.7z",
+          "size": 41869866,
+          "sha256": "ca71a6fa39d6044a27f2dea3ee4b4450f663cd1a22fbdeab5746ef920de74552"
+        }
+      ],
+      "size": 128857850,
+      "inside": [
+        "toyota_gr86_daigo_pandem"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "opel-astra-h-20-t-gtc-sport",
       "name": "Opel Astra (H) - 2.0 T (GTC Sport)",
       "kind": "car",
@@ -42314,33 +42341,6 @@
         "ferrari_mondial_qv_1983"
       ],
       "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "jd-drifts-jzx100-zedit",
-      "name": "JD-Drifts - JZX100 zEdit",
-      "kind": "car",
-      "author": "JD-Drifts",
-      "version": "V.1.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:05:09Z",
-      "line": "",
-      "description": "JZX100 MARK II [EXTRA_DESCRIPTION] EXTRA_A=Underglow EXTRA_B=WIP EXTRA_C=Driver Door EXTRA_D=Passenger Door EXTRA_E=Bonnet EXTRA_F=Boot Engine - 1UZ ;)",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/jd-drifts-jzx100-zedit/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-jd-drifts-jzx100-zedit.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/jd-drifts-jzx100-zedit/asw-jd-drifts-jzx100-zedit.zip",
-          "size": 402151740,
-          "sha256": "2f34912f87627f600d9a037465cdda435fc73b1ecd4d201ebcf22535dd5062dd"
-        }
-      ],
-      "size": 904321964,
-      "inside": [
-        "JD-JZX100_zEdit"
-      ],
-      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
