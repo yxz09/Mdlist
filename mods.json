@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-camaro-z-28-gang-mlz",
+      "name": "Chevrolet Camaro Z-28 Gang | MLZ",
+      "kind": "car",
+      "author": "Gang",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:56:35Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-z-28-gang-mlz/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-camaro-z-28-gang-mlz.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-z-28-gang-mlz/asw-chevrolet-camaro-z-28-gang-mlz.rar",
+          "size": 114835867,
+          "sha256": "4299c5c0146103e31e62e2f9878a975a42d3781fbbe5195db6798bdfc0090694"
+        }
+      ],
+      "size": 180850430,
+      "inside": [
+        "chevrolet_camaro_z28_mlz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "acdz-golf-75-gti-cs-stage-3",
       "name": "Golf 7.5 GTI CS Stage 3+ AcDz",
       "kind": "car",
@@ -39117,6 +39143,33 @@
       "size": 217892498,
       "inside": [
         "Stock_Bel_Air_57"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "grand-prix-1998-ap01",
+      "name": "Grand Prix 1998 AP01",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.00",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:07:42Z",
+      "line": "",
+      "description": "The 1998 FIA Formula One World Championship was the 52nd season of FIA Formula One motor racing. It featured the 1998 Formula One World Championship for Drivers and the 1998 Formula One World Championship for Constructors, which were contested concurrently over a sixteen-race…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-ap01/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-grand-prix-1998-ap01.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-ap01/asw-grand-prix-1998-ap01.7z",
+          "size": 102027315,
+          "sha256": "2d42e67ceec59916768178f6c4c182cd1de4f2abc54d0f7179d54c4de7fad1e9"
+        }
+      ],
+      "size": 1200807958,
+      "inside": [
+        "gp_1998_ap01"
       ],
       "needs_csp": true,
       "permission": "Yes",
