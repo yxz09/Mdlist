@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cto-mcmillin-racing",
+      "name": "McMillin Racing",
+      "kind": "car",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:49:43Z",
+      "line": "",
+      "description": "Trabajo de Coche realizado por Rallyworld Este modelo esta?bajo la proteccion de los derechos de autor y propiedad intelectual,Real Decreto Legislativo 1/1996, de 12 de abril y es propiedad de Rallyworld, Rallyworld se reserva el derecho de perseguir judicialmente cualquier…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cto-mcmillin-racing/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cto-mcmillin-racing.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cto-mcmillin-racing/asw-cto-mcmillin-racing.rar",
+          "size": 42377120,
+          "sha256": "df02d2ac816abf9f9e284a1a30a5a74aba7033e876c9c4caa43ebbb86e9e3d5f"
+        }
+      ],
+      "size": 90612992,
+      "inside": [
+        "rw_baja_mcmillin_racing"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cto-ickler-jimco-07",
       "name": "Ickler Jimco 07",
       "kind": "car",
