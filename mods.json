@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-explorer-police-no-hesi-spec",
+      "name": "Ford Explorer Police | No Hesi Spec",
+      "kind": "car",
+      "author": "No Hesi, Hugo",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:36:27Z",
+      "line": "",
+      "description": "v2.1.1 by ACTK (Decrypted and Unlocked) Update aero.ini The 2020 Ford Explorer Police Interceptor: Dominating the No Hesi Assetto Corsa Server In the world of virtual racing, the No Hesi Assetto Corsa server is renowned for its high-speed challenges and competitive environment.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-explorer-police-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-explorer-police-no-hesi-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-explorer-police-no-hesi-spec/asw-ford-explorer-police-no-hesi-spec.zip",
+          "size": 27439145,
+          "sha256": "2678d8e6f9b5e887add1fe7d9badd02975f4d11de8d816392380867402bead83"
+        }
+      ],
+      "size": 86478537,
+      "inside": [
+        "nohesi_police_ford_explorer"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "volkswagen-golf-r-2022-stage-3-by-amed",
       "name": "Volkswagen Golf R 2022 STAGE 3  BY AMED",
       "kind": "car",
