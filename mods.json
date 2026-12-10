@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "tesla-model-s-plaid-1",
+      "name": "Tesla Model S Plaid",
+      "kind": "car",
+      "author": "Melkat",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:50:22Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tesla-model-s-plaid-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-tesla-model-s-plaid-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tesla-model-s-plaid-1/asw-tesla-model-s-plaid-1.rar",
+          "size": 186409819,
+          "sha256": "a394bf210922251d3cd56de6ce04cd1b5c53cf8361636208d11ae06e65c0d8a2"
+        }
+      ],
+      "size": 417993872,
+      "inside": [
+        "melkat_tesla_model_s_plaid"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-9912-gt3-rs-weissach-package-can",
       "name": "Porsche 911 991.2 GT3 RS Weissach Package (CAN)",
       "kind": "car",
