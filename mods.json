@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-glanza-starlet",
+      "name": "Toyota Glanza Starlet",
+      "kind": "car",
+      "author": "motanix",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:44:35Z",
+      "line": "",
+      "description": "Toyota Glanza Starlet Extra Option A = Front And Rear Fog Light Extra Option B = Trunk Extra Option C = Left Door Extra Option D = Right Door Extra Option E = Hood Extra Option F = Swap normal bodykit for Urus bodykit Extra Option G = Swap normal Spoiler for Urus Spoiler Extra…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-glanza-starlet/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-glanza-starlet.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-glanza-starlet/asw-toyota-glanza-starlet.rar",
+          "size": 55853811,
+          "sha256": "d01630a0b7bb923fd8cdace5e2f6f91803c5d98b16a3a19d292b653bc8561052"
+        }
+      ],
+      "size": 163173865,
+      "inside": [
+        "Mtnx_toyota_glanza"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "vaz-2717-winter-car-pack-2022",
       "name": "VAZ 2717 \"Winter Car Pack 2022\"",
       "kind": "car",
@@ -28187,33 +28214,6 @@
       "size": 201582353,
       "inside": [
         "SaintP"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "formula-drift-road-atlanta-2025",
-      "name": "Formula Drift Road Atlanta 2025",
-      "kind": "track",
-      "author": "JohnR, Drake Drifts",
-      "version": "0.9",
-      "added": "2026-12-08",
-      "published": "2026-12-08T22:19:03Z",
-      "line": "",
-      "description": "Michelin Raceway Road Atlanta - Round 2 of the 2025 Formula Drift Pro Championship\n\nAll credits for the track model and animations to JohnR777\n- Link to his Ko-Fi Page: https://ko-fi.com/johnr777\n\nCredits to Drake Drifts for the FD 2025 Layout.\n- Find more…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/formula-drift-road-atlanta-2025/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-formula-drift-road-atlanta-2025.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/formula-drift-road-atlanta-2025/asw-formula-drift-road-atlanta-2025.zip",
-          "size": 439920183,
-          "sha256": "9f870f085909c7e49073657df8271f515786b67ebbda61abd1d6a877ba112416"
-        }
-      ],
-      "size": 817347656,
-      "inside": [
-        "fd_road_atlanta_2025"
       ],
       "needs_csp": true,
       "permission": "Yes",
