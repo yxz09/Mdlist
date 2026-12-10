@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "aston-martin-valkyrie-amr-dirungzi",
+      "name": "Aston Martin Valkyrie AMR Dirungzi",
+      "kind": "car",
+      "author": "Aston Martin",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:51:47Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-valkyrie-amr-dirungzi/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aston-martin-valkyrie-amr-dirungzi.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-valkyrie-amr-dirungzi/asw-aston-martin-valkyrie-amr-dirungzi.7z",
+          "size": 80318709,
+          "sha256": "dc373a6fe11fa0e4fbca1545961b3a2bb9aab1cfd89d5b708fe9281a934ae764"
+        }
+      ],
+      "size": 213894124,
+      "inside": [
+        "aston_martin_valkyrie_dirungzi"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bugatti-vgt-mercer",
       "name": "Bugatti VGT Mercer",
       "kind": "car",
