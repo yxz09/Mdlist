@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "3-rd-gen-foxbody-1990-ling-x-sxd-divize-galaxy-spec",
+      "name": "Ford FoxBody 3RD Gen 1990 | LING X SXD \"@Divize_Galaxy\" SPEC",
+      "kind": "car",
+      "author": "Ling-Ling",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:43:26Z",
+      "line": "1990 Ford Mustang 3rd Gen Fox Body GT Hatchback LS 3 Swoped",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/3-rd-gen-foxbody-1990-ling-x-sxd-divize-galaxy-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-3-rd-gen-foxbody-1990-ling-x-sxd-divize_galaxy-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/3-rd-gen-foxbody-1990-ling-x-sxd-divize-galaxy-spec/asw-3-rd-gen-foxbody-1990-ling-x-sxd-divize_galaxy-spec.7z",
+          "size": 174055513,
+          "sha256": "88ce88459d649a4aec2f6ca42613d23f758ab22b2cfd67dfe37e1f75b2cd7fbc"
+        }
+      ],
+      "size": 289011673,
+      "inside": [
+        "1_3rd_gen_foxbody"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "hba-honda-civic-eg6-k20-turbo",
       "name": "Honda Civic EG6 K20 Turbo HBA",
       "kind": "car",
