@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-cls63-amg-2016-mafia-p",
+      "name": "Mercedes-Benz CLS63 AMG 2016 | Mafia P",
+      "kind": "car",
+      "author": "TGN Modding™",
+      "version": "0.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:35:42Z",
+      "line": "",
+      "description": "2013 BMW M235i M-typical body styling for optimised air intake, “sports car feeling” in the interior. The performance potential of the BMW M135i is reflected in its individual exterior and interior design features, which are integral parts of the series equipment in this BMW M…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cls63-amg-2016-mafia-p/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-cls63-amg-2016-mafia-p.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cls63-amg-2016-mafia-p/asw-mercedes-benz-cls63-amg-2016-mafia-p.7z",
+          "size": 131562322,
+          "sha256": "45114c75c3f311f8578366284786dcec6378366e927181201946b44dbd75d188"
+        }
+      ],
+      "size": 179186891,
+      "inside": [
+        "prvvy_mafia_550_cls63"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kas-citroen-saxo-mk2",
       "name": "Citroen Saxo MK2 Kas",
       "kind": "car",
