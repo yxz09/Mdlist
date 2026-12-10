@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-competition-tuned-no-hesi-x-adro-2",
+      "name": "BMW M2 Competition Tuned | No Hesi x ADRO",
+      "kind": "car",
+      "author": "Hugo, No Hesi",
+      "version": "5.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:17:53Z",
+      "line": "",
+      "description": "v5.0.1 by ACTK (Decrypted and Unlocked) Update aero.ini Update engine.ini (damage) The No Hesi x ADRO Tuned BMW M2 Competition is a collaboration masterpiece delivering track‑ready agility and explosive acceleration. Tuned by Casual_Software using Moza Racing hardware, it…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-competition-tuned-no-hesi-x-adro-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-competition-tuned-no-hesi-x-adro-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-competition-tuned-no-hesi-x-adro-2/asw-bmw-m2-competition-tuned-no-hesi-x-adro-2.zip",
+          "size": 139387584,
+          "sha256": "631a20eb54ba734665389d7b9432f9294b86bf87a25a3a494b20f23dd121e475"
+        }
+      ],
+      "size": 260899398,
+      "inside": [
+        "nohesi_bmw_m2_f87_comp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mclaren-720s-gt3-evo",
       "name": "McLaren 720S GT3 EVO",
       "kind": "car",
