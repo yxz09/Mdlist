@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "tc2000-2024-toyota-corolla-ix",
+      "name": "Toyota Corolla IX | TC2000 | 2024",
+      "kind": "car",
+      "author": "Rosaseverina",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:54:05Z",
+      "line": "",
+      "description": "El Toyota Corolla es un automóvil del segmento C producido por el fabricante japonés de automóviles Toyota desde el año 1966. En 1997, el Corolla se convirtió en el automóvil más vendido del mundo, desplazando de dicho sitial al Volkswagen Escarabajo, superando en la actualidad…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tc2000-2024-toyota-corolla-ix/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-tc2000-2024-toyota-corolla-ix.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tc2000-2024-toyota-corolla-ix/asw-tc2000-2024-toyota-corolla-ix.7z",
+          "size": 30808307,
+          "sha256": "2ee9554f7ef282a91eb09eea889b974daf1d62fa18a951743202de9a051cb42e"
+        }
+      ],
+      "size": 147175814,
+      "inside": [
+        "tc2000_2024_toyota"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mitsubishi-lancer-evolution-x-fq400-nakazato",
       "name": "Mitsubishi Lancer Evolution X FQ400 Nakazato",
       "kind": "car",
