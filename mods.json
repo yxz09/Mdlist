@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-mr-s-s-edition-tuned",
+      "name": "Toyota MR-S S Edition tuned",
+      "kind": "car",
+      "author": "Jugee8",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:59:49Z",
+      "line": "",
+      "description": "Features: Extra A - Interior Dome Lights Credits: Base - Scratch made from scans Plates - RiZe/C13/Drifty Joe Tyre/Grill texture - Kunos Sound - redSerpente Newest CSP recommended",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-mr-s-s-edition-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-mr-s-s-edition-tuned.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-mr-s-s-edition-tuned/asw-toyota-mr-s-s-edition-tuned.7z",
+          "size": 34450594,
+          "sha256": "dbbce0b9fd25026fc86e68096c5d19e61c4762311013dbb27d37d58a65db180f"
+        }
+      ],
+      "size": 106685609,
+      "inside": [
+        "j8_toyota_mr-s_99_tuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-amg-gt-r-1",
       "name": "2019 Mercedes-Benz AMG GT R",
       "kind": "car",
@@ -26674,32 +26701,6 @@
         "simtraxx_monte_erice_0.82"
       ],
       "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "wixhausen-grand-prix",
-      "name": "Wixhausen Grand Prix",
-      "kind": "track",
-      "author": "Nekso",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T16:43:35Z",
-      "line": "With DRS, Track Info and a Map",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/wixhausen-grand-prix/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-wixhausen-grand-prix.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/wixhausen-grand-prix/asw-wixhausen-grand-prix.zip",
-          "size": 76921931,
-          "sha256": "d8ef92b7317a771a399a39dfc79d4d1835ee628586f59e4c74f9f031731fb375"
-        }
-      ],
-      "size": 161000264,
-      "inside": [
-        "wixitown"
-      ],
-      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
