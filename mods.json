@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "citroen-xsara-wrc-1",
+      "name": "Citroën Xsara WRC",
+      "kind": "car",
+      "author": "Assetto Rally Andalucía",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:38:22Z",
+      "line": "",
+      "description": "v2.1.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs Add data to data.acd El Citroën Xsara WRC es un vehículo de rally basado en el Citroën Xsara pero con homologación World Rally Car. Ha sido utilizado por el equipo oficial de Citroën, Citroën WRT en el Campeonato Mundial de…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/citroen-xsara-wrc-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-citroen-xsara-wrc-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/citroen-xsara-wrc-1/asw-citroen-xsara-wrc-1.zip",
+          "size": 122101365,
+          "sha256": "edf0b469b77279048a11f5a2fba41b26da6c231e6212d9fe28d3746a833171eb"
+        }
+      ],
+      "size": 481502108,
+      "inside": [
+        "acra_citroen_xsara_wrc"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx-7-veilside-2002",
       "name": "Mazda RX-7 Veilside 2002",
       "kind": "car",
