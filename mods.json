@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-tahoe",
+      "name": "Chevrolet Tahoe",
+      "kind": "car",
+      "author": "fakee",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:26:58Z",
+      "line": "",
+      "description": "_____/Chevrolet Tahoe\\_____ Author: fakee Working clicks _____/EXTRA\\_____ | EXTRA_A =FSO | | EXTRA_B = Interior Light | | EXTRA_C = Hide Plate | _____/Contact\\_____ https://t.me/fakeeac",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-tahoe/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-tahoe.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-tahoe/asw-chevrolet-tahoe.7z",
+          "size": 61439896,
+          "sha256": "42041664c6c21d8c1befa05466e3e5bc7a4e4b86b670a468e0e96c9750bd89ef"
+        }
+      ],
+      "size": 155165149,
+      "inside": [
+        "chevrolet_tahoe"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs3-sedan-2020-v1-modified-by-vinctoreto",
       "name": "Audi RS3 Sedan 2020 V1 Modified By VincToreto",
       "kind": "car",
