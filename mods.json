@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-g87-v2-no-hesi-x-adro",
+      "name": "BMW M2 G87 V2 | No Hesi x ADRO",
+      "kind": "car",
+      "author": "TimTheSpy, No Hesi, Hugo",
+      "version": "1.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:16:51Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK (Decrypted and Unlocked) Update aero.ini Update engine.ini (damage) Unveiling the No Hesi x ADRO M2 G87 V2, the definitive facelift of the concept you’ve been piloting on our servers, designed by Davis at ADRO and meticulously 3D modeled by TimTheSpy. Tuned by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-g87-v2-no-hesi-x-adro/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-g87-v2-no-hesi-x-adro.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-g87-v2-no-hesi-x-adro/asw-bmw-m2-g87-v2-no-hesi-x-adro.zip",
+          "size": 155661056,
+          "sha256": "2d42810c828ed8e1a3018ab68ca17dd36c27fc9c70d2cdb629b3598104282ede"
+        }
+      ],
+      "size": 225818242,
+      "inside": [
+        "nohesi_bmw_g87_adro_v2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-e92-m3-no-hesi-x-adro",
       "name": "BMW E92 M3 | No Hesi x ADRO",
       "kind": "car",
@@ -33791,32 +33818,6 @@
       "size": 98894150,
       "inside": [
         "sf90_parking_1_public"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "abbey-of-san-galgano",
-      "name": "Abbey of San Galgano",
-      "kind": "track",
-      "author": "ДЯДЯ ДИМА",
-      "version": "1.0",
-      "added": "2026-12-09",
-      "published": "2026-12-09T02:04:00Z",
-      "line": "Siena, Tuscany",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/abbey-of-san-galgano/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-abbey-of-san-galgano.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/abbey-of-san-galgano/asw-abbey-of-san-galgano.rar",
-          "size": 41765851,
-          "sha256": "b8719157f0ee793ceb95b0a791c559fbcc228710e806c92a3c21efbbadc704ce"
-        }
-      ],
-      "size": 90216756,
-      "inside": [
-        "ddm_gt5_abbey"
       ],
       "needs_csp": true,
       "permission": "Yes",
