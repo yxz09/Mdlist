@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-hilux-superute",
+      "name": "Toyota Hilux Superute",
+      "kind": "car",
+      "author": "AK RACING",
+      "version": "v1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:07:42Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add new LODs Toyota Hilux Superute AK RACING TEAM Model edited by R15KY Physics --- MrSpool, Mellow & Pearce Sound Mod --- Falzon Skin Pack --- Hoodlum & Slyfox Flames --- Hughes ------------------------------------------------------------------ AK…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-hilux-superute/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-hilux-superute.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-hilux-superute/asw-toyota-hilux-superute.zip",
+          "size": 151757651,
+          "sha256": "7b5481439d7202758b5f79c778500c01440024f1bb29851ef595d6e4b9012526"
+        }
+      ],
+      "size": 1088591996,
+      "inside": [
+        "superutes_hilux_ak"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "izuzu-dmax-superute",
       "name": "Isuzu Dmax Superute",
       "kind": "car",
@@ -30348,6 +30375,32 @@
       "size": 9416699,
       "inside": [
         "puchy_warehouse"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "new-forest-30",
+      "name": "New Forest 3.0",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:25:06Z",
+      "line": "Made by AntD",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/new-forest-30/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-new-forest-30.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/new-forest-30/asw-new-forest-30.zip",
+          "size": 598078485,
+          "sha256": "9c7a840c2b10421de3122eb448fb0ea6c7512a6739b0b97b21b4d419324f47a9"
+        }
+      ],
+      "size": 598157188,
+      "inside": [
+        "new_forest_3_0"
       ],
       "needs_csp": true,
       "permission": "Yes",
