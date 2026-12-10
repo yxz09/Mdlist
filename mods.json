@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "subaru-impreza-22b-sti-555-s1-widebody",
+      "name": "Subaru Impreza 22B STi 555 S1 WIDEBODY",
+      "kind": "car",
+      "author": "Bloc Digital",
+      "version": "1.7",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:28:11Z",
+      "line": "",
+      "description": "The 22B has the EJ22G engine (note, the internal Subaru material states the closed-deck block comes from a version III EJ20G). This means the displacement isincreased from 2.0 L (1,994 cc) to 2.2 L (2,212 cc), bored up to 96.9 mm (3.81 in). Officially, it produces280 PS (276…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/subaru-impreza-22b-sti-555-s1-widebody/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-subaru-impreza-22b-sti-555-s1-widebody.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/subaru-impreza-22b-sti-555-s1-widebody/asw-subaru-impreza-22b-sti-555-s1-widebody.zip",
+          "size": 294906322,
+          "sha256": "a24c0b91d749f7b32c2d4b2febeddecb0fb1cd64fd094f19f9f3abf97df07f13"
+        }
+      ],
+      "size": 870234897,
+      "inside": [
+        "bloc_22b_widebody"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-prelude-mugen-k20-single-turbo-onvisu-society",
       "name": "Honda Prelude Mugen K20 Single Turbo | OnVisu! Society",
       "kind": "car",
