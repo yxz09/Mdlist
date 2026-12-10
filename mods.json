@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-7-fd3s-spirit-r-tuned-jesko",
+      "name": "Mazda RX-7 FD3S Spirit R Tuned jesko",
+      "kind": "car",
+      "author": "Igna15, Arch, Jugee8",
+      "version": "2.011",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:53:03Z",
+      "line": "",
+      "description": "Whatever the description said before completely escalated into what you see now... Credits: -All of the tuned bits, from GT7 by Igna15 -Base by Jugee8 (https://jugee8.gumroad.com/) and SwitchPro (Updated heavily by Igna15) -Sound by Scibsound -Paints and their config by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-fd3s-spirit-r-tuned-jesko/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-fd3s-spirit-r-tuned-jesko.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-fd3s-spirit-r-tuned-jesko/asw-mazda-rx-7-fd3s-spirit-r-tuned-jesko.7z",
+          "size": 73391275,
+          "sha256": "612f6e6f5dc5030eb7ac12221cb9a629384abd4ae6cb0546c48fee58a1c9c98e"
+        }
+      ],
+      "size": 266807159,
+      "inside": [
+        "bati_fd3s_rx7_jesko"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mitsubishi-evo-espirit",
       "name": "Mitsubishi EVO ESpirit",
       "kind": "car",
@@ -13719,6 +13746,33 @@
       "size": 388383312,
       "inside": [
         "MZ_RE_125"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "f1-2004-ferrari-f2004-3",
+      "name": "Ferrari F2004 - F1 2004",
+      "kind": "car",
+      "author": "TheRaceProject",
+      "version": "6.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T13:01:10Z",
+      "line": "",
+      "description": "The year 2004, the record season for Ferrari, went into a second act with the 2004 Championship: out of the 18 GPs, the Scuderia won 15 races (13 by Schumacher, 2 by Barrichello), 8 one-two wins, 12 pole positions for a total of 262 points in the Constructors' Championship.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-ferrari-f2004-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2004-ferrari-f2004-3.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-ferrari-f2004-3/asw-f1-2004-ferrari-f2004-3.7z",
+          "size": 264209612,
+          "sha256": "937db4ea2612c3ae148d6f1a5d2b73a7e323a7361acea4249e6fe248c4963583"
+        }
+      ],
+      "size": 2340926905,
+      "inside": [
+        "F1_2004_Ferrari_F2004_Kun"
       ],
       "needs_csp": true,
       "permission": "Yes",
@@ -27901,32 +27955,6 @@
       "size": 402712069,
       "inside": [
         "alto_del_leon"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "gta-san-andreas-full-map",
-      "name": "GTA SAN ANDREAS FULL MAP",
-      "kind": "track",
-      "author": "motanix",
-      "version": "v0.5",
-      "added": "2026-12-08",
-      "published": "2026-12-08T17:07:56Z",
-      "line": "GTA SAN ANDREAS FULL MAP 1 PITS",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/gta-san-andreas-full-map/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-gta-san-andreas-full-map.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/gta-san-andreas-full-map/asw-gta-san-andreas-full-map.rar",
-          "size": 656627990,
-          "sha256": "8db0dcc8437ac702932654e890b2250e56e097ed450d6c39912e246493868427"
-        }
-      ],
-      "size": 1030493769,
-      "inside": [
-        "gta_sa_map"
       ],
       "needs_csp": true,
       "permission": "Yes",
