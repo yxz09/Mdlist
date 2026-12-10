@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-g82-kybic",
+      "name": "BMW M4 G82 (kybic)",
+      "kind": "car",
+      "author": "matvei",
+      "version": "kybic",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:47:53Z",
+      "line": "",
+      "description": "A GOOD CAR, SUITED FOR RACING AND STREETS 1_extra_A (interior light/подцветка салона) 2_extra_B (disk change/смена дисков) 3_extra_C (remove the CS body kit/снять обвес CS) 4_extra_D (hide spoiler/скрыть спойлер) 5_extra_E (hide numbers/скрыть номера) 6_extra_F (turn off…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-g82-kybic/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-g82-kybic.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-g82-kybic/asw-bmw-m4-g82-kybic.zip",
+          "size": 202554820,
+          "sha256": "f757f11b6571abb14b037d3c04be60f8466cca78075043a8569fac30ec8d8c97"
+        }
+      ],
+      "size": 597639429,
+      "inside": [
+        "bmw_m4_g82_kybic"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-g82-realistic",
       "name": "BMW M4 G82 (Realistic)",
       "kind": "car",
