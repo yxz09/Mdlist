@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s15-kazama-auto-lsd-spec",
+      "name": "NISSAN SILVIA (S15) KAZAMA AUTO (LSD SPEC)",
+      "kind": "car",
+      "author": "LXDS, Livery Design",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:18:13Z",
+      "line": "",
+      "description": "NISSAN SILVIA (S15) KAZAMA AUTO (LSD SPEC) Specs: Base model - gt7 Edit model - lxds w0_orksh2p Seat - Sparco Bucket Seat Steering Wheel - Nardi Deep Corn Original Floor Carpets - Custom by lxds w0_orksh2p Bodykit - KAZAMA AUTO PROMODE D1 SPEC Exhaust - GP SPORTS CO. LTD Rims…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-kazama-auto-lsd-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s15-kazama-auto-lsd-spec.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-kazama-auto-lsd-spec/asw-nissan-silvia-s15-kazama-auto-lsd-spec.rar",
+          "size": 151924961,
+          "sha256": "6002a17701c8786495de2466adcb273db96bc6bf19e09e28af742d83e863bae8"
+        }
+      ],
+      "size": 1263203573,
+      "inside": [
+        "lxds_s15_gt7_kazamaauto"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s14-m-sports",
       "name": "Nissan Silvia S14 M-Sports",
       "kind": "car",
