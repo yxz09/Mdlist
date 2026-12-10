@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-fast-furious-edition-3",
+      "name": "Toyota Supra Fast & Furious Edition",
+      "kind": "car",
+      "author": "unknown",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:53:56Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-fast-furious-edition-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-fast-furious-edition-3.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-fast-furious-edition-3/asw-toyota-supra-fast-furious-edition-3.7z",
+          "size": 24970878,
+          "sha256": "de0d5ef348677b81f1655347dc6953afcccef8f9cf6610a3de1b4d9a13875c70"
+        }
+      ],
+      "size": 87492111,
+      "inside": [
+        "toyota_supra_brian_fnf"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-urus-mansory-no-hesi-spec-1",
       "name": "Lamborghini Urus Mansory | No Hesi Spec",
       "kind": "car",
@@ -9710,32 +9736,6 @@
       "classified": 2
     },
     {
-      "id": "leyat-helica-1",
-      "name": "Leyat Helica",
-      "kind": "car",
-      "author": "Irgam, Glenn Cooke",
-      "version": "2",
-      "added": "2026-12-09",
-      "published": "2026-12-09T21:09:05Z",
-      "line": "",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/leyat-helica-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-leyat-helica-1.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/leyat-helica-1/asw-leyat-helica-1.rar",
-          "size": 31430275,
-          "sha256": "ff4f7d1be48fab6bb12120edd33654de01eebedc38d209517aab17f2fe2c1e12"
-        }
-      ],
-      "size": 70059572,
-      "inside": [
-        "Leyat_Helica"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "dymaxion-car-2",
       "name": "Dymaxion Car",
       "kind": "car",
@@ -11019,6 +11019,32 @@
       "size": 179608321,
       "inside": [
         "+Pods.AIO+Mazda_rx7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "lm-corsa-toyota-gr-supra-gt-gt300-2022",
+      "name": "Toyota GR Supra GT GT300 2022 LM CORSA",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:11:13Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lm-corsa-toyota-gr-supra-gt-gt300-2022/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lm-corsa-toyota-gr-supra-gt-gt300_2022.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lm-corsa-toyota-gr-supra-gt-gt300-2022/asw-lm-corsa-toyota-gr-supra-gt-gt300_2022.7z",
+          "size": 67751511,
+          "sha256": "af500ae26c1428b1a96ab6e79a24189b4f1353af7ceac663e1480c57cfc4b9b5"
+        }
+      ],
+      "size": 355599952,
+      "inside": [
+        "acm_lm_corsa_gr_supra_super gt_gt300_2022"
       ],
       "needs_csp": true,
       "permission": "Yes",
