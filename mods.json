@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "hdc-hard-polo",
+      "name": "Volkswagen Polo HDC Hard",
+      "kind": "car",
+      "author": "𝑯𝒂𝒓𝒅 𝑫𝒓𝒊𝒗𝒆𝒓𝒔 𝑪𝒍𝒖𝒃",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:23:22Z",
+      "line": "",
+      "description": "By Janberk Duman Extra A: Rear fog light. Extra B: İnterior light. Extra C: Rims chance and rear plate off",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hdc-hard-polo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hdc-hard-polo.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hdc-hard-polo/asw-hdc-hard-polo.rar",
+          "size": 161732585,
+          "sha256": "930f1fb4faea904ff89a4f56f5485d2eaef6caca15fef9dd4202404043b725b0"
+        }
+      ],
+      "size": 226851379,
+      "inside": [
+        "HDC_VW_Polo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "volkswagen-saveiro-wangan-marginal",
       "name": "Volkswagen Saveiro Wangan Marginal",
       "kind": "car",
