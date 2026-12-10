@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "atcc-60s-ford-lotus-cortina-mk1-1",
+      "name": "Ford Lotus Cortina Mk1 ATCC 60's",
+      "kind": "car",
+      "author": "Watty256, ATCC, modified, BJ911 Nov 2023",
+      "version": "0.8",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:36:29Z",
+      "line": "",
+      "description": "Lotus was commissioned by Ford to turn their Cortina saloon into a winner both on the track as in rallies. Colin Chapman and his men extensively modified the Cortina. The straight 4 engine derived from the Anglia powerplant was bored out and fitted with a special crankshaft and…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/atcc-60s-ford-lotus-cortina-mk1-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-atcc-60s-ford-lotus-cortina-mk1-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/atcc-60s-ford-lotus-cortina-mk1-1/asw-atcc-60s-ford-lotus-cortina-mk1-1.zip",
+          "size": 175080154,
+          "sha256": "c470df939312c965fb5ce4eb199822548a955a52d4c9563f86436848c9749196"
+        }
+      ],
+      "size": 881127163,
+      "inside": [
+        "atcc_60s_lotus_cortina_mk1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "subaru-impreza-22b-sti-555-s1-widebody",
       "name": "Subaru Impreza 22B STi 555 S1 WIDEBODY",
       "kind": "car",
@@ -33149,6 +33176,32 @@
       "size": 421633707,
       "inside": [
         "2026_d1nz_teretonga_park"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "i5",
+      "name": "Chehalis-Longview I5",
+      "kind": "track",
+      "author": "Gingy",
+      "version": "1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:42:01Z",
+      "line": "Created By Gingy",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/i5/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-i5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/i5/asw-i5.zip",
+          "size": 1319501203,
+          "sha256": "5f3399f89ce8d0d944505bf598e74c2a3d05cc3de4edaf25bcbb2d242d660955"
+        }
+      ],
+      "size": 1747340015,
+      "inside": [
+        "I5"
       ],
       "needs_csp": true,
       "permission": "Yes",
