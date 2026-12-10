@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-mk5-adro-no-hesi-realistic-x-adro",
+      "name": "Toyota Supra MK5 ADRO | No Hesi Realistic x ADRO",
+      "kind": "car",
+      "author": "Hugo, No Hesi, TimTheSpy",
+      "version": "2.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:44:47Z",
+      "line": "",
+      "description": "v2.0.1 by ACTK (Decrypted and Unlocked) Update drivetrain.ini Unveiling the No Hesi x ADRO Toyota GR Supra MK5, originally penned by Davis at ADRO and expertly 3D modeled by TimTheSpy. Tuned by Casual_Software using Moza Racing hardware, this Supra MK5 blends Toyota’s legendary…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mk5-adro-no-hesi-realistic-x-adro/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-mk5-adro-no-hesi-realistic-x-adro.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mk5-adro-no-hesi-realistic-x-adro/asw-toyota-supra-mk5-adro-no-hesi-realistic-x-adro.zip",
+          "size": 143646583,
+          "sha256": "c5b8f296d19ac2d4e176bb07e8ce68f5cc3ed1c5108c1010d63345f26a1868e9"
+        }
+      ],
+      "size": 248256730,
+      "inside": [
+        "nohesi_realistic_toyota_supra_mk5_adro"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-c63-amg-black-series-c204-no-hesi-realistic-1",
       "name": "Mercedes-Benz C63 AMG Black Series (C204) | No Hesi Realistic",
       "kind": "car",
