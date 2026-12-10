@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-g87-no-hesi-realistic-x-adro-v2",
+      "name": "BMW M2 G87 | No Hesi Realistic x ADRO V2",
+      "kind": "car",
+      "author": "TimTheSpy, No Hesi, Hugo",
+      "version": "2.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:40:32Z",
+      "line": "",
+      "description": "v2.0.1 by ACTK (Decrypted and Unlocked) Update drivetrain.ini This is the final evolution of the M2 G87 ADRO Widebody - now with Realistic Physics that bring out every detail of BMW’s new-age M philosophy. The wider front track, stiffer subframes, and electronically controlled…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-g87-no-hesi-realistic-x-adro-v2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-g87-no-hesi-realistic-x-adro-v2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-g87-no-hesi-realistic-x-adro-v2/asw-bmw-m2-g87-no-hesi-realistic-x-adro-v2.zip",
+          "size": 146196976,
+          "sha256": "3ba378dcf311c6f0e6902e85be382107b3eccc1365545dce0ad8057b3d91af00"
+        }
+      ],
+      "size": 215353091,
+      "inside": [
+        "nohesi_realistic_bmw_g87_adro_v2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s15-lfn-emmanuelle-amandio",
       "name": "Nissan Silvia S15 LFN Emmanuelle Amandio",
       "kind": "car",
@@ -13790,6 +13817,33 @@
       "size": 1640110727,
       "inside": [
         "supercars_gen3_supra_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "ford-mustang-supercars-gen3-2026",
+      "name": "Ford Mustang Supercars Gen3 2026",
+      "kind": "car",
+      "author": "AK RACING",
+      "version": "v1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:00:03Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add LODs Gen3 V8 Supercar AK Racing 2026 BASE MODEL --- 3DMODELS.ORG - Model edited by PearCo PHYSICS --- McEwen DASH -- Brayden Moore SOUND MOD --- Matthias Falzon SKIN PACK --- Hoodlum, SlyFox, Zeath FLAMES --- Nathan Hughes Shifter, Doors & Wiper…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-supercars-gen3-2026/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-mustang-supercars-gen3-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-supercars-gen3-2026/asw-ford-mustang-supercars-gen3-2026.zip",
+          "size": 579855909,
+          "sha256": "4fa28d1a8d647f803bb8ca7dd0bfb96ac3e085b51738c05a40f7f17b76e7fbbb"
+        }
+      ],
+      "size": 14120688218,
+      "inside": [
+        "supercars_gen3_mustang_2026"
       ],
       "needs_csp": true,
       "permission": "Yes",
