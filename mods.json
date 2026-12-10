@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "hyundai-avante-loupus",
+      "name": "Hyundai Avante Loupus",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:16:52Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hyundai-avante-loupus/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hyundai-avante-loupus.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hyundai-avante-loupus/asw-hyundai-avante-loupus.7z",
+          "size": 72105580,
+          "sha256": "12d5a5a85c90eccb04523db10ec03336196adf77adf520757a3fe27071c9e6eb"
+        }
+      ],
+      "size": 232087127,
+      "inside": [
+        "hyundai_avante_loupus"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gr-supra-varis-storm",
       "name": "Toyota GR Supra Varis Storm",
       "kind": "car",
@@ -24085,32 +24111,6 @@
       "size": 582587498,
       "inside": [
         "eF26_Jeddah"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "virag-garage-edition",
-      "name": "Virag Garage Edition",
-      "kind": "track",
-      "author": "Unknown",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T23:05:03Z",
-      "line": "Assetto Corsa track — 0, Russia | 1.8 km | 13 pitboxes",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/virag-garage-edition/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-virag-garage-edition.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/virag-garage-edition/asw-virag-garage-edition.rar",
-          "size": 54560818,
-          "sha256": "59a9cc35ef1aacb13bccdabacf2f6abdc01cd63311a55a5ddb026d7dc6b467a7"
-        }
-      ],
-      "size": 107292976,
-      "inside": [
-        "viragv01_with_garages"
       ],
       "needs_csp": true,
       "permission": "Yes",
