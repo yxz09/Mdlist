@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-f90-cs-no-hesi-realistic-1",
+      "name": "BMW M5 F90 CS | No Hesi Realistic",
+      "kind": "car",
+      "author": "No Hesi, Hugo, TimTheSpy",
+      "version": "10.0.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:33:38Z",
+      "line": "",
+      "description": "v10.0.2 by ACTK (Decrypted and Unlocked) The M5 CS is BMW’s most hardcore M sedan ever made. Lighter, stiffer, faster. Realistic Physics brings out the duality of this car: the balance of a long-wheelbase executive chassis paired with razor-sharp agility. The carbon roof and…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-cs-no-hesi-realistic-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-f90-cs-no-hesi-realistic-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-cs-no-hesi-realistic-1/asw-bmw-m5-f90-cs-no-hesi-realistic-1.zip",
+          "size": 182530628,
+          "sha256": "bad2fc76e4c1d1dfc822ac95e308facd14a3f30a623812d949bfdd0e4fc0e4e8"
+        }
+      ],
+      "size": 289158978,
+      "inside": [
+        "nohesi_realistic_bmw_f90_m5cs_vlct"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mv-agusta-monociclo",
       "name": "MV Agusta Monociclo",
       "kind": "car",
