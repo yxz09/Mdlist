@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-r35-sg-tuned",
+      "name": "Nissan R35 SG Tuned",
+      "kind": "car",
+      "author": "markos kass",
+      "version": "edited by Supra",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:34:17Z",
+      "line": "Tuned By: Supra",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-r35-sg-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-r35-sg-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-r35-sg-tuned/asw-nissan-r35-sg-tuned.zip",
+          "size": 292353922,
+          "sha256": "cbd99555466f629d96540c9864da00ab45daa82960eefb927a4ddd55a3b07fae"
+        }
+      ],
+      "size": 419119490,
+      "inside": [
+        "nissan_skyline_r35_sg_tuned_gapped"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m340i-g21-touring-x-drive-23-p-spec",
       "name": "BMW M340i G21 Touring X-Drive 23' | P Spec",
       "kind": "car",
