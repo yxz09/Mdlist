@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-mx5-nb-rocket-bunny",
+      "name": "Mazda MX5 - NB - Rocket Bunny",
+      "kind": "car",
+      "author": "Matrix Studios",
+      "version": "0.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:18:00Z",
+      "line": "",
+      "description": "Mazda MX-5 (Miata) NB1 - Rocket Bunny CSP 1.78+ is required. Credits: 3D Model - MATRIX Studios Interior - Forza Motorsport 4 Hardtop - Forza Motorsport 4 Convert - Lynxkenny Sounds - Kunos Simulazioni Physics - Kunos Simulazioni Power - zeperfs.com We kindly ask not to steal…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-mx5-nb-rocket-bunny/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-mx5-nb-rocket-bunny.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-mx5-nb-rocket-bunny/asw-mazda-mx5-nb-rocket-bunny.7z",
+          "size": 41496063,
+          "sha256": "0fba82c6f3bc3c00609c13978d108a1f136e51da79be1e7e86ef25223c980b7e"
+        }
+      ],
+      "size": 187051740,
+      "inside": [
+        "mazda_mx5-nb-rocketbunny"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "hyundai-tiburon-srx-1997",
       "name": "Hyundai Tiburon SRX 1997",
       "kind": "car",
@@ -14758,32 +14785,6 @@
         "lamborghini_aventador_widebody_2011"
       ],
       "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "mercedes-benz-c63s-amg",
-      "name": "Mercedes-Benz C63S AMG",
-      "kind": "car",
-      "author": "rxnd",
-      "version": "1.3",
-      "added": "2026-12-09",
-      "published": "2026-12-09T17:50:35Z",
-      "line": "",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63s-amg/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-mercedes-benz-c63s-amg.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63s-amg/asw-mercedes-benz-c63s-amg.zip",
-          "size": 222222641,
-          "sha256": "af12e2b4a97247e0fe34acd7448bf4db84efe67b6d68dc56fcf48b99befa23c6"
-        }
-      ],
-      "size": 377118912,
-      "inside": [
-        "mercedes_c63_w205_19"
-      ],
-      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
