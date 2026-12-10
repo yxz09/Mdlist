@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "kas-citroen-saxo-mk2",
+      "name": "Citroen Saxo MK2 Kas",
+      "kind": "car",
+      "author": "Kas1",
+      "version": "0.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:34:49Z",
+      "line": "",
+      "description": "Saxo MK2 Turbo Kas1 Garage - Edit on Blast saxo EXTRA A - Open Hood EXTRA D - LowBeams EXTRA G - Interior Roof light EXTRA B - Remove Hood EXTRA E - Rear Fog Lights EXTRA C - Removde Rear Bumper EXTRA F - Front Fog Lights TU5j4 3D Model Garrett Turbo GTX3076R Gen II Tial…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kas-citroen-saxo-mk2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-kas-citroen-saxo-mk2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kas-citroen-saxo-mk2/asw-kas-citroen-saxo-mk2.7z",
+          "size": 106715640,
+          "sha256": "c73deff1471c610cfe3f54eecfe5008c0abec26bed34a70e33fd387b44bb3f92"
+        }
+      ],
+      "size": 169055344,
+      "inside": [
+        "kas_saxo_mk2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lexus-rc-350-2",
       "name": "Lexus RC-350",
       "kind": "car",
