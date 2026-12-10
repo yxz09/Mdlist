@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-350z-gatilkuala",
+      "name": "Nissan 350Z GatilKuala",
+      "kind": "car",
+      "author": "GatilKuala",
+      "version": "v1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:51:14Z",
+      "line": "",
+      "description": "Nissan 350Z GatilKuala (v1.0) Car works on Csp v0.2.3 version and above. Tested In 0.2.3-preview1 Encryption : Yes -EXTRAS; Extra A = Interior Lights To use these Features, through Content Manager, Settings-> Controls -> Patch -> '' Extra Option A '' You need to set the keys.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-gatilkuala/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-350z-gatilkuala.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-gatilkuala/asw-nissan-350z-gatilkuala.rar",
+          "size": 225091462,
+          "sha256": "892f6888c236bebf445f36e09b5e42a881a5ff3d246d629c81083cc9f8f34fb0"
+        }
+      ],
+      "size": 860013525,
+      "inside": [
+        "rda_nissan_350z"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-135i-faceswap-stage-3-gang-mlz",
       "name": "BMW 135i FaceSwap Stage 3 Gang | MLZ",
       "kind": "car",
