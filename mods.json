@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m6-f13-2016",
+      "name": "BMW M6 F13 2016",
+      "kind": "car",
+      "author": "delicieonMods",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:29:56Z",
+      "line": "",
+      "description": "================================================= EXTRA_A = Запуск Оптики EXTRA_B = Свет в салоне EXTRA_C = Свет номеров EXTRA_D = Противотуманные фары EXTRA_E = Обвес снять/надеть =============Больше информации:=========== t.me/delicieonmods ==================Большое спасибо…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m6-f13-2016/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m6-f13-2016.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m6-f13-2016/asw-bmw-m6-f13-2016.rar",
+          "size": 99027644,
+          "sha256": "7f66286d8c0f2f7734f11445f6c2dfe0c4b32ebeb7509c7891d5b6c8bdca8664"
+        }
+      ],
+      "size": 132841871,
+      "inside": [
+        "delic_m6_f13"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-camaro-z28-1",
       "name": "Chevrolet Camaro Z/28",
       "kind": "car",
@@ -30328,6 +30355,32 @@
       "size": 442848922,
       "inside": [
         "rw_dakar25_ss0"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "roc-canarias",
+      "name": "ROC Canarias",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T05:10:29Z",
+      "line": "Assetto Corsa track — ROC, Spain | N/A | 20 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/roc-canarias/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-roc-canarias.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/roc-canarias/asw-roc-canarias.rar",
+          "size": 118552792,
+          "sha256": "77d993b7d0016b00f339814b753a0e4276bbfed5c38e359d2eca1e2535639e60"
+        }
+      ],
+      "size": 227643398,
+      "inside": [
+        "rw_roc_canarias"
       ],
       "needs_csp": true,
       "permission": "Yes",
