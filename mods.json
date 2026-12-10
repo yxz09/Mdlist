@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-190e-no-hesi-x-vlct",
+      "name": "Mercedes Benz 190E | No Hesi x VLCT",
+      "kind": "car",
+      "author": "No Hesi, Hugo, TimTheSpy",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:08:35Z",
+      "line": "",
+      "description": "Step back into an era of timeless sophistication with the No Hesi Spec Mercedes 190E VLCT, reimagined for the modern street warrior and meticulously 3D modeled by TimTheSpy. Tuned by Casual_Software using Moza Racing hardware, this classic icon marries vintage charm with…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-190e-no-hesi-x-vlct/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-190e-no-hesi-x-vlct.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-190e-no-hesi-x-vlct/asw-mercedes-benz-190e-no-hesi-x-vlct.7z",
+          "size": 65053127,
+          "sha256": "0ac110521ac4b30fae41bb3e02fc04eb54853379b1fcb61e478f6a0dabb8d1bf"
+        }
+      ],
+      "size": 103874765,
+      "inside": [
+        "nohesi_mercedes_w201_vlct"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-10c-mrndes",
       "name": "Chevrolet Silverado C10 MRNDES",
       "kind": "car",
