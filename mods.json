@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bsa-650-lightning",
+      "name": "BSA 650 lightning",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T03:58:18Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at:\nhttps://www.patreon.com/c/Irgam",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bsa-650-lightning/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bsa-650-lightning.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bsa-650-lightning/asw-bsa-650-lightning.rar",
+          "size": 170555135,
+          "sha256": "6f301643be800669272d446f1349139f36665c565b8ccec99d0761a161504fec"
+        }
+      ],
+      "size": 367822598,
+      "inside": [
+        "BSA_lightning_650"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "subaru-brz-varis-kamikaze",
       "name": "Subaru BRZ VARIS Kamikaze",
       "kind": "car",
