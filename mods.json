@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-g-wagon-mafia-p",
+      "name": "Mercedes-Benz G-Wagon | Mafia P",
+      "kind": "car",
+      "author": "TGN Modding™",
+      "version": "0.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:28:53Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-g-wagon-mafia-p/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-g-wagon-mafia-p.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-g-wagon-mafia-p/asw-mercedes-benz-g-wagon-mafia-p.7z",
+          "size": 115524250,
+          "sha256": "4c5bc60791a8f4adf0ade0d0e3d0f9c5857c4d24c6416a8b825ee927996d9ebc"
+        }
+      ],
+      "size": 153084272,
+      "inside": [
+        "prvvy_mafia_550_g_wagon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "citroen-berlingo-2003-16-vts",
       "name": "Citroen Berlingo 2003 1.6 VTS",
       "kind": "car",
