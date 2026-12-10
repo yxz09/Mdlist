@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "rambler-cross-country-tch",
+      "name": "Rambler Cross Country (TCH)",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:17:08Z",
+      "line": "",
+      "description": "El Rambler se convirtió en un protagonista del Turismo Carretera a partir de finales de los años 60, llevando a la pista la carrocería de gran tamaño de la versión rural o Cross Country. Su historia en el TC está íntimamente ligada al desarrollo del potente motor Tornado. Base…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rambler-cross-country-tch/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rambler-cross-country-tch.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rambler-cross-country-tch/asw-rambler-cross-country-tch.rar",
+          "size": 115306381,
+          "sha256": "597ce6a450fdb111dcfddc10ac1ae9c837aef4f62ff9ac334c467b0353a3b2d7"
+        }
+      ],
+      "size": 310372661,
+      "inside": [
+        "Rambler_TC"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rambler-classic-de-zanotti",
       "name": "Rambler Classic de Zanotti",
       "kind": "car",
