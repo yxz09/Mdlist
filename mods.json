@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "shelby-cobra-427-66",
+      "name": "Shelby Cobra 427 '66",
+      "kind": "car",
+      "author": "EL Kay",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:18:46Z",
+      "line": "",
+      "description": "3D Model - Polyphony Digital (GTS) Converted - EL Kay Physics - Kunos Sound - Kunos Refraction - Hikari The Shelby Cobra 427 is an iconic sports car that left an indelible mark on the automotive world. It boasts a massive 7.0-liter V8 engine, specially designed for racing. The…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/shelby-cobra-427-66/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-shelby-cobra-427-66.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/shelby-cobra-427-66/asw-shelby-cobra-427-66.rar",
+          "size": 45144836,
+          "sha256": "3a26e46bfff4e0509db464964937317793bb36c23cc2a4c22af29a2fe452a7fa"
+        }
+      ],
+      "size": 498329319,
+      "inside": [
+        "lks_shelby_cobra_427"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mclaren-765lt-extreme",
       "name": "McLaren 765LT Extreme",
       "kind": "car",
@@ -26524,6 +26551,32 @@
       "size": 373382226,
       "inside": [
         "ascc_chicago_pier"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "kunming-madness-kartdrome",
+      "name": "Kunming Madness Kartdrome",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:17:39Z",
+      "line": "Assetto Corsa track — Kunming, China | 1.5 km | 20 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kunming-madness-kartdrome/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kunming-madness-kartdrome.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kunming-madness-kartdrome/asw-kunming-madness-kartdrome.rar",
+          "size": 105580803,
+          "sha256": "aebbd8495ab2888802c99f642c0b46fd80715e2a3c3d4062e5dd6642efd287ec"
+        }
+      ],
+      "size": 164043762,
+      "inside": [
+        "kunming_madness_kartdrome"
       ],
       "needs_csp": true,
       "permission": "Yes",
