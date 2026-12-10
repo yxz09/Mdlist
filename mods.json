@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m1-gr5-march-diablo",
+      "name": "BMW M1 Gr.5 March diablo",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:55:10Z",
+      "line": "",
+      "description": "The BMW M1 was originally conceived to be a challenger to the supremacy of Porsche in 1970s international sports car racing. However delays with the manufacture and homologation of the car, meant that it was too late on the racing scene to make much of a mark in the history…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m1-gr5-march-diablo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m1-gr5-march-diablo.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m1-gr5-march-diablo/asw-bmw-m1-gr5-march-diablo.7z",
+          "size": 42349979,
+          "sha256": "d8e2c37a63291831fe46eb4ee2266bbdbe512b7802da96d15d89de4cff50f94b"
+        }
+      ],
+      "size": 126141716,
+      "inside": [
+        "rtm_march_bmw_m1_gr5_diablo"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-sogo",
       "name": "Toyota Supra Sogo",
       "kind": "car",
@@ -30092,6 +30119,32 @@
       "classified": 2
     },
     {
+      "id": "sydney-motorsport-park-easterncreek",
+      "name": "Sydney Motorsport Park Easterncreek",
+      "kind": "track",
+      "author": "psijunkies, RMi re",
+      "version": "2.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:53:04Z",
+      "line": "Eastern Creek",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sydney-motorsport-park-easterncreek/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-sydney_motorsport_park_easterncreek.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sydney-motorsport-park-easterncreek/asw-sydney_motorsport_park_easterncreek.zip",
+          "size": 270063582,
+          "sha256": "63445f1d7990fa87e81d49274e4e63053cd6f5ec47f99d287aac016237ee85a8"
+        }
+      ],
+      "size": 537192421,
+      "inside": [
+        "sydney_motorsport_park_easterncreek"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "queensland-race-way",
       "name": "Queensland Race Way",
       "kind": "track",
@@ -30807,33 +30860,6 @@
       "size": 228533166,
       "inside": [
         "sayrx_bmw_2004_m3_csl"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "nissan-350z-egcu-spec-1",
-      "name": "Nissan 350Z | EGCU Spec",
-      "kind": "car",
-      "author": "EGCU",
-      "version": "3.0.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:28:10Z",
-      "line": "",
-      "description": "v3.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add LODs Take the wheel of the Nissan 350Z 2008, a timeless icon of Japanese performance engineering, reimagined in Assetto Corsa by Egypt Cut Up (EGCU). This mod elevates the 350Z’s legendary status, blending its sleek…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-egcu-spec-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "nissan_350z_egcu_spec.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-egcu-spec-1/nissan_350z_egcu_spec.zip",
-          "size": 331128906,
-          "sha256": "a542367736b40dd527aecb54ac613e029bd1fe34c31d1a4f9e8ce89cf9abd8d1"
-        }
-      ],
-      "size": 1314921146,
-      "inside": [
-        "nissan_350z_egcu_spec"
       ],
       "needs_csp": true,
       "permission": "Yes",
