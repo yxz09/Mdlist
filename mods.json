@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "pontiac-g8-gxp-stock-stage2-tuned",
+      "name": "Pontiac G8 GXP stock stage2 tuned",
+      "kind": "car",
+      "author": "OS",
+      "version": "1.36",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:25:22Z",
+      "line": "",
+      "description": "The Pontiac G8 is a full-size sedan which was produced by Holden in Australia for export to the United States, where it was sold by Pontiac. The G8, a rebadged Holden Commodore, was released in early 2008 for the 2008 model year in the United States, and in 2008 for the 2009…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pontiac-g8-gxp-stock-stage2-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pontiac-g8-gxp-stock-stage2-tuned.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pontiac-g8-gxp-stock-stage2-tuned/asw-pontiac-g8-gxp-stock-stage2-tuned.7z",
+          "size": 58929531,
+          "sha256": "a57ff8358b1abca4998befe41b8e777f68dfe94f6ef291ae68c41539f7760855"
+        }
+      ],
+      "size": 232869791,
+      "inside": [
+        "os_pontiac_g8_gxp_stage2_tuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pagani-zonda-f-manual",
       "name": "Pagani Zonda F Manual",
       "kind": "car",
@@ -26464,32 +26491,6 @@
       "size": 4783960394,
       "inside": [
         "nd_chuckwalla_lidar_2026"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "circuit-of-the-americas-nascar",
-      "name": "Circuit of The Americas - Nascar",
-      "kind": "track",
-      "author": "Fenryr",
-      "version": "1.5",
-      "added": "2026-12-08",
-      "published": "2026-12-08T18:16:34Z",
-      "line": "Assetto Corsa track — Austin, United States | 3.9 km | 36 pitboxes",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/circuit-of-the-americas-nascar/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-circuit-of-the-americas-nascar.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/circuit-of-the-americas-nascar/asw-circuit-of-the-americas-nascar.zip",
-          "size": 692434827,
-          "sha256": "87c0145f0dce222289235f4fa1b802836ab01579d65372e5a357f86456261efc"
-        }
-      ],
-      "size": 1697002947,
-      "inside": [
-        "fn_cota"
       ],
       "needs_csp": true,
       "permission": "Yes",
