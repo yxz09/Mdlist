@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "derbi-50-gp",
+      "name": "Derbi 50 GP",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:01:15Z",
+      "line": "",
+      "description": "The factory Derbi machines of 1967 were the Derbi 50 GP model (internally known at the factory as the Derbi GP 50 Grand Prix or Derbi 50 \"Ángel Nieto\"). They were not yet formally called the \"Red Bullet\" (*Bala Roja*)—the name by which they would become popularly known years…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/derbi-50-gp/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-derbi-50-gp.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/derbi-50-gp/asw-derbi-50-gp.rar",
+          "size": 108242872,
+          "sha256": "b74a743b9822309eedf70826ad5548d03f21590c8c0a5ea4d5904524b187a61e"
+        }
+      ],
+      "size": 259272907,
+      "inside": [
+        "Derbi_50gp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s13-onevia-1",
       "name": "Nissan Silvia S13 Onevia",
       "kind": "car",
@@ -35087,6 +35114,32 @@
         "nissan_gtr_r34_nismo_z_tune_egcu_spec"
       ],
       "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "hyundai-n-2025-vision-gran-turismo-gr1",
+      "name": "Hyundai N 2025 Vision Gran Turismo GR.1",
+      "kind": "car",
+      "author": "Exzzeria",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:32:53Z",
+      "line": "v1.0.1 by ACTK Fix mirrors Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hyundai-n-2025-vision-gran-turismo-gr1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hyundai-n-2025-vision-gran-turismo-gr1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hyundai-n-2025-vision-gran-turismo-gr1/asw-hyundai-n-2025-vision-gran-turismo-gr1.zip",
+          "size": 79807004,
+          "sha256": "c5568c73780ef04beff7fd0b48dc944c989b64951186736b34999e8b6de8a189"
+        }
+      ],
+      "size": 110926307,
+      "inside": [
+        "ga_vgt_hyundai_n_2025"
+      ],
+      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
