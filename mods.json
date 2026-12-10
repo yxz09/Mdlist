@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-crx-i-vt",
+      "name": "Honda CRX i-VT",
+      "kind": "car",
+      "author": "StreetRacer",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:51:39Z",
+      "line": "",
+      "description": "Honda CRX i-VT Engine: B16A1 Traction: Fwd Suspensions: Eibach Pro Kit Weight: 995kg / 1065kg Tires: 185/55/R17 Bridgestone Potenza -------------------------------------------------------------- Créditos: Street Racer",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-crx-i-vt/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-crx-i-vt.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-crx-i-vt/asw-honda-crx-i-vt.zip",
+          "size": 139320739,
+          "sha256": "c299ee26500e9f0de382ca7faef33ba3140bf100200ef92b05d4b3f57fbfb511"
+        }
+      ],
+      "size": 188855478,
+      "inside": [
+        "honda_crx_iVT_publico"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "katil-honda-civic-type-ek9",
       "name": "Honda Civic Type EK9 Katil",
       "kind": "car",
