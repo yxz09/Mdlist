@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevy-monzette-24-16v-turbo",
+      "name": "Chevrolet Monzette 2.4 16v Turbo",
+      "kind": "car",
+      "author": "Brendo",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:51:08Z",
+      "line": "Chevy Monzette 2.4 16v Turbo",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevy-monzette-24-16v-turbo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevy-monzette-24-16v-turbo.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevy-monzette-24-16v-turbo/asw-chevy-monzette-24-16v-turbo.rar",
+          "size": 54604473,
+          "sha256": "bd23a5ae8b426dc00d77ef1dfc54bee3077c62a78fc7e4f6d57a269f048b978a"
+        }
+      ],
+      "size": 149516822,
+      "inside": [
+        "trento_monzette_wdtspec"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tn-c2-2020-chevrolet-onix",
       "name": "Chevrolet Onix TN C2 2020",
       "kind": "car",
