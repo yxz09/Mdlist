@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-e63-cannonball-no-hesi-spec-1",
+      "name": "Mercedes E63 Cannonball | No Hesi Spec",
+      "kind": "car",
+      "author": "Hugo, No Hesi",
+      "version": "1.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:47:58Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted and Unlocked) Update aero.ini Based off the Cannonball E63 -Extra Option A: Orange hazard lights -Extra Option B: Plate cover -Loaded with cool technology -Multiple radar detectors -GPS -CB radio -Airplane collision avoidance system",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-e63-cannonball-no-hesi-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-e63-cannonball-no-hesi-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-e63-cannonball-no-hesi-spec-1/asw-mercedes-e63-cannonball-no-hesi-spec-1.zip",
+          "size": 72536623,
+          "sha256": "0694429a37d50a0405f5b9418a529f0fc9b39a054d155b2ff55527260f019e7e"
+        }
+      ],
+      "size": 157441744,
+      "inside": [
+        "nohesi_mercedes_e63_cannonball"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-c63-s-no-hesi-tuned-1",
       "name": "Mercedes C63 S | No Hesi Tuned",
       "kind": "car",
@@ -19440,32 +19467,6 @@
       "size": 114731785,
       "inside": [
         "civic_type_fd2_r_spoon"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "porsche-panamera-turbo-techart-3",
-      "name": "Porsche Panamera Turbo Techart",
-      "kind": "car",
-      "author": "Unknown",
-      "version": "0.9.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T11:56:30Z",
-      "line": "v0.9.1 by ACTK (Decrypted) Add LODs",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-panamera-turbo-techart-3/screenshot.jpg",
-      "files": [
-        {
-          "name": "porsche_panamera_techart_hehe.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-panamera-turbo-techart-3/porsche_panamera_techart_hehe.zip",
-          "size": 77561963,
-          "sha256": "889817eca332ec95485b917e9d9dc63cbe36172ee0aac7d938eb7a76cd3149c4"
-        }
-      ],
-      "size": 227111081,
-      "inside": [
-        "porsche_panamera_techart_hehe"
       ],
       "needs_csp": true,
       "permission": "Yes",
