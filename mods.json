@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "tohatsu-runpet-cr50",
+      "name": "Tohatsu Runpet CR50",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:08:28Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Tohatsu 50cc (1967) Moto de carrera de 50 cc de la marca japonesa Tohatsu, que a comienzos de los 60 usó la competición como vitrina para sus motos ligeras de dos tiempos. Su base es un…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tohatsu-runpet-cr50/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-tohatsu-runpet-cr50.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tohatsu-runpet-cr50/asw-tohatsu-runpet-cr50.rar",
+          "size": 168687344,
+          "sha256": "f7a27e5cb3441122b729e62b8b4246150c5e0793f2f8dcc4afcc37c0f66e7052"
+        }
+      ],
+      "size": 341307040,
+      "inside": [
+        "Tohatsu_Runpet_CR50"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "heldun-hawk",
       "name": "Heldun Hawk",
       "kind": "car",
