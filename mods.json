@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-laurel-c33-6",
+      "name": "Nissan Laurel (C33)",
+      "kind": "car",
+      "author": "beastybetsy",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:23:47Z",
+      "line": "",
+      "description": "In December 1988, the C33 Laurel was announced. A month later (January 1989) the C33 went on sale, originally only available as a hardtop four-door. The base engine offering again was a 1.8-litre four, the available options consisted of a 2-litre six (SOHC, DOHC or DOHC Turbo)…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-laurel-c33-6/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-laurel-c33-6.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-laurel-c33-6/asw-nissan-laurel-c33-6.rar",
+          "size": 35809587,
+          "sha256": "09a499b0dd03687b458d14d92166d8ce873c31f9b7e72cb1200abb0910513292"
+        }
+      ],
+      "size": 141483809,
+      "inside": [
+        "bb_33_laurel_bass"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "scoot-4re-rx-7-fd3s",
       "name": "Mazda RX-7 (FD3S) SCOOT 4RE",
       "kind": "car",
