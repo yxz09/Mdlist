@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "peugeot-106-gti-1999-magic",
+      "name": "Peugeot 106 GTI 1999 MAGIC",
+      "kind": "car",
+      "author": "Yiğit Altunsoy, Numiez Gang Garage",
+      "version": "v1.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:33:28Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted) Fix tyres.ini (.lut broken) ext_config decrypted by konflix Update dds to BC3/DXT5 Add LODs Numiez Gang Garage - Peugeot 106 GTI V1 (AYNI RENKTEN 2 TANE BULUNMAKTADIR. HER RENKTE 2 AYRI JANT SEÇENEĞİ BULUNMAKTADIR. TOPLAMDA 4 JANT BULUNUYOR.) ARAÇ…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/peugeot-106-gti-1999-magic/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-peugeot-106-gti-1999-magic.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/peugeot-106-gti-1999-magic/asw-peugeot-106-gti-1999-magic.zip",
+          "size": 470281056,
+          "sha256": "aee5215d71268d7c790c0ba837815a7fd8733bb200c14358755da646de2d7655"
+        }
+      ],
+      "size": 837824431,
+      "inside": [
+        "PEUGEOT106MAGIC"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "4age-turbo-kas1-toyota-ae86-atdt",
       "name": "Toyota AE86 ATDT 4AGE TURBO Kas1",
       "kind": "car",
