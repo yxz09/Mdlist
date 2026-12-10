@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-135i-faceswap-stage-3-gang-mlz",
+      "name": "BMW 135i FaceSwap Stage 3 Gang | MLZ",
+      "kind": "car",
+      "author": "TakumiMLZ",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:50:06Z",
+      "line": "https://www.twitch.tv/takumimlz https://www.patreon.com/Takumimlz",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-135i-faceswap-stage-3-gang-mlz/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-135i-faceswap-stage-3-gang-mlz.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-135i-faceswap-stage-3-gang-mlz/asw-bmw-135i-faceswap-stage-3-gang-mlz.rar",
+          "size": 105524307,
+          "sha256": "6e29e23774b5a74571c4d467a64653e3576f63c78050997e2d951f57061b5218"
+        }
+      ],
+      "size": 124628336,
+      "inside": [
+        "bmw_235i_zebi_135i_mlz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "uk-cut-up-volkswagen-golf-r-mk75-tuned-manual",
       "name": "Volkswagen Golf R MK7.5 Tuned Manual - UK Cut Up",
       "kind": "car",
