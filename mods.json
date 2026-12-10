@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "renault-4cv",
+      "name": "Renault 4CV",
+      "kind": "car",
+      "author": "Dragon_Alfa_GT",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:39:47Z",
+      "line": "",
+      "description": "The 4CV appeared in 1946 Equipped with a small engine ( 760 cm3 - 36 CV SAE ) A version 1063 raced at Le Mans.(1949-1952 ) in 1961 production reached 1,105,547 units Later, many models were transformed into racing prototypes,with different Renault or Gordini engines. Here is a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/renault-4cv/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-renault-4cv.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/renault-4cv/asw-renault-4cv.rar",
+          "size": 85701672,
+          "sha256": "071a807b0433d553b98ad2531f4f0fae8b81af20cab5f9ead2db4332b2a51f1b"
+        }
+      ],
+      "size": 521065190,
+      "inside": [
+        "renault_4cv"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-taycan-cross-turismo-s-brabus-2023-no-hesi-spec",
       "name": "Porsche Taycan Cross Turismo S Brabus 2023 | No Hesi Spec",
       "kind": "car",
@@ -36461,33 +36488,6 @@
       "classified": 2
     },
     {
-      "id": "lexus-is500-f-sport-1",
-      "name": "Lexus IS500 F Sport",
-      "kind": "car",
-      "author": "OnVisu! Society, Stélian",
-      "version": "1.0.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:42:45Z",
-      "line": "",
-      "description": "v1.0.1 by ACTK Add AO skins Add LODs Add data to data.acd Basemod - B_SK Original Works ( https://www.patreon.com/B_SK ) IS500 Conversion - Stélian ( OnVisu! Society Owner ) 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-is500-f-sport-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-lexus-is500-f-sport-1.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-is500-f-sport-1/asw-lexus-is500-f-sport-1.zip",
-          "size": 111291144,
-          "sha256": "80da698da678302a54e9e3bdf58371978edc34158320f059a24e5da81c4e7e81"
-        }
-      ],
-      "size": 256125509,
-      "inside": [
-        "onvisu_is500_fsport_21"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "mtgt-mtracing-leggero-trofeo",
       "name": "MTGT MTRacing Leggero Trofeo",
       "kind": "car",
@@ -38092,6 +38092,33 @@
       "size": 162560210,
       "inside": [
         "scirocco_r_vw_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "zc-nissan-silvia-s13",
+      "name": "#ZC Nissan Silvia S13",
+      "kind": "car",
+      "author": "MUTINY, Winters",
+      "version": "2.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:54:32Z",
+      "line": "",
+      "description": "Nissan Silvia S13 for MUTINY | Touge and Drifting community - https://discord.gg/hTvVF9TEGG We have Assetto Corsa servers! Custom Shader Patch 0.2.0+ Required! NOTES: - Set steering degrees (steer lock) to 1116° - Enable \"More physically accurate gyro implementation\" in…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s13/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-zc-nissan-silvia-s13.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s13/asw-zc-nissan-silvia-s13.7z",
+          "size": 103325032,
+          "sha256": "6213dc2e00d86f3bff2b48aa3236dc6937e33f94ccc76bd543e74c26b372a54f"
+        }
+      ],
+      "size": 430022393,
+      "inside": [
+        "mutiny_zc_nissan_ps13_street"
       ],
       "needs_csp": true,
       "permission": "Yes",
