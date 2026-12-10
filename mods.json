@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m340d-xdrive-g20-2023-1",
+      "name": "BMW M340d xDrive G20 2023",
+      "kind": "car",
+      "author": "Ceky Performance",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:42:16Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add COCKPIT_HR Add LODs 2023 BMW M340d xDrive Sedans A spirited sports sedan with stunning style, pulse-racing performance, and the perfected engineering of BMW M. New additions to the selection of BMW M models in the new BMW 3…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340d-xdrive-g20-2023-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m340d-xdrive-g20-2023-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340d-xdrive-g20-2023-1/asw-bmw-m340d-xdrive-g20-2023-1.zip",
+          "size": 132460838,
+          "sha256": "33e5e7806ced8ec8e477e24c24e554a1ebeb4506e1bc09275c912001a7efa4f2"
+        }
+      ],
+      "size": 442492389,
+      "inside": [
+        "cky_bmw_m340d"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cupra-ibiza-proto2-1",
       "name": "Cupra Ibiza Proto2",
       "kind": "car",
