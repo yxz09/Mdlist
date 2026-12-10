@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-c12r-parmalat-racing",
+      "name": "Pagani Zonda C12R | Parmalat Racing",
+      "kind": "car",
+      "author": "Exzzeria",
+      "version": "0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:14:47Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-c12r-parmalat-racing/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-pagani-zonda-c12r-hsbc-sports.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-c12r-parmalat-racing/asw-pack-pagani-zonda-c12r-hsbc-sports.7z",
+          "size": 76233913,
+          "sha256": "14acab056dab1ccc7a53406e70e6de3cce9a13078ac8204223a9d96d0574cfb8"
+        }
+      ],
+      "size": 199225750,
+      "inside": [
+        "exzzeria_pagani_zonda_c12r_hsbc",
+        "exzzeria_pagani_zonda_c12r_parmalat"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "renault-twingoat-gt-cup",
       "name": "Renault TwinG.O.A.T GT Cup",
       "kind": "car",
@@ -28005,6 +28032,32 @@
       "size": 576188021,
       "inside": [
         "QLD_RaceWay_FrostiesUnited"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "autodromo-santiago-yaco-guarnieri-v014",
+      "name": "Autódromo Santiago Yaco Guarnieri (v0.14)",
+      "kind": "track",
+      "author": "datos © colaboradores de OpenStreetMap, Airbits",
+      "version": "0.14",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:49:48Z",
+      "line": "Resistencia, Chaco. Basado en OpenStreetMap.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/autodromo-santiago-yaco-guarnieri-v014/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-autodromo-santiago-yaco-guarnieri-v014.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/autodromo-santiago-yaco-guarnieri-v014/asw-autodromo-santiago-yaco-guarnieri-v014.rar",
+          "size": 22247989,
+          "sha256": "e034499525df02ef73325901dca6f31402d44e02718dece11e2d2164da18beab"
+        }
+      ],
+      "size": 71369337,
+      "inside": [
+        "yaco_guarnieri"
       ],
       "needs_csp": true,
       "permission": "Yes",
