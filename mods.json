@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-csl-mrndes",
+      "name": "BMW M4 CSL MRNDES",
+      "kind": "car",
+      "author": "MrN designs",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:05:34Z",
+      "line": "",
+      "description": "Credit for Design/Materials/Tunnig: Mrn Desings. (DECRYPTED MOD) ------------------------------------------------------IMPORTANT IMFORMATION---------------------------------------------------------- -------------------------------THIS MOD IS NOT FOR COMMERCIAL USE OUTSIDE : MRN…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-csl-mrndes/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw_m4-csl_mrndes.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-csl-mrndes/asw-bmw_m4-csl_mrndes.rar",
+          "size": 186904504,
+          "sha256": "89d3921cb4b2e1b8bd576a60d2dffe71f252a0aa98ec07d394443d30bf2ab63d"
+        }
+      ],
+      "size": 499523934,
+      "inside": [
+        "MRNDES_Bmw_M4CSL_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-charger-srt-hellcat-no-hesi-tuned",
       "name": "Dodge Charger SRT Hellcat | No Hesi Tuned",
       "kind": "car",
