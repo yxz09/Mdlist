@@ -4,6 +4,34 @@
   "featured": [],
   "mods": [
     {
+      "id": "renault-clio-williams-20-1",
+      "name": "Renault Clio Williams 2.0",
+      "kind": "car",
+      "author": "No107064",
+      "version": "0.88.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:34:21Z",
+      "line": "",
+      "description": "1993-1997 Renault Clio Williams Mark: MK1 Market: Europe Limited edition: 3800 units Specification: Engine: F7R (I4, 16v, DOHC) Fuel: petrol Engine Capacity: 2.0L (1998ccm) Aspiration: N/A Power: 150bhp @ 6100rpm Torque: 175Nm @ 4500rpm Weight: 1010kg (with driver: 1085kg)…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/renault-clio-williams-20-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-renault-clio-williams-20-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/renault-clio-williams-20-1/asw-pack-renault-clio-williams-20-1.zip",
+          "size": 207020105,
+          "sha256": "d335f911bf539030bbe9f00f833f19aea3633c3a73a413f3e7ff9394a06139c1"
+        }
+      ],
+      "size": 419287061,
+      "inside": [
+        "no_clio_williams",
+        "no_clio_williams_s1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "06-ygt-53-volkswagen-passat-14-tsi-b8-b85-facelift",
       "name": "Volkswagen Passat 1.4 TSI (B8) (B8.5 Facelift) - 06 YGT 53",
       "kind": "car",
