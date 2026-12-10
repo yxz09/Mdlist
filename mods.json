@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-a45-s-no-hesi-tuned",
+      "name": "Mercedes-Benz A45 S No Hesi Tuned",
+      "kind": "car",
+      "author": "Hijacked, No Hesi",
+      "version": "1.0.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:46:59Z",
+      "line": "",
+      "description": "v1.0.2 by ACTK (Decrypted and Unlocked) EXTENDED PHYSICS must be enabled in single-player mode for this car to handle properly. The No Hesi Tuned Mercedes-Benz A45 S makes the most of AMG’s tiny footprint and serious power, with a setup that feels quick on its feet without…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-a45-s-no-hesi-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-a45-s-no-hesi-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-a45-s-no-hesi-tuned/asw-mercedes-benz-a45-s-no-hesi-tuned.zip",
+          "size": 137227341,
+          "sha256": "180112a0747421bb319a3dc37235ce124d82bc05159ca35aa35a043728a2091c"
+        }
+      ],
+      "size": 356523296,
+      "inside": [
+        "nohesi_mercedes_a45_brabus"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mclaren-720s-no-hesi-spec-3",
       "name": "McLaren 720S | No hesi Spec",
       "kind": "car",
