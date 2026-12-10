@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "tokyo-police-nissan-gt-r-nismo",
+      "name": "Nissan GT-R Nismo | TOKYO POLICE",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:20:08Z",
+      "line": "",
+      "description": "Since 1984, NISMO has been the official in-house racing arm of Nissan. Started by a group of maverick Nissan engineers almost 30 years ago, NISMO is synonymous with passion, expertise, and the heights of Nissan performance – not to mention decades of racing dominance. The…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tokyo-police-nissan-gt-r-nismo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-tokyo-police-nissan-gt-r-nismo.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tokyo-police-nissan-gt-r-nismo/asw-tokyo-police-nissan-gt-r-nismo.7z",
+          "size": 41563618,
+          "sha256": "5b719b3e4299a3a6e65c8e73e5436489eaf43b6db2a44089e0b9d6f36255dfce"
+        }
+      ],
+      "size": 102598534,
+      "inside": [
+        "tokyo_opps_35"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-sedan-99-p-spec",
       "name": "Honda Civic Sedan 99' | P Spec",
       "kind": "car",
