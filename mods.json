@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "marginal-street-pack-nissan-180sx",
+      "name": "Nissan 180SX Marginal",
+      "kind": "car",
+      "author": "Ricieri Design",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:20:47Z",
+      "line": "",
+      "description": "~ MARGINAL GARAGE ~ Nissan 180sx A various kit Advan Wheels - SGM Custom Physics with Gravy Garage Tyres @ricieri_design https://www.instagram.com/ricieri_design/ Ricieri#5813 / https://discord.gg/EfEAShvg5t ============================================ 𝙣𝙤𝙣𝙚 𝙗𝙪𝙩 𝙤𝙪𝙧𝙨𝙚𝙡𝙫𝙚𝙨 𝙘𝙖𝙣…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/marginal-street-pack-nissan-180sx/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-marginal-street-pack-nissan-180sx.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/marginal-street-pack-nissan-180sx/asw-marginal-street-pack-nissan-180sx.rar",
+          "size": 126237615,
+          "sha256": "5a9ceb394d60b2fea00ddd3802f876ac807837e5b98592bf9124f0d8e4128d6a"
+        }
+      ],
+      "size": 193313180,
+      "inside": [
+        "mgst_street_180sx"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s15-kazama-auto-lsd-spec",
       "name": "NISSAN SILVIA (S15) KAZAMA AUTO (LSD SPEC)",
       "kind": "car",
@@ -30681,6 +30708,32 @@
       "size": 754361532,
       "inside": [
         "viking"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "detroit-street-circuit-1982-3",
+      "name": "Detroit Street Circuit 1982",
+      "kind": "track",
+      "author": "AC, dmarques, Carrera.4, shin956",
+      "version": "1.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:33:56Z",
+      "line": "1982 Detroit Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1982-3/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-detroit-street-circuit-1982-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1982-3/asw-detroit-street-circuit-1982-3.zip",
+          "size": 51621370,
+          "sha256": "dc085bf74706f23277a523bdabafaba7720f94a845dd62cb64969a4193ad29ec"
+        }
+      ],
+      "size": 152399606,
+      "inside": [
+        "detroit_1982"
       ],
       "needs_csp": true,
       "permission": "Yes",
