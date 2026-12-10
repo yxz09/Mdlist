@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mkelites-irl-stolen-lamborghini-huracan-vorsteiner-kit-twin-turbo-adjustable-tunes-drift-d",
+      "name": "Lamborghini Huracan Vorsteiner Kit - Twin Turbo - Adjustable Tunes (Drift, Drag, Drag Arcade) MkElite's",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:15:17Z",
+      "line": "",
+      "description": "Made a virtual version of my real life Huracan. It was stolen and I never found it again. It took many months to get over this disaster and I finally decided to revive it, virtually at least. :( This car was all my hard work of over 12-15 years in Gaming, IT Jobs, Modding, Live…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mkelites-irl-stolen-lamborghini-huracan-vorsteiner-kit-twin-turbo-adjustable-tunes-drift-d/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mkelites-irl-stolen-lamborghini-huracan-vorsteiner-kit-twin-turbo-adjustable-tunes-drift-drag-drag-arcade.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mkelites-irl-stolen-lamborghini-huracan-vorsteiner-kit-twin-turbo-adjustable-tunes-drift-d/asw-mkelites-irl-stolen-lamborghini-huracan-vorsteiner-kit-twin-turbo-adjustable-tunes-drift-drag-drag-arcade.zip",
+          "size": 74378864,
+          "sha256": "c52a4378987ed8255e6caaf7ce5ec090b3035a6fa06e89f0b8336bac9dde3257"
+        }
+      ],
+      "size": 198847488,
+      "inside": [
+        "ks_lamborghini_huracan_performante_ELITEX"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-dart-hemi-super-stock",
       "name": "Dodge Dart HEMI Super Stock",
       "kind": "car",
@@ -4627,6 +4654,32 @@
       "size": 210506704,
       "inside": [
         "Peugeot_306_vxo"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "mercedes-benz-gt63s-amg-exodus",
+      "name": "Mercedes-Benz GT63S AMG Exodus",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:12:20Z",
+      "line": "Mercedes-Benz GT63S AMG 2021",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63s-amg-exodus/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-gt63s-amg-exodus.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63s-amg-exodus/asw-mercedes-benz-gt63s-amg-exodus.7z",
+          "size": 49490733,
+          "sha256": "7d9a257adbe5e5677516fbe9eacf84fbf62e7b04666ad67ef653ff9785eda82d"
+        }
+      ],
+      "size": 168247389,
+      "inside": [
+        "mercedes_gt_63s_2021"
       ],
       "needs_csp": false,
       "permission": "Yes",
