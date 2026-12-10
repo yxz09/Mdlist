@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "azemp-mercedes-benz-g63-w464",
+      "name": "Mercedes-Benz G63 W464 AzeMP",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:38:23Z",
+      "line": "",
+      "description": "Base: Fazani Edited: fakee & 306prf AzeMPower --------------------------------------------------------------------- EXTRA_B - Mигалка EXTRA_C - Hide License Plate EXTRA_D - Interior Lights EXTRA_E - Sport Dashboard EXTRA_F - Hide Front Bumper Guard",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/azemp-mercedes-benz-g63-w464/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-azemp-mercedes-benz-g63-w464.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/azemp-mercedes-benz-g63-w464/asw-azemp-mercedes-benz-g63-w464.rar",
+          "size": 216621654,
+          "sha256": "6e6e2e897eeadae88b2509f29575f325ff923626f70bcc9c4ef4c779cff53590"
+        }
+      ],
+      "size": 285206311,
+      "inside": [
+        "azemp_mercedes_g63_w464"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "range-rover-sva",
       "name": "Range Rover SVA",
       "kind": "car",
