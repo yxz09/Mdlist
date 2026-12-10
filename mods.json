@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gt-r-move-racing-team-r32-1",
+      "name": "Nissan Skyline GT-R \"Move Racing Team\" R32",
+      "kind": "car",
+      "author": "Jaskier",
+      "version": "0.99.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T03:14:27Z",
+      "line": "",
+      "description": "v0.99.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Update COCKPIT_HR Add LODs Nissan Skyline GT-R \"Move Racing Team\" R32 Preview 1 - CSP Required (2.7 or higher recommended) / Encrypted The GT-R Specialist Pack #05 EXTENSION ; - EXTRA A = Interior Lights - EXTRA B = Fog Lights…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r-move-racing-team-r32-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gt-r-move-racing-team-r32-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r-move-racing-team-r32-1/asw-nissan-skyline-gt-r-move-racing-team-r32-1.zip",
+          "size": 69255897,
+          "sha256": "5f716a53a10296c49dcfbf27058ff809b517fd0c926a116f4db377a898357e0c"
+        }
+      ],
+      "size": 279889508,
+      "inside": [
+        "kier_move_r32_lagoon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gt4586-trd-r",
       "name": "Toyota GT4586 TRD R",
       "kind": "car",
@@ -12652,32 +12679,6 @@
       "size": 316939808,
       "inside": [
         "mercedes_e63s_w213"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "bmw-m5-f90-cs-1",
-      "name": "BMW M5 F90 CS",
-      "kind": "car",
-      "author": "rxnd",
-      "version": "1.7",
-      "added": "2026-12-09",
-      "published": "2026-12-09T19:03:32Z",
-      "line": "",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-cs-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-bmw-m5-f90-cs-1.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-cs-1/asw-bmw-m5-f90-cs-1.zip",
-          "size": 159491765,
-          "sha256": "82f56dab71233590bd8bc07caf4871c13ff8d7e0230627786c197a2c05f15be9"
-        }
-      ],
-      "size": 474135632,
-      "inside": [
-        "bmw_m5_f90_cs"
       ],
       "needs_csp": true,
       "permission": "Yes",
