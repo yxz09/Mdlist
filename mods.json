@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "koenigsegg-jesko-sperf",
+      "name": "Koenigsegg Jesko Sperf",
+      "kind": "car",
+      "author": "S",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:20:18Z",
+      "line": "",
+      "description": "Koenigsegg has unveiled an all-new megacar – the Koenigsegg Jesko – at the 2019 Geneva International Motor Show. Jesko inherits the mantle left by the Agera RS as the leading track-focused, road-legal car for those looking for the ultimate in vehicle performance. Re-designed…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/koenigsegg-jesko-sperf/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-koenigsegg-jesko-sperf.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/koenigsegg-jesko-sperf/asw-koenigsegg-jesko-sperf.7z",
+          "size": 17829240,
+          "sha256": "7917924d2a2d26e04dfb0960a01fbf2cb8810164131737ac43e54ab5aed5ba58"
+        }
+      ],
+      "size": 46068114,
+      "inside": [
+        "koenigsegg_jesko_sperf"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bugatti-veyron-164-grand-sport-vitesse-jpr",
       "name": "Bugatti Veyron 16.4 Grand Sport Vitesse JPR",
       "kind": "car",
