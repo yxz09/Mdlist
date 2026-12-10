@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-mk5-widebody-no-hesi-x-adro-1",
+      "name": "Toyota Supra MK5 Widebody | No Hesi x ADRO",
+      "kind": "car",
+      "author": "TimTheSpy, No Hesi, Hugo",
+      "version": "5.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:09:32Z",
+      "line": "",
+      "description": "v5.0.1 by ACTK (Decrypted and Unlocked) Update aero.ini Update engine.ini (damage) Introducing the No Hesi x ADRO Toyota GR Supra MK5 Widebody, born from Davis’s visionary design and faithfully 3D modeled by TimTheSpy. Tuned by Casual_Software with precision Moza Racing…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mk5-widebody-no-hesi-x-adro-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-mk5-widebody-no-hesi-x-adro-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mk5-widebody-no-hesi-x-adro-1/asw-toyota-supra-mk5-widebody-no-hesi-x-adro-1.zip",
+          "size": 143493943,
+          "sha256": "6fbf9d07d57cc2adb8b965c22276d166bb01b408646e4775ce752e10f7a350c7"
+        }
+      ],
+      "size": 245386112,
+      "inside": [
+        "nohesi_toyota_supra_mk5_adro_widebody"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-mk4-a80-no-hesi-tuned-1",
       "name": "Toyota Supra MK4 A80 | No Hesi Tuned",
       "kind": "car",
