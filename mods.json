@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "renault-clio-5-cup-tuned",
+      "name": "Renault Clio 5 Cup Tuned",
+      "kind": "car",
+      "author": "Fuzo's Workshop",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:44:20Z",
+      "line": "",
+      "description": "Renault Clio 5 R.S. Cup (2024) Evo 2024 Phase 2 facelift Engine: Renault Sport 1.3L TCe Traction: FWD (front-wheel drive) Gearbox: semi-automatic, 5-speed Suspensions: strut + arb (front), axle (rear) Fuel capacity: 60 liters Driver's aids: none",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/renault-clio-5-cup-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-renault-clio-5-cup-tuned.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/renault-clio-5-cup-tuned/asw-renault-clio-5-cup-tuned.7z",
+          "size": 98408539,
+          "sha256": "a180d2afa11e2199a5afa75712775a10471bf029f351d6b0932bf0b709ae608b"
+        }
+      ],
+      "size": 734921793,
+      "inside": [
+        "fw_clio_cup_5_2024_Tuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-288-gto-stage3",
       "name": "Ferrari 288 GTO stage3",
       "kind": "car",
