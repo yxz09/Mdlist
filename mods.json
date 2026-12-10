@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mitsubishi-lancer-evolution-ix-voltex",
+      "name": "Mitsubishi Lancer Evolution IX Voltex",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:54:24Z",
+      "line": "",
+      "description": "Mitsubishi Lancer Evolution IX FQ-360 VOLTEX SPL produced by Daiki Naruse Inspired by the legendary 'CYBER EVO' driven by Eiji 'Tarzan' Yamada Credits: Base model: Ghost Games/GM25 Interior & chassis detail: Slightly Mad Studio RECARO Pole-Position ABE: SGM Workshop Rims…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution-ix-voltex/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mitsubishi-lancer-evolution-ix-voltex.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-lancer-evolution-ix-voltex/asw-mitsubishi-lancer-evolution-ix-voltex.7z",
+          "size": 72721649,
+          "sha256": "dcc2dbb8a04b37cabb36d7b936cc94b29ebf1707896632dd63257e7f206e51c6"
+        }
+      ],
+      "size": 398085176,
+      "inside": [
+        "mitsubishi_evox_voltex"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-fast-furious-edition-3",
       "name": "Toyota Supra Fast & Furious Edition",
       "kind": "car",
@@ -11019,32 +11046,6 @@
       "size": 179608321,
       "inside": [
         "+Pods.AIO+Mazda_rx7"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "lm-corsa-toyota-gr-supra-gt-gt300-2022",
-      "name": "Toyota GR Supra GT GT300 2022 LM CORSA",
-      "kind": "car",
-      "author": "Unknown",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T20:11:13Z",
-      "line": "",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/lm-corsa-toyota-gr-supra-gt-gt300-2022/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-lm-corsa-toyota-gr-supra-gt-gt300_2022.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/lm-corsa-toyota-gr-supra-gt-gt300-2022/asw-lm-corsa-toyota-gr-supra-gt-gt300_2022.7z",
-          "size": 67751511,
-          "sha256": "af500ae26c1428b1a96ab6e79a24189b4f1353af7ceac663e1480c57cfc4b9b5"
-        }
-      ],
-      "size": 355599952,
-      "inside": [
-        "acm_lm_corsa_gr_supra_super gt_gt300_2022"
       ],
       "needs_csp": true,
       "permission": "Yes",
