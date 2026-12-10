@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-golf-mk5-shiki",
+      "name": "Volkswagen Golf Mk5 Shiki",
+      "kind": "car",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:50:32Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-mk5-shiki/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-golf-mk5-shiki.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-mk5-shiki/asw-volkswagen-golf-mk5-shiki.7z",
+          "size": 32904681,
+          "sha256": "3b53b565a7a7946df803cc357dbf97636b7ccb643844df7180f68f302f79d5a5"
+        }
+      ],
+      "size": 55434102,
+      "inside": [
+        "golf_mk5_shiki"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs3-no-hesi-realistic-1",
       "name": "Audi RS3 | No Hesi Realistic",
       "kind": "car",
@@ -19514,33 +19540,6 @@
       "classified": 2
     },
     {
-      "id": "dcgp-13-nissan-s14",
-      "name": "DCGP 13 NISSAN S14",
-      "kind": "car",
-      "author": "Unknown",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T08:48:11Z",
-      "line": "",
-      "description": "NISSAN S14 LSX (800 bhp, 857 nm/ 6000rpm) DCGP PRIVATE CAR. Engine, suspension and tyre physics provided by DCGP / Jakub A. Kolodziejczyk",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-nissan-s14/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-dcgp-13-nissan-s14.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-nissan-s14/asw-dcgp-13-nissan-s14.7z",
-          "size": 43847083,
-          "sha256": "124faac15c4c6b7e8f0882ca3f51ebeb29a751aac27f7e65bcf73a94521537a4"
-        }
-      ],
-      "size": 132671385,
-      "inside": [
-        "dcgp_13_nissan_s14"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "red-bull-peugeot-208-t16-pikes-peak-2013",
       "name": "Red Bull Peugeot 208 T16 Pikes Peak 2013",
       "kind": "car",
@@ -36647,6 +36646,33 @@
       "size": 177951124,
       "inside": [
         "mutiny_zc_nissan_sileighty"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "mazda-rx-7-spirit-type-a-vertex-2002",
+      "name": "Mazda RX-7 Spirit Type A VERTEX 2002",
+      "kind": "car",
+      "author": "Vertex",
+      "version": "1.4.3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:30:00Z",
+      "line": "",
+      "description": "Features: Extra A - Flip headlights Extra B - Bumper lights Extra C - Interior dome light Newest CSP recommended",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-type-a-vertex-2002/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-spirit-type-a-vertex-2002.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-type-a-vertex-2002/asw-mazda-rx-7-spirit-type-a-vertex-2002.7z",
+          "size": 90361861,
+          "sha256": "dc92d031f8f509fa61c4db24b8f34fc5d8e0119060379880e6783c734a285583"
+        }
+      ],
+      "size": 308177259,
+      "inside": [
+        "mazda_rx7_spirit_vertex_2002"
       ],
       "needs_csp": true,
       "permission": "Yes",
