@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "koenigsegg-agera-rocha",
+      "name": "Koenigsegg Agera Rocha",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:47:06Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/koenigsegg-agera-rocha/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-koenigsegg-agera-rocha.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/koenigsegg-agera-rocha/asw-koenigsegg-agera-rocha.7z",
+          "size": 38372025,
+          "sha256": "908be29bd8c25f74c5d1e43da7ff96658982b7b0e3a4a466fa7b3d7e576a101d"
+        }
+      ],
+      "size": 106818121,
+      "inside": [
+        "koenigsegg_agera_rocha"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-aventador-svj-salon",
       "name": "Lamborghini Aventador SVJ Salon",
       "kind": "car",
@@ -18419,33 +18445,6 @@
       "size": 78956947,
       "inside": [
         "buick_roadmaster_1957"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "dcgp-13-mazda-rx7",
-      "name": "MAZDA RX7 DCGP 13",
-      "kind": "car",
-      "author": "Jack Cliffe",
-      "version": "DCGP",
-      "added": "2026-12-09",
-      "published": "2026-12-09T09:59:31Z",
-      "line": "",
-      "description": "MAZDA RX7 Rotary x3 Tutbo (800 bhp, 766 nm / 6500rpm) 3D model author: Jack Cliffe. Car physics author: Jakub A. Kolodziejczyk",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-mazda-rx7/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-dcgp-13-mazda-rx7.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-mazda-rx7/asw-dcgp-13-mazda-rx7.7z",
-          "size": 52302125,
-          "sha256": "f4fb78767014d9cff3d75fe7102853b7dbdb75f52ec26bf321504d9cb9c9084b"
-        }
-      ],
-      "size": 201732061,
-      "inside": [
-        "dcgp_13_mazda_rx7"
       ],
       "needs_csp": true,
       "permission": "Yes",
