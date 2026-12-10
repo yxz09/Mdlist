@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-e63s-amg-rwd-mode-2022-mafia-p",
+      "name": "Mercedes-Benz E63S AMG RWD MODE 2022 | Mafia P",
+      "kind": "car",
+      "author": "TGN",
+      "version": "0.99",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:02:12Z",
+      "line": "",
+      "description": "Extra A : Stars Extra C : Open Hood Features: - Wipers / RainFX - Photo Realistic Cluster + Model - 1:1 Details - 4 Tire Sets For Different Feeling Physics - CSP 1.78+ Required. 1.79 Recommended To See All My Amazing Lighting <3. - Real Light Cast Everywhere - Damn Near 1:1…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-e63s-amg-rwd-mode-2022-mafia-p/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-e63s-amg-rwd-mode-2022-mafia-p.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-e63s-amg-rwd-mode-2022-mafia-p/asw-mercedes-benz-e63s-amg-rwd-mode-2022-mafia-p.7z",
+          "size": 166239874,
+          "sha256": "0da8510bf899ccbb259843d00de0b853ba8381fa5f8f6d7eccf3de72d0d2c9b2"
+        }
+      ],
+      "size": 195667671,
+      "inside": [
+        "prvvy_mafia_550_e63s"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-gt-r-r35-nismo-tuned-1000hp",
       "name": "Nissan GT-R R35 Nismo Tuned 1000HP",
       "kind": "car",
