@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "renault-twingoat-gt-cup",
+      "name": "Renault TwinG.O.A.T GT Cup",
+      "kind": "car",
+      "author": "RauhRacing",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:13:12Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add LODs Welcome to the official RauhRacing TwinG.O.A.T Gt Frog mod for Assetto Corsa. The sim racing community has been asking for this, and we wanted to deliver an experience that feels exactly like sitting in the real driver's seat. This is not your standard…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/renault-twingoat-gt-cup/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-renault-twingoat-gt-cup.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/renault-twingoat-gt-cup/asw-renault-twingoat-gt-cup.zip",
+          "size": 450896786,
+          "sha256": "97e20122665faa1a1d2133e187402719d92edc2c04d4dd40a5cc9bdd7e7b6aba"
+        }
+      ],
+      "size": 1535354100,
+      "inside": [
+        "rauh_racing_renault_twingo_gtc"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-s2000-spoon-super-taikyu-2000-1",
       "name": "Honda S2000 SPOON Super Taikyu 2000",
       "kind": "car",
