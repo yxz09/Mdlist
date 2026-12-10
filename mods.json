@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-80-b2-rally-3",
+      "name": "Audi 80 (B2) Rally",
+      "kind": "car",
+      "author": "Assetto Rally Andalucía",
+      "version": "1.0.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:41:02Z",
+      "line": "",
+      "description": "v1.0.2 by ACTK (Decrypted) Fix tyres.ini (.lut missing) Fix windows Fix driver3d.ini Add COCKPIT_HR Add LODs Add ksWindscreen Add CSP wipers Add main_geometry.vao-patch MODIFICACIONES ESTETICAS DISPONIBLES DESDE EL ARCHIVO ext_config.ini : - REMOVER EMBELLECEDORES LATERALES…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-80-b2-rally-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-80-b2-rally-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-80-b2-rally-3/asw-audi-80-b2-rally-3.zip",
+          "size": 139491324,
+          "sha256": "07fd3d1a95f5084548f6a0b89c249f9d0d89ac4efae0da1a90da1e7f3de25010"
+        }
+      ],
+      "size": 429747617,
+      "inside": [
+        "acra_audi_80_b2_rally"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "citroen-xsara-wrc-1",
       "name": "Citroën Xsara WRC",
       "kind": "car",
