@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-golf-mk2-tuned-race",
+      "name": "Volkswagen Golf Mk2 Tuned race",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:14:12Z",
+      "line": "v1.1 by ACTK Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-mk2-tuned-race/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-golf-mk2-tuned-race.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-mk2-tuned-race/asw-volkswagen-golf-mk2-tuned-race.7z",
+          "size": 48872844,
+          "sha256": "8661892f2fe7070eaccf210f6100801c20d467f7f46222cd37d59870323115bc"
+        }
+      ],
+      "size": 383611820,
+      "inside": [
+        "golf_2_tuned_race"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-integra-type-r-dc2-p6-k20attack-s1",
       "name": "Honda Integra Type-R (DC2) P6•K20Attack s1",
       "kind": "car",
@@ -22931,32 +22957,6 @@
       "classified": 2
     },
     {
-      "id": "saint-p",
-      "name": "Saint-P",
-      "kind": "track",
-      "author": "unknown",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T22:19:35Z",
-      "line": "Street Map from CarX! vk.com/unnry_w",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/saint-p/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-saint-p.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/saint-p/asw-saint-p.zip",
-          "size": 114606685,
-          "sha256": "daa34474e43dba24645f2c93c171c13d316830129959b6ef27b3467395de8643"
-        }
-      ],
-      "size": 201582353,
-      "inside": [
-        "SaintP"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "formula-drift-road-atlanta-2025",
       "name": "Formula Drift Road Atlanta 2025",
       "kind": "track",
@@ -31004,6 +31004,33 @@
       "size": 206615671,
       "inside": [
         "akatsuki_polestar_one"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "chevrolet-3100-pickup-1950",
+      "name": "Chevrolet 3100 Pickup 1950",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:54:25Z",
+      "line": "",
+      "description": "1950 Chevrolet 3100 half-ton pickup, Advance-Design series, De Luxe five-window cab. 216.5 cu in Thriftmaster valve-in-head six, 6.6:1, 92 bhp at 3400 rpm and 176 lb-ft from 1000 to 2000 (Chevrolet's certified curve); three-speed column shift (2.94/1.68/1.00) on a 4.11 hypoid…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-3100-pickup-1950/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-3100-pickup-1950.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-3100-pickup-1950/asw-chevrolet-3100-pickup-1950.zip",
+          "size": 38750539,
+          "sha256": "e09d967ad663c07e1eee3094443189e179121b21b9e6b84082c4a3d04447d222"
+        }
+      ],
+      "size": 66578129,
+      "inside": [
+        "chevrolet_3100_pickup_1950"
       ],
       "needs_csp": true,
       "permission": "Yes",
