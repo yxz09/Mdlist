@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "marginal-street-pack-chevrolet-chevette",
+      "name": "Chevrolet Chevette Marginal Street Pack",
+      "kind": "car",
+      "author": "Ricieri Design",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:21:25Z",
+      "line": "",
+      "description": "~ MARGINAL GARAGE ~ Chevrolet Chevette Cut Fenders Fueltech FT600 Handbrake - SGM Engine - OHC 1.7 Turbo Custom Physics with Gravy Garage Tyres @ricieri_design https://www.instagram.com/ricieri_design/ Ricieri#5813 / https://discord.gg/EfEAShvg5t…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/marginal-street-pack-chevrolet-chevette/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-marginal-street-pack-chevrolet-chevette.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/marginal-street-pack-chevrolet-chevette/asw-marginal-street-pack-chevrolet-chevette.rar",
+          "size": 121152306,
+          "sha256": "0462846ef2faa5f0da491308ab10c45dea4bf819f7c846895c1adda97203096f"
+        }
+      ],
+      "size": 205391773,
+      "inside": [
+        "mgst_street_chevettonio"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "marginal-street-pack-nissan-180sx",
       "name": "Nissan 180SX Marginal",
       "kind": "car",
@@ -30708,32 +30735,6 @@
       "size": 754361532,
       "inside": [
         "viking"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "detroit-street-circuit-1982-3",
-      "name": "Detroit Street Circuit 1982",
-      "kind": "track",
-      "author": "AC, dmarques, Carrera.4, shin956",
-      "version": "1.2",
-      "added": "2026-12-08",
-      "published": "2026-12-08T20:33:56Z",
-      "line": "1982 Detroit Grand Prix",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1982-3/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-detroit-street-circuit-1982-3.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/detroit-street-circuit-1982-3/asw-detroit-street-circuit-1982-3.zip",
-          "size": 51621370,
-          "sha256": "dc085bf74706f23277a523bdabafaba7720f94a845dd62cb64969a4193ad29ec"
-        }
-      ],
-      "size": 152399606,
-      "inside": [
-        "detroit_1982"
       ],
       "needs_csp": true,
       "permission": "Yes",
