@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "esda-kevin-rynaou-rx7",
+      "name": "Mazda Veilside RX7 Kevin Rynaou ESDA",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "6.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:58:29Z",
+      "line": "",
+      "description": "Veilside RX7 Physics : ESDA 2024 Credits : TimeFlies (G-Force Lights), Turn10 - Low-life (Engine), CSR2 (BASE), Kunos NFS, Asuka10 (Wheels), me (Sketchy 3d works, AO Mapping, livery and optimization)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/esda-kevin-rynaou-rx7/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-esda-kevin-rynaou-rx7.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/esda-kevin-rynaou-rx7/asw-esda-kevin-rynaou-rx7.7z",
+          "size": 63945296,
+          "sha256": "eb3eab23cc3dd43218f14fde0247accd9127d055d751cb25aaa1e1168dabdb4c"
+        }
+      ],
+      "size": 225424525,
+      "inside": [
+        "esda_kevinrynaou_mazdarx7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-chaser-jzx100-street-spec-origin",
       "name": "Toyota Chaser JZX100 Street Spec Origin",
       "kind": "car",
