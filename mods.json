@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gt-r-bluemoon",
+      "name": "Nissan Skyline GT-R \"Bluemoon\"",
+      "kind": "car",
+      "author": "Jaskier",
+      "version": "0.99.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:56:29Z",
+      "line": "",
+      "description": "v0.99.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Update COCKPIT_HR Add LODs MOVE Tuning Factory Skyline GT-R \"Bluemoon\" Preview 1 The GT-R Specialist Pack #03 SKINS; - 01 Bluemoon - 02 Bluemoon Yellow Headlights EXTENSION ; - EXTRA A = Parking Lights - EXTRA B = Fog Lights…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r-bluemoon/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gt-r-bluemoon.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r-bluemoon/asw-nissan-skyline-gt-r-bluemoon.zip",
+          "size": 87855557,
+          "sha256": "cd25bd6b32f278f97efeb963467aae708d45f0275d49f165b0d0f6f96467c2de"
+        }
+      ],
+      "size": 423185309,
+      "inside": [
+        "js_blue_moon_r34"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-nsx-na1-type-r-signal-auto",
       "name": "Honda NSX NA1 Type-R Signal Auto",
       "kind": "car",
@@ -10991,33 +11018,6 @@
       "size": 278695005,
       "inside": [
         "lxds_ps13_gt7_326power(3dstar)_encrypt"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "aiopods-chevrolet-corvette-c6",
-      "name": "AiO.Pods - Chevrolet Corvette C6",
-      "kind": "car",
-      "author": "Podcast Primate",
-      "version": "0.3",
-      "added": "2026-12-09",
-      "published": "2026-12-09T20:14:32Z",
-      "line": "",
-      "description": "Truly All In One Car 5 Physics and Multiple Tire Choices In Setup Menu. Run any Car w/ Any Physics You Want! - VDC - Gravy Garage - Deathwish Garage - Arch - Pod's Mods Engine Tune Options - 300whp - 500whp - 1000whp v1.2 by ACTK (no encrypted version) SSOFFICIALLY Fix ai.ini…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-corvette-c6/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-aiopods-chevrolet-corvette-c6.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-corvette-c6/asw-aiopods-chevrolet-corvette-c6.7z",
-          "size": 38480451,
-          "sha256": "b7bb23ae6928c73d0d811fdc1ee520c213a078bd65d4456eb22911e754965794"
-        }
-      ],
-      "size": 122080688,
-      "inside": [
-        "+Pods.AIO+Chevy Corvette C6 Stage 4"
       ],
       "needs_csp": true,
       "permission": "Yes",
@@ -29255,6 +29255,32 @@
       "size": 392218161,
       "inside": [
         "motopark_torun"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "mexico-2026",
+      "name": "Mexico 2026",
+      "kind": "track",
+      "author": "Fenryr, GDU",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:01:49Z",
+      "line": "Mexico 2026",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mexico-2026/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-mexico-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mexico-2026/asw-mexico-2026.zip",
+          "size": 271412650,
+          "sha256": "2b7da572d5388f47073be7988315f27e99d02510e022609d4fc8e5fe3365f500"
+        }
+      ],
+      "size": 1067479694,
+      "inside": [
+        "fn_mexico"
       ],
       "needs_csp": true,
       "permission": "Yes",
