@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mv-agusta-125-bialbero",
+      "name": "MV Agusta 125 Bialbero",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:06:06Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mv-agusta-125-bialbero/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mv-agusta-125-bialbero.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mv-agusta-125-bialbero/asw-mv-agusta-125-bialbero.rar",
+          "size": 176395259,
+          "sha256": "13427f69b81940377fb5df06126dbe16cbf7cb068fbfe8a75a213cf81a0bacff"
+        }
+      ],
+      "size": 363119815,
+      "inside": [
+        "MV_Agusta_125_Bialbero"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "triumph-tricdent-750-1",
       "name": "Triumph Trident 750",
       "kind": "car",
@@ -20788,6 +20814,33 @@
         "F1_2004_Williams_FW26_Vers_B"
       ],
       "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "ferrari-512s-2",
+      "name": "Ferrari 512S",
+      "kind": "car",
+      "author": "Legion",
+      "version": "20200416",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:15:36Z",
+      "line": "",
+      "description": "1970 Ferrari 512 S 550hp@8000 840kg 120l 1970 Le Mans top speed 331 kph (Porsche)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-512s-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-512s-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-512s-2/asw-ferrari-512s-2.zip",
+          "size": 116982144,
+          "sha256": "541a47bb46b8436fc56e6a718415da5a46f3b557ed9962b9424409cf5e915ebb"
+        }
+      ],
+      "size": 467908252,
+      "inside": [
+        "legion_ferrari_512s"
+      ],
+      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
