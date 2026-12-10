@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-falcon-ba-supercars",
+      "name": "Ford Falcon BA Supercars",
+      "kind": "car",
+      "author": "AK RACING",
+      "version": "v1.75.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:13:05Z",
+      "line": "",
+      "description": "v1.75.1 by ACTK (Decrypted) Add new LODs BA FALCON AK RACING TEAM V1.75 Base Model --- AssettoMods Model edited by R15KY Physics --- Nick Mellow Data specs --- Mellow, Hughes, Snooks Sound Mod --- Created by Matthias Falzon Skin Pack --- Hoodlum/Slyfox Flames --- Created by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-falcon-ba-supercars/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-falcon-ba-supercars.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-falcon-ba-supercars/asw-ford-falcon-ba-supercars.zip",
+          "size": 185291160,
+          "sha256": "71c2552501925c3c6436ce2aff366be245837a1fdd68bf337edb6796bb5ad08e"
+        }
+      ],
+      "size": 2289174256,
+      "inside": [
+        "supercars_classics_ba_ak"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lotus-exige-cup-430-c13-spec-2021",
       "name": "Lotus Exige CUP 430 C13 Spec 2021",
       "kind": "car",
