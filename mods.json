@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "uksm-vw-golf-r-75",
+      "name": "VW Golf R 7.5 UKSM",
+      "kind": "car",
+      "author": "UK Street Mods",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:54:36Z",
+      "line": "",
+      "description": ">>>> UKSM VW Golf R 7.5 RHD <<<< - Paint Shop Options - Full AO Inside & Out - Int & Ext Windows - Relalistic Phyiscs - Relaslistic & Working Cluster - Real Colour Options - Working Lights and Indicators - Realistic Gearing and Performance (480bhp, 620Nm) - Custom Maxton Design…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/uksm-vw-golf-r-75/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-uksm-vw-golf-r-75.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/uksm-vw-golf-r-75/asw-uksm-vw-golf-r-75.zip",
+          "size": 124839143,
+          "sha256": "f89c9ee848f94d4a39738df42bac3356ce04d464955cbd7e3a635efce4a949cc"
+        }
+      ],
+      "size": 287982999,
+      "inside": [
+        "uksm_volkwagen_golf_r_75"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gol-g3-turbo-distrito-racing",
       "name": "Volkswagen Gol G3 Turbo Distrito Racing",
       "kind": "car",
