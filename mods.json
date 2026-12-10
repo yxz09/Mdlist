@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-corvette-z06-2006-avs",
+      "name": "Chevrolet Corvette Z06 2006 AVS",
+      "kind": "car",
+      "author": "Amgeshnik",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:08:09Z",
+      "line": "",
+      "description": "BASE: 101Creative The Z06 arrived for the 2006 model year as a homologation vehicle in the third quarter of 2005 and is the lightest of all Corvette models. The Z06 was equipped with the largest-displacement small-block engine ever produced, a new 7,011 cc (7.0 L; 427.8 cu in)…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-z06-2006-avs/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-corvette-z06-2006-avs.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-z06-2006-avs/asw-chevrolet-corvette-z06-2006-avs.rar",
+          "size": 81642837,
+          "sha256": "5138b7a5fde844004ed3c2dc96c6eac2357de97f4f1639e33a3c5283636d18be"
+        }
+      ],
+      "size": 119803756,
+      "inside": [
+        "chevrolet_corvette_z06_2006_avs"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-efini-rx-7-keisuke-spec-ii",
       "name": "Mazda éfini RX-7 (Keisuke Spec II)",
       "kind": "car",
@@ -40566,33 +40593,6 @@
       "size": 823141832,
       "inside": [
         "Goodnight_Lab_Q_D1_Toyota_JZX90_zEdit"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "plymouth-roadrunner-1970-doms-fast-and-furious",
-      "name": "Plymouth Roadrunner 1970 Dom's Fast and Furious",
-      "kind": "car",
-      "author": "Vintage",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:45:17Z",
-      "line": "",
-      "description": "Plymouth Roadrunner Dom's Fast and Furious Tokyo Drift EXTRA OPTION A =DOOR EXTRA OPTION B = HOOD EXTRA OPTION C = TRUNK",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/plymouth-roadrunner-1970-doms-fast-and-furious/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-plymouth-roadrunner-1970-doms-fast-and-furious.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/plymouth-roadrunner-1970-doms-fast-and-furious/asw-plymouth-roadrunner-1970-doms-fast-and-furious.7z",
-          "size": 117548658,
-          "sha256": "78891c6b97d546c98952b464d9505619f87e7d1e7fa749ffa43618be01f14400"
-        }
-      ],
-      "size": 438595148,
-      "inside": [
-        "Plymouth_Roadronner_1970"
       ],
       "needs_csp": true,
       "permission": "Yes",
