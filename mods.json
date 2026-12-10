@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-gt63s-amg-exodus",
+      "name": "Mercedes-Benz GT63S AMG Exodus",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:12:20Z",
+      "line": "Mercedes-Benz GT63S AMG 2021",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63s-amg-exodus/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-gt63s-amg-exodus.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63s-amg-exodus/asw-mercedes-benz-gt63s-amg-exodus.7z",
+          "size": 49490733,
+          "sha256": "7d9a257adbe5e5677516fbe9eacf84fbf62e7b04666ad67ef653ff9785eda82d"
+        }
+      ],
+      "size": 168247389,
+      "inside": [
+        "mercedes_gt_63s_2021"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-essenza-scv12-ark",
       "name": "Lamborghini Essenza scv12 Ark",
       "kind": "car",
@@ -8091,6 +8117,33 @@
         "de_accord12_v2"
       ],
       "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "ivdc-nissan-silvia-s15-public-20",
+      "name": "Nissan Silvia S15 Public 2.0 IVDC",
+      "kind": "car",
+      "author": "Nomernoy",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:22:52Z",
+      "line": "",
+      "description": "IVDC Nissan Silvia S15 D-Max Public credits: Car model - Nomernoy ( https://vk.com/liljzx ) Additional Reshade - Saveliev (https://vk.com/saveliev.lesha) Livery - (https://www.instagram.com/ink3y.dsgn/?utm_source=ig_web_button_share_she special Thanks: Crooked - (…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ivdc-nissan-silvia-s15-public-20/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ivdc-nissan-silvia-s15-public-20.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ivdc-nissan-silvia-s15-public-20/asw-ivdc-nissan-silvia-s15-public-20.7z",
+          "size": 91836828,
+          "sha256": "b9e366e79a4175c521f6583cfef735f007fd6e142ad3f426b7c85a3c1cf2831d"
+        }
+      ],
+      "size": 134107476,
+      "inside": [
+        "ivdc_nissan_silvia_15_public_2.0"
+      ],
+      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
@@ -25893,32 +25946,6 @@
       "size": 143121367,
       "inside": [
         "atlantic_motorsport_park"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "pacific-motorsports-parc-f1-layout",
-      "name": "Pacific Motorsports Parc - F1 layout",
-      "kind": "track",
-      "author": "AllAlongTheRacetrack",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T20:37:15Z",
-      "line": "Formula 1 ENGIE New Caledonian Grand Prix",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/pacific-motorsports-parc-f1-layout/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-pacific-motorsports-parc-f1-layout.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/pacific-motorsports-parc-f1-layout/asw-pacific-motorsports-parc-f1-layout.7z",
-          "size": 329210099,
-          "sha256": "af8b7af6712c33236c6f4480cdb5144b21a0bb8bfe67d54bc36bf60c541efb9c"
-        }
-      ],
-      "size": 783756816,
-      "inside": [
-        "dumbea"
       ],
       "needs_csp": true,
       "permission": "Yes",
