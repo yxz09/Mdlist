@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-mclaren-mcl40-2026",
+      "name": "McLaren MCL40 2026",
+      "kind": "car",
+      "author": "SPMod",
+      "version": "1.4.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:14:29Z",
+      "line": "",
+      "description": "v1.4.2 by ACTK (Decrypted) Update COCKPIT_HR Update dds to BC3/DXT5 Add LODs Add main_geometry.vao-patch ---------------------------------------------- The McLaren MCL40 is the Formula 1 car designed by McLaren to compete in the 2026 World Championship, developed under major…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-mclaren-mcl40-2026/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-mclaren-mcl40-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-mclaren-mcl40-2026/asw-f1-mclaren-mcl40-2026.zip",
+          "size": 320502288,
+          "sha256": "7f7b5596779f57ba8e76ccab84f979ce9c3bd0bc52800147b2ed55b34fb08a10"
+        }
+      ],
+      "size": 1492337931,
+      "inside": [
+        "f1_2026_mcl40"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "eagle-speedster",
       "name": "Eagle Speedster",
       "kind": "car",
@@ -33063,6 +33090,33 @@
       "size": 32448942,
       "inside": [
         "bst_stage"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "nfs-edge-garage",
+      "name": "NFS Edge Garage",
+      "kind": "track",
+      "author": "Puchy",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:25:20Z",
+      "line": "",
+      "description": "3d model: https://sketchfab.com/3d-models/nfs-edge-mobile-garage-ce33af5164ad426bb31db454377c118b Lighting by BielM",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nfs-edge-garage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-nfs-edge-garage.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nfs-edge-garage/asw-nfs-edge-garage.rar",
+          "size": 7613062,
+          "sha256": "56f48733d2c2130f71ab621219d2037149a815853f5a234464d3b74ce3e5c97a"
+        }
+      ],
+      "size": 9416699,
+      "inside": [
+        "puchy_warehouse"
       ],
       "needs_csp": true,
       "permission": "Yes",
