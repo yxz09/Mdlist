@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dks-350z-veilside-nofc",
+      "name": "Nissan 350Z Veilside DK Nofc",
+      "kind": "car",
+      "author": "unknown",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:21:40Z",
+      "line": "Nofc",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dks-350z-veilside-nofc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dks-350z-veilside-nofc.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dks-350z-veilside-nofc/asw-dks-350z-veilside-nofc.7z",
+          "size": 30214449,
+          "sha256": "b583d9afd0bea1b1b9621abb335745357cbdb97a337e8221c75ca025c893feda"
+        }
+      ],
+      "size": 187568071,
+      "inside": [
+        "nissan_z33_veilside_nofc"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-integra-type-r-sojo-attack",
       "name": "Honda Integra Type-R Sojo Attack",
       "kind": "car",
@@ -8341,6 +8367,33 @@
       "classified": 2
     },
     {
+      "id": "aiopods-chevrolet-corvette-c6",
+      "name": "AiO.Pods - Chevrolet Corvette C6",
+      "kind": "car",
+      "author": "Podcast Primate",
+      "version": "0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:14:32Z",
+      "line": "",
+      "description": "Truly All In One Car 5 Physics and Multiple Tire Choices In Setup Menu. Run any Car w/ Any Physics You Want! - VDC - Gravy Garage - Deathwish Garage - Arch - Pod's Mods Engine Tune Options - 300whp - 500whp - 1000whp v1.2 by ACTK (no encrypted version) SSOFFICIALLY Fix ai.ini…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-corvette-c6/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aiopods-chevrolet-corvette-c6.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-corvette-c6/asw-aiopods-chevrolet-corvette-c6.7z",
+          "size": 38480451,
+          "sha256": "b7bb23ae6928c73d0d811fdc1ee520c213a078bd65d4456eb22911e754965794"
+        }
+      ],
+      "size": 122080688,
+      "inside": [
+        "+Pods.AIO+Chevy Corvette C6 Stage 4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aiopods-chevrolet-corvette-c7",
       "name": "Chevrolet Corvette C7 - AiO.Pods",
       "kind": "car",
@@ -11626,33 +11679,6 @@
       "size": 189468696,
       "inside": [
         "BMW_535I _E34"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "aiopods-chevrolet-chevette",
-      "name": "Chevrolet Chevette - AiO.Pods",
-      "kind": "car",
-      "author": "Podcast Primate",
-      "version": "0.3",
-      "added": "2026-12-09",
-      "published": "2026-12-09T16:55:46Z",
-      "line": "",
-      "description": "Truly All In One Car 5 Physics and Multiple Tire Choices In Setup Menu. Run any Car w/ Any Physics You Want! - VDC - Gravy Garage - Deathwish Garage - Arch - Pod's Mods Engine Tune Options - 300whp - 500whp - 1000whp SSOFFICIALLY",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-chevette/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-aiopods-chevrolet-chevette.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-chevette/asw-aiopods-chevrolet-chevette.7z",
-          "size": 35483406,
-          "sha256": "f298a3917d26558b35d94bbd43f15e1bf2912facb1ba2619749fd9eeb4b76ef9"
-        }
-      ],
-      "size": 100165121,
-      "inside": [
-        "+Pods.AIO+Chevy Chevette Stage 4"
       ],
       "needs_csp": true,
       "permission": "Yes",
