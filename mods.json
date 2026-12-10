@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gts-4-1",
+      "name": "Nissan Skyline GTS-4",
+      "kind": "car",
+      "author": "Visione Strada",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:18:28Z",
+      "line": "",
+      "description": "1991 Nissan Skyline GTS-4 (R32) EXTRA B: Fog Lights EXTRA C: Parking Light Clutch Bite Point Adjustment: SHIFT + NUMPAD DIVIDE/SHIFT + NUMPAD MULTIPLY ---Credits--- Model: Polyphony Digital, Josh R. AC adaptation: Karolis, Sam S., Josh R., Linus Skins: Sterben Sound…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gts-4-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gts-4-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gts-4-1/asw-nissan-skyline-gts-4-1.7z",
+          "size": 56912743,
+          "sha256": "4295cfd88511ca931a346dfeff2a4e766deca3882c23183233305e32db92048f"
+        }
+      ],
+      "size": 411734793,
+      "inside": [
+        "vs_nissan_skyline_gts4_r32_seriesii"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "trion-nemesis-rr",
       "name": "Trion Nemesis RR",
       "kind": "car",
