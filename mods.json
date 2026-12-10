@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-gt63-s-e-no-hesi-realistic-1",
+      "name": "Mercedes-Benz GT63 S E | No Hesi Realistic",
+      "kind": "car",
+      "author": "TimTheSpy, Hugo, No Hesi",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:03:14Z",
+      "line": "",
+      "description": "v2.1.1 (Decrypted and Unlocked) This is AMG’s hybrid weapon. Over 830hp delivered through a performance-oriented plug-in hybrid system, rear-biased 4MATIC+, and active chassis control, all accurately reflected with Realistic Physics. You’ll feel the torque surge from both the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63-s-e-no-hesi-realistic-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-gt63-s-e-no-hesi-realistic-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63-s-e-no-hesi-realistic-1/asw-mercedes-benz-gt63-s-e-no-hesi-realistic-1.zip",
+          "size": 112371819,
+          "sha256": "14e5bca8b031e7f54c8733650e9a5d4ab30ec5f03168f5880cefaeeba83f6261"
+        }
+      ],
+      "size": 213492087,
+      "inside": [
+        "nohesi_realistic_mercedes_gt63se"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-e63s-amg-rwd-mode-2022-mafia-p",
       "name": "Mercedes-Benz E63S AMG RWD MODE 2022 | Mafia P",
       "kind": "car",
