@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-mustang-sn95-revinrynaou",
+      "name": "Ford Mustang [SN95] Revinrynaou",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.13.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:02:35Z",
+      "line": "Basse : HSRC & Maid Cafe Fender flares & fitting : Revinrynaou",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-sn95-revinrynaou/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-mustang-sn95-revinrynaou.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-sn95-revinrynaou/asw-ford-mustang-sn95-revinrynaou.rar",
+          "size": 55413210,
+          "sha256": "369cf79e57deb3cea8d0e2a6885b70a3840231cfd1d7a0282ae83dc384cb3673"
+        }
+      ],
+      "size": 181171843,
+      "inside": [
+        "ford_mustang_sn95_revinrynaou"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-gtx-tcmouras",
       "name": "Dodge GTX TC Mouras",
       "kind": "car",
