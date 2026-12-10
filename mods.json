@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-f80-m3-competition-2018-ling-x-sxd",
+      "name": "BMW F80 M3 Competition 2018 | LING X SXD",
+      "kind": "car",
+      "author": "Ling-Ling",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:49:45Z",
+      "line": "",
+      "description": "This is the Ling Spec M3 F80 ENJOY EXTRA A = HOOD CARBON EXTRA B = FENDERS CARBON EXTRA C = ROOF CARBON EXTRA D = MIRORRS CARBON EXTRA E = TRUNK CARBON EXTRA F = INSAT 360",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-f80-m3-competition-2018-ling-x-sxd/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-f80-m3-competition-2018-ling-x-sxd.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-f80-m3-competition-2018-ling-x-sxd/asw-bmw-f80-m3-competition-2018-ling-x-sxd.7z",
+          "size": 151359774,
+          "sha256": "4bf3429f43eb9aca84693b607d0a9f63422c3bcb9612d03b6db256b8400b0cfc"
+        }
+      ],
+      "size": 361199853,
+      "inside": [
+        "1_ling_s_m3_f80"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f90-competition-renatko-1",
       "name": "BMW M5 F90 Competition renatko",
       "kind": "car",
