@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-chevy-tcmouras",
+      "name": "Chevrolet Chevy TC Mouras",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:03:57Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-chevy-tcmouras/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-chevy-tcmouras.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-chevy-tcmouras/asw-chevrolet-chevy-tcmouras.zip",
+          "size": 233725988,
+          "sha256": "8438b13457da81bbde24dfa706a5528e8305d07f2b31289a342b31fe18397066"
+        }
+      ],
+      "size": 1276516990,
+      "inside": [
+        "aguila_tcmouras_chevrolet_chevy"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rbms-nissan-sileighty-rps13-s1",
       "name": "Nissan Sileighty [RPS13] S1 RBMS",
       "kind": "car",
