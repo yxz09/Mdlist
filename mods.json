@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-g90-25-p-x-mlgz",
+      "name": "BMW M5 G90 25' | P x MLGz",
+      "kind": "car",
+      "author": "MoulagaZzZ",
+      "version": "0.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:47:12Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-g90-25-p-x-mlgz/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-g90-25-p-x-mlgz.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-g90-25-p-x-mlgz/asw-bmw-m5-g90-25-p-x-mlgz.7z",
+          "size": 107519191,
+          "sha256": "72c5f9a40e7b9c0414f56228e35ac805a1b5ed05cbc76d45b86b57541e0bb1d1"
+        }
+      ],
+      "size": 151810011,
+      "inside": [
+        "p_x_mlgz_bmw_m5_g90"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-gt-r-gt3-1",
       "name": "Nissan GT-R GT3",
       "kind": "car",
