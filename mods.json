@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-comp-stage-2-20-p-spec",
+      "name": "BMW M2 Comp Stage 2 20' | P Spec",
+      "kind": "car",
+      "author": "Orginal Author, KE, Prvvy",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:52:25Z",
+      "line": "",
+      "description": "The M2's engine brace, trunk lid and the roof are all made of Carbon Fiber Reinforced Plastic (CFRP) to shed pounds. But the real masterpiece for both is the CFRP driveshaft — a one-piece unit that offers exceptional strength while reducing rotating mass, resulting in a tighter…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-comp-stage-2-20-p-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-comp-stage-2-20-p-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-comp-stage-2-20-p-spec/asw-bmw-m2-comp-stage-2-20-p-spec.7z",
+          "size": 113911670,
+          "sha256": "42eff07280f306fe1cde72396ea907796ea0b44d4ace5b40ae4f44a880829e7c"
+        }
+      ],
+      "size": 132857996,
+      "inside": [
+        "prvvy_550_m2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs5-f5-no-hesi-tuned",
       "name": "Audi RS5 F5 | No Hesi Tuned",
       "kind": "car",
