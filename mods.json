@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-g80-competiton-xdrive",
+      "name": "BMW M3 G80 Compétiton Xdrive",
+      "kind": "car",
+      "author": "N_Corp",
+      "version": "1.5.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:44:45Z",
+      "line": "",
+      "description": "v1.5.1 by ACTK (Decrypted) Fix tyres.ni (.lut missing) Add LODs Add data to data.acd BMW M3 G80 Competiton xDrive ================================ Modèle voiture : BMW M3 G80 Dashboard : Virtual Cockpit ( Android Auto ) Année : 2021 Engine : ( 818 Ch / 1087 Nm ) Boost Turbo…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-g80-competiton-xdrive/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-g80-competiton-xdrive.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-g80-competiton-xdrive/asw-bmw-m3-g80-competiton-xdrive.zip",
+          "size": 191876077,
+          "sha256": "f456b806d526e7e74a2ddf7ac52a69c4d0925aeec790aee958e5cf0f961454cc"
+        }
+      ],
+      "size": 419141048,
+      "inside": [
+        "bmw_m3_g80_ncorp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chrysler-300-hellcat-no-hesi-tuned",
       "name": "Chrysler 300 Hellcat | No Hesi Tuned",
       "kind": "car",
