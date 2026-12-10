@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "rambler-classic",
+      "name": "Rambler Classic",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:12:42Z",
+      "line": "",
+      "description": "IKA Rambler Classic 550 (1965) \"Turismo Mejorado\" (Modified Touring) – The \"Buenos Aires Taxi\": History and Concept. In the mid-1960s, the second-generation IKA Rambler Classic 550 became the unmistakable symbol of public transport in Buenos Aires. With its stately ride, solid…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rambler-classic/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rambler-classic.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rambler-classic/asw-rambler-classic.rar",
+          "size": 74186243,
+          "sha256": "af859ac524545d09411c2363c92f63035eca241de194ca886b82dea966dd21eb"
+        }
+      ],
+      "size": 136680460,
+      "inside": [
+        "Rambler_Classic_550"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cml-gaming-honda-civic-fd6-typer",
       "name": "HONDA CİVİC FD6 TYPER CML GAMİNG",
       "kind": "car",
