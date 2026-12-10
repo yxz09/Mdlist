@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-765lt-spider-bigballs",
+      "name": "McLaren 765LT Spider BigBalls",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "0.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:49:47Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-765lt-spider-bigballs/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-765lt-spider-bigballs.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-765lt-spider-bigballs/asw-mclaren-765lt-spider-bigballs.7z",
+          "size": 50359749,
+          "sha256": "8ea65294a83bd74bd91859c970dfb26dde9be2283eb4d601ac82331f4473299d"
+        }
+      ],
+      "size": 206710790,
+      "inside": [
+        "Mclaren_765_Spider_BigBalls_2020"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-325i-1992-mrndes",
       "name": "BMW 325i (1992) MRNDES",
       "kind": "car",
@@ -32082,6 +32108,33 @@
       "size": 300409352,
       "inside": [
         "swarm_mitty_cefiro_beta_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "pontiac-bonneville-fuel-injection-1958",
+      "name": "Pontiac Bonneville Fuel Injection 1958",
+      "kind": "car",
+      "author": "Street Corsa Mods",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:01:48Z",
+      "line": "",
+      "description": "1958 Pontiac Bonneville Custom Sport Coupe with the rare Rochester fuel injection (about 200 Bonnevilles): 370 cu in Tempest V8, 310 hp gross at 4800 rpm and 400 lb-ft at 3400; four-speed Super Hydra-Matic with a fluid coupling, 3.23 axle; Quadra-Poise suspension (SLA front…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pontiac-bonneville-fuel-injection-1958/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pontiac-bonneville-fuel-injection-1958.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pontiac-bonneville-fuel-injection-1958/asw-pontiac-bonneville-fuel-injection-1958.zip",
+          "size": 44347055,
+          "sha256": "88ebd27d25583f415697abd731f244412368b3ec9670414a62dbc3db53c86e47"
+        }
+      ],
+      "size": 89020040,
+      "inside": [
+        "pontiac_bonneville_1958"
       ],
       "needs_csp": true,
       "permission": "Yes",
