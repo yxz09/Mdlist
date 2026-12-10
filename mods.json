@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-9912-gt3-rs-can",
+      "name": "Porsche 911 991.2 GT3 RS (CAN)",
+      "kind": "car",
+      "author": "Jerry Wei",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:03:30Z",
+      "line": "",
+      "description": "2018 Porsche 911 GT3 RS (US Spec) Model from CSR2/Kunos Converted by Jerry Wei Sound mod by GabeIS300 - AO maps - CSP config - Animations - Rain - CM Paintshop EXTRA A : Left door animation EXTRA B : Right door animation EXTRA C : Frunk animation EXTRA D : Engine bay animation…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-9912-gt3-rs-can/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-9912-gt3-rs-can.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-9912-gt3-rs-can/asw-porsche-911-9912-gt3-rs-can.7z",
+          "size": 144747928,
+          "sha256": "94f1be2d3f05348abdff40a198834956cf98358522fb198104b06d17561eff75"
+        }
+      ],
+      "size": 327348065,
+      "inside": [
+        "jw_porsche_991.2_gt3_rs_ca"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-992-turbo-s-lezed",
       "name": "Porsche 911 (992) Turbo S LeZed",
       "kind": "car",
