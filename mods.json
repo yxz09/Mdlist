@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-eunos-roadster-touring-car-2",
+      "name": "Mazda Eunos Roadster Touring Car",
+      "kind": "car",
+      "author": "Koldo83",
+      "version": "v0.98.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T03:48:14Z",
+      "line": "",
+      "description": "v0.98.1 by ACTK (Decrypted) Add new LODs (all lights work) //////////////////////////CREDITOS///////////////////////// * Modelos 3d: Coche base - Polyphony Digital (GT7) Llantas extra BBS RS - Polyphony Digital (GT Sport) Llantas extra Rays TE37SL - Polyphony Digital (GT Sport)…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-eunos-roadster-touring-car-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-eunos-roadster-touring-car-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-eunos-roadster-touring-car-2/asw-mazda-eunos-roadster-touring-car-2.zip",
+          "size": 132236038,
+          "sha256": "debd317d81123033694fbf21396d52546c2b8358e384c95b9a805c3c34611136"
+        }
+      ],
+      "size": 286486695,
+      "inside": [
+        "iku_gt7_mazda_eunos_roadster_tc"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gt-r-move-racing-team-r32-1",
       "name": "Nissan Skyline GT-R \"Move Racing Team\" R32",
       "kind": "car",
