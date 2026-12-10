@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lexus-rc-350-2",
+      "name": "Lexus RC-350",
+      "kind": "car",
+      "author": "Samuel David",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:34:11Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-rc-350-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-rc-350-2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-rc-350-2/asw-lexus-rc-350-2.7z",
+          "size": 77427577,
+          "sha256": "67fd65b86c61aa7da7d59b0b0fa4c6162145a7e7cdc83ee7ebad69e422876eae"
+        }
+      ],
+      "size": 374727585,
+      "inside": [
+        "lexus_rc350"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "peugeot-106-gti-1999-magic",
       "name": "Peugeot 106 GTI 1999 MAGIC",
       "kind": "car",
