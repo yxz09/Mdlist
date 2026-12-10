@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s15-drift-2002-1",
+      "name": "Nissan Silvia S15 Drift 2002",
+      "kind": "car",
+      "author": "SHOOTKAM, Axis",
+      "version": "1.0.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:09:58Z",
+      "line": "v1.0.2 by ACTK (Decrypted) Add LODs Add ksWindscreen Add CSP Wipers",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-drift-2002-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s15-drift-2002-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-drift-2002-1/asw-nissan-silvia-s15-drift-2002-1.zip",
+          "size": 72766339,
+          "sha256": "a69069692a80ff69909f300adf5e941e4baae157b445e4147e6d481c612e9556"
+        }
+      ],
+      "size": 185267111,
+      "inside": [
+        "shootkam_s15_drift"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-procharged-corvette-c6-tuned-2010",
       "name": "Chevrolet Procharged Corvette C6 Tuned 2010",
       "kind": "car",
@@ -23859,6 +23885,32 @@
       "size": 217450782,
       "inside": [
         "wydes_sportsland"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "eagle-peak-circuit",
+      "name": "Eagle-Peak Circuit",
+      "kind": "track",
+      "author": "luce",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:49:52Z",
+      "line": "Eagle-Peak Circuit. Designed in Lapwerks: 25 turns, 5.75 km.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/eagle-peak-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-eagle-peak-circuit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/eagle-peak-circuit/asw-eagle-peak-circuit.zip",
+          "size": 17584925,
+          "sha256": "8b9d644139749121a0c22f1de210d000a47f488daf765c6d8cb27157b614aaa8"
+        }
+      ],
+      "size": 54312467,
+      "inside": [
+        "td_eagle_peak_circuit"
       ],
       "needs_csp": true,
       "permission": "Yes",
