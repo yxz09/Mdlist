@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "opel-astra-h-20-t-gtc-sport",
+      "name": "Opel Astra (H) - 2.0 T (GTC Sport)",
+      "kind": "car",
+      "author": "Numiez Gang Garage",
+      "version": "v1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:42:36Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Fix tyres.ini (.lut broken) ext_config decrypted by konflix Update dds to BC3/DXT5 Add LODs Numiez Gang Garage - Opel Astra (H) - 2.0 T (GTC Sport) ------------------------------------- EXTRA A : Amerikan Park - İç Aydınlatma EXTRA B : Sis Lambaları…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/opel-astra-h-20-t-gtc-sport/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-opel-astra-h-20-t-gtc-sport.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/opel-astra-h-20-t-gtc-sport/asw-opel-astra-h-20-t-gtc-sport.zip",
+          "size": 126141141,
+          "sha256": "d294708b8c3659e92a1826afb4123007d609ec32b0d7413f2f7224624af92bef"
+        }
+      ],
+      "size": 356522944,
+      "inside": [
+        "06_ygt_53_opel_astra_h_hb"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chrysler-viper-gts-r-1",
       "name": "Chrysler Viper GTS R",
       "kind": "car",
@@ -42287,6 +42314,33 @@
         "ferrari_mondial_qv_1983"
       ],
       "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "jd-drifts-jzx100-zedit",
+      "name": "JD-Drifts - JZX100 zEdit",
+      "kind": "car",
+      "author": "JD-Drifts",
+      "version": "V.1.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:05:09Z",
+      "line": "",
+      "description": "JZX100 MARK II [EXTRA_DESCRIPTION] EXTRA_A=Underglow EXTRA_B=WIP EXTRA_C=Driver Door EXTRA_D=Passenger Door EXTRA_E=Bonnet EXTRA_F=Boot Engine - 1UZ ;)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/jd-drifts-jzx100-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-jd-drifts-jzx100-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/jd-drifts-jzx100-zedit/asw-jd-drifts-jzx100-zedit.zip",
+          "size": 402151740,
+          "sha256": "2f34912f87627f600d9a037465cdda435fc73b1ecd4d201ebcf22535dd5062dd"
+        }
+      ],
+      "size": 904321964,
+      "inside": [
+        "JD-JZX100_zEdit"
+      ],
+      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
