@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-golf-gti-2005-stage1",
+      "name": "Volkswagen Golf GTi 2005 stage1",
+      "kind": "car",
+      "author": "101Creative",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:22:27Z",
+      "line": "",
+      "description": "The Volkswagen Golf became the standard to which all other economic hatchbacks were measured when it made its debut in 1974. The fifth generation of the car, which appeared in 2004, was perhaps the most impressive model yet. The new Golf used no less than 229.6 ft. of laser…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-gti-2005-stage1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-golf-gti-2005-stage1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-gti-2005-stage1/asw-volkswagen-golf-gti-2005-stage1.7z",
+          "size": 59356908,
+          "sha256": "3d563e4163f0f8d0704c21edf3aba612d2e1c79a6b53764969b2e8ee4d493e04"
+        }
+      ],
+      "size": 172329517,
+      "inside": [
+        "gti_mkv_2005_golf_stage1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gt86-kouki-praia",
       "name": "Toyota GT86 Kouki Praia",
       "kind": "car",
