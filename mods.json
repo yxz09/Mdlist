@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "amg-mercedes-benz-300-sel-68-rote-sau",
+      "name": "Mercedes-Benz 300 SEL 6.8 'Rote Sau' AMG",
+      "kind": "car",
+      "author": "Legion",
+      "version": "20241111",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:23:12Z",
+      "line": "",
+      "description": "Salzburgring ADAC Bavaria Rennen - 19/20 June 1971 Int. ADAC Solitude Rennen Südwest-Pokal Hockenheim – 4 July 1971 24 Hours Spa Francorchamps - 24/25 July 1971 12 Hours Paul Ricard - 11/12 September 1971 AvD MHSTC Saison Finale Hockenheim - 28 November 1971 4 Hours Le Mans…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/amg-mercedes-benz-300-sel-68-rote-sau/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-amg-mercedes-benz-300-sel-68-rote-sau.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/amg-mercedes-benz-300-sel-68-rote-sau/asw-amg-mercedes-benz-300-sel-68-rote-sau.zip",
+          "size": 59936344,
+          "sha256": "e87ee0658aaec87100a4dea961ddf3a2843cc997fbed258b1d3de748929c7ce5"
+        }
+      ],
+      "size": 175743505,
+      "inside": [
+        "amg_mercedes_300sel_rote_sau"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "suzuki-jimny-sierra-allgrip-rhd",
       "name": "Suzuki Jimny Sierra Allgrip RHD",
       "kind": "car",
