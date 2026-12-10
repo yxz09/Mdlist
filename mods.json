@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mitsubishi-evo-viii-no-hesi-tuned",
+      "name": "Mitsubishi Evo VIII | No Hesi Tuned",
+      "kind": "car",
+      "author": "Hugo, No Hesi",
+      "version": "1.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:25:54Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted and Unlocked) Update aero.ini The Mitsubishi Evo VIII is a beloved car among racing enthusiasts, especially on the No Hesi Asssetto Corsa server. One standout modification is the hood dump exhaust, boosting performance and adding an aggressive visual…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-evo-viii-no-hesi-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mitsubishi-evo-viii-no-hesi-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-evo-viii-no-hesi-tuned/asw-mitsubishi-evo-viii-no-hesi-tuned.zip",
+          "size": 134828192,
+          "sha256": "82edea5ffd5ebd8773bdabbacfb2bfaff147cbb75fc8bbf53e45ff11f733b50c"
+        }
+      ],
+      "size": 228221659,
+      "inside": [
+        "nohesi_mitsubishi_evo8"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-nsx-na1-type-r-trial-1991",
       "name": "Honda NSX NA1 Type R Trial 1991",
       "kind": "car",
