@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-celica-gt-four-1",
+      "name": "Toyota Celica GT-Four",
+      "kind": "car",
+      "author": "No107064",
+      "version": "v0.92",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:30:01Z",
+      "line": "",
+      "description": "1994-1997 Toyota Celica GT-Four ST205 Market: Europe Specification: Engine: 3S-GTE (inline 4, 16v, DOHC) Engine Capacity: 2.0 (1998ccm) Aspiration: Turbocharged Power: 239bhp @ 6000rpm Torque: 304Nm @ 4000rpm Weight: 1410kg (with driver: 1485kg) Transmission: E154F, 5 Speed…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-celica-gt-four-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-celica-gt-four-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-celica-gt-four-1/asw-toyota-celica-gt-four-1.7z",
+          "size": 98058830,
+          "sha256": "b89eea444fd2cc31365c598ddc36b8ac8f505a4ab08febe172cc78d2970c1689"
+        }
+      ],
+      "size": 234293668,
+      "inside": [
+        "no_celicagt4_lhd"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tcc-ford-mondeo-btcc",
       "name": "Ford Mondeo BTCC TCC",
       "kind": "car",
