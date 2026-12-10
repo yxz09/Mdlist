@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-gt3-rs-992-no-hesi-realistic-1",
+      "name": "Porsche 911 GT3 RS (992) | No Hesi Realistic",
+      "kind": "car",
+      "author": "Hugo, TimTheSpy, No Hesi",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:42:47Z",
+      "line": "",
+      "description": "v2.1.1 by ACTK (Decrypted an dUnlocked) Porsche 911 GT3 RS Weissach Package | No Hesi Realistic The 992 GT3 RS is what happens when Porsche blurs the line between road and race car. With Realistic Physics by Ini-F, you can feel every gram of downforce at work. The Weissach…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-992-no-hesi-realistic-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-gt3-rs-992-no-hesi-realistic-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-992-no-hesi-realistic-1/asw-porsche-911-gt3-rs-992-no-hesi-realistic-1.zip",
+          "size": 163662254,
+          "sha256": "20953f89ad2374c217f1e956e88dead003ba6df514d41d3b1b79b86249100d88"
+        }
+      ],
+      "size": 380882022,
+      "inside": [
+        "nohesi_realistic_porsche_gt3rs_vlct"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-corvette-zr1-v2-nazari",
       "name": "Chevrolet Corvette ZR1 v2 | Nazari",
       "kind": "car",
@@ -24640,6 +24667,33 @@
       "size": 148083462,
       "inside": [
         "dcgp_13_lexus_rcf"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "bmw-m4-g82-gt4-2024",
+      "name": "BMW M4 G82 GT4 2024",
+      "kind": "car",
+      "author": "League Racing Studios",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:14:24Z",
+      "line": "",
+      "description": "Technical specifications WEIGHT= 1.310 KG POWER= 518 hp (adjustable to BoP requirements) ENGINE= S58 3.0 l six-cylinder in-line with M TwinPower Turbo Technology GEARBOX = 7 SPEED + REVERSE GEAR",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-g82-gt4-2024/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-g82-gt4-2024.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-g82-gt4-2024/asw-bmw-m4-g82-gt4-2024.zip",
+          "size": 110618007,
+          "sha256": "0bfe0c985988f9ae345bac7ba426b67c2b623deebebabfa7dd71791abc0f30dd"
+        }
+      ],
+      "size": 314500877,
+      "inside": [
+        "bmw_m4_g86_gt4_2024"
       ],
       "needs_csp": true,
       "permission": "Yes",
