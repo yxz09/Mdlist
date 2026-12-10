@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-e36-m3-driftspec",
+      "name": "BMW E36 M3 DriftSpec",
+      "kind": "car",
+      "author": "VEKTOR_WORKS",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:43:12Z",
+      "line": "",
+      "description": "Original Mod Author: No107064 Physics: Big Dirty Burnouts (BDB BMW E36 M3 Beater V2) Rework by: VEKTOR_WORKS",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-e36-m3-driftspec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-e36-m3-driftspec.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-e36-m3-driftspec/asw-bmw-e36-m3-driftspec.rar",
+          "size": 103665872,
+          "sha256": "6389fd3fb20aeedd32b1f5aeb4ad0c364d55beeabb3dd54ddb9cb979b35057bd"
+        }
+      ],
+      "size": 340294519,
+      "inside": [
+        "M3Spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "acdz-ramy-seat-ibiza",
       "name": "Seat Ibiza AcDz Ramy",
       "kind": "car",
