@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-varis-bodykit",
+      "name": "BMW M4 Varis Bodykit",
+      "kind": "car",
+      "author": "crash",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:45:48Z",
+      "line": "",
+      "description": "v1.1 by ACTK (no encrypted version) Add LODs Add data to data.acd 2014 BMW F82 M4 Manual with LAPTORR/Assist Suspension Package + LAPTORR Exhaust + 3D Design High Flow Air Intake, Burger Motorsport JB4 running MAP7 on E85, TTE Upgrade Turbos @ 2.5 Bar Body: Varis CF Widebody…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-varis-bodykit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-varis-bodykit.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-varis-bodykit/asw-bmw-m4-varis-bodykit.7z",
+          "size": 49099287,
+          "sha256": "7e65383d03b36db012cbf2ed0428111a88855689637883bb7d8bd4cf1737ab43"
+        }
+      ],
+      "size": 269279892,
+      "inside": [
+        "bmw_m4_varis_bodykit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-huracan-trofeo-evo2-dread",
       "name": "Lamborghini Huracan Trofeo EVO2 Dread",
       "kind": "car",
@@ -24560,33 +24587,6 @@
         "fb_backroom"
       ],
       "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "lumphini-park-bangkok",
-      "name": "Lumphini Park Bangkok",
-      "kind": "track",
-      "author": "MxjorZ",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T23:09:22Z",
-      "line": "",
-      "description": "Lumpnini Park Bangkok 16K HDRI\nCredit: Google Earth\n\nBased on real life 360 Street View of Google Earth in the city Bangkok\nThis is Lumphini Park!\nA place that gives you relaxation and relief from the surroundings...\nLive up to this moment and remember it as a…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/lumphini-park-bangkok/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-lumphini-park-bangkok.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/lumphini-park-bangkok/asw-lumphini-park-bangkok.rar",
-          "size": 102056419,
-          "sha256": "f526a906807125298ed69bd40f7253a58f82c482643eee62459733ade154d155"
-        }
-      ],
-      "size": 102155567,
-      "inside": [
-        "mxz_lumphini_park_bangkok"
-      ],
-      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
