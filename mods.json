@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "rbms-lexus-is300-1jz-s2",
+      "name": "Lexus IS300 1JZ RBMS S2",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:58:58Z",
+      "line": "",
+      "description": "Commissioned by Good Luck League 03' IS300 Specs 1JZ-GTE boost up (295whp, bone stock) Apexi Power FC ECU 4.1 diff 225/40R18 tyres Rolled front fenders Coilovers Rear sway bar delete Vertex Endurance aero kit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rbms-lexus-is300-1jz-s2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rbms-lexus-is300-1jz-s2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rbms-lexus-is300-1jz-s2/asw-rbms-lexus-is300-1jz-s2.7z",
+          "size": 85420007,
+          "sha256": "cedf3a1d1205a50becc08678d2910201f845a79fec70f57d435939aff25baebf"
+        }
+      ],
+      "size": 350324493,
+      "inside": [
+        "rbms_lexus_is300_1jz_s2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-s3-hatch-rdh-manual-2018",
       "name": "Audi S3 Hatch RDH Manual 2018",
       "kind": "car",
