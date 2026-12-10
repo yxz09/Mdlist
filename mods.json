@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-integra-type-r-dc2-p6-k20attack-s1",
+      "name": "Honda Integra Type-R (DC2) P6•K20Attack s1",
+      "kind": "car",
+      "author": "No107064, RKGaming, Sam",
+      "version": "1.3",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:13:50Z",
+      "line": "",
+      "description": "v1.3 by ACTK Add COCKPIT_HR in 3d model Add LODs 1998 Honda Integra Type R (DC2) P6•K20Attack Specification: Engine: K20A (type-R) Power: 242bhp @ 8250rpm Torque: 218Nm @ 6500-7000rpm Weight: 1051kg (with driver: 1126kg) P6•K20Attack Engine swap K20A • Baffled sump • RSP intake…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-integra-type-r-dc2-p6-k20attack-s1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-integra-type-r-dc2-p6-k20attack-s1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-integra-type-r-dc2-p6-k20attack-s1/asw-honda-integra-type-r-dc2-p6-k20attack-s1.7z",
+          "size": 51659070,
+          "sha256": "025c7151ffef6c88070bdfdacd03347867334c9bbd9070ae476d29247e171bcd"
+        }
+      ],
+      "size": 426727950,
+      "inside": [
+        "rtp_honda_integra_dc2_p6_s1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-amg-gt-r",
       "name": "2017 Mercedes-Benz AMG GT R",
       "kind": "car",
@@ -22874,6 +22901,32 @@
         "fazenda_capuava"
       ],
       "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "saint-p",
+      "name": "Saint-P",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:19:35Z",
+      "line": "Street Map from CarX! vk.com/unnry_w",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/saint-p/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-saint-p.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/saint-p/asw-saint-p.zip",
+          "size": 114606685,
+          "sha256": "daa34474e43dba24645f2c93c171c13d316830129959b6ef27b3467395de8643"
+        }
+      ],
+      "size": 201582353,
+      "inside": [
+        "SaintP"
+      ],
+      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
