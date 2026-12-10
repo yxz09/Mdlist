@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lexus-gs430",
+      "name": "Lexus GS430",
+      "kind": "car",
+      "author": "EMAE",
+      "version": "0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:52:06Z",
+      "line": "",
+      "description": "NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT FINAL NOT…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-gs430/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-gs430.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-gs430/asw-lexus-gs430.zip",
+          "size": 64078975,
+          "sha256": "c6a1b6b2b3cbbe3bf261a2b5cb27ee36a65f66a9d57a1199ab36e8f333211b39"
+        }
+      ],
+      "size": 91519799,
+      "inside": [
+        "lexus_gs460"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-camry-trd",
       "name": "Toyota Camry TRD",
       "kind": "car",
@@ -31704,6 +31731,32 @@
       "size": 73676134,
       "inside": [
         "st_midfield"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "chuckwalla-lidar-ccw",
+      "name": "Chuckwalla LiDAR",
+      "kind": "track",
+      "author": "Nukedrop",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:21:52Z",
+      "line": "Clockwise layout",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chuckwalla-lidar-ccw/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-chuckwalla-lidar-ccw.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chuckwalla-lidar-ccw/asw-chuckwalla-lidar-ccw.zip",
+          "size": 1502921628,
+          "sha256": "2d65515092d929f5dd6b86d40ec0db417699d36bf7080da835d64b324b817dfc"
+        }
+      ],
+      "size": 4783960394,
+      "inside": [
+        "nd_chuckwalla_lidar_2026"
       ],
       "needs_csp": true,
       "permission": "Yes",
