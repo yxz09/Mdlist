@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-aston-martin-amr26-2026",
+      "name": "Aston Martin AMR26 2026",
+      "kind": "car",
+      "author": "SPMod",
+      "version": "1.0.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:57:11Z",
+      "line": "",
+      "description": "v1.0.2 by ACTK (Decrypted) Update COCKPIT_HR Update dds to BC3/DXT5 Add LODs Add main_geometry.vao-patch ---------------------------------------------- The Aston Martin AMR26 is the 2026 Formula One racing car of the Aston Martin Aramco F1 Team. It's designed and developed by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-aston-martin-amr26-2026/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-aston-martin-amr26-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-aston-martin-amr26-2026/asw-f1-aston-martin-amr26-2026.zip",
+          "size": 95977869,
+          "sha256": "355cc46349c829edc003ebb21b61f6c1a67c66d9731d3ed80c07c7dea17dd2cf"
+        }
+      ],
+      "size": 1186545160,
+      "inside": [
+        "f1_2026_amr26"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-2002-tti-mrndes",
       "name": "BMW 2002 TTi MRNDES",
       "kind": "car",
@@ -1315,33 +1342,6 @@
       "size": 287982999,
       "inside": [
         "uksm_volkwagen_golf_r_75"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "gol-g3-turbo-distrito-racing",
-      "name": "Volkswagen Gol G3 Turbo Distrito Racing",
-      "kind": "car",
-      "author": "Brendo Trentone",
-      "version": "",
-      "added": "2026-12-10",
-      "published": "2026-12-10T05:54:02Z",
-      "line": "",
-      "description": "VW Gol G3 configurado para Track Day, apelidado de Le Gol. Motor AP 2.0 8v Turbo Suspensão CoilOver Impacto RollCage Bancos Conchas Freios Wilwood Rodas 15 Ordospec Esse humilde Golzinho 4 portas, conta história nas pistas desde quando foi resgatado de um roubo, em 2006, desde…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/gol-g3-turbo-distrito-racing/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-gol-g3-turbo-distrito-racing.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/gol-g3-turbo-distrito-racing/asw-gol-g3-turbo-distrito-racing.rar",
-          "size": 117519716,
-          "sha256": "b76b59fc469f32e99e2bb23f2090edca9f0722693ebcf116c1ec37e3a5967191"
-        }
-      ],
-      "size": 846784479,
-      "inside": [
-        "trento_gol_g3"
       ],
       "needs_csp": true,
       "permission": "Yes",
