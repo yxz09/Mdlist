@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-la-ferrari-corsa",
+      "name": "Ferrari La Ferrari Corsa",
+      "kind": "car",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:38:57Z",
+      "line": "",
+      "description": "The LaFerrari represents Ferrari's most ambitious project yet to push the boundaries of technology on a road car, drawing together the finest expression of the marque's technical capabilities in both GT and Formula 1 engineering. The LaFerrari is Ferrari's first ever production…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-la-ferrari-corsa/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-la-ferrari-corsa.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-la-ferrari-corsa/asw-ferrari-la-ferrari-corsa.rar",
+          "size": 43980329,
+          "sha256": "c13ff1f434b71f29dfd684ffa94c4bd44e902342eabbd5d301eb89c914a6847f"
+        }
+      ],
+      "size": 130734183,
+      "inside": [
+        "ferrari_laferrari_corsa"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-roma-egcu-spec",
       "name": "Ferrari Roma | EGCU Spec",
       "kind": "car",
