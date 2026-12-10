@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "vaz-2717-winter-car-pack-2022",
+      "name": "VAZ 2717 \"Winter Car Pack 2022\"",
+      "kind": "car",
+      "author": "lew1X, Lappkaxd",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:44:12Z",
+      "line": "",
+      "description": "----------------------------------------------------------------------------- VAZ 2717 \"Winter Car Pack 2022\" ---------------------------Which changes?-------------------------------- -EXTRA_A = Hide Roof -EXTRA_B = Back Door Animation -EXTRA_C = Bottom Covers Animation",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/vaz-2717-winter-car-pack-2022/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-vaz-2717-winter-car-pack-2022.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/vaz-2717-winter-car-pack-2022/asw-vaz-2717-winter-car-pack-2022.rar",
+          "size": 82365561,
+          "sha256": "062f06c667bf33534ff52b46a8a4a53c9ba3af1102a2226fa6a3fae6558ca3e5"
+        }
+      ],
+      "size": 123476780,
+      "inside": [
+        "1_lappkxd_vaz_2717"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-charger-srt-hellcat-redeye-widebody-jailbreak-redd",
       "name": "Dodge Charger SRT Hellcat RedEye Widebody Jailbreak | Redd",
       "kind": "car",
@@ -28160,6 +28187,33 @@
       "size": 201582353,
       "inside": [
         "SaintP"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "formula-drift-road-atlanta-2025",
+      "name": "Formula Drift Road Atlanta 2025",
+      "kind": "track",
+      "author": "JohnR, Drake Drifts",
+      "version": "0.9",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:19:03Z",
+      "line": "",
+      "description": "Michelin Raceway Road Atlanta - Round 2 of the 2025 Formula Drift Pro Championship\n\nAll credits for the track model and animations to JohnR777\n- Link to his Ko-Fi Page: https://ko-fi.com/johnr777\n\nCredits to Drake Drifts for the FD 2025 Layout.\n- Find more…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/formula-drift-road-atlanta-2025/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-formula-drift-road-atlanta-2025.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/formula-drift-road-atlanta-2025/asw-formula-drift-road-atlanta-2025.zip",
+          "size": 439920183,
+          "sha256": "9f870f085909c7e49073657df8271f515786b67ebbda61abd1d6a877ba112416"
+        }
+      ],
+      "size": 817347656,
+      "inside": [
+        "fd_road_atlanta_2025"
       ],
       "needs_csp": true,
       "permission": "Yes",
