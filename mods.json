@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "subaru-impreza-wrx-sti-no-hesi-spec-1",
+      "name": "Subaru Impreza WRX STi | No Hesi Spec",
+      "kind": "car",
+      "author": "Hugo, No Hesi",
+      "version": "1.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:08:14Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted and Unlocked) Update aero.ini EXTRA OPTION : A = FOGLIGHT EXTRA OPTION : B = HOOD EXTRA OPTION : C = SKIBOX EXTRA OPTION : D = UNDERGLOW EJ257 2.5L 4cylinder - 967whp | 717ft/lbs FUEL MAPS -93 octane - (967whp) -e85 - (1,064whp) -Ignite e90…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/subaru-impreza-wrx-sti-no-hesi-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-subaru-impreza-wrx-sti-no-hesi-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/subaru-impreza-wrx-sti-no-hesi-spec-1/asw-subaru-impreza-wrx-sti-no-hesi-spec-1.zip",
+          "size": 105446193,
+          "sha256": "89c17614c37cff2dcef3422bdb664b68e11cf0715871ffc90476e7a2d48584df"
+        }
+      ],
+      "size": 246715252,
+      "inside": [
+        "nohesi_subaru_wrx_sti_hatch"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-hilux-superute",
       "name": "Toyota Hilux Superute",
       "kind": "car",
@@ -30375,32 +30402,6 @@
       "size": 9416699,
       "inside": [
         "puchy_warehouse"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "new-forest-30",
-      "name": "New Forest 3.0",
-      "kind": "track",
-      "author": "unknown",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T17:25:06Z",
-      "line": "Made by AntD",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/new-forest-30/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-new-forest-30.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/new-forest-30/asw-new-forest-30.zip",
-          "size": 598078485,
-          "sha256": "9c7a840c2b10421de3122eb448fb0ea6c7512a6739b0b97b21b4d419324f47a9"
-        }
-      ],
-      "size": 598157188,
-      "inside": [
-        "new_forest_3_0"
       ],
       "needs_csp": true,
       "permission": "Yes",
