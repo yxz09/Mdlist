@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-2026-ferrari-sf-26",
+      "name": "Ferrari SF-26",
+      "kind": "car",
+      "author": "SPMod",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:21:33Z",
+      "line": "",
+      "description": "The Ferrari SF-26is a Formula One racing car designed and constructed by Scuderia Ferrari competing in the 2026 Formula One World Championship. The car is driven by Charles Leclerc and Lewis Hamilton..",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2026-ferrari-sf-26/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2026-ferrari-sf-26.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2026-ferrari-sf-26/asw-f1-2026-ferrari-sf-26.rar",
+          "size": 207713160,
+          "sha256": "3e7f4fe24aac6157dccd4334e56b8e57a4977b9c02c57cf27c42bf9873c02649"
+        }
+      ],
+      "size": 2087151080,
+      "inside": [
+        "f1_2026_sf26"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cml-gaming-renault-megane-4",
       "name": "CML GAMİNG  RENAULT MEGANE 4",
       "kind": "car",
