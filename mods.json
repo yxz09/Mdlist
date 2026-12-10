@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "isuzu-dmax-2020-z2t",
+      "name": "Isuzu dmax 2020 Z2T",
+      "kind": "car",
+      "author": "687 Bros Company",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:08:37Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add COCKPIT_HR Add LODs Add ksWindscreen Add CSP wipers Add main_geometry.vao-patch EXTRA A : fog light EXTRA B : led light",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/isuzu-dmax-2020-z2t/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-isuzu-dmax-2020-z2t.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/isuzu-dmax-2020-z2t/asw-isuzu-dmax-2020-z2t.zip",
+          "size": 210520789,
+          "sha256": "79fa3d1adcbd308e5f8e75af59d6ffa71abd1c3d1253e55c12a6b2f875388bbb"
+        }
+      ],
+      "size": 354598119,
+      "inside": [
+        "687_bros_isuzu_dmax_2020_z2t"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-viper-srt10-acr-x",
       "name": "Dodge Viper SRT10 ACR-X",
       "kind": "car",
@@ -38443,6 +38470,32 @@
       "size": 181777996,
       "inside": [
         "mutiny_zc_nissan_silvia_s14_street"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "ac-starlet-zedit",
+      "name": "AC Starlet zEdit",
+      "kind": "car",
+      "author": "Lucas Macedo",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:18:48Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ac-starlet-zedit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ac_starlet-zedit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ac-starlet-zedit/asw-ac_starlet-zedit.zip",
+          "size": 175501696,
+          "sha256": "f78b1a648c9e734d6b46deea1a2d19c488206cc35c00093c65aa5f2c4f4e99fa"
+        }
+      ],
+      "size": 353341013,
+      "inside": [
+        "ac_starlet_zEdit"
       ],
       "needs_csp": true,
       "permission": "Yes",
