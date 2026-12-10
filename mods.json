@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s14-gp-sports-g-four-1",
+      "name": "Nissan Silvia S14 GP SPORTS G-FOUR",
+      "kind": "car",
+      "author": "888racingboys",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:52:11Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Fix tyres.ini (.lut missing) Update dds to BC3/DXT5 Add LODs base - DDM GP Sports Spec",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-gp-sports-g-four-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s14-gp-sports-g-four-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-gp-sports-g-four-1/asw-nissan-silvia-s14-gp-sports-g-four-1.zip",
+          "size": 184070584,
+          "sha256": "15723e610ea64141cb183e1e072a05a484e99a8fb2f351ded995489de3c7f2be"
+        }
+      ],
+      "size": 442950261,
+      "inside": [
+        "silvia_s14_gpsports_gfour"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "1992-peugeot-905-evo-1-bis-lm-qualifyingspare",
       "name": "Peugeot 905 Evo 1 Bis LM 1992 (Qualifying/Spare)",
       "kind": "car",
