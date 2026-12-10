@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-765lt-extreme",
+      "name": "McLaren 765LT Extreme",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:17:49Z",
+      "line": "v1.1",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-765lt-extreme/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-765lt-extreme.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-765lt-extreme/asw-mclaren-765lt-extreme.7z",
+          "size": 63731954,
+          "sha256": "ce88fd3c30d7910e7834935735f3a54df1abae8c7bcd3032bdd26554468e2207"
+        }
+      ],
+      "size": 140214489,
+      "inside": [
+        "mclaren_765lt_extreme"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "hyundai-avante-loupus",
       "name": "Hyundai Avante Loupus",
       "kind": "car",
