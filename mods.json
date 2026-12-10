@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-integra-tuned-by-law-cnspec",
+      "name": "Honda Integra tuned By Law (CN.Spec)",
+      "kind": "car",
+      "author": "GAC, LAW",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:11:10Z",
+      "line": "",
+      "description": "3d works:Law paint preset: Law weds tc005: Law bride low max: Losstunes physics & csp : sleepy zhong original mod from guangqi automotive company…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-integra-tuned-by-law-cnspec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-integra-tuned-by-law-cnspec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-integra-tuned-by-law-cnspec/asw-honda-integra-tuned-by-law-cnspec.7z",
+          "size": 95689405,
+          "sha256": "36b6a7370fbf2e61b81728d1cb3ee74443c681b160153f8d430bfcfd5144295e"
+        }
+      ],
+      "size": 392826810,
+      "inside": [
+        "gachonda_integra_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-gt-12",
       "name": "Ford GT",
       "kind": "car",
