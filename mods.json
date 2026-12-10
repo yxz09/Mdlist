@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-aventador-lp700-4-roadster-gonzaga",
+      "name": "Lamborghini Aventador LP700-4 Roadster Gonzaga",
+      "kind": "car",
+      "author": "Gonzaga",
+      "version": "v1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:25:55Z",
+      "line": "Zaga",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-lp700-4-roadster-gonzaga/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-aventador-lp700-4-roadster-gonzaga.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-lp700-4-roadster-gonzaga/asw-lamborghini-aventador-lp700-4-roadster-gonzaga.7z",
+          "size": 107625643,
+          "sha256": "cde448b0f301b6227ee69a5c2c239950655a5a694620e29da190b638f5b0b18b"
+        }
+      ],
+      "size": 238955529,
+      "inside": [
+        "lamborghini_aventador_roadster_gonzaga"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pontiac-g8-gxp-stock-stage2-tuned",
       "name": "Pontiac G8 GXP stock stage2 tuned",
       "kind": "car",
