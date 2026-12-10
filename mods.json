@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cml-gaming-volkswagen-jetta-tsi-facelift",
+      "name": "VOLKSWAGEN JETTA  TSI  FACELİFT CML GAMİNG",
+      "kind": "car",
+      "author": "CML GAMİNG",
+      "version": "v1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:53:20Z",
+      "line": "",
+      "description": "VOLKSWAGEN JETTA TSI FACELIFT //////////////////////////////////// CML GAMİNG (Cemal Batıbay) ----------------------------- İÇ VE DIŞ AO MEVCUTTUR. ---------------------------------- EKSTRALAR : EKSTRA A : Ön ve Arka Park Aydınlatmaları Açılır. EKSTRA B : Ön Sis ve Arka Park…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cml-gaming-volkswagen-jetta-tsi-facelift/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cml-gaming-volkswagen-jetta-tsi-facelift.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cml-gaming-volkswagen-jetta-tsi-facelift/asw-cml-gaming-volkswagen-jetta-tsi-facelift.rar",
+          "size": 176714160,
+          "sha256": "699dc098594e47bc2c8eb95579c4c2b7a2284ed1cf032bd7c506d88d5a1e233a"
+        }
+      ],
+      "size": 499626175,
+      "inside": [
+        "cml_gaming_volkswagen_jetta_facelift"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cml-gaming-honda-civic-fb-7",
       "name": "HONDA CİVİC FB 7 CML GAMİNG",
       "kind": "car",
