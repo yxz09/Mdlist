@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-sedan-99-p-spec",
+      "name": "Honda Civic Sedan 99' | P Spec",
+      "kind": "car",
+      "author": "Prvvy, MoulagaZzZ",
+      "version": "0.91",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:18:39Z",
+      "line": "",
+      "description": "Extra A : Remove Rear Bumper Extra B : Lower Windows Extra C : Open Trunk Extra D : Open Hood Credit To MoulagaZzZ For Quick Animations. Check His Work Out : https://www.patreon.com/mlgzmodsAC Features: - Full Engine Bay Animated - Speakers + Trunk Animated - Animated Turbo…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-sedan-99-p-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-sedan-99-p-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-sedan-99-p-spec/asw-honda-civic-sedan-99-p-spec.7z",
+          "size": 128466159,
+          "sha256": "507c1edeff95f1e70df2c3cae6523c1a99ae2533e660c5540cdce75d2711e0c3"
+        }
+      ],
+      "size": 206727906,
+      "inside": [
+        "prvvy_550_civic_sedan_99"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "uk-cut-up-vauxhall-corsa-vxr-2015-tuned",
       "name": "Vauxhall Corsa VXR 2015 Tuned - UK Cut Up",
       "kind": "car",
