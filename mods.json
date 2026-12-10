@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-cinque-roadster-manual-1",
+      "name": "Pagani Zonda Cinque Roadster - Manual",
+      "kind": "car",
+      "author": "C13, Yankel",
+      "version": "1.2.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:07:05Z",
+      "line": "",
+      "description": "v1.2.2 by ACTK (Decrypted) The car looks best with ExtraFX Emissives enabled. Settings - CSP - ExtraFX - Extra screen-space Lighting - Glowing Emissives (Enabled) ---------------------------------------------- Extra A - Open Front Extra B - Open Rear Extra C - Left Door Extra D…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-cinque-roadster-manual-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-cinque-roadster-manual-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-cinque-roadster-manual-1/asw-pagani-zonda-cinque-roadster-manual-1.zip",
+          "size": 109016260,
+          "sha256": "e12712dc0abb79ca0c43fee767104c4d44acfeb5304dcf332f22bc930f8f6b8b"
+        }
+      ],
+      "size": 306445074,
+      "inside": [
+        "c13_pagani_zonda_cinque_roadster_manual_conversion"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mclaren-f1-gtr-lt-1",
       "name": "McLaren F1 GTR LT",
       "kind": "car",
@@ -34753,6 +34780,33 @@
       "classified": 2
     },
     {
+      "id": "bergrennen-wittlich-pichterberg",
+      "name": "Bergrennen Wittlich – Pichterberg",
+      "kind": "track",
+      "author": "Max",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T15:02:02Z",
+      "line": "",
+      "description": "Bergrennen Wittlich am Pichterberg – K 54 / L 34 zwischen Wittlich und Minderlittgen, Streckenführung nach dem Originalplan des Automobil-Club Wittlich: 3.044 m Wertungsstrecke, 158 m Höhenunterschied",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bergrennen-wittlich-pichterberg/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-bergrennen-wittlich-pichterberg.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bergrennen-wittlich-pichterberg/asw-bergrennen-wittlich-pichterberg.rar",
+          "size": 316387978,
+          "sha256": "8a090501818510bab2e2b659632ed731f97030f779603729b54a5c5ad8bc9552"
+        }
+      ],
+      "size": 796854934,
+      "inside": [
+        "pichterberg_ac"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dmvc-hope-racetrack-2022",
       "name": "DMVC Hope RaceTrack 2022",
       "kind": "track",
@@ -35590,33 +35644,6 @@
         "nowon_jump_indoor_kart"
       ],
       "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "playcity-fast",
-      "name": "PlayCity Fast",
-      "kind": "track",
-      "author": "Aleksei",
-      "version": "1.3",
-      "added": "2026-12-08",
-      "published": "2026-12-08T12:33:51Z",
-      "line": "",
-      "description": "PlayCity karting, Avan, Yerevan (Armenia): outdoor floodlit asphalt kart track at 35 Hrachya Acharyan St. Layout: PlayCity Grand Prix (clockwise), length 944 m. Requires Custom Shaders Patch.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/playcity-fast/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-playcity-fast.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/playcity-fast/asw-playcity-fast.zip",
-          "size": 125514600,
-          "sha256": "cb9add932c51b0f96551b231cda9877df8f2823dde9fa776ca834264d45918b7"
-        }
-      ],
-      "size": 239911295,
-      "inside": [
-        "playcity_yerevan"
-      ],
-      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
