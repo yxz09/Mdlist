@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-camaro-zl1-dark-horse",
+      "name": "Chevrolet Camaro ZL1 dark horse",
+      "kind": "car",
+      "author": "IXA Project 15, Alez Cash",
+      "version": "1.3",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:52:13Z",
+      "line": "",
+      "description": "Muscle cars are dead? Yeah right. This is the most powerful Camaro ever produced, sporting a supercharged 6.2lt LT4 V8. The engine layout features a new intercooler design that provides more efficient heat exchange and prolonged, sustained power. Peak output is an impressive…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-zl1-dark-horse/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-camaro-zl1-dark-horse.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-zl1-dark-horse/asw-chevrolet-camaro-zl1-dark-horse.7z",
+          "size": 71373984,
+          "sha256": "2084b86fc4e9fda3203c80184686488d04bf6ec76875f192e0fe6e379f8458cd"
+        }
+      ],
+      "size": 129017126,
+      "inside": [
+        "camaro_zl1_dark_horse"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "renault-torino-tcmouras",
       "name": "Renault Torino TC Mouras",
       "kind": "car",
@@ -26188,6 +26215,33 @@
       "classified": 2
     },
     {
+      "id": "new-barn-hill-motor-racing-circuit",
+      "name": "New Barn Hill Motor Racing Circuit",
+      "kind": "track",
+      "author": "Sonny",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:24:50Z",
+      "line": "",
+      "description": "Fictional track I created for RTD Challenge using TreCorsa. The challenge was: Goodwood Circuit is a time capsule. Unchanged since 1952, it stands as one of the few untainted specimens of mid-century track design. With the FOS being such a major event showcasing cars from all…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/new-barn-hill-motor-racing-circuit/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-new-barn-hill-motor-racing-circuit.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/new-barn-hill-motor-racing-circuit/asw-new-barn-hill-motor-racing-circuit.zip",
+          "size": 402618598,
+          "sha256": "11b697b945df168dfc498baa30a58cc61ba70158e46177889089902a677b3468"
+        }
+      ],
+      "size": 910698587,
+      "inside": [
+        "rtd_challenge_67_goodier_and_woodier"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bernring",
       "name": "BernRing",
       "kind": "track",
@@ -29324,32 +29378,6 @@
       "size": 74310111,
       "inside": [
         "place_des_jacobins"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "gt4-garage",
-      "name": "GT4 Garage",
-      "kind": "track",
-      "author": "shin956",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T12:30:47Z",
-      "line": "Showroom",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/gt4-garage/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-gt4-garage.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/gt4-garage/asw-gt4-garage.zip",
-          "size": 16990067,
-          "sha256": "8648f516581b7a8230f1c7b2adbb3f512835ffed440790e2939e74c8d34f68d1"
-        }
-      ],
-      "size": 38723960,
-      "inside": [
-        "sh_gt4_garage"
       ],
       "needs_csp": true,
       "permission": "Yes",
