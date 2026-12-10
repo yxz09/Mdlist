@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "pagani-zonda-f-manual",
+      "name": "Pagani Zonda F Manual",
+      "kind": "car",
+      "author": "unknown",
+      "version": "1.05",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:24:56Z",
+      "line": "Zonda",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-manual/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-f-manual.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-manual/asw-pagani-zonda-f-manual.7z",
+          "size": 71741783,
+          "sha256": "d914b6f36bb11da6c858955f6a0c5ca271fe4b861d4aba818c6c3e7c8c70456f"
+        }
+      ],
+      "size": 364991767,
+      "inside": [
+        "pagani_zonda_f_manual"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "volkswagen-golf-gti-2005-stage1",
       "name": "Volkswagen Golf GTi 2005 stage1",
       "kind": "car",
@@ -26438,6 +26464,32 @@
       "size": 4783960394,
       "inside": [
         "nd_chuckwalla_lidar_2026"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "circuit-of-the-americas-nascar",
+      "name": "Circuit of The Americas - Nascar",
+      "kind": "track",
+      "author": "Fenryr",
+      "version": "1.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:16:34Z",
+      "line": "Assetto Corsa track — Austin, United States | 3.9 km | 36 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/circuit-of-the-americas-nascar/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-circuit-of-the-americas-nascar.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/circuit-of-the-americas-nascar/asw-circuit-of-the-americas-nascar.zip",
+          "size": 692434827,
+          "sha256": "87c0145f0dce222289235f4fa1b802836ab01579d65372e5a357f86456261efc"
+        }
+      ],
+      "size": 1697002947,
+      "inside": [
+        "fn_cota"
       ],
       "needs_csp": true,
       "permission": "Yes",
