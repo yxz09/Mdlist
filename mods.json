@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "peugeot-306-kitcar-2",
+      "name": "Peugeot 306 KitCar",
+      "kind": "car",
+      "author": "VXO",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:12:54Z",
+      "line": "V",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/peugeot-306-kitcar-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-peugeot-306-kitcar-2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/peugeot-306-kitcar-2/asw-peugeot-306-kitcar-2.7z",
+          "size": 57750737,
+          "sha256": "b0b61981aae1a191a534ffe9ea91c2be5b96066f126a99b8ac1af929cad7a400"
+        }
+      ],
+      "size": 210506704,
+      "inside": [
+        "Peugeot_306_vxo"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-gt63s-amg-exodus",
       "name": "Mercedes-Benz GT63S AMG Exodus",
       "kind": "car",
@@ -8117,33 +8143,6 @@
         "de_accord12_v2"
       ],
       "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "ivdc-nissan-silvia-s15-public-20",
-      "name": "Nissan Silvia S15 Public 2.0 IVDC",
-      "kind": "car",
-      "author": "Nomernoy",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T21:22:52Z",
-      "line": "",
-      "description": "IVDC Nissan Silvia S15 D-Max Public credits: Car model - Nomernoy ( https://vk.com/liljzx ) Additional Reshade - Saveliev (https://vk.com/saveliev.lesha) Livery - (https://www.instagram.com/ink3y.dsgn/?utm_source=ig_web_button_share_she special Thanks: Crooked - (…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/ivdc-nissan-silvia-s15-public-20/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-ivdc-nissan-silvia-s15-public-20.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/ivdc-nissan-silvia-s15-public-20/asw-ivdc-nissan-silvia-s15-public-20.7z",
-          "size": 91836828,
-          "sha256": "b9e366e79a4175c521f6583cfef735f007fd6e142ad3f426b7c85a3c1cf2831d"
-        }
-      ],
-      "size": 134107476,
-      "inside": [
-        "ivdc_nissan_silvia_15_public_2.0"
-      ],
-      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
@@ -35209,6 +35208,33 @@
       "size": 349356730,
       "inside": [
         "mercedes_benzz_amg_gtr_2017"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "pagani-zonda-ps-2009",
+      "name": "Pagani Zonda PS 2009",
+      "kind": "car",
+      "author": "Claudio et Nico63",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:41:38Z",
+      "line": "",
+      "description": "Pagani Zonda PS (2009), exemplaire unique dérivé de la Zonda F : carrosserie bleue avec V carbone sur le capot, aileron, écope de toit et ailettes latérales de la Cinque, échappement ovale à 4 sorties en ligne, feux allongés sous les optiques. V12 AMG 7.3 l, mêmes performances…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-ps-2009/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-ps-2009.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-ps-2009/asw-pagani-zonda-ps-2009.rar",
+          "size": 53435996,
+          "sha256": "64467f16ee5c408157a65d03970c5c15e618a94b271fdbb2b1f7f32b63cd4a4d"
+        }
+      ],
+      "size": 194421763,
+      "inside": [
+        "pagani_zonda_ps_2009"
       ],
       "needs_csp": true,
       "permission": "Yes",
