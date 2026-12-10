@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mv-agusta-monociclo",
+      "name": "MV Agusta Monociclo",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:32:47Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mv-agusta-monociclo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mv-agusta-monociclo.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mv-agusta-monociclo/asw-mv-agusta-monociclo.rar",
+          "size": 224264284,
+          "sha256": "8d7b29bb425df97398578f24e237dea57a80f73750894685b3cae80aa9a0dcae"
+        }
+      ],
+      "size": 408030401,
+      "inside": [
+        "MV_Agusta_Monociclo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "gilera-giubileo-175-cc",
       "name": "Gilera Giubileo 175 cc",
       "kind": "car",
