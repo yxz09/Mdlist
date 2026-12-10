@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bugatti-vgt-mercer",
+      "name": "Bugatti VGT Mercer",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "v1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:51:18Z",
+      "line": "",
+      "description": "The Bugatti Vision Gran Turismo is a single-seater concept car developed by Bugatti and was manufactured in Molsheim, Alsace, France. The car was unveiled at the 2015 Frankfurt Motor Show, a month after its teaser trailer was released, which was titled #imaginEBugatti. It was…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bugatti-vgt-mercer/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bugatti-vgt-mercer.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bugatti-vgt-mercer/asw-bugatti-vgt-mercer.7z",
+          "size": 58739360,
+          "sha256": "91238dbdc4691a0c996e85b6d1e7130625971a932ad6fde19cf25769a3595d61"
+        }
+      ],
+      "size": 221030669,
+      "inside": [
+        "bugatti_vgt_underground"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-yaris-gr-zane",
       "name": "Toyota Yaris GR Zane",
       "kind": "car",
@@ -10350,33 +10377,6 @@
         "as_bmw_m4_competition_g82_m_STAGE_3+_BY_AMED_PERF_"
       ],
       "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "giulietta-qv-launch-edition-2014-1",
-      "name": "Giulietta QV Launch Edition 2014",
-      "kind": "car",
-      "author": "Unknown",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T20:46:30Z",
-      "line": "",
-      "description": "The Giulietta Quadrifoglio Verde inherits the engine of the super compact Alfa Romeo 4C. A 1750 4-cylinder unit with aluminium block, with turbocharger that delivers 240 HP at 5750 rpm and 340 Nm at 2000 rpm. Thanks to a 22 kg weight reduction, achieved by using lightweight…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/giulietta-qv-launch-edition-2014-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-giulietta-qv-launch-edition-2014-1.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/giulietta-qv-launch-edition-2014-1/asw-giulietta-qv-launch-edition-2014-1.rar",
-          "size": 42355114,
-          "sha256": "4a1a497f2832b0eba53a324e46ac44b64236e256dc4654f1f9f41cfd976cd8f8"
-        }
-      ],
-      "size": 90177468,
-      "inside": [
-        "alfa_romeo_giulietta_qv_le_STAGE_3_+_BY_AMED_PERF_"
-      ],
-      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
