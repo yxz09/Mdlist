@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "eagle-speedster",
+      "name": "Eagle Speedster",
+      "kind": "car",
+      "author": "PedroBLR",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:13:17Z",
+      "line": "",
+      "description": "Make sure you have the latest version of CSP and PerPixelMultiMap with Emissive map",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/eagle-speedster/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-eagle-speedster.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/eagle-speedster/asw-eagle-speedster.zip",
+          "size": 49578979,
+          "sha256": "9b1b10c7ddb055de2ef787fc22e51ec16e2a600340afc3f2a96fbfe7e1104efb"
+        }
+      ],
+      "size": 296073458,
+      "inside": [
+        "pb_eagle_speedster_12"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-audi-r26-2026",
       "name": "Audi R26 2026",
       "kind": "car",
