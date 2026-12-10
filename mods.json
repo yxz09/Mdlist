@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bugatti-chiron-sport-midnight",
+      "name": "Bugatti Chiron Sport midnight",
+      "kind": "car",
+      "author": "Bugatti",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:53:27Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bugatti-chiron-sport-midnight/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bugatti-chiron-sport-midnight.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bugatti-chiron-sport-midnight/asw-bugatti-chiron-sport-midnight.7z",
+          "size": 57147205,
+          "sha256": "d99d6b234d15aae089046dfa868778e4fc70508df00a9004bd99dbb86320accb"
+        }
+      ],
+      "size": 244195055,
+      "inside": [
+        "bugatti_chiron_sport_midnight"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx-7-fd3s-spirit-r-tuned-jesko",
       "name": "Mazda RX-7 FD3S Spirit R Tuned jesko",
       "kind": "car",
@@ -13746,33 +13772,6 @@
       "size": 388383312,
       "inside": [
         "MZ_RE_125"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "f1-2004-ferrari-f2004-3",
-      "name": "Ferrari F2004 - F1 2004",
-      "kind": "car",
-      "author": "TheRaceProject",
-      "version": "6.0",
-      "added": "2026-12-09",
-      "published": "2026-12-09T13:01:10Z",
-      "line": "",
-      "description": "The year 2004, the record season for Ferrari, went into a second act with the 2004 Championship: out of the 18 GPs, the Scuderia won 15 races (13 by Schumacher, 2 by Barrichello), 8 one-two wins, 12 pole positions for a total of 262 points in the Constructors' Championship.…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-ferrari-f2004-3/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-f1-2004-ferrari-f2004-3.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2004-ferrari-f2004-3/asw-f1-2004-ferrari-f2004-3.7z",
-          "size": 264209612,
-          "sha256": "937db4ea2612c3ae148d6f1a5d2b73a7e323a7361acea4249e6fe248c4963583"
-        }
-      ],
-      "size": 2340926905,
-      "inside": [
-        "F1_2004_Ferrari_F2004_Kun"
       ],
       "needs_csp": true,
       "permission": "Yes",
