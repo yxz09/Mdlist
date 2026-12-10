@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gr-corolla-morizo-edition-street-te37-2022",
+      "name": "Toyota GR Corolla MORIZO Edition Street TE37 2022",
+      "kind": "car",
+      "author": "Jr",
+      "version": "1.1.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:58:04Z",
+      "line": "",
+      "description": "v1.1.2 by ACTK Add new LODs (all lights work) Add ksWindscreen Add CSP wipers Add main_geometry.vao-patch ---------------------------------------------- Commissioned by Ings_Z33 Features: Extra A - Fog lights Extra B - Interior lights Extra C - GR-FOUR Drivetrain Modes Credits…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-corolla-morizo-edition-street-te37-2022/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr-corolla-morizo-edition-street-te37-2022.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-corolla-morizo-edition-street-te37-2022/asw-toyota-gr-corolla-morizo-edition-street-te37-2022.zip",
+          "size": 101328624,
+          "sha256": "6a26a5c477798d3314e7cce7715f367b49025fbc5e04c438f4eaf4c58c218b12"
+        }
+      ],
+      "size": 479867581,
+      "inside": [
+        "jr_toyota_gr_corolla_me_street_te37"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-cls63-amg-w219-2008",
       "name": "Mercedes Benz CLS63 AMG W219 2008",
       "kind": "car",
@@ -15910,33 +15937,6 @@
       "size": 348917863,
       "inside": [
         "luisz_2026_public"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "ferrari-288-gto-3",
-      "name": "Ferrari 288 GTO",
-      "kind": "car",
-      "author": "finn.bot",
-      "version": "1.0",
-      "added": "2026-12-09",
-      "published": "2026-12-09T15:49:34Z",
-      "line": "",
-      "description": "1984 Ferrari 288 GTO EXTRA_A = Pop Up Headlights EXTRA_B = Foglights Credits: Model - Polyphony Digital, finn.bot Convert - finn.bot Config - finn.bot, kdircan Paints - Stroomper Animations - oLandscape Encryption - x4fab",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-288-gto-3/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-ferrari-288-gto-3.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-288-gto-3/asw-ferrari-288-gto-3.zip",
-          "size": 91793993,
-          "sha256": "926982d18d71587b7df76c99da769c0bdf36251771532029a0bf29f40bb2dbc3"
-        }
-      ],
-      "size": 267806032,
-      "inside": [
-        "ft_ferrari_288_gto"
       ],
       "needs_csp": true,
       "permission": "Yes",
