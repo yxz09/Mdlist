@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-488-challenge-evo-ace-stage1",
+      "name": "Ferrari 488 Challenge Evo ACE stage1",
+      "kind": "car",
+      "author": "Kunos Modders Squadra Corse",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:50:18Z",
+      "line": "",
+      "description": "The Ferrari 488 Challenge Evo is a racing car developed by Ferrari for the Ferrari Challenge Trofeo Pirelli, the marque’s one-make racing championship dedicated to Ferrari’s sporting clients. Unveiled in 2019 at Mugello, it represents the evolution of the 488 Challenge, with…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-488-challenge-evo-ace-stage1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-488-challenge-evo-ace-stage1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-488-challenge-evo-ace-stage1/asw-ferrari-488-challenge-evo-ace-stage1.7z",
+          "size": 241883307,
+          "sha256": "0620058cb68066f319d81f84359e81e98d929fb6c6bb67cab513b93983319966"
+        }
+      ],
+      "size": 1141157223,
+      "inside": [
+        "ks_ferrari_488_challenge_evo_ace_stage1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-jgtc-1997-judd",
       "name": "Toyota Supra JGTC 1997 judd",
       "kind": "car",
