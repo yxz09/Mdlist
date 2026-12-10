@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-cr110-2",
+      "name": "Honda CR110",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:35:42Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Honda CR110 (50cc) La Joya de la Relojería JaponesaLa Honda CR110 de 1962 es una de las creaciones más impresionantes en la historia de las pequeñas cilindradas. Diseñada por Honda para…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-cr110-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-cr110-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-cr110-2/asw-honda-cr110-2.rar",
+          "size": 116333866,
+          "sha256": "f3aab9df12b63eb3e9b9bfb04936892f925c94290ac592c144452b6556d33b50"
+        }
+      ],
+      "size": 292667616,
+      "inside": [
+        "Honda_CR110"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-rc116",
       "name": "Honda RC116",
       "kind": "car",
