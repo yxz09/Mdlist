@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-mp44-1988",
+      "name": "McLaren MP4/4 1988",
+      "kind": "car",
+      "author": "Executor",
+      "version": "0.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:08:31Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-mp44-1988/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-mp44-1988.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-mp44-1988/asw-mclaren-mp44-1988.7z",
+          "size": 95729656,
+          "sha256": "4387ac4de0d264288c0a6b34bd9655001de8d91a42d9ca93270c5080a275587f"
+        }
+      ],
+      "size": 281669087,
+      "inside": [
+        "mclaren_mp4-4_1988"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "alpine-a424-lmh",
       "name": "Alpine A424 LMH",
       "kind": "car",
