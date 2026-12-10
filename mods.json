@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-e34-wagon",
+      "name": "BMW E34 Wagon",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:55:50Z",
+      "line": "",
+      "description": "Drift N Vibes Individual car: Bmw E34 Wagon Tune: Drift N Vibes Correction, Ajustement, animation & EXT_CONFIG : Drift N Vibes Physique + Analogue instrument... : Drift N Vibes Custom Steering Wheels: Drift n Vibes WIPER OK TURNSIGNAL OK EXTRA_A LIVERY: SINKE…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-e34-wagon/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-e34-wagon.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-e34-wagon/asw-bmw-e34-wagon.rar",
+          "size": 64375247,
+          "sha256": "af5684868af31b1c7ae95d043a00da982607fc0ae251d2b011d59aff9df85400"
+        }
+      ],
+      "size": 249276129,
+      "inside": [
+        "dnv_e34_wagon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tc2000-2024-toyota-corolla-ix",
       "name": "Toyota Corolla IX | TC2000 | 2024",
       "kind": "car",
