@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m1-procar-1979",
+      "name": "BMW M1 Procar 1979",
+      "kind": "car",
+      "author": "SMS,Masscot,Pfalzdriver,DaWallace",
+      "version": "3.04",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:48:28Z",
+      "line": "",
+      "description": "Original car by SMS (Project CARS), ported to AC by [?] Whoever it was, you are legend! Latest Edits: v3.04 by Pfalzdriver - Adjusted gear ratio (Source: https://www.supercars.net/blog/1980-bmw-m1-procar/) - Fixed animations in ext_config.ini, EXTRA-C, -D and -E v3.03 by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m1-procar-1979/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m1-procar-1979.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m1-procar-1979/asw-bmw-m1-procar-1979.zip",
+          "size": 1226136431,
+          "sha256": "0dbf075709a23931207f0fe4a6581b22d5784ef575d9d17e7d9ece57d3014452"
+        }
+      ],
+      "size": 5178152854,
+      "inside": [
+        "pddw_bmw_procar_m1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-mr-s-s-edition-1999",
       "name": "Toyota MR-S S Edition 1999",
       "kind": "car",
