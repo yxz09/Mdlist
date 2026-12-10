@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-challenger-srt-demon-2018-redd",
+      "name": "Dodge Challenger SRT Demon 2018 | Redd",
+      "kind": "car",
+      "author": "Redd",
+      "version": "1.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:43:12Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK (Decrypted) Add COCKPIT_HR Add new LODs Dodge Challenger SRT Demon 2018 - Stock Features: - Realistic Handling | Braking | Performance - Launch Control (Use: Kers Button) - Adjustable Alignment - Android Auto - Use Demon tires to get the best acceleration from 0…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-challenger-srt-demon-2018-redd/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-challenger-srt-demon-2018-redd.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-challenger-srt-demon-2018-redd/asw-dodge-challenger-srt-demon-2018-redd.zip",
+          "size": 86172195,
+          "sha256": "40fb033dadd5450ca9cd2f4e4f7d653e7230308a5f0d045782794cd0fc5e9efc"
+        }
+      ],
+      "size": 143317851,
+      "inside": [
+        "dodge_challenger_srt_demon_2018_redd_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-viper-gts-tuned-redd-spec",
       "name": "Dodge Viper GTS - Tuned | Redd Spec",
       "kind": "car",
@@ -31802,6 +31829,33 @@
       "size": 250401447,
       "inside": [
         "fw_salbris_v2_2_6"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "lviv-by-canechkka",
+      "name": "Lviv by Canechkka",
+      "kind": "track",
+      "author": "Canechkka",
+      "version": "1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:34:04Z",
+      "line": "",
+      "description": "The name of the Sykhiv district comes from the name of the largest residential area in Lviv - Sykhiv, which is the basis of this administrative district of Lviv. The latter, in turn, inherited it from the name of the village of Sykhiv, which became part of Lviv, after which…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lviv-by-canechkka/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-lviv-by-canechkka.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lviv-by-canechkka/asw-lviv-by-canechkka.zip",
+          "size": 363159519,
+          "sha256": "6366ed8f639e884fc6f7a280cfea254a719cc31de066c6592f3cd90d1f7d321b"
+        }
+      ],
+      "size": 461541662,
+      "inside": [
+        "Lviv_by_Canechka"
       ],
       "needs_csp": true,
       "permission": "Yes",
