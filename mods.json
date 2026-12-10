@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "kas-seat-ibiza-6l-20vt-turbo-gtx3076r",
+      "name": "Seat Ibiza 6l - 20vt Turbo GTX3076R Kas",
+      "kind": "car",
+      "author": "Kas1",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:24:24Z",
+      "line": "",
+      "description": "Kas1 Wokrs - ACIG Seat Ibiza 6l - 20vt Turbo GTX3076R DSG DQ250 Stripted Interior Kirkey light weight seat AEM Boost Gauge iBoost Boost Controller (Kas1) Defi oil temperature Gauge Mishimoto Intercooler Carbon Headlight air intake New front grill (Kas1) OZ Ultraleggera rims…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kas-seat-ibiza-6l-20vt-turbo-gtx3076r/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-kas-seat-ibiza-6l-20vt-turbo-gtx3076r.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kas-seat-ibiza-6l-20vt-turbo-gtx3076r/asw-kas-seat-ibiza-6l-20vt-turbo-gtx3076r.7z",
+          "size": 257128414,
+          "sha256": "9552230b4973bfdb3a82481e9ff5969e48ac7240b9ef84aef08f6e776084793c"
+        }
+      ],
+      "size": 391522146,
+      "inside": [
+        "kas_seat_ibiza_6l"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "hdc-hard-polo",
       "name": "Volkswagen Polo HDC Hard",
       "kind": "car",
