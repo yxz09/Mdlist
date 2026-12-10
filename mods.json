@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-gt63s-amg-8",
+      "name": "Mercedes-Benz GT63S AMG",
+      "kind": "car",
+      "author": "nak1dka",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:02:36Z",
+      "line": "",
+      "description": "Mercedes-Benz GT63S AMG Full convert by nak1dka EXTRA A - Запуск двигателя EXTRA B - Гос. номер EXTRA C - Дрифт мод EXTRA D - Спойлер EXTRA E - Люк RU: Этот мод - бесплатный. Если вы хотите поддержать создателей - подпишитесь на наш ТГ (cсылка ниже), там больше модов, ролики и…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63s-amg-8/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-gt63s-amg-8.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63s-amg-8/asw-mercedes-benz-gt63s-amg-8.rar",
+          "size": 166542096,
+          "sha256": "e05090d74770fff542dd376a5083f8ec45bddac810f3af03ecad6121f70a85f7"
+        }
+      ],
+      "size": 327077454,
+      "inside": [
+        "mish_shish_gt63s_rest"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-gt63-s-e-no-hesi-spec-1",
       "name": "Mercedes Benz GT63 S E | No Hesi Spec",
       "kind": "car",
