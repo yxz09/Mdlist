@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gtr-r34-deli",
+      "name": "Nissan Skyline GTR R34 DELI",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T03:50:52Z",
+      "line": "",
+      "description": "Features: Extra B - Hide Front Plate Credits: Base - KingStriker Physics - Arch Physic Data Help - G-FORCE488 Lua MFD - Plus/mehdi2344/H ell(From Ascend Service Garage) Misc : Extension, Wipers, LODs, VAO Plates - RiZe/C13/Drifty Joe J-Tune Badge - 橙鱼落叶 Wheels - Jr Seats…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gtr-r34-deli/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gtr-r34-deli.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gtr-r34-deli/asw-nissan-skyline-gtr-r34-deli.7z",
+          "size": 79542082,
+          "sha256": "57a8631dfd8d178c57a9e032485abd5aa14e57aae43a83b42a325dd04d19d70a"
+        }
+      ],
+      "size": 249260598,
+      "inside": [
+        "nissan_skyline_r34_deli"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-eunos-roadster-touring-car-2",
       "name": "Mazda Eunos Roadster Touring Car",
       "kind": "car",
