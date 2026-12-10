@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nobuhiko-akiyamas-toyota-altezza-rs200-xe10",
+      "name": "Toyota Altezza RS200 (XE10) Nobuhiko Akiyama's",
+      "kind": "car",
+      "author": "RK316",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:24:08Z",
+      "line": "",
+      "description": "Nobuhiko Akiyama's Toyota Altezza RS200 (XE10) Features: - Extra A - Interior Dome Lights - Extra B - Fog Lights Modifications: - TRD kit dealer option - Bride Seat - Ducktail Spoiler - Street Brakepads - TEIN CUSTOM MADE SPRINGS FOR TOYOTA ALTEZZA SXE10 CM-SKY10-G1B00 - Tuned…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nobuhiko-akiyamas-toyota-altezza-rs200-xe10/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nobuhiko-akiyamas-toyota-altezza-rs200-xe10.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nobuhiko-akiyamas-toyota-altezza-rs200-xe10/asw-nobuhiko-akiyamas-toyota-altezza-rs200-xe10.zip",
+          "size": 67262286,
+          "sha256": "4c75ac63c1cb8e4d9cc5691af8f0994aab23c1813a92e8479bf6c4b1b513a1cd"
+        }
+      ],
+      "size": 111834617,
+      "inside": [
+        "idp4th_nobuhiko_akiyama_altezza"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs5-2023-competition-lezed",
       "name": "Audi RS5 2023 Competition LeZed",
       "kind": "car",
