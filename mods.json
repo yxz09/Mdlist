@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-type-r-fn2-k20-turbo-kas1",
+      "name": "Honda Civic Type-R (FN2) K20 Turbo Kas1",
+      "kind": "car",
+      "author": "Kas1",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:30:10Z",
+      "line": "",
+      "description": "KAS1 EDIT on 101Creative stock mod. https://www.patreon.com/user?u=65280010 489 WHP 100-200 kph 0-400 meters 1205 KG 5,55 sec 11.5 sec 460 Nm Torque 3 Set of tyres. Launch control. KAS1 Patreon https://www.patreon.com/user?u=59337930 The European and international market Civic…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-fn2-k20-turbo-kas1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-type-r-fn2-k20-turbo-kas1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-fn2-k20-turbo-kas1/asw-honda-civic-type-r-fn2-k20-turbo-kas1.zip",
+          "size": 137252457,
+          "sha256": "48778622ea2c94fc60dcb3e02bf6a604e6ff080641a1ce08f3d2458647003f02"
+        }
+      ],
+      "size": 453193634,
+      "inside": [
+        "kas1_honda_civic_fn2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-g-wagon-mafia-p",
       "name": "Mercedes-Benz G-Wagon | Mafia P",
       "kind": "car",
