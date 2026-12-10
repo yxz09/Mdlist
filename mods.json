@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-procharged-corvette-c6-tuned-2010",
+      "name": "Chevrolet Procharged Corvette C6 Tuned 2010",
+      "kind": "car",
+      "author": "Hell.Hound.Racing.Clan_HHRC",
+      "version": "V2.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:09:32Z",
+      "line": "",
+      "description": "v2.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add COCKPIT_HR Add LODs Base Model Credits: Euros Reworked Model Credits: DARK HHRC INSTAGRAM: https://www.instagram.com/hell.hound.racing.clan_hhrc?igsh=dzczbzV6d3ZhMm05&utm_source=qr DISCORD: https://discord.gg/bte2HCzgEuros…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-procharged-corvette-c6-tuned-2010/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-procharged-corvette-c6-tuned-2010.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-procharged-corvette-c6-tuned-2010/asw-chevrolet-procharged-corvette-c6-tuned-2010.zip",
+          "size": 245295122,
+          "sha256": "de3fdf6c38e7413778305dfb346a0d26747d225a88dece5f6a2083edf2e6d590"
+        }
+      ],
+      "size": 378512538,
+      "inside": [
+        "hhrc_darks_corvette_c6"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tohatsu-runpet-cr50",
       "name": "Tohatsu Runpet CR50",
       "kind": "car",
