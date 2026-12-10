@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chrysler-valiant-iv-tc70-1",
+      "name": "Chrysler Valiant IV (TC70)",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:53:24Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chrysler-valiant-iv-tc70-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chrysler-valiant-iv-tc70-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chrysler-valiant-iv-tc70-1/asw-chrysler-valiant-iv-tc70-1.rar",
+          "size": 110960129,
+          "sha256": "64b144714555c625669281216628d2362bddd2968fa909acbd6b32f38832fb2e"
+        }
+      ],
+      "size": 225716408,
+      "inside": [
+        "Chrysler_ValiantIV"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tcc-renault-19-btcc",
       "name": "Renault 19 BTCC TCC",
       "kind": "car",
