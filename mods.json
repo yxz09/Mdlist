@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "marginal-street-pack-chevrolet-omega",
+      "name": "Chevrolet Omega Marginal",
+      "kind": "car",
+      "author": "Ricieri Design",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:53:00Z",
+      "line": "",
+      "description": "~ MARGINAL GARAGE ~ Chevrolet Omega Lotus Carlton Full Kit JZX100 Instruments Bride Seats Engine - 6 inline Chevrolet 3.0 Turbo Custom Physics with Gravy Garage Tyres @ricieri_design https://www.instagram.com/ricieri_design/ Ricieri#5813 / https://discord.gg/EfEAShvg5t…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/marginal-street-pack-chevrolet-omega/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-marginal-street-pack-chevrolet-omega.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/marginal-street-pack-chevrolet-omega/asw-marginal-street-pack-chevrolet-omega.rar",
+          "size": 62882845,
+          "sha256": "dc24c528cd7fcf5782c8bbf1ac77c25f4ee526ff56d9f2dcf0612b86fe3c7a2c"
+        }
+      ],
+      "size": 117983040,
+      "inside": [
+        "mgst_street_omegueiras"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "marginal-volkswagen-up-track-spec",
       "name": "Volkswagen UP Track Spec Marginal",
       "kind": "car",
@@ -34088,32 +34115,6 @@
       "classified": 2
     },
     {
-      "id": "mexico-eprix-season5",
-      "name": "Mexico ePrix Season5",
-      "kind": "track",
-      "author": "shin956, Garitt Gibsn, Errol Prefet",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T12:32:28Z",
-      "line": "Autódromo Hermanos Rodríguez - Formula E Circuit",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/mexico-eprix-season5/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-mexico-eprix-season5.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/mexico-eprix-season5/asw-mexico-eprix-season5.zip",
-          "size": 104832042,
-          "sha256": "5a99feab2691f8504b92882922d16fa8b091a2b0e60f5ff9f7d705a21c40c324"
-        }
-      ],
-      "size": 315022513,
-      "inside": [
-        "mexico_eprix_s5"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "gt4-home",
       "name": "GT4 Home",
       "kind": "track",
@@ -34238,6 +34239,32 @@
       "size": 343924175,
       "inside": [
         "mexico_eprix_s9"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "mexico-eprix-season6",
+      "name": "Mexico ePrix Season6",
+      "kind": "track",
+      "author": "shin956, Errol Prefet, Garitt Gibsn",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:27:26Z",
+      "line": "Autódromo Hermanos Rodríguez - Formula E Circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mexico-eprix-season6/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-mexico-eprix-season6.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mexico-eprix-season6/asw-mexico-eprix-season6.zip",
+          "size": 95716078,
+          "sha256": "0646c668054d498dfed3c82e8dfe8794647fd319abd8e221ed53f9d47ab4092d"
+        }
+      ],
+      "size": 296471911,
+      "inside": [
+        "mexico_eprix_s6"
       ],
       "needs_csp": true,
       "permission": "Yes",
