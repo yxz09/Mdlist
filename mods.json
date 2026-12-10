@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-599xx-evo-revin",
+      "name": "Ferrari 599XX EVO Revin",
+      "kind": "car",
+      "author": "RevinRynaou",
+      "version": "6.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:30:54Z",
+      "line": "",
+      "description": "Custom 599XX EVO RHD made by RevinFuckingRynaou Base : Kunos SX2 Tires : Phani tires Rims : NFS, High Dimension Overfender, Hood, RHD Conversion, Front & Rear Diffuser, Texture Map and Livery : Revin Physics : VDC",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-599xx-evo-revin/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-599xx-evo-revin.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-599xx-evo-revin/asw-ferrari-599xx-evo-revin.7z",
+          "size": 107662829,
+          "sha256": "324dbaf36087d3411642945dea6016e3aaf1eba605c879e7d6390b9dbab8c2ee"
+        }
+      ],
+      "size": 464681051,
+      "inside": [
+        "ferrari_599xxevo_revin"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-x5m-2020-stage-2-tgn",
       "name": "BMW X5M 2020 Stage 2 | TGN",
       "kind": "car",
