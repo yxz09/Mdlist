@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "varis-nissan-gtr-helix",
+      "name": "Nissan GTR Helix Varis",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T03:54:44Z",
+      "line": "They are in your rear view mirror",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/varis-nissan-gtr-helix/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-varis-nissan-gtr-helix.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/varis-nissan-gtr-helix/asw-varis-nissan-gtr-helix.7z",
+          "size": 33185004,
+          "sha256": "d35d8857a57afeedfce73b97ffa7b82df4cb76200a9eaba951e415287594d9a1"
+        }
+      ],
+      "size": 323400719,
+      "inside": [
+        "nissan_varis_r35_helix"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-s2000-varis-tremor",
       "name": "Honda S2000 'Varis Tremor'",
       "kind": "car",
@@ -16303,33 +16329,6 @@
       "classified": 2
     },
     {
-      "id": "dodge-viper-srt-10-v8-2008",
-      "name": "Dodge Viper SRT-10 V8 2008",
-      "kind": "car",
-      "author": "Wei Long",
-      "version": "1.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T12:52:34Z",
-      "line": "",
-      "description": "The Viper SRT-10 ACR (American Club Racer) is a track-focused, performance-oriented variant of the Viper SRT-10. The intention was to combine Dodge's racing DNA into the road legal Viper to produce a car that was fast, agile and lightweight without compromising its normal…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-srt-10-v8-2008/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-dodge-viper-srt-10-v8-2008.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-srt-10-v8-2008/asw-dodge-viper-srt-10-v8-2008.7z",
-          "size": 77976115,
-          "sha256": "dd593d78280356ae8ab3b872eac42d49800566c4b0e0a20bf76fa80adef1388d"
-        }
-      ],
-      "size": 188497129,
-      "inside": [
-        "dodge_viper_srt10_v88_2008"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "bmw-m3-e30-drift-500ch",
       "name": "BMW M3 E30 Drift 500ch",
       "kind": "car",
@@ -20540,6 +20539,33 @@
         "sayrx_audi_r8_abt_widebody"
       ],
       "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "donatini-mb8-1",
+      "name": "Donatini MB8",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:21:05Z",
+      "line": "",
+      "description": "Donatini MB8: El Octociclo con Corazón V8 El Donatini MB8 es una de las piezas más audaces de la ingeniería artesanal argentina. Creado por Pedro Donatini, este prototipo no solo rompió moldes por su estética, sino por una configuración mecánica y de rodaje que parece salida de…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/donatini-mb8-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-donatini-mb8-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/donatini-mb8-1/asw-donatini-mb8-1.rar",
+          "size": 57708228,
+          "sha256": "51d0f4e6c26c955a531d45539568a01e3c30638c91098a4343d41dc65ce585b1"
+        }
+      ],
+      "size": 99364953,
+      "inside": [
+        "Donatini_MB8"
+      ],
+      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
