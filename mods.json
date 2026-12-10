@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-challenger-hellcat-redeye-no-hesi-tuned",
+      "name": "Dodge Challenger Hellcat Redeye | No Hesi Tuned",
+      "kind": "car",
+      "author": "No Hesi, Hugo",
+      "version": "2.2.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:06:05Z",
+      "line": "",
+      "description": "v2.2.2 by ACTK (Decrypted and Unlocked) Update aero.ini Fix Unlocked The No Hesi Tuned Challenger Redeye is raw muscle with a refined edge, tuned to perfection by Casual_Software using Moza Racing hardware. Designed for straight-line domination and aggressive highway runs, it…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-challenger-hellcat-redeye-no-hesi-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-challenger-hellcat-redeye-no-hesi-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-challenger-hellcat-redeye-no-hesi-tuned/asw-dodge-challenger-hellcat-redeye-no-hesi-tuned.zip",
+          "size": 461803910,
+          "sha256": "2ba7fc105c49186039c1ca37dcafbfd2e0f6dc4eaf9b532a24c1cb63e29dfc82"
+        }
+      ],
+      "size": 602429599,
+      "inside": [
+        "nohesi_hellcat_redeye_challenger"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx-7-spirit-r-no-hesi-tuned",
       "name": "Mazda RX-7 Spirit R | No Hesi Tuned",
       "kind": "car",
@@ -30540,6 +30567,33 @@
       "size": 755001394,
       "inside": [
         "kiros_monza2011"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "speedvegas-2025-v172",
+      "name": "SpeedVegas 2025 v17.2",
+      "kind": "track",
+      "author": "Gogol, [email protected], Made",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:19:17Z",
+      "line": "",
+      "description": "A great Track to have fun, test your cars or to race with three other SimRacingNerds.... :-)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/speedvegas-2025-v172/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-speedvegas-2025-v172.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/speedvegas-2025-v172/asw-speedvegas-2025-v172.zip",
+          "size": 238403686,
+          "sha256": "0fb1fc0165be71ce96432121019957bcc8c223047e1388e1fc8fd99e57e4c687"
+        }
+      ],
+      "size": 554021267,
+      "inside": [
+        "speedvegas_2025_v17.21"
       ],
       "needs_csp": true,
       "permission": "Yes",
