@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-fl5-type-r-adro-no-hesi-realistic-1",
+      "name": "Honda Civic FL5 Type R ADRO | No Hesi Realistic",
+      "kind": "car",
+      "author": "TimTheSpy, Hugo, No Hesi",
+      "version": "2.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:24:05Z",
+      "line": "",
+      "description": "v2.0.1 by ACTK (Decrtpted and Unlocked) Update drivetrain.ini The FL5 Type R is all about balance and discipline. Realistic Physics by Ini-F highlight what makes it special: a stiff chassis, carefully managed front-wheel-drive geometry, and a turbocharged four-cylinder that…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-fl5-type-r-adro-no-hesi-realistic-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-fl5-type-r-adro-no-hesi-realistic-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-fl5-type-r-adro-no-hesi-realistic-1/asw-honda-civic-fl5-type-r-adro-no-hesi-realistic-1.zip",
+          "size": 74554387,
+          "sha256": "81421f53c9103db0408702806475ee2826fbd4d64432ff16581083faacb5fa9f"
+        }
+      ],
+      "size": 227659242,
+      "inside": [
+        "nohesi_realistic_honda_civic_fl5_typer_adro"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "subaru-wrx-sti-no-hesi-spec",
       "name": "Subaru WRX STI | No Hesi Spec",
       "kind": "car",
