@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-600lt-no-hesi-tuned",
+      "name": "McLaren 600LT | No Hesi Tuned",
+      "kind": "car",
+      "author": "Hugo, No Hesi",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:48:29Z",
+      "line": "",
+      "description": "v2.1.1 by ACTK (Decrypted and Unlocked) Update aero.ini Update engine.ini (damage) The No Hesi Tuned McLaren 600LT embodies lightweight agility and track-focused precision, tuned by Casual_Software using Moza Racing hardware to enhance downforce and reduce lap times. Built for…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-600lt-no-hesi-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-600lt-no-hesi-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-600lt-no-hesi-tuned/asw-mclaren-600lt-no-hesi-tuned.zip",
+          "size": 76677939,
+          "sha256": "e8a1f40df4126aa92de953945ac79376292e87c4ffeb1f3b58ac20e6fdcd3a84"
+        }
+      ],
+      "size": 165053209,
+      "inside": [
+        "nohesi_mclaren_600lt_novitec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-e63-cannonball-no-hesi-spec-1",
       "name": "Mercedes E63 Cannonball | No Hesi Spec",
       "kind": "car",
