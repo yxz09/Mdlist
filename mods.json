@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m140i-f20-no-hesi-spec",
+      "name": "BMW M140i [F20] | No Hesi Spec",
+      "kind": "car",
+      "author": "Hugo, No Hesi, TimTheSpy",
+      "version": "0.76.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:29:40Z",
+      "line": "v0.76.1 by ACTK (Decrypted and Unlocked) Update engine.ini (damage)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m140i-f20-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m140i-f20-no-hesi-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m140i-f20-no-hesi-spec/asw-bmw-m140i-f20-no-hesi-spec.zip",
+          "size": 145615593,
+          "sha256": "59e791afed8eb65f6f4e29a859ea7e1329f691b449b5cda7c384a833b419dc5a"
+        }
+      ],
+      "size": 282096911,
+      "inside": [
+        "nohesi_bmw_m140"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-competition-kyrex-no-hesi-spec",
       "name": "BMW M2 Competition Kyrex | No Hesi Spec",
       "kind": "car",
