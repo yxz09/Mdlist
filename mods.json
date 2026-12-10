@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-f82-lci-vlct-no-hesi-realistic",
+      "name": "BMW M4 F82 LCI VLCT | No Hesi Realistic",
+      "kind": "car",
+      "author": "No Hesi, Hugo, TimTheSpy",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:34:43Z",
+      "line": "",
+      "description": "v2.1.1 by ACTK (Decrypted and Unlocked) Fix ai.ini The F82 VLCT represents the peak of the previous-generation M4, tuned to deliver a more connected and confident drive. Realistic Physics by Ini-F highlight the M chassis at its best: direct steering, predictable rear rotation…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-f82-lci-vlct-no-hesi-realistic/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-f82-lci-vlct-no-hesi-realistic.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-f82-lci-vlct-no-hesi-realistic/asw-bmw-m4-f82-lci-vlct-no-hesi-realistic.zip",
+          "size": 150106908,
+          "sha256": "45c913671333474d7214ef19ceae6c4176f1e96c7f0e5b202700228a8c52d20f"
+        }
+      ],
+      "size": 304679758,
+      "inside": [
+        "nohesi_realistic_bmw_f82_m4lci_vlct"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-e46-no-hesi-realistic",
       "name": "BMW M3 E46 | No Hesi Realistic",
       "kind": "car",
