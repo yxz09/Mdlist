@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "plymouth-roadrunner",
+      "name": "Plymouth Roadrunner",
+      "kind": "car",
+      "author": "Ilya Dobrovolsky, Daysuke",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:20:33Z",
+      "line": "",
+      "description": "Plymouth Roadrunner 1971 Nascar 426cu 6.0 L Hemi V8 engine, Hurst 4-speed manual gearbox, hi-performance slick tyres, front splitter Mod made by ascensionn. VK: https://vk.com/ascensionnn If you like my mod, consider donate: https://www.paypal.com/paypalme/ascensionnn Credits…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/plymouth-roadrunner/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-plymouth-roadrunner.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/plymouth-roadrunner/asw-plymouth-roadrunner.7z",
+          "size": 68277009,
+          "sha256": "a06a5e3159d1630a23b0e37857b04641ee65deb68ca06efc00f4e7d8f8ec7fa2"
+        }
+      ],
+      "size": 197701156,
+      "inside": [
+        "dske_plymouth_roadrunner"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-919-street",
       "name": "Porsche 919 Street",
       "kind": "car",
