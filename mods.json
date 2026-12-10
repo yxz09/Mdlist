@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dpc-chrysler-300c-35",
+      "name": "Chrysler 300C 3.5 DPC",
+      "kind": "car",
+      "author": "dpcgrouptr, https:, www.instagram.com",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:14:11Z",
+      "line": "",
+      "description": "DPC GROUP [TR] Teknik Özellikler Stage 1 Komple Egzoz Extralar Extra A : Amerikan Parklar Açılır Extra B : Sunroof Açılır Extra C : Sis Farları yanar Extra D : Siren Sesi Extra E : Çakarlar Extra F : Ön plaka gizleme Aracın android kısmından DPC Modifiye uygulamasına girerek…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dpc-chrysler-300c-35/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dpc-chrysler-300c-35.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dpc-chrysler-300c-35/asw-dpc-chrysler-300c-35.zip",
+          "size": 316572861,
+          "sha256": "9bd41201072bebc1fa5acf010707b3be63b8e08eaf1de1e251752a213d816c9b"
+        }
+      ],
+      "size": 331381216,
+      "inside": [
+        "dpc_chrysler_300c"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f90-tuned-785hp",
       "name": "BMW M5 F90 Tuned 785HP",
       "kind": "car",
