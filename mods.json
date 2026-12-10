@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-corvette-c7-no-hesi-spec",
+      "name": "Chevrolet Corvette C7 | No Hesi Spec",
+      "kind": "car",
+      "author": "Hugo, No Hesi, TimTheSpy",
+      "version": "1.3.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:24:49Z",
+      "line": "",
+      "description": "v1.3.1 by ACTK (Decrypted and Unlocked) Update aero.ini Introducing the No Hesi Spec Corvette C7, a raw powerhouse inspired by the high-octane spirit of Texas street racing, 3D modeled with precision by TimTheSpy and Karg_Z. Tuned by the expert Casual_Software using Moza Racing…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c7-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-corvette-c7-no-hesi-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c7-no-hesi-spec/asw-chevrolet-corvette-c7-no-hesi-spec.zip",
+          "size": 110154471,
+          "sha256": "0f763be069e7171ac936793acded71e1b115f119ded4a43ef378709648423177"
+        }
+      ],
+      "size": 190760550,
+      "inside": [
+        "nohesi_chevrolet_corvette_c7_zr1_vlct"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cadillac-ct5-v-blackwing-manual-p-spec",
       "name": "Cadillac CT5-V BlackWing Manual | P Spec",
       "kind": "car",
@@ -39982,32 +40009,6 @@
       "size": 71125089,
       "inside": [
         "ferrari_250_testarossa_v8"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "esda-fall-open-goria-thun-2026",
-      "name": "ESDA Fall Open Goria Thun 2026",
-      "kind": "track",
-      "author": "Unknown",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T14:39:59Z",
-      "line": "Assetto Corsa track — Unknown, Unknown | N/A | 50 pitboxes",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/esda-fall-open-goria-thun-2026/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-esda-fall-open-goria-thun-2026.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/esda-fall-open-goria-thun-2026/asw-esda-fall-open-goria-thun-2026.zip",
-          "size": 117740375,
-          "sha256": "31dd9b421385595bb5dfd987c94f554305ba4de18f8753c15df981667fdf4e6d"
-        }
-      ],
-      "size": 218880923,
-      "inside": [
-        "ESDA Goria Thun Fall Open 2026"
       ],
       "needs_csp": true,
       "permission": "Yes",
