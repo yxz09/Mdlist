@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs5-2023-competition-lezed",
+      "name": "Audi RS5 2023 Competition LeZed",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:23:17Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs5-2023-competition-lezed/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs5-2023-competition-lezed.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs5-2023-competition-lezed/asw-audi-rs5-2023-competition-lezed.zip",
+          "size": 135002525,
+          "sha256": "2e5b270f6654dd8179fb576cca45531056d9814e34f3275c36e11244ed7db368"
+        }
+      ],
+      "size": 246458231,
+      "inside": [
+        "audi_rs5_2023_comp_LeZed"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-charger-hellcat-manual-p-spec",
       "name": "Dodge Charger Hellcat Manual | P Spec",
       "kind": "car",
