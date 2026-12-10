@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "tn-c2-2020-chevrolet-onix",
+      "name": "Chevrolet Onix TN C2 2020",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:50:40Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tn-c2-2020-chevrolet-onix/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-tn-c2-2020-chevrolet-onix.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tn-c2-2020-chevrolet-onix/asw-tn-c2-2020-chevrolet-onix.7z",
+          "size": 45784397,
+          "sha256": "1881683c74159ac1f34802cc3f3f0729f4cdaf7f1b61c79f63ef353a506bc04f"
+        }
+      ],
+      "size": 230112313,
+      "inside": [
+        "jc_chevrolet_onix_2020_tn"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-corolla-levin-ae86-1983-2",
       "name": "Toyota Corolla Levin AE86 1983",
       "kind": "car",
