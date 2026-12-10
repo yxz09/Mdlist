@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-bt50-superute",
+      "name": "Mazda BT50 Superute",
+      "kind": "car",
+      "author": "AK RACING",
+      "version": "v1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:05:07Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add new LODs Mazda BT50 Superute AK RACING TEAM Model edited by R15KY Physics --- MrSpool, Mellow & Pearce Sound Mod --- Falzon Skin Pack --- Hoodlum & Slyfox Flames --- Hughes ------------------------------------------------------------------ AK…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-bt50-superute/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-bt50-superute.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-bt50-superute/asw-mazda-bt50-superute.zip",
+          "size": 100544182,
+          "sha256": "50d252ae032d77d817894d0cc9da641b70da943899eda21985c634a57cc15f69"
+        }
+      ],
+      "size": 472526257,
+      "inside": [
+        "superutes_bt50_ak"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "holden-colorado-superute",
       "name": "Holden Colorado Superute",
       "kind": "car",
