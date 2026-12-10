@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "moov-toyota-landcruiser-gx",
+      "name": "Toyota LandCruiser Gx Moov",
+      "kind": "car",
+      "author": "MOOV",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:28:16Z",
+      "line": "Moov Toyota LandCruiser Gx 2003",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/moov-toyota-landcruiser-gx/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-moov-toyota-landcruiser-gx.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/moov-toyota-landcruiser-gx/asw-moov-toyota-landcruiser-gx.zip",
+          "size": 44101847,
+          "sha256": "1048236b06d6a883588b5f5c6324ec1156b0f238a067ecc8815d1ba5c3e34f1d"
+        }
+      ],
+      "size": 54499622,
+      "inside": [
+        "moov_toyotagx"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "vdc-toyota-supra-turbo-mk-iv-mmohebie",
       "name": "Toyota Supra Turbo Mk IV M.Mohebie",
       "kind": "car",
@@ -22265,32 +22291,6 @@
       "size": 297316950,
       "inside": [
         "gruzkovgarage_ae86_levin_cir"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "audi-s6-c7",
-      "name": "Audi S6 C7",
-      "kind": "car",
-      "author": "GearMod",
-      "version": "1.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T12:53:54Z",
-      "line": "",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-s6-c7/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-audi-s6-c7.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-s6-c7/asw-audi-s6-c7.zip",
-          "size": 184967541,
-          "sha256": "a8a62f0b8196b3029c3672b0c1bdbd2cad281b0dfda760b859e4a09aebc7d9a6"
-        }
-      ],
-      "size": 266907205,
-      "inside": [
-        "Gearmod_audi_a6_tdi_s6"
       ],
       "needs_csp": true,
       "permission": "Yes",
