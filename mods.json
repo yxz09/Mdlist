@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "renault-rs01-gt3-2015",
+      "name": "Renault R.S.01 GT3 2015",
+      "kind": "car",
+      "author": "Th3cosmic_, ACM",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:56:12Z",
+      "line": "",
+      "description": "Renault R.S.01 Gt3 -Model and sounds made by ACM -Physics and 4K skins by Th3cosmic_",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/renault-rs01-gt3-2015/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-renault-rs01-gt3-2015.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/renault-rs01-gt3-2015/asw-renault-rs01-gt3-2015.7z",
+          "size": 45982408,
+          "sha256": "aba0a06ba912811aa209ec85d0544e3a1af88eb890a11180c6d81b5176c90e18"
+        }
+      ],
+      "size": 276738613,
+      "inside": [
+        "renault_rs_01gt3"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "itom-50-astor-competizione",
       "name": "ITOM  50 Astor Competizione",
       "kind": "car",
