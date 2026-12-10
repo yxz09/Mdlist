@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "brio-bk-clutch-bk",
+      "name": "HONDA BRIO BK CLUTCH BK",
+      "kind": "car",
+      "author": "WestLin",
+      "version": "0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:49:29Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/brio-bk-clutch-bk/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-brio-bk-clutch-bk.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/brio-bk-clutch-bk/asw-brio-bk-clutch-bk.rar",
+          "size": 258510921,
+          "sha256": "488a1b880a86e9fc004d0accd001b30558a0e890b4784c6fd3be28c522db3064"
+        }
+      ],
+      "size": 468742309,
+      "inside": [
+        "BRIO_BK_CLUTCH_BK"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-aventador-lp750-4-superveloce-fujita-1",
       "name": "Lamborghini Aventador LP750-4 Superveloce \"FUJITA\"",
       "kind": "car",
