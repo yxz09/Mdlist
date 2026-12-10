@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-aventador-svj-salon",
+      "name": "Lamborghini Aventador SVJ Salon",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "V1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:46:47Z",
+      "line": "",
+      "description": "Unveiled at the 2018 Pebble Beach Concours d'Elegance, the Aventador SVJ (Super Veloce Jota) is a powerful and track focused iteration of the Aventador SV. The 6.5-litre L539 V12 engine used in the entire Aventador lineage has been reworked and now generates a maximum power…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-svj-salon/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-aventador-svj-salon.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-svj-salon/asw-lamborghini-aventador-svj-salon.7z",
+          "size": 63545399,
+          "sha256": "9dd742db92878bc25e169a7bb64e308635dcc083dbc3da16b468b2c1f832d170"
+        }
+      ],
+      "size": 319574589,
+      "inside": [
+        "lamborghini_aventador_svj_salon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "suzuki-swift-sport-2007-nurburgring-spec",
       "name": "Suzuki Swift Sport 2007 Nurburgring Spec",
       "kind": "car",
@@ -18392,6 +18419,33 @@
       "size": 78956947,
       "inside": [
         "buick_roadmaster_1957"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "dcgp-13-mazda-rx7",
+      "name": "MAZDA RX7 DCGP 13",
+      "kind": "car",
+      "author": "Jack Cliffe",
+      "version": "DCGP",
+      "added": "2026-12-09",
+      "published": "2026-12-09T09:59:31Z",
+      "line": "",
+      "description": "MAZDA RX7 Rotary x3 Tutbo (800 bhp, 766 nm / 6500rpm) 3D model author: Jack Cliffe. Car physics author: Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-mazda-rx7/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-mazda-rx7.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-mazda-rx7/asw-dcgp-13-mazda-rx7.7z",
+          "size": 52302125,
+          "sha256": "f4fb78767014d9cff3d75fe7102853b7dbdb75f52ec26bf321504d9cb9c9084b"
+        }
+      ],
+      "size": 201732061,
+      "inside": [
+        "dcgp_13_mazda_rx7"
       ],
       "needs_csp": true,
       "permission": "Yes",
