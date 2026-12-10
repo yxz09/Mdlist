@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-mk4-1999",
+      "name": "Toyota Supra MK4 1999",
+      "kind": "car",
+      "author": "Matsuri Mayhem",
+      "version": "1.0.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:22:25Z",
+      "line": "",
+      "description": "v1.0.2 by ACTK (Decrypted) Add LODs ---------------------------------------------- Matsuri Mayhem: Drift Legends isn’t built to impress—it’s built to provoke. This is drifting at full volume: instinct over approval, commitment over control, and runs decided in the breath…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mk4-1999/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-mk4-1999.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mk4-1999/asw-toyota-supra-mk4-1999.zip",
+          "size": 178726535,
+          "sha256": "2f60287defcf49643c1661624d2a35afccc61585e8f901cd919afb664f0e90a1"
+        }
+      ],
+      "size": 899915811,
+      "inside": [
+        "matsuri_mayhem_toyota_supra_mk4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-e63s-amg-w213-2021-1",
       "name": "Mercedes-Benz E63S AMG (W213) 2021",
       "kind": "car",
