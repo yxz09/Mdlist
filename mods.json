@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mosler-mt-900s",
+      "name": "Mosler MT 900S",
+      "kind": "car",
+      "author": "Mike173, Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:15:16Z",
+      "line": "Data: http://www.zeperfs.com/fiche6665-mosler-mt-900s.htm#Caract%C3%A9ristiques",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mosler-mt-900s/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mosler-mt-900s.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mosler-mt-900s/asw-mosler-mt-900s.rar",
+          "size": 64984113,
+          "sha256": "e4a60796e551d1ad6a67a36bd88f42d9c3f768a2e936411b068b7e05d89c4f81"
+        }
+      ],
+      "size": 542224595,
+      "inside": [
+        "mosler_mt900s"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pagani-zonda-c12r-parmalat-racing",
       "name": "Pagani Zonda C12R | Parmalat Racing",
       "kind": "car",
@@ -27224,6 +27250,33 @@
       "classified": 2
     },
     {
+      "id": "tuzla-karting-park",
+      "name": "Tuzla Karting Park",
+      "kind": "track",
+      "author": "Unadamlar",
+      "version": "1.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T13:05:45Z",
+      "line": "",
+      "description": "Tuzla Karting Park, in the Tuzla Belediyesi Şelale Eğitim Parkı on the Asian side of Istanbul. Outdoor karting circuit opened in 2017, host of Türkiye Karting Şampiyonası rounds. Scratch-built from aerial imagery and photo reference; run clockwise.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tuzla-karting-park/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-tuzla-karting-park.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tuzla-karting-park/asw-tuzla-karting-park.zip",
+          "size": 81342912,
+          "sha256": "25149276c16b7b11a14f5ff3eb50507bf11cbd2c842f2974ebd33d22d5c52763"
+        }
+      ],
+      "size": 120142641,
+      "inside": [
+        "tuzla_karting_park"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "6h-pelotas-street-circuit",
       "name": "6h Pelotas street circuit",
       "kind": "track",
@@ -28032,32 +28085,6 @@
       "size": 576188021,
       "inside": [
         "QLD_RaceWay_FrostiesUnited"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "autodromo-santiago-yaco-guarnieri-v014",
-      "name": "Autódromo Santiago Yaco Guarnieri (v0.14)",
-      "kind": "track",
-      "author": "datos © colaboradores de OpenStreetMap, Airbits",
-      "version": "0.14",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:49:48Z",
-      "line": "Resistencia, Chaco. Basado en OpenStreetMap.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/autodromo-santiago-yaco-guarnieri-v014/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-autodromo-santiago-yaco-guarnieri-v014.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/autodromo-santiago-yaco-guarnieri-v014/asw-autodromo-santiago-yaco-guarnieri-v014.rar",
-          "size": 22247989,
-          "sha256": "e034499525df02ef73325901dca6f31402d44e02718dece11e2d2164da18beab"
-        }
-      ],
-      "size": 71369337,
-      "inside": [
-        "yaco_guarnieri"
       ],
       "needs_csp": true,
       "permission": "Yes",
