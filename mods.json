@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs3-no-hesi-realistic-1",
+      "name": "Audi RS3 | No Hesi Realistic",
+      "kind": "car",
+      "author": "Hugo, No Hesi, TimTheSpy",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:50:10Z",
+      "line": "",
+      "description": "v2.1.1 by ACTK (Decrypted and Unlocked) The RS3’s magic starts with its five-cylinder. That uneven firing order gives it a punchy, elastic powerband that feels alive from corner exit to redline. Realistic Physics by Ini-F focus on the car’s compact proportions, short wheelbase…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs3-no-hesi-realistic-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs3-no-hesi-realistic-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs3-no-hesi-realistic-1/asw-audi-rs3-no-hesi-realistic-1.zip",
+          "size": 78021945,
+          "sha256": "122a702765211fd9c8e1790466c6451054711f7635626be8f5802d08599f1421"
+        }
+      ],
+      "size": 195032375,
+      "inside": [
+        "nohesi_realistic_audi_rs3_saloon_vlct"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-g63-amg-scura",
       "name": "Mercedes-Benz G63 AMG Scura",
       "kind": "car",
@@ -19454,6 +19481,33 @@
       "size": 461596469,
       "inside": [
         "gt4_ktm_xbow_2018"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "dcgp-13-nissan-s14",
+      "name": "DCGP 13 NISSAN S14",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:48:11Z",
+      "line": "",
+      "description": "NISSAN S14 LSX (800 bhp, 857 nm/ 6000rpm) DCGP PRIVATE CAR. Engine, suspension and tyre physics provided by DCGP / Jakub A. Kolodziejczyk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-nissan-s14/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dcgp-13-nissan-s14.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcgp-13-nissan-s14/asw-dcgp-13-nissan-s14.7z",
+          "size": 43847083,
+          "sha256": "124faac15c4c6b7e8f0882ca3f51ebeb29a751aac27f7e65bcf73a94521537a4"
+        }
+      ],
+      "size": 132671385,
+      "inside": [
+        "dcgp_13_nissan_s14"
       ],
       "needs_csp": true,
       "permission": "Yes",
