@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lexus-lc500-widebody-liberty-walk-kit",
+      "name": "Lexus LC500 Widebody Liberty Walk Kit",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:16:50Z",
+      "line": "Lexus LC500 Liberty Walk",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-lc500-widebody-liberty-walk-kit/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-lc500-widebody-liberty-walk-kit.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-lc500-widebody-liberty-walk-kit/asw-lexus-lc500-widebody-liberty-walk-kit.7z",
+          "size": 64316272,
+          "sha256": "0976964037f4f4547c291b6554f7acc396a517d5936ac060a83c2bbf8a415d41"
+        }
+      ],
+      "size": 163429194,
+      "inside": [
+        "Lexus_IC500_Widebody"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-w211-e55-realistic",
       "name": "Mercedes-Benz W211 E55 (Realistic)",
       "kind": "car",
@@ -28165,33 +28191,6 @@
       "size": 194784056,
       "inside": [
         "gg_forest_brothers"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "baciunu-kartodromas-paddock-link-outer-le-mans",
-      "name": "Bačiūnų kartodromas – Paddock Link Outer · Le Mans",
-      "kind": "track",
-      "author": "Justas, Codex",
-      "version": "0.25.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:48:33Z",
-      "line": "",
-      "description": "30 kart starts and pit boxes. Staggered two-column racing grid. Fixed painted grid and cone rows at route changes.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/baciunu-kartodromas-paddock-link-outer-le-mans/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-baciunu-kartodromas-paddock-link-outer-le-mans.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/baciunu-kartodromas-paddock-link-outer-le-mans/asw-baciunu-kartodromas-paddock-link-outer-le-mans.zip",
-          "size": 1590380001,
-          "sha256": "a7152f761ebe1323c4c3be1d94f7de257c56097d8e8414c2505d0bbf6f7c665d"
-        }
-      ],
-      "size": 3267883952,
-      "inside": [
-        "baciunu_kartodromas"
       ],
       "needs_csp": true,
       "permission": "Yes",
