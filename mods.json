@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-acty-sdx-1",
+      "name": "Honda Acty SDX",
+      "kind": "car",
+      "author": "Visione Strada",
+      "version": "1.0-20250309",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:56:59Z",
+      "line": "",
+      "description": "1995 Honda Acty SDX (HA3) EXTRA B: Parking Light EXTRA C: Work Light ---Credits--- Model: Sketchfab, Josh R. AC adaptation: Sam S., Josh R, RKGaming Skins: Sterben Sound: Aoitori Physics/Physics Scripting: SwitchPro, Sam S",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-acty-sdx-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-acty-sdx-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-acty-sdx-1/asw-honda-acty-sdx-1.7z",
+          "size": 33556039,
+          "sha256": "a8753f794255f99aa26a5f9d0f2e9c5642b981e60eac555f1b59c6389e339943"
+        }
+      ],
+      "size": 379745898,
+      "inside": [
+        "vs_honda_acty_ha3_sdx_auto_95"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-camaro-z-28-gang-mlz",
       "name": "Chevrolet Camaro Z-28 Gang | MLZ",
       "kind": "car",
@@ -23956,6 +23983,33 @@
       "classified": 2
     },
     {
+      "id": "mazda-rx-7-fd3s-manhattan",
+      "name": "Mazda RX-7 [FD3S] Manhattan",
+      "kind": "car",
+      "author": "HSRC, Zubon",
+      "version": "1.10.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T10:50:20Z",
+      "line": "",
+      "description": "v1.10.1 by ACTK (Decrypted) Add LODs Базовая FD HSRC. - Машина была основана на коплектации RZ, которая и без того лишена многих комфортных опций, по этому было решено лишней раз её не облегчать. - Двигатель: Mazda 13B-REW (R2 1.3) значительно форсирован на стандартных…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-fd3s-manhattan/screenshot.jpg",
+      "files": [
+        {
+          "name": "hsrc_mazda_rx7_mh.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-fd3s-manhattan/hsrc_mazda_rx7_mh.zip",
+          "size": 66045459,
+          "sha256": "c8609e8e7c3c58f306fd789a1979de3423ce213dd26dc8d591afb5c48d176829"
+        }
+      ],
+      "size": 246618203,
+      "inside": [
+        "hsrc_mazda_rx7_mh"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-impala-1960-5",
       "name": "Chevrolet Impala 1960",
       "kind": "car",
@@ -39143,33 +39197,6 @@
       "size": 217892498,
       "inside": [
         "Stock_Bel_Air_57"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "grand-prix-1998-ap01",
-      "name": "Grand Prix 1998 AP01",
-      "kind": "car",
-      "author": "Unknown",
-      "version": "1.00",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:07:42Z",
-      "line": "",
-      "description": "The 1998 FIA Formula One World Championship was the 52nd season of FIA Formula One motor racing. It featured the 1998 Formula One World Championship for Drivers and the 1998 Formula One World Championship for Constructors, which were contested concurrently over a sixteen-race…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-ap01/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-grand-prix-1998-ap01.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/grand-prix-1998-ap01/asw-grand-prix-1998-ap01.7z",
-          "size": 102027315,
-          "sha256": "2d42e67ceec59916768178f6c4c182cd1de4f2abc54d0f7179d54c4de7fad1e9"
-        }
-      ],
-      "size": 1200807958,
-      "inside": [
-        "gp_1998_ap01"
       ],
       "needs_csp": true,
       "permission": "Yes",
