@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-w211-e55-realistic",
+      "name": "Mercedes-Benz W211 E55 (Realistic)",
+      "kind": "car",
+      "author": "matvei",
+      "version": "Realistic",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:16:22Z",
+      "line": "",
+      "description": "A GOOD CAR, SUITED FOR RACING AND STREETS 1_extra_A (fog lamps/противотуманки) 2_extra_B (music display/музыкальный дисплей) 3_extra_C (disk change/смена дисков) 4_extra_D (hide spoiler/скрыть спойлер) 5_extra_E (hide numbers/скрыть номера) 6_extra_F (turn off tinting/выключить…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-w211-e55-realistic/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-w211-e55-realistic.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-w211-e55-realistic/asw-mercedes-benz-w211-e55-realistic.zip",
+          "size": 170143498,
+          "sha256": "30b496e43dbab34e3af5ec7bd9b14e91afc35d9dc3477e64c889d0adf92dcdea"
+        }
+      ],
+      "size": 360860564,
+      "inside": [
+        "mercedes_benz_w211_e55_kybic_Realistic"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gr-corolla-morizo-edition-facelift-kit-gzea14",
       "name": "Toyota GR Corolla MORIZO Edition Facelift Kit (GZEA14)",
       "kind": "car",
@@ -28138,6 +28165,33 @@
       "size": 194784056,
       "inside": [
         "gg_forest_brothers"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "baciunu-kartodromas-paddock-link-outer-le-mans",
+      "name": "Bačiūnų kartodromas – Paddock Link Outer · Le Mans",
+      "kind": "track",
+      "author": "Justas, Codex",
+      "version": "0.25.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:48:33Z",
+      "line": "",
+      "description": "30 kart starts and pit boxes. Staggered two-column racing grid. Fixed painted grid and cone rows at route changes.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/baciunu-kartodromas-paddock-link-outer-le-mans/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-baciunu-kartodromas-paddock-link-outer-le-mans.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/baciunu-kartodromas-paddock-link-outer-le-mans/asw-baciunu-kartodromas-paddock-link-outer-le-mans.zip",
+          "size": 1590380001,
+          "sha256": "a7152f761ebe1323c4c3be1d94f7de257c56097d8e8414c2505d0bbf6f7c665d"
+        }
+      ],
+      "size": 3267883952,
+      "inside": [
+        "baciunu_kartodromas"
       ],
       "needs_csp": true,
       "permission": "Yes",
