@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-charger-srt-hellcat-no-hesi-tuned",
+      "name": "Dodge Charger SRT Hellcat | No Hesi Tuned",
+      "kind": "car",
+      "author": "No Hesi, Hugo",
+      "version": "2.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:03:15Z",
+      "line": "",
+      "description": "v2.2.1 by ACTK (Decrypted and Unlocked) Update drivetrain.ini EXTENDED PHYSICS must be enabled in single-player mode for this car to handle properly. The No Hesi Tuned Dodge Charger SRT Hellcat turns supercharged muscle into controlled chaos, tuned by Casual_Software and…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-charger-srt-hellcat-no-hesi-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-charger-srt-hellcat-no-hesi-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-charger-srt-hellcat-no-hesi-tuned/asw-dodge-charger-srt-hellcat-no-hesi-tuned.zip",
+          "size": 508111863,
+          "sha256": "687227d9ee7105261561055b8d498ccbccfa07e24ace70c792ff278bee2bf0a8"
+        }
+      ],
+      "size": 706007995,
+      "inside": [
+        "nohesi_hellcat_charger"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "wanderer-2ps-1914-2",
       "name": "Wanderer 2ps 1914",
       "kind": "car",
