@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "rambler-classic-de-zanotti",
+      "name": "Rambler Classic de Zanotti",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1.8",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:14:38Z",
+      "line": "",
+      "description": "1966 Rambler TC with Tornado Engine The 1960s marked a significant shift in Argentina's *Turismo Carretera* (TC) racing series. The arrival of the \"Chevitú\" on the track signaled the beginning of a transformation, as compact, US-origin cars began competing against the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rambler-classic-de-zanotti/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rambler-classic-de-zanotti.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rambler-classic-de-zanotti/asw-rambler-classic-de-zanotti.rar",
+          "size": 98802391,
+          "sha256": "9513e0644f6ea817a804f5113b91cccdf4beb2126b8bf6dd597d4a1243944e9f"
+        }
+      ],
+      "size": 213448660,
+      "inside": [
+        "Rambler_660_Zanotti"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rambler-classic",
       "name": "Rambler Classic",
       "kind": "car",
