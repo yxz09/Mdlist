@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-e34-32-style",
+      "name": "BMW E34 32 style",
+      "kind": "car",
+      "author": "six111xxx",
+      "version": "0.1.3",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:44:23Z",
+      "line": "",
+      "description": "~Made by: S1X Mods AC~ Contact: t.me/six111xxx E46 M3 CSL S54B32HP EXTRA A - FOG LIGHT 0.1.2 added -mtech2 steering wheel -rims 32 style -lods -wipers",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-e34-32-style/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-e34-32-style.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-e34-32-style/asw-bmw-e34-32-style.zip",
+          "size": 163449153,
+          "sha256": "a103a58a35add2e5d49e1fa42082f698374410d90bcd5ad07ec5cdccf4e8872c"
+        }
+      ],
+      "size": 273495672,
+      "inside": [
+        "bmw_e34_5er"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-e36-m3-driftspec",
       "name": "BMW E36 M3 DriftSpec",
       "kind": "car",
