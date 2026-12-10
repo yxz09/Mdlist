@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gr86-premium-metal-gear",
+      "name": "Toyota GR86 Premium Metal Gear",
+      "kind": "car",
+      "author": "VR Driving AI Physics, Jugee8",
+      "version": "2.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:59:51Z",
+      "line": "",
+      "description": "v2.0.1 Add new LODs 2023 USDM Toyota GR86 Premium GR86 Premium spec equiped with OE crash bolts. Hydrocarbon filter in airbox has not been removed. Features: Extra A - Day lights Extra B - Interior lights Extra C - Rear fog light Credits: Base model - Polyphony Digital/Toyota…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr86-premium-metal-gear/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr86-premium-metal-gear.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr86-premium-metal-gear/asw-toyota-gr86-premium-metal-gear.7z",
+          "size": 101709079,
+          "sha256": "03f2fb2fd1f6306dacdc4f464c99e91ee2efc1aa7fe4178f9da2a603a9c0bec6"
+        }
+      ],
+      "size": 220882089,
+      "inside": [
+        "tbb_toyota_gr86_premium_Metal_Gear"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rbms-lexus-is300-1jz-s2",
       "name": "Lexus IS300 1JZ RBMS S2",
       "kind": "car",
