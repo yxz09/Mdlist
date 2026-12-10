@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-e60-oz-garage",
+      "name": "BMW M5 E60 | OZ_GARAGE",
+      "kind": "car",
+      "author": "OZ Garage",
+      "version": "3.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:23:50Z",
+      "line": "",
+      "description": "KIT BY OZ GARAGE LICENSE PLATE BY OZ_GARAGE big thanks to egcu team for the base model patreon : https://www.patreon.com/EgyptCutUp?utm_source=search",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-e60-oz-garage/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-e60-oz_garage.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-e60-oz-garage/asw-bmw-m5-e60-oz_garage.rar",
+          "size": 106335662,
+          "sha256": "bba4788a6ae16aefe9743712fc821f3199dd96a93ac8bcd4728eeedf6eeef96a"
+        }
+      ],
+      "size": 457676964,
+      "inside": [
+        "bmw_m5_e60_OZ_GARAGE"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "amg-mercedes-benz-300-sel-68-rote-sau",
       "name": "Mercedes-Benz 300 SEL 6.8 'Rote Sau' AMG",
       "kind": "car",
