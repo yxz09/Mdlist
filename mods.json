@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-chaser-jzx100-street-spec-origin",
+      "name": "Toyota Chaser JZX100 Street Spec Origin",
+      "kind": "car",
+      "author": "Kolhoz Work4op",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:57:58Z",
+      "line": "",
+      "description": "-Base: KLHZ, Dmods Parts -Physics: KLHZ -Tyres: WDTS Custom (edit KLHZ) ------------------------------------------------ Extra A - Open/close front windows Extra B - Open/close rear windows Extra C - Open/close sunroof Extra D - Hide front bumper Extra E - Hide front fenders…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-chaser-jzx100-street-spec-origin/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-chaser-jzx100-street-spec-origin.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-chaser-jzx100-street-spec-origin/asw-toyota-chaser-jzx100-street-spec-origin.zip",
+          "size": 122638417,
+          "sha256": "98227884c1629654f6b10d8c306b20417b0ee0243a4a387b1cbd7325316627cf"
+        }
+      ],
+      "size": 214080508,
+      "inside": [
+        "klhz_toyota_chaser_jzx100_StreetSpec_Origin"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-e46-gt-2000",
       "name": "BMW M3 E46 GT 2000",
       "kind": "car",
