@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-f90-competition-enly",
+      "name": "BMW M5 F90 Competition Enly",
+      "kind": "car",
+      "author": "myttssk.workshop",
+      "version": "3.5",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:19:45Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-competition-enly/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-f90-competition-enly.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-competition-enly/asw-bmw-m5-f90-competition-enly.zip",
+          "size": 196669071,
+          "sha256": "7b3a9694b05f2e03aee0544187d0b8e9c5e0b6333b19f0371586f742db52a2db"
+        }
+      ],
+      "size": 618273839,
+      "inside": [
+        "bmw_m5_f90_2022_enly_by.myttssk"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "abarth-punto-stage-3-by-amed",
       "name": "Abarth Punto STAGE 3 BY AMED",
       "kind": "car",
