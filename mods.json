@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m8-competition-gran-coupe-onvisu-society",
+      "name": "BMW M8 Competition Gran Coupé | OnVisu! Society",
+      "kind": "car",
+      "author": "Stélian, OnVisu! Society",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:26:20Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add LODs Add data to data.acd Add CSP wipers Add main_geometry.vao-patch 𝐄𝐗𝐓𝐑𝐀 𝐀 = Engine startup 𝐄𝐗𝐓𝐑𝐀 𝐁 = Cluster display option 𝐄𝐗𝐓𝐑𝐀 𝐂 = Second cluster display option 𝐄𝐗𝐓𝐑𝐀 𝐃 = M Mode ( Sport ) Vehicle Integration Artist is Stélian. <3 𝗢𝗡𝗩𝗜𝗦𝗨 𝗦𝗢𝗖𝗜𝗘𝗧𝗬 - 𝗦𝗘𝗥𝗩𝗘…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m8-competition-gran-coupe-onvisu-society/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m8-competition-gran-coupe-onvisu-society.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m8-competition-gran-coupe-onvisu-society/asw-bmw-m8-competition-gran-coupe-onvisu-society.zip",
+          "size": 220468008,
+          "sha256": "313c7375a9df5a201d358fa7b96af634fe004eac6a9642b930f11acc32756e2d"
+        }
+      ],
+      "size": 357172805,
+      "inside": [
+        "onvisu_m8_grancoupe"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "xasru-bmw-m8-f93-lci",
       "name": "BMW M8 F93 LCI",
       "kind": "car",
