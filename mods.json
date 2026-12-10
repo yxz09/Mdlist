@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-gt3-rs-40-typ-9972-mochaccino-1",
+      "name": "Porsche 911 GT3 RS 4.0 (Typ 997.2) \"MOCHACCINO\"",
+      "kind": "car",
+      "author": "71OUTLAWS",
+      "version": "1.52",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:38:08Z",
+      "line": "",
+      "description": "A debut should always be spectacular. This is why for 71OUTLAWS we're starting off with a 911 GT3 RS 4.0. The 4.0 is a homologation special for the 2011 911 GT3 RSR and is limited to just 600 units. Would be a sacrilege to modify one, but thankfully this one is virtual. The old…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-40-typ-9972-mochaccino-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-gt3-rs-40-typ-9972-mochaccino-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-40-typ-9972-mochaccino-1/asw-porsche-911-gt3-rs-40-typ-9972-mochaccino-1.rar",
+          "size": 169784852,
+          "sha256": "36c4d14154507f2194dafb28dce61d92dd3e8f4d0567bf3990b6e1f20868d537"
+        }
+      ],
+      "size": 860035478,
+      "inside": [
+        "71o_porsche_911_gt3_rs_touring_typ9972"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-cadillac-mac-26-2026",
       "name": "Cadillac MAC-26 2026",
       "kind": "car",
