@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-f80-5",
+      "name": "BMW M3 F80",
+      "kind": "car",
+      "author": "KfT.workshop",
+      "version": "0.35 (BETA)",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:14:16Z",
+      "line": "",
+      "description": "BMW M3 F80 2018 (by kaftik) #otsosal --------------------FEATURES-------------------- -PBR materials -Refraction -Animated interior -Custom paintshop (paintable interior, dealers frame text, 2 variation bmw logo and more) -Great skins -Many extras -Animated lights -Nice physics…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-f80-5/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-f80-5.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-f80-5/asw-bmw-m3-f80-5.7z",
+          "size": 176045911,
+          "sha256": "622e85f54817506305ed26c0260fd6194dc521a56162f5bfb2e629d3b2071eca"
+        }
+      ],
+      "size": 766814739,
+      "inside": [
+        "KfT_bmw_m3_f80_nix_inc"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-carrera-rsr-turbo-21",
       "name": "Porsche 911 Carrera RSR Turbo 2.1",
       "kind": "car",
