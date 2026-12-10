@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-f90-competition-renatko-1",
+      "name": "BMW M5 F90 Competition renatko",
+      "kind": "car",
+      "author": "blxxdanwine",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:46:58Z",
+      "line": "",
+      "description": "--------------------FEATURES-------------------- -PBR materials -Refraction -Animated interior -Custom paintshop (paintable interior, dealers frame text, 2 variation bmw logo and more) -Great skins -Many extras -Animated lights -Nice physics -Attention to detail -Interior…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-competition-renatko-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-f90-competition-renatko-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-competition-renatko-1/asw-bmw-m5-f90-competition-renatko-1.rar",
+          "size": 128942948,
+          "sha256": "b724057386a14e7ecea5bdfd6b2f7aa769e35151da7077a009fe27fcdd05adda"
+        }
+      ],
+      "size": 181469810,
+      "inside": [
+        "bmw_m5_f90_rest_renatko_new"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-328i-e36-cabrio",
       "name": "BMW 328i E36 Cabrio",
       "kind": "car",
