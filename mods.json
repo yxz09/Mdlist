@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "levorg-varis-trackday",
+      "name": "Subaru Levorg Trackday Varis",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:48:58Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Update lights.ini Update AO skins Update COCKPIT_HR Add LODs Add data to data.acd 3D Model: HUM3D, GT7, CSR2 lights&dash texture: takeyoh, Tidy 3D/Work convertion:LUO, YuMeX Tidy CSP Lighting : takeyoh, LUO,Tidy CSP other : LUO, Tidy debug : LUO Physics: sleepy…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/levorg-varis-trackday/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-levorg-varis-trackday.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/levorg-varis-trackday/asw-levorg-varis-trackday.7z",
+          "size": 92451411,
+          "sha256": "2b43ac87d3a2a2f66463fc114748d6fc2c881293db79659d0aef262cd3c12b54"
+        }
+      ],
+      "size": 377361374,
+      "inside": [
+        "subaru_levorg_varis_the_ring"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "koenigsegg-agera-rocha",
       "name": "Koenigsegg Agera Rocha",
       "kind": "car",
@@ -7454,6 +7481,33 @@
         "subaru_impreza_wrx_2004"
       ],
       "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "bmw-m340i-sedan-635-racing-g20",
+      "name": "BMW M340i Sedan 635 Racing (G20)",
+      "kind": "car",
+      "author": "Ceky 635 Racing",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:13:12Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add new LODs 2023 BMW M340i and M340i xDrive Sedans A spirited sports sedan with stunning style, pulse-racing performance, and the perfected engineering of BMW M. The 3.0-liter M TwinPower Turbo inline 6-cylinder engine is enhanced with 48V mild…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340i-sedan-635-racing-g20/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m340i-sedan-635-racing-g20.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340i-sedan-635-racing-g20/asw-bmw-m340i-sedan-635-racing-g20.zip",
+          "size": 184455875,
+          "sha256": "bc1f6589efa3d7bf49bf7f07f5b43de7f5d1480ef90350aee5a65295e571376f"
+        }
+      ],
+      "size": 696333307,
+      "inside": [
+        "cky_bmw_m340i_635racing"
+      ],
+      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
