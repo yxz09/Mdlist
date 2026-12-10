@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gts-t-type-m-2",
+      "name": "Nissan Skyline GTS-t Type M",
+      "kind": "car",
+      "author": "Visione Strada",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:21:54Z",
+      "line": "",
+      "description": "1991 Nissan Skyline GTS-t Type M (R32) EXTRA B: Fog Lights EXTRA C: Parking Light Clutch Bite Point Adjustment: SHIFT + NUMPAD DIVIDE/SHIFT + NUMPAD MULTIPLY ---Credits--- Model: Polyphony Digital, Josh R. AC adaptation: Karolis, Sam S., Josh R., Linus Skins: Sterben Sound…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gts-t-type-m-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gts-t-type-m-2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gts-t-type-m-2/asw-nissan-skyline-gts-t-type-m-2.7z",
+          "size": 56663123,
+          "sha256": "2328e69d8d2d3b200b9681dafb789d2cc2d0474757c061067aaaf51bc4f685f6"
+        }
+      ],
+      "size": 410451372,
+      "inside": [
+        "vs_nissan_skyline_gtstm_r32_seriesii"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gts-t-type-m-1",
       "name": "Nissan Skyline GTS-t Type M",
       "kind": "car",
