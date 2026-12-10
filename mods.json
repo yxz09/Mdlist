@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-temerario-no-hesi-spec",
+      "name": "Lamborghini Temerario | No Hesi Spec",
+      "kind": "car",
+      "author": "Hugo, TimTheSpy, No Hesi",
+      "version": "1.4.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:40:53Z",
+      "line": "",
+      "description": "v1.4.1 by ACTK (Decrypted and Unlocked) Update aero.ini Update engine.ini Introducing the No Hesi Spec Lamborghini Temarario, a fearless reimagining of Italian automotive prowess, meticulously 3D modeled by TimTheSpy and Karg_Z. Tuned by the expert Casual_Software using Moza…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-temerario-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-temerario-no-hesi-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-temerario-no-hesi-spec/asw-lamborghini-temerario-no-hesi-spec.zip",
+          "size": 77350154,
+          "sha256": "e457bec0bd42016c54a3929fc239511a642da85e48548df2d0f3a777928ae11c"
+        }
+      ],
+      "size": 157798483,
+      "inside": [
+        "nohesi_lamborghini_temerario_vlct"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-gt-r-r35-vlct-no-hesi-spec",
       "name": "Nissan GT-R R35 VLCT | No Hesi Spec",
       "kind": "car",
