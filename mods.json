@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-gt90-4",
+      "name": "Ford GT90",
+      "kind": "car",
+      "author": "iballobar13",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:41:27Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add AO skins Add LODs Add data to data.acd Add main_geometry.vao-patch The Ford GT90 was a one-off high-performance concept car developed by Ford and unveiled at the 1995 North American International Auto Show in Detroit. Conceived as a modern spiritual successor…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-gt90-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-gt90-4.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-gt90-4/asw-ford-gt90-4.zip",
+          "size": 103462112,
+          "sha256": "8e05f860e05e54ed217bb86ece7bf6e86c67d5017de4ef07185356ef297eaac0"
+        }
+      ],
+      "size": 125068754,
+      "inside": [
+        "ib13_ford_gt90"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-temerario-no-hesi-spec",
       "name": "Lamborghini Temerario | No Hesi Spec",
       "kind": "car",
@@ -34207,6 +34234,32 @@
         "ss_roure"
       ],
       "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "molla-2020",
+      "name": "Molla 2020",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T00:41:02Z",
+      "line": "Driftweekend.com first track, Remake",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/molla-2020/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-molla-2020.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/molla-2020/asw-molla-2020.rar",
+          "size": 193704001,
+          "sha256": "888548fa84b7753ba4d3be1cc77547d5666ab73c372a599e7a61ca6b846f6a48"
+        }
+      ],
+      "size": 333076791,
+      "inside": [
+        "molla_2020"
+      ],
+      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
