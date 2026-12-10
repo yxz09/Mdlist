@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rsq8",
+      "name": "Audi RSQ8",
+      "kind": "car",
+      "author": "Melkat",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:51:22Z",
+      "line": "",
+      "description": "----------------------------------------------------------------------------- Audi RSQ8 ---------------------------Which changes?-------------------------------- -EXTRA_A = Show Tyre Pressure On Dashboard -EXTRA_B = Show Navigator On Dashboard -EXTRA_C = Show Lap Time On…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rsq8/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rsq8.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rsq8/asw-audi-rsq8.rar",
+          "size": 107315224,
+          "sha256": "7343afab05d862390c3f4fa73ece507ca5f1d71237b982405f1bfacc8be92f53"
+        }
+      ],
+      "size": 130078707,
+      "inside": [
+        "melkat_rsq8"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tesla-model-s-plaid-1",
       "name": "Tesla Model S Plaid",
       "kind": "car",
