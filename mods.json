@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gr-gt",
+      "name": "Toyota GR GT",
+      "kind": "car",
+      "author": "Binary Motors",
+      "version": "1.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:26:48Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK Fix Windows Add LODs Add ksWindscreen Add CSP wipers Add main_geometry.vao-patch",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-gt/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr-gt.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-gt/asw-toyota-gr-gt.zip",
+          "size": 122361414,
+          "sha256": "2ec0723dd489dda258702e88870856d781b2659cb065701d1b4fcb8284190ecf"
+        }
+      ],
+      "size": 433615189,
+      "inside": [
+        "bm_gr_gt_prototype"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "emre2jz-honda-s2k",
       "name": "HONDA S2K EMRE2JZ",
       "kind": "car",
