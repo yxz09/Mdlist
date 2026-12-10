@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-urus-mansory-no-hesi-spec-1",
+      "name": "Lamborghini Urus Mansory | No Hesi Spec",
+      "kind": "car",
+      "author": "TGN Modding™, No Hesi, Hugo",
+      "version": "1.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:53:39Z",
+      "line": "",
+      "description": "v1.1.1 (Decrypted and Unlocked) Update aero.ini Lamborghini Urus Design, performance, driving dynamics and driving emotion – pure Lamborghini DNA Suitable for everyday driving in a range of environments 4.0 liter V8 twin-turbo engine with 650 hp and 850 Nm of torque for maximum…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-urus-mansory-no-hesi-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-urus-mansory-no-hesi-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-urus-mansory-no-hesi-spec-1/asw-lamborghini-urus-mansory-no-hesi-spec-1.zip",
+          "size": 99634891,
+          "sha256": "98cb6ddcb22b963c6f0d4aa632c52fad038091a443deb9e1397f6f3c81387829"
+        }
+      ],
+      "size": 214615502,
+      "inside": [
+        "nohesi_urus_mansory"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aston-martin-valkyrie-amr-dirungzi",
       "name": "Aston Martin Valkyrie AMR Dirungzi",
       "kind": "car",
@@ -9651,6 +9678,32 @@
       "size": 290803327,
       "inside": [
         "sayrx_honda_prelude_hev_2025"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "leyat-helica-1",
+      "name": "Leyat Helica",
+      "kind": "car",
+      "author": "Irgam, Glenn Cooke",
+      "version": "2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T21:09:05Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/leyat-helica-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-leyat-helica-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/leyat-helica-1/asw-leyat-helica-1.rar",
+          "size": 31430275,
+          "sha256": "ff4f7d1be48fab6bb12120edd33654de01eebedc38d209517aab17f2fe2c1e12"
+        }
+      ],
+      "size": 70059572,
+      "inside": [
+        "Leyat_Helica"
       ],
       "needs_csp": true,
       "permission": "Yes",
