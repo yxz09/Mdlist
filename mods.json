@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-919-street",
+      "name": "Porsche 919 Street",
+      "kind": "car",
+      "author": "AMR Modding",
+      "version": "v1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:19:54Z",
+      "line": "",
+      "description": "Born from the sheer dominance of the Porsche 919 Hybrid in the FIA World Endurance Championship, the 919 Street was conceived as the ultimate translation of LMP1 technology to the public road. Unveiled as part of the \"Porsche Unseen\" design series, this hypercar concept asks a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-919-street/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-919-street.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-919-street/asw-porsche-919-street.zip",
+          "size": 60687642,
+          "sha256": "9ab10a77ad9b579c145bab29bfb614b90fc0560f5e533302928096c65d64b003"
+        }
+      ],
+      "size": 203048599,
+      "inside": [
+        "porsche_919_street"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs6-c8-tuned-mlz",
       "name": "Audi RS6 C8 Tuned | MLZ",
       "kind": "car",
