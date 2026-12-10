@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-s3-hatch-rdh-manual-2018",
+      "name": "Audi S3 Hatch RDH Manual 2018",
+      "kind": "car",
+      "author": "BOOSTED UK",
+      "version": "5.41.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:58:20Z",
+      "line": "",
+      "description": "v5.41.2 by ACTK (Decrypted and Unlocked) Fix windows Update dds to BC3/DXT5 Update drivetrain.ini Update engine.ini (damage) Update CSP wipers Add COCKPIT_HR Add LODs BOOSTED UK || Manual AUDI S3 HATCH RDH 2018",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-s3-hatch-rdh-manual-2018/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-s3-hatch-rdh-manual-2018.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-s3-hatch-rdh-manual-2018/asw-audi-s3-hatch-rdh-manual-2018.zip",
+          "size": 91597946,
+          "sha256": "00a2dfc324f4cff6286f196e66e276baf4f5167f6b230fe816ab84f63efb1fcb"
+        }
+      ],
+      "size": 183793156,
+      "inside": [
+        "boosteduk_m_hatch_s3_2018"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-s3-hatch-rdh-2018",
       "name": "Audi S3 Hatch RDH 2018",
       "kind": "car",
@@ -26553,33 +26580,6 @@
       "size": 297844976,
       "inside": [
         "Ridge_Road_NZ"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "arenalviv-v02",
-      "name": "ArenaLviv (v0.2)",
-      "kind": "track",
-      "author": "Maksym Yerofeiev",
-      "version": "v0.2",
-      "added": "2026-12-08",
-      "published": "2026-12-08T19:19:52Z",
-      "line": "",
-      "description": "Підтримка розробника - 🔗Посилання на Банку https://send.monobank.ua/jar/2Rur3bo3ii 💳Номер картки Банки 4874 1000 3424 4296",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/arenalviv-v02/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-arenalviv-v02.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/arenalviv-v02/asw-arenalviv-v02.zip",
-          "size": 757215393,
-          "sha256": "3bd31acfd2fcac53e7fd6e17b770bd798ddfbbc7560013aa78f4f16c39e7e5b4"
-        }
-      ],
-      "size": 1388602806,
-      "inside": [
-        "ArenaLviv"
       ],
       "needs_csp": true,
       "permission": "Yes",
