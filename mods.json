@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "seat-ibiza-cupra-pd",
+      "name": "Seat Ibiza Cupra PD",
+      "kind": "car",
+      "author": "Redlex",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:43:59Z",
+      "line": "By Redlex",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/seat-ibiza-cupra-pd/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-seat-ibiza-cupra-pd.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/seat-ibiza-cupra-pd/asw-seat-ibiza-cupra-pd.rar",
+          "size": 45888737,
+          "sha256": "8223d9f61d90535a3253bbd93cd1fce59190e370bc5cce021f7b846614e7e1ab"
+        }
+      ],
+      "size": 188374457,
+      "inside": [
+        "seat_ibiza_6l_s3_PD"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gr86-pandem-daigo-saito",
       "name": "Toyota GR86 Pandem Daigo Saito",
       "kind": "car",
