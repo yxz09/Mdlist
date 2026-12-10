@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-corolla-levin-ae86-1983-2",
+      "name": "Toyota Corolla Levin AE86 1983",
+      "kind": "car",
+      "author": "101 Creative",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:45:20Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Fix wipers trace Fix colliders.ini Fix collider.kn5 Add new LODs (all lights work) In May 1983, Toyota's mainstream car, the Corolla/Sprinter, underwent a full model change and became an FF vehicle. However, as a special exception, the sport model continued to be…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-corolla-levin-ae86-1983-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-corolla-levin-ae86-1983-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-corolla-levin-ae86-1983-2/asw-toyota-corolla-levin-ae86-1983-2.zip",
+          "size": 71527899,
+          "sha256": "88040527c5d2eacfdfddc79bfbc46e28c5248165cba25266b7971b2dfca30d39"
+        }
+      ],
+      "size": 144748948,
+      "inside": [
+        "83_corolla_toyota"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-mk5-adro-no-hesi-realistic-x-adro",
       "name": "Toyota Supra MK5 ADRO | No Hesi Realistic x ADRO",
       "kind": "car",
