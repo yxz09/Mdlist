@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "suzuki-swift-sport-2007-nurburgring-spec",
+      "name": "Suzuki Swift Sport 2007 Nurburgring Spec",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:46:22Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/suzuki-swift-sport-2007-nurburgring-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-suzuki-swift-sport-2007-nurburgring-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/suzuki-swift-sport-2007-nurburgring-spec/asw-suzuki-swift-sport-2007-nurburgring-spec.7z",
+          "size": 98656545,
+          "sha256": "dd52081a6eb9da8364db03cc6d5cee256e24ceebae8154f2cfd2c145dd400a7f"
+        }
+      ],
+      "size": 198600019,
+      "inside": [
+        "suzuki_swift_nurburg"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-varis-bodykit",
       "name": "BMW M4 Varis Bodykit",
       "kind": "car",
