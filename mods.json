@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-mercedes-w17-2026",
+      "name": "Mercedes W17 2026",
+      "kind": "car",
+      "author": "SPMod",
+      "version": "1.4.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:58:12Z",
+      "line": "",
+      "description": "v1.4.2 by ACTK (Decrypted) Update COCKPIT_HR Update dds to BC3/DXT5 Add LODs Add main_geometry.vao-patch ---------------------------------------------- The Mercedes-AMG F1 W17, commonly known as the Mercedes W17, is a Formula One racing car designed and built by the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-mercedes-w17-2026/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-mercedes-w17-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-mercedes-w17-2026/asw-f1-mercedes-w17-2026.zip",
+          "size": 81097999,
+          "sha256": "b56650ce7175d84bd3c219ddcce8b5821c5c993148feda947b71adcb0a631987"
+        }
+      ],
+      "size": 1117268934,
+      "inside": [
+        "f1_2026_w17"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-aston-martin-amr26-2026",
       "name": "Aston Martin AMR26 2026",
       "kind": "car",
