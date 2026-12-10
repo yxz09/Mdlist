@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-senna-elite",
+      "name": "McLaren Senna Elite",
+      "kind": "car",
+      "author": "Elite",
+      "version": "1.8",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:05:39Z",
+      "line": "",
+      "description": "The ambition for the McLaren Senna is for it to be the best road-legal track car. The 4 lt twin-turbocharged V8 engine comes directly from the 720S and produces 800PS (789bhp) with maximum torque of 800Nm (590 lb ft). The rear double diffuser creates a low-pressure zone that…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-senna-elite/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-senna-elite.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-senna-elite/asw-mclaren-senna-elite.7z",
+          "size": 56777934,
+          "sha256": "dd5bbb1effd6efc67e5d6657073f00d4903c1ef69bcf3913583a86f5a5fe0c0e"
+        }
+      ],
+      "size": 106147143,
+      "inside": [
+        "mclaren_senna_elite"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gtr-r33-s3-n1-track-nords-spec",
       "name": "Nissan Skyline GTR R33 (S3 N1) Track nords spec",
       "kind": "car",
@@ -27409,32 +27436,6 @@
       "classified": 2
     },
     {
-      "id": "nord-norsk-trafikksenter",
-      "name": "Nord-Norsk Trafikksenter",
-      "kind": "track",
-      "author": "AizixS",
-      "version": "1.4",
-      "added": "2026-12-08",
-      "published": "2026-12-08T18:30:30Z",
-      "line": "v1.4 06/11/26",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/nord-norsk-trafikksenter/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-nord-norsk_trafikksenter.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/nord-norsk-trafikksenter/asw-nord-norsk_trafikksenter.rar",
-          "size": 238283173,
-          "sha256": "30fee4584108dc46dd37ba6f4b010b909b721b213bfaa2279b7960de45eafaf0"
-        }
-      ],
-      "size": 423956258,
-      "inside": [
-        "Nord-Norsk_Trafikksenter"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "eko-sim-racing-phoenix-f1-street-circuit",
       "name": "EKO Sim-Racing: Phoenix F1 Street Circuit",
       "kind": "track",
@@ -34837,6 +34838,33 @@
       "size": 261360602,
       "inside": [
         "porsche_919_2017_street_demon"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "audi-r8-gt-no-hesi-realistic",
+      "name": "Audi R8 GT | No Hesi Realistic",
+      "kind": "car",
+      "author": "No Hesi, TimTheSpy, Hugo",
+      "version": "2.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:43:23Z",
+      "line": "",
+      "description": "v2.0.1 by ACTK (Decrypted and Unlocked) EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. Audi saved one of the best R8s for last. The R8 V10 GT sends 620 PS from its naturally aspirated 5.2-liter V10 exclusively to the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-gt-no-hesi-realistic/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-r8-gt-no-hesi-realistic.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-r8-gt-no-hesi-realistic/asw-audi-r8-gt-no-hesi-realistic.zip",
+          "size": 74916980,
+          "sha256": "bcd904a0cda108647f1cb73f4b9e4178b477c4d6b13456627dce40f48e95834f"
+        }
+      ],
+      "size": 229222401,
+      "inside": [
+        "nohesi_realistic_audi_r8_gt"
       ],
       "needs_csp": true,
       "permission": "Yes",
