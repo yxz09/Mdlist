@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-mr2-g-limited-1",
+      "name": "Toyota MR2 G-Limited",
+      "kind": "car",
+      "author": "Visione Strada",
+      "version": "1.0-20250318",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:29:50Z",
+      "line": "",
+      "description": "1998 Toyota MR2 G-Limited (SW20) EXTRA B: Foglights EXTRA C: Parking Lights EXTRA D: Headlight Emissive Toggle EXTRA E: PWR/MANU Button LEFT SHIFT + O: Toggle Overdrive ---Credits--- Model: Polyphony Digital & Josh R AC adaptation: Sam S., Josh R., RKGaming Skins: Sterben…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-mr2-g-limited-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-mr2-g-limited-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-mr2-g-limited-1/asw-toyota-mr2-g-limited-1.7z",
+          "size": 82164796,
+          "sha256": "424198eb341ce9f7efae98ca4d1854d4e93a5045c6673ca76ccfbc10f6d3f244"
+        }
+      ],
+      "size": 344384176,
+      "inside": [
+        "vs_toyota_sw20_gltda_98"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "moov-toyota-landcruiser-gx",
       "name": "Toyota LandCruiser Gx Moov",
       "kind": "car",
