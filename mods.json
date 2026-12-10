@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-urus-mansory-mlgz-x-prvvy",
+      "name": "Lamborghini Urus Mansory | MLGZ x Prvvy",
+      "kind": "car",
+      "author": "Prvvy, MoulagaZzZ",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:15:09Z",
+      "line": "",
+      "description": "A super sports car soul and the functionality typical for an SUV: this is Lamborghini Urus, the worlds first Super Sport Utility Vehicle. Identifiable as an authentic Lamborghini with its unmistakable DNA, Urus is at the same time a groundbreaking car: the extreme proportions…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-urus-mansory-mlgz-x-prvvy/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-urus-mansory-mlgz-x-prvvy.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-urus-mansory-mlgz-x-prvvy/asw-lamborghini-urus-mansory-mlgz-x-prvvy.7z",
+          "size": 132757508,
+          "sha256": "20e0cc5f9f3994908ec80c90c545e9efe78863e98e5bc95717a4a175532911e3"
+        }
+      ],
+      "size": 157057174,
+      "inside": [
+        "mlgz_x_prvvy_urus_mansory"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-amg-gt-r-tgn-x-prvvy-1",
       "name": "Mercedes-Benz AMG GT-R  | TGN x Prvvy",
       "kind": "car",
