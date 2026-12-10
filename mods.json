@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-viper-gts-tuned-redd-spec",
+      "name": "Dodge Viper GTS - Tuned | Redd Spec",
+      "kind": "car",
+      "author": "Redd",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:42:43Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add new LODs Dodge Viper GTS - Tuned Features: - Realistic Handling | Braking | Tune - Adjustable Suspension - Adjustable Alignment - Android Auto Tuning - Tune (640 - 710HP | 813 - 865Nm) Customization: - ACR Parts - Carbon Spoiler and…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-gts-tuned-redd-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-viper-gts-tuned-redd-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-gts-tuned-redd-spec/asw-dodge-viper-gts-tuned-redd-spec.zip",
+          "size": 59431638,
+          "sha256": "7a7f15b9621f96425b485658600497916e2042b9eb6fe644614710e58948eb69"
+        }
+      ],
+      "size": 128045470,
+      "inside": [
+        "dodge_viper_gts_2014_tuned_redd_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-challenger-concept-widebody",
       "name": "Dodge Challenger Concept Widebody",
       "kind": "car",
@@ -26207,32 +26234,6 @@
       "size": 32578400,
       "inside": [
         "orr_outback"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "1-hexa-led-garage",
-      "name": "Hexa LED Garage",
-      "kind": "track",
-      "author": "Jake Grafton, Silvercross",
-      "version": "0.3.4",
-      "added": "2026-12-09",
-      "published": "2026-12-09T01:22:04Z",
-      "line": "Assetto Corsa track — no where, Unknown | N/A | 40 pitboxes",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/1-hexa-led-garage/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-1-hexa-led-garage.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/1-hexa-led-garage/asw-1-hexa-led-garage.rar",
-          "size": 12291641,
-          "sha256": "12208e78164d74c1e48f68dfaddb181666fd45eeba612ef90e2adac0425a095c"
-        }
-      ],
-      "size": 21854370,
-      "inside": [
-        "showrooms_1"
       ],
       "needs_csp": true,
       "permission": "Yes",
