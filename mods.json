@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cto-armada-rock",
+      "name": "Armada Rock",
+      "kind": "car",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:47:20Z",
+      "line": "",
+      "description": "Trabajo de Coche realizado por Rallyworld Este modelo esta?bajo la proteccion de los derechos de autor y propiedad intelectual,Real Decreto Legislativo 1/1996, de 12 de abril y es propiedad de Rallyworld, Rallyworld se reserva el derecho de perseguir judicialmente cualquier…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cto-armada-rock/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cto-armada-rock.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cto-armada-rock/asw-cto-armada-rock.rar",
+          "size": 48548609,
+          "sha256": "ca24a82f2551214f3be2a408430fb9f1ce5669873d4db3a549ca5d4dacb8d98d"
+        }
+      ],
+      "size": 110424395,
+      "inside": [
+        "rw_baja_armada_rock"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cto-ickler-jimco-2000",
       "name": "Ickler Jimco 2000",
       "kind": "car",
