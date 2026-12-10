@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-essenza-scv12-ark",
+      "name": "Lamborghini Essenza scv12 Ark",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:11:56Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-essenza-scv12-ark/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-essenza-scv12-ark.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-essenza-scv12-ark/asw-lamborghini-essenza-scv12-ark.7z",
+          "size": 159823718,
+          "sha256": "79958299b4b6410bdc1c5074a1b8c6a1b422b9e0a861f9d8fabfcdbd19feb3e2"
+        }
+      ],
+      "size": 397496168,
+      "inside": [
+        "lambo_essenza_scv12_ark"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-gt63s-amg-peir",
       "name": "Mercedes-Benz GT63S AMG Peir",
       "kind": "car",
@@ -25867,6 +25893,32 @@
       "size": 143121367,
       "inside": [
         "atlantic_motorsport_park"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "pacific-motorsports-parc-f1-layout",
+      "name": "Pacific Motorsports Parc - F1 layout",
+      "kind": "track",
+      "author": "AllAlongTheRacetrack",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:37:15Z",
+      "line": "Formula 1 ENGIE New Caledonian Grand Prix",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pacific-motorsports-parc-f1-layout/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-pacific-motorsports-parc-f1-layout.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pacific-motorsports-parc-f1-layout/asw-pacific-motorsports-parc-f1-layout.7z",
+          "size": 329210099,
+          "sha256": "af8b7af6712c33236c6f4480cdb5144b21a0bb8bfe67d54bc36bf60c541efb9c"
+        }
+      ],
+      "size": 783756816,
+      "inside": [
+        "dumbea"
       ],
       "needs_csp": true,
       "permission": "Yes",
