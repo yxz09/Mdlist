@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-2001-williams-fw23",
+      "name": "Williams FW23 F1 2001",
+      "kind": "car",
+      "author": "TheRaceProject",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:19:05Z",
+      "line": "",
+      "description": "The Williams FW23 was Williams F1's challenger for the 2001 Formula One World Championship. Designed by Patrick Head, Gavin Fisher and Antonia Terzi, it was powered by the formidable BMW P80 V10 engine, widely regarded as the most powerful engine on the grid. The combination of…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2001-williams-fw23/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2001-williams-fw23.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2001-williams-fw23/asw-f1-2001-williams-fw23.rar",
+          "size": 407810819,
+          "sha256": "2520adef8d208ba93255764f7e00ab89610a1d252956bd1d429bc2f3ee5a6b8a"
+        }
+      ],
+      "size": 2282919299,
+      "inside": [
+        "f1_2001_williams_fw23"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-e34-1",
       "name": "BMW 5-Series E34",
       "kind": "car",
