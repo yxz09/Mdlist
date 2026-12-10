@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-cs-2025",
+      "name": "BMW M4 CS (2025)",
+      "kind": "car",
+      "author": "Free_workshop, Xzlu1s",
+      "version": "0.9 LCI",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:36:43Z",
+      "line": "",
+      "description": "----BMW M4 CS G82 ---- The BMW M4 CS (G82) is a high-performance, track-focused version of the M4, blending daily usability with motorsport DNA. It features a 3.0L twin-turbo inline-6 engine with 543 hp, all-wheel drive, and a lightweight design with carbon fiber elements…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-cs-2025/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-cs-2025.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-cs-2025/asw-bmw-m4-cs-2025.zip",
+          "size": 380048030,
+          "sha256": "d512c12b6b0f406ff9d91904fb072a7d538e4bdfb971250bb5083cd4bb547c2a"
+        }
+      ],
+      "size": 1866190922,
+      "inside": [
+        "bmw_m4cs_2025"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f10-bumper",
       "name": "BMW M5 F10 Bumper",
       "kind": "car",
