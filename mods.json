@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-golf-gti-2014",
+      "name": "Volkswagen Golf GTI 2014",
+      "kind": "car",
+      "author": "101 Creative",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:25:50Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Fix colliders.ini Fix collider.kn5 Add new LODs (all lights work) This is the seventh-generation Golf GTI. The first GTI established the high-performance three-box hatchback theme... That is still very popular around the world. Since then, the GTI has undergone…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-gti-2014/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-golf-gti-2014.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-gti-2014/asw-volkswagen-golf-gti-2014.zip",
+          "size": 74805506,
+          "sha256": "e8d830e1761c9c13f0094e21f5b2f15a86ae710edfdb96e05aba50df3c9391f5"
+        }
+      ],
+      "size": 121843594,
+      "inside": [
+        "golf_vw_gti_2014"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-laurel-c33-6",
       "name": "Nissan Laurel (C33)",
       "kind": "car",
