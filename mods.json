@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-gt63-no-hesi-spec-1",
+      "name": "Mercedes-Benz GT63 | No Hesi Spec",
+      "kind": "car",
+      "author": "TimTheSpy, Hugo, No Hesi",
+      "version": "1.4.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:48:48Z",
+      "line": "",
+      "description": "v1.4.1 by ACTK (Decrypted and Unlocked) Update aero.ini Introducing the No Hesi Spec 2024 GT63 AMG, a virtual masterpiece meticulously 3D modeled by TimTheSpy. This high-performance marvel has been fine-tuned by Casual_Software using precision Moza Racing hardware, with its…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63-no-hesi-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-gt63-no-hesi-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63-no-hesi-spec-1/asw-mercedes-benz-gt63-no-hesi-spec-1.zip",
+          "size": 123187276,
+          "sha256": "94f9dd211d557fa7e6d9a89b8850d56be742c34e27859cae56fe21a31c98101f"
+        }
+      ],
+      "size": 202491344,
+      "inside": [
+        "nohesi_mercedes_gt63"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chrysler-300-hellcat-p-spec",
       "name": "Chrysler 300 Hellcat | P Spec",
       "kind": "car",
