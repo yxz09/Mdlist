@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "holden-commodore-vt-supercars",
+      "name": "Holden Commodore VT Supercars",
+      "kind": "car",
+      "author": "AK RACING",
+      "version": "v1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:02:00Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add LODs VT COMMODORE AK RACING TEAM BASE MODEL --- 3dmodels.org MODELLING INT/EXT - Pearce PHYSICS --- Nick Mellow DATA SPECS --- Mellow, Hughes, Snooks SOUND MOD --- Matthias Falzon SKIN PACK --- Hoodlum and Slyfox FLAMES --- Nathan Hughes…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/holden-commodore-vt-supercars/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-holden-commodore-vt-supercars.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/holden-commodore-vt-supercars/asw-holden-commodore-vt-supercars.zip",
+          "size": 56086228,
+          "sha256": "24f4061fc1a6784de8c19e36870bcd2907d7d4ee3fda94a39b8719dd5ba8ba66"
+        }
+      ],
+      "size": 131741536,
+      "inside": [
+        "supercars_classics_vt_ak"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-huracan-tecnica-alternates",
       "name": "Lamborghini Huracan Tecnica Alternates",
       "kind": "car",
@@ -478,6 +505,32 @@
       "size": 1209378588,
       "inside": [
         "aguila_tcmouras_torino"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "abarth-124-rgt-2018",
+      "name": "Abarth 124 RGT 2018",
+      "kind": "car",
+      "author": "Kronos Simracing",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:50:44Z",
+      "line": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/abarth-124-rgt-2018/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-abarth-124-rgt-2018.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/abarth-124-rgt-2018/asw-abarth-124-rgt-2018.zip",
+          "size": 75574478,
+          "sha256": "416f052b1d5509a8698fde093a7dc4bf1e31a305237e498ec23216051bc36ced"
+        }
+      ],
+      "size": 137816988,
+      "inside": [
+        "rfc_abarth_124_rgt_final"
       ],
       "needs_csp": true,
       "permission": "Yes",
@@ -21865,32 +21918,6 @@
       "size": 286099053,
       "inside": [
         "lm_raccoon_police_sts"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "fb-hdri-5",
-      "name": "FB HDRI 5",
-      "kind": "track",
-      "author": "FB Studio",
-      "version": "1.0",
-      "added": "2026-12-09",
-      "published": "2026-12-09T01:55:35Z",
-      "line": "HDRI Berlin Photoscape",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-5/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-fb-hdri-5.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-5/asw-fb-hdri-5.7z",
-          "size": 10627763,
-          "sha256": "e53ecd7a974b1a39ad94910121aedf7ec07f7bbfb4e80c1ab2edadef6c118299"
-        }
-      ],
-      "size": 45294814,
-      "inside": [
-        "fb_hdri5"
       ],
       "needs_csp": true,
       "permission": "Yes",
