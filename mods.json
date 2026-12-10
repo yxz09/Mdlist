@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "iame-justicialista-sport-1",
+      "name": "IAME Justicialista Sport",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1.6",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:19:02Z",
+      "line": "",
+      "description": "El Justicialista Sport, producido por la estatal IAME (Industrias Aeronáuticas y Mecánicas del Estado) —más tarde conocida como Institec—, fue un ícono que marcó un audaz intento de la Argentina de la década de 1950 por desarrollar su propia industria automotriz con ambiciones…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/iame-justicialista-sport-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-iame-justicialista-sport-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/iame-justicialista-sport-1/asw-iame-justicialista-sport-1.rar",
+          "size": 102765433,
+          "sha256": "77a7127a48ca8e40939e624ea985a133d607adedee36726f4a2ea1ac3ef8cbed"
+        }
+      ],
+      "size": 266899411,
+      "inside": [
+        "IAME_Justicialista_Sport"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rambler-cross-country-tch",
       "name": "Rambler Cross Country (TCH)",
       "kind": "car",
