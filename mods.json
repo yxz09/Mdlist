@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cml-gaming-honda-civic-fb-7",
+      "name": "HONDA CİVİC FB 7 CML GAMİNG",
+      "kind": "car",
+      "author": "CML GAMİNG",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:52:28Z",
+      "line": "",
+      "description": "HONDA CİVİC FB7 //////////////////////////////////////// CML GAMİNG (Cemal Batıbay) ---------------------------------------------- İÇ VE DIŞ AOLARI MEVCUTTUR. +++ ---------------------------------------------- EKSTRALAR : EKSTRA A : Ön Ve Arka Parklar Açılır. EKSTRA B : Ön…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cml-gaming-honda-civic-fb-7/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cml-gaming-honda-civic-fb-7.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cml-gaming-honda-civic-fb-7/asw-cml-gaming-honda-civic-fb-7.rar",
+          "size": 151348150,
+          "sha256": "98ad08ac8f2abe025579af40f2a9f1836aae4f85d0ef0a0aee8721752cee65f0"
+        }
+      ],
+      "size": 347608180,
+      "inside": [
+        "cml_gaming_honda_civic_fb7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-crx-i-vt",
       "name": "Honda CRX i-VT",
       "kind": "car",
