@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "uk-cut-up-vauxhall-corsa-vxr-2015-tuned",
+      "name": "Vauxhall Corsa VXR 2015 Tuned - UK Cut Up",
+      "kind": "car",
+      "author": "UK Cut Up",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:17:04Z",
+      "line": "",
+      "description": "Vauxhall Corsa VXR Vauxhall took the wraps off the new Corsa VXR, its ultra-powerful small hot-hatch, at the 2015 Geneva Motor Show last month. Benefiting from the significant revisions in technology, interior/exterior design and chassis showcased in the recently launched New…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/uk-cut-up-vauxhall-corsa-vxr-2015-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-uk-cut-up-vauxhall-corsa-vxr-2015-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/uk-cut-up-vauxhall-corsa-vxr-2015-tuned/asw-uk-cut-up-vauxhall-corsa-vxr-2015-tuned.zip",
+          "size": 107164717,
+          "sha256": "a4c1153ca3d6237259a9e31de4fb7cc5fff680e23090c88f78cf26c40e60a585"
+        }
+      ],
+      "size": 154061551,
+      "inside": [
+        "ukcu_vauxhall_corsa_vxr_2015_tuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-urus-mansory-mlgz-x-prvvy",
       "name": "Lamborghini Urus Mansory | MLGZ x Prvvy",
       "kind": "car",
