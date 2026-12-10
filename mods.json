@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-gt-r-r35-nismo-tuned-1000hp",
+      "name": "Nissan GT-R R35 Nismo Tuned 1000HP",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:48:22Z",
+      "line": "-------------------- BASED MODS BY: Redd",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-r35-nismo-tuned-1000hp/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-gt-r-r35-nismo-tuned-1000hp.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-r35-nismo-tuned-1000hp/asw-nissan-gt-r-r35-nismo-tuned-1000hp.rar",
+          "size": 70478695,
+          "sha256": "62cbed949c6816896d68361015eddd55549c02112990e1a46e7b4665debb3dfd"
+        }
+      ],
+      "size": 275667287,
+      "inside": [
+        "gtr_r35_nismo_tuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-a90-manual-p-spec",
       "name": "Toyota Supra A90 Manual | P Spec",
       "kind": "car",
