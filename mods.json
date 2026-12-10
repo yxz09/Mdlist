@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "wow-nissan-240sx-auto-collect-storm",
+      "name": "Nissan 240sx Auto-Collect Storm WOW",
+      "kind": "car",
+      "author": "W.O.W",
+      "version": "1.5",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:32:33Z",
+      "line": "Nissan 240sx Fastback, Wonder Glare Kit, Sr20det",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/wow-nissan-240sx-auto-collect-storm/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-wow-nissan-240sx-auto-collect-storm.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/wow-nissan-240sx-auto-collect-storm/asw-wow-nissan-240sx-auto-collect-storm.rar",
+          "size": 149558821,
+          "sha256": "0ea450aff4aa6802edd2eecb31d8ceb697b186b81efd7841f3c27727a8137b9a"
+        }
+      ],
+      "size": 443058006,
+      "inside": [
+        "wow_nissan_240sx_storm"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-celica-gt-four-1",
       "name": "Toyota Celica GT-Four",
       "kind": "car",
