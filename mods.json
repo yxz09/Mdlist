@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-type-r-fk8-ivospec",
+      "name": "Honda Civic Type-R (FK8) IvoSpec",
+      "kind": "car",
+      "author": "Ivo",
+      "version": "1.02",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:09:23Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-fk8-ivospec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-type-r-fk8-ivospec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-fk8-ivospec/asw-honda-civic-type-r-fk8-ivospec.7z",
+          "size": 36602012,
+          "sha256": "403a2eeda6fcb6191b27cef12b4c1cc37732d138635d5d7e54eac68582788541"
+        }
+      ],
+      "size": 153471071,
+      "inside": [
+        "honda_civic_fk8_ivospec"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-s15-silvia-greddy-time-attack",
       "name": "Nissan S15 Silvia Greddy Time Attack",
       "kind": "car",
@@ -562,6 +588,33 @@
         "corvette_z06_track_build"
       ],
       "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "bmw-m1-gr5-march-diablo",
+      "name": "BMW M1 Gr.5 March diablo",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:55:10Z",
+      "line": "",
+      "description": "The BMW M1 was originally conceived to be a challenger to the supremacy of Porsche in 1970s international sports car racing. However delays with the manufacture and homologation of the car, meant that it was too late on the racing scene to make much of a mark in the history…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m1-gr5-march-diablo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m1-gr5-march-diablo.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m1-gr5-march-diablo/asw-bmw-m1-gr5-march-diablo.7z",
+          "size": 42349979,
+          "sha256": "d8e2c37a63291831fe46eb4ee2266bbdbe512b7802da96d15d89de4cff50f94b"
+        }
+      ],
+      "size": 126141716,
+      "inside": [
+        "rtm_march_bmw_m1_gr5_diablo"
+      ],
+      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
@@ -19541,33 +19594,6 @@
       "size": 207579925,
       "inside": [
         "2021_Mazda_RTP24P"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "pagani-zonda-f-roadster",
-      "name": "Pagani Zonda F Roadster",
-      "kind": "car",
-      "author": "G-FORCE488, OS",
-      "version": "1.5.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T07:52:15Z",
-      "line": "",
-      "description": "v1.5.1 by ACTK Add COCKPIT_HR Add new LODs Credit: Roadster model from: Lajiao, GTA mod 3D Convert and Animation: OS Ext Config and Car Paint: G-FORCE488, OS Car Physics: Kunos, G-FORCE488, OS Sound: GabelS300 Driver Animation: Darth Angelo Special Thanks to: Ryu, LRAC-taKum1…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-roadster/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-pagani-zonda-f-roadster.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-f-roadster/asw-pagani-zonda-f-roadster.zip",
-          "size": 107590492,
-          "sha256": "cabacbd64a850a11cfdf8bdb93a6568de5e09f2c9ed7d269837f61d0a39da0b1"
-        }
-      ],
-      "size": 309156226,
-      "inside": [
-        "os_pagani_zonda_f_roadster"
       ],
       "needs_csp": true,
       "permission": "Yes",
