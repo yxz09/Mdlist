@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "rbms-nissan-sileighty-rps13-s1",
+      "name": "Nissan Sileighty [RPS13] S1 RBMS",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "v4.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:03:00Z",
+      "line": "WINGS OF FIRE!",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rbms-nissan-sileighty-rps13-s1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rbms-nissan-sileighty-rps13-s1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rbms-nissan-sileighty-rps13-s1/asw-rbms-nissan-sileighty-rps13-s1.7z",
+          "size": 41591873,
+          "sha256": "96636677bcb62d0bf905865b72235d5206d537f37e1118deaae08c64cbdcbdac"
+        }
+      ],
+      "size": 145760109,
+      "inside": [
+        "rbms_nissan_sil80_s1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-mustang-sn95-revinrynaou",
       "name": "Ford Mustang [SN95] Revinrynaou",
       "kind": "car",
