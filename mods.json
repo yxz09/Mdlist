@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-corolla-cross-stock-car-concept",
+      "name": "Toyota Corolla Cross Stock Car Concept",
+      "kind": "car",
+      "author": "DAM",
+      "version": "0.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:56:02Z",
+      "line": "",
+      "description": "v0.1.1 by ACTK Fix mirrors Add AO skins Add LODs Add CSP wipers Add main_geometry.vao-patch O Toyota Corolla Cross (em japonês: トヨタ・カローラクロス, transl. Toyota Karōra Kurosu) é um SUV crossover do segmento C produzido pela montadora japonesa Toyota desde 2020. Adotando o nome do…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-corolla-cross-stock-car-concept/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-corolla-cross-stock-car-concept.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-corolla-cross-stock-car-concept/asw-toyota-corolla-cross-stock-car-concept.zip",
+          "size": 84200711,
+          "sha256": "a3a1ed85c999e5b65518f4d5ca2c20e12ff0ff2c332fe6ff783c647d9adce4d8"
+        }
+      ],
+      "size": 204476450,
+      "inside": [
+        "sc_toyota_corolla_cross"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-corvette-z06-2006-track-build",
       "name": "Chevrolet Corvette Z06 2006 TRACK build",
       "kind": "car",
@@ -3198,33 +3225,6 @@
       "size": 109482863,
       "inside": [
         "tunermnrcars_acme_ford_escort_drift"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "shelby-mustang-gt350r-1000r-hhrc-tuned-1",
-      "name": "Shelby Mustang GT350r 1000R HHRC Tuned",
-      "kind": "car",
-      "author": "Hell.Hound.Racing.Clan_HHRC",
-      "version": "V1.0.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T23:33:38Z",
-      "line": "",
-      "description": "v1.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Update COCKPIT_HR Add LODs Whippled 2015 Shelby 350R 1000R Base Model Credits: ?(didnt have any author when downloaded) NSTAGRAM: https://www.instagram.com/hell.hound.racing.clan_hhrc?igsh=dzczbzV6d3ZhMm05&utm_source=qr DISCORD…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/shelby-mustang-gt350r-1000r-hhrc-tuned-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-shelby-mustang-gt350r-1000r-hhrc-tuned-1.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/shelby-mustang-gt350r-1000r-hhrc-tuned-1/asw-shelby-mustang-gt350r-1000r-hhrc-tuned-1.zip",
-          "size": 207503497,
-          "sha256": "450e48b2c3e051e4d9969766e2cc292be4746945bc3d744db1f4328ac64b9d93"
-        }
-      ],
-      "size": 291853656,
-      "inside": [
-        "hhrc_shelby_gt350r_track"
       ],
       "needs_csp": true,
       "permission": "Yes",
@@ -27028,6 +27028,33 @@
       "size": 633679122,
       "inside": [
         "kartodromo_aldeia_da_serra_vm"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "technoring-circuit-v25",
+      "name": "Technoring circuit v2.5",
+      "kind": "track",
+      "author": "See NOTICES.txt",
+      "version": "2.5",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:33:41Z",
+      "line": "",
+      "description": "Technoring circuit v2.5. Circuit for Assetto Corsa. Replay camera sets: F3. Local and personal use; see NOTICES.txt.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/technoring-circuit-v25/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-technoring-circuit-v25.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/technoring-circuit-v25/asw-technoring-circuit-v25.zip",
+          "size": 795357224,
+          "sha256": "7ed8a048669aa12f98a99f98181c6f467ef26894c2e525aa36c55b4cc34aa546"
+        }
+      ],
+      "size": 1601925371,
+      "inside": [
+        "technoring_v2_5"
       ],
       "needs_csp": true,
       "permission": "Yes",
