@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-carrera-rsr-turbo-21",
+      "name": "Porsche 911 Carrera RSR Turbo 2.1",
+      "kind": "car",
+      "author": "F302",
+      "version": "v.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:13:06Z",
+      "line": "",
+      "description": "Der Porsche 911 Carrera RSR ist ein Rennwagen, der von 1973 und 1974 auf Basis des Porsche 911 Carrera RS produziert wurde. Der nach dem FIA-Reglement der Gruppe 4 und später als Turbo 2.1 der Gruppe 5 konstruierte Wagen wurde vom Porsche-Werksteam 1973 bis 1974 in der…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-carrera-rsr-turbo-21/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-carrera-rsr-turbo-21.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-carrera-rsr-turbo-21/asw-porsche-911-carrera-rsr-turbo-21.zip",
+          "size": 67713877,
+          "sha256": "7d7202bb0f70956ed9ddaa61e70dab76008d43c99becbe6a69b2298029201c3e"
+        }
+      ],
+      "size": 147214266,
+      "inside": [
+        "f302_porsche_rsr_turbo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "peugeot-205-gti-tt-1",
       "name": "Peugeot 205 GTI TT",
       "kind": "car",
@@ -7366,33 +7393,6 @@
       "size": 372837814,
       "inside": [
         "hhrc_nissan_r34_nur"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "bmw-f80-m3-competition-lci-4n-motorsports-hhrc-tuned-1",
-      "name": "BMW F80 M3 Competition LCI 4N Motorsports HHRC Tuned",
-      "kind": "car",
-      "author": "Hell.Hound.Racing.Clan_HHRC",
-      "version": "V1.0.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T23:11:38Z",
-      "line": "",
-      "description": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs Add data to data.acd Base Model Original Credits: LCI | TGA x Navva INSTAGRAM: https://www.instagram.com/hell.hound.racing.clan_hhrc?igsh=dzczbzV6d3ZhMm05&utm_source=qr DISCORD: https://discord.gg/bte2HCzg…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-f80-m3-competition-lci-4n-motorsports-hhrc-tuned-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-bmw-f80-m3-competition-lci-4n-motorsports-hhrc-tuned-1.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-f80-m3-competition-lci-4n-motorsports-hhrc-tuned-1/asw-bmw-f80-m3-competition-lci-4n-motorsports-hhrc-tuned-1.zip",
-          "size": 421583962,
-          "sha256": "1551739a32777c930da1da91729de03404e636094d2485cf3f9f412cda6ece48"
-        }
-      ],
-      "size": 631102374,
-      "inside": [
-        "hhrc_f80_m3"
       ],
       "needs_csp": true,
       "permission": "Yes",
