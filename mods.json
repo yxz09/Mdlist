@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-charger-hellcat-manual-p-spec",
+      "name": "Dodge Charger Hellcat Manual | P Spec",
+      "kind": "car",
+      "author": "Prvvy",
+      "version": ".9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:22:36Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-charger-hellcat-manual-p-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-charger-hellcat-manual-p-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-charger-hellcat-manual-p-spec/asw-dodge-charger-hellcat-manual-p-spec.7z",
+          "size": 131517302,
+          "sha256": "81da65d3887e184d4bd5b26e670580a162f132c05a263e95161ce7f54c61e8b0"
+        }
+      ],
+      "size": 213510803,
+      "inside": [
+        "prvvy_550_hellcat"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-x5m-f85-mafia-p",
       "name": "BMW X5M F85 | Mafia P",
       "kind": "car",
