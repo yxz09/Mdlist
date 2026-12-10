@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-7-spirit-r-type-a-911-gt3-2002",
+      "name": "Mazdorsche RX-7 Spirit R Type A 911 GT3 2002",
+      "kind": "car",
+      "author": "Jr",
+      "version": "1.4.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:04:42Z",
+      "line": "",
+      "description": "v1.4.2 by ACTK Add new LODs Add CSP wipers Commissioned by Michalin Yellow skin is not factory Features: Extra A - Flip headlights Extra B - Bumper lights Extra C - Interior dome light Credits: Base - Jugee8 Base model - GT7 Plates - RiZe/C13/Drifty Joe Sound - TripledSevens…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-r-type-a-911-gt3-2002/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-spirit-r-type-a-911-gt3-2002.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-r-type-a-911-gt3-2002/asw-mazda-rx-7-spirit-r-type-a-911-gt3-2002.zip",
+          "size": 89522551,
+          "sha256": "17a5e3a186bf3201c3002ebe0afda845ef9cbd4f241a53fcef90f856870ba7b9"
+        }
+      ],
+      "size": 257267572,
+      "inside": [
+        "jr_mazda_rx7_spirit_r_911_gt1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-taycan-turbo-s-cross-mayonaka",
       "name": "Porsche Taycan Turbo S Cross Mayonaka",
       "kind": "car",
@@ -33388,6 +33415,33 @@
       "size": 320104271,
       "inside": [
         "acra_skoda_octavia_proto"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "toyota-gr-yaris-rz-no-hesi-realistic-x-adro",
+      "name": "Toyota GR Yaris RZ | No Hesi Realistic x ADRO",
+      "kind": "car",
+      "author": "TimTheSpy, No Hesi, Hugo",
+      "version": "30.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:28:09Z",
+      "line": "",
+      "description": "v30.0.1 by ACTK (Decrypted and Unlocked) EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. The GR Yaris RZ feels like Toyota built a rally homologation special and accidentally gave it license plates. Its turbocharged…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-yaris-rz-no-hesi-realistic-x-adro/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr-yaris-rz-no-hesi-realistic-x-adro.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-yaris-rz-no-hesi-realistic-x-adro/asw-toyota-gr-yaris-rz-no-hesi-realistic-x-adro.zip",
+          "size": 56781508,
+          "sha256": "8d81aae74f69de8fbe9b5c6abacf773f74c5a7a3744c9a131581af4359c0bfce"
+        }
+      ],
+      "size": 164192169,
+      "inside": [
+        "nohesi_realistic_toyota_yaris_gr"
       ],
       "needs_csp": true,
       "permission": "Yes",
