@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs6-r-2020-bangboo",
+      "name": "Audi RS6-R 2020 BangBoo",
+      "kind": "car",
+      "author": "BB",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:19:32Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-r-2020-bangboo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs6-r-2020-bangboo.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-r-2020-bangboo/asw-audi-rs6-r-2020-bangboo.7z",
+          "size": 42539693,
+          "sha256": "9a9ae6fd857953360ed9b1ec56046b33e1ed584aac3b19155d082ab2cc2b4bc6"
+        }
+      ],
+      "size": 200219041,
+      "inside": [
+        "audi_rs6_2020_abt_bangboo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-sf90xx-2024-stradale-kepswell",
       "name": "Ferrari SF90XX 2024 Stradale Kepswell",
       "kind": "car",
