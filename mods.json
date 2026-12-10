@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "vdc-toyota-supra-turbo-mk-iv-mmohebie",
+      "name": "Toyota Supra Turbo Mk IV M.Mohebie",
+      "kind": "car",
+      "author": "Michael Mohebie",
+      "version": "v1.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:27:51Z",
+      "line": "",
+      "description": "Original Base Car: Kunos Supra Modeling: Michael Mohebie -------------------------------------- Kit: RAD Industries Custom Wide Body Kit Wheels: Rotiform Six Tires Front: 235 Tires Rear: 275 -------------------------------------- Suspension: Feal Suspensions Angle Kit: Wisefab…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/vdc-toyota-supra-turbo-mk-iv-mmohebie/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-vdc-toyota-supra-turbo-mk-iv-mmohebie.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/vdc-toyota-supra-turbo-mk-iv-mmohebie/asw-vdc-toyota-supra-turbo-mk-iv-mmohebie.zip",
+          "size": 182804076,
+          "sha256": "b1dddbfee0b825a69ad2f9330791d8cdb1bd7e899eef586c7c3f394e9d65061b"
+        }
+      ],
+      "size": 212012052,
+      "inside": [
+        "vdc_toyota_supra_m.mohebie"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gts-4-2",
       "name": "Nissan Skyline GTS-4",
       "kind": "car",
@@ -22238,6 +22265,32 @@
       "size": 297316950,
       "inside": [
         "gruzkovgarage_ae86_levin_cir"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "audi-s6-c7",
+      "name": "Audi S6 C7",
+      "kind": "car",
+      "author": "GearMod",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:53:54Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-s6-c7/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-s6-c7.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-s6-c7/asw-audi-s6-c7.zip",
+          "size": 184967541,
+          "sha256": "a8a62f0b8196b3029c3672b0c1bdbd2cad281b0dfda760b859e4a09aebc7d9a6"
+        }
+      ],
+      "size": 266907205,
+      "inside": [
+        "Gearmod_audi_a6_tdi_s6"
       ],
       "needs_csp": true,
       "permission": "Yes",
