@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-chaser-jzx100-street-spec",
+      "name": "Toyota Chaser JZX100 Street Spec",
+      "kind": "car",
+      "author": "Kolhoz Work4op",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:05:35Z",
+      "line": "",
+      "description": "-Base: KLHZ, Dmods Parts -Physics: KLHZ -Tyres: WDTS Custom (edit KLHZ) ------------------------------------------------ Extra A - Open/close front windows Extra B - Open/close rear windows Extra C - Open/close sunroof Extra D - Hide front bumper Extra E - Hide front fenders…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-chaser-jzx100-street-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-chaser-jzx100-street-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-chaser-jzx100-street-spec/asw-toyota-chaser-jzx100-street-spec.zip",
+          "size": 132851905,
+          "sha256": "076fc3cb1a473249238a3f69c4c75acbfcebc4293a2503804e991f8caadee29d"
+        }
+      ],
+      "size": 150206390,
+      "inside": [
+        "klhz_toyota_chaser_jzx100_StreetSpec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cml-gaming-honda-civic-i-es",
       "name": "HONDA CİVİC İ ES CML GAMİNG",
       "kind": "car",
