@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-corvette-zr1-r",
+      "name": "Chevrolet Corvette ZR1-R",
+      "kind": "car",
+      "author": "F302",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:16:41Z",
+      "line": "",
+      "description": "Chevrolet Corvette ZR1-R GT1 – BPR Global GT Series / 24 Heures du Mans 1995 Fiktives Werksteam-Datenblatt Die ZR1-R entstand 1995 als Antwort auf die neue GT1-Welt. Aus dem seriennahen ZR-1 wurde ein Frontmotor-Rennwagen mit einem Ziel: Le Mans und die BPR-Rennen mit einem…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-zr1-r/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-corvette-zr1-r.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-zr1-r/asw-chevrolet-corvette-zr1-r.zip",
+          "size": 109259637,
+          "sha256": "ccc9df073f2065ac4178ccff0ee086179da183d4e3f8947ad256c632793ece7f"
+        }
+      ],
+      "size": 213492501,
+      "inside": [
+        "f302_corvette_c4r"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-revuelto-egcu-spec",
       "name": "Lamborghini Revuelto | EGCU+ Spec",
       "kind": "car",
