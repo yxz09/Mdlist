@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-g82-realistic",
+      "name": "BMW M4 G82 (Realistic)",
+      "kind": "car",
+      "author": "matvei",
+      "version": "Realistic",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:46:50Z",
+      "line": "",
+      "description": "A GOOD CAR, SUITED FOR RACING AND STREETS 1_extra_A (interior light/подцветка салона) 2_extra_B (disk change/смена дисков) 3_extra_C (remove the CS body kit/снять обвес CS) 4_extra_D (hide spoiler/скрыть спойлер) 5_extra_E (hide numbers/скрыть номера) 6_extra_F (turn off…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-g82-realistic/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-g82-realistic.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-g82-realistic/asw-bmw-m4-g82-realistic.zip",
+          "size": 202581366,
+          "sha256": "bf82b64cee3fb50c91970d6e62e88e6f856818933f6deb9c5a23330449470143"
+        }
+      ],
+      "size": 597653821,
+      "inside": [
+        "bmw_m4_g82_kybic_Realistic"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "alfa-romeo-giulia-gtam-tuned-s1",
       "name": "Alfa Romeo Giulia GTAm tuned s1",
       "kind": "car",
