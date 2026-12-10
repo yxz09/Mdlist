@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-viper-srt10-acr-x",
+      "name": "Dodge Viper SRT10 ACR-X",
+      "kind": "car",
+      "author": "PedroBLR",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:07:46Z",
+      "line": "",
+      "description": "Make sure you have the latest version of CSP and PerPixelMultiMap with Emissive map Also dont forget to ENABLE extended physics for engine tuning and other physics related stuff.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-srt10-acr-x/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-viper-srt10-acr-x.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-srt10-acr-x/asw-dodge-viper-srt10-acr-x.zip",
+          "size": 30523249,
+          "sha256": "76413e9d1255418145ead2462d68542e6d228e8826e2bbad71259c438f0fbc1f"
+        }
+      ],
+      "size": 89244875,
+      "inside": [
+        "pb_viper_acrx_10"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-huracan-lp610-4-no-hesi-tuned-1",
       "name": "Lamborghini Huracan LP610-4 | No Hesi Tuned",
       "kind": "car",
