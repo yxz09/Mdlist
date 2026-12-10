@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-urus-no-hesi-chris-realistic",
+      "name": "Lamborghini Urus | No Hesi Chris Realistic",
+      "kind": "car",
+      "author": "Hugo, No Hesi, TimTheSpy",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:26:51Z",
+      "line": "",
+      "description": "v2.1.1 by ACTK (Decrypted and Unlocked) This is not a catalog Urus. This is the real-world Urus owned by Chris, CEO of No Hesi, translated directly into the game with Realistic Physics by Ini-F. The focus here is authenticity. The weight, the power delivery, and the way the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-urus-no-hesi-chris-realistic/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-urus-no-hesi-chris-realistic.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-urus-no-hesi-chris-realistic/asw-lamborghini-urus-no-hesi-chris-realistic.zip",
+          "size": 105815236,
+          "sha256": "9383ac4c9e1fd2a5cac5232670c03c38d750714ad62da55d03a6f43e82f4f216"
+        }
+      ],
+      "size": 247395343,
+      "inside": [
+        "nohesi_realistic_lamborghini_urus_chris"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mitsubishi-evo-viii-no-hesi-tuned",
       "name": "Mitsubishi Evo VIII | No Hesi Tuned",
       "kind": "car",
