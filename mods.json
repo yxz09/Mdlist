@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bworx-volkswagen-polo-mk5-12-tsi-street",
+      "name": "Volkswagen Polo (MK5) 1.2 TSI Street :) BWORX",
+      "kind": "car",
+      "author": "BWORX Garage",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:50:08Z",
+      "line": "",
+      "description": "Volkswagen Polo (MK5) 1.2 TSI Street __________________________________________________________ Specs: 1.2 I4 Turbo 384 Whp @ 7000 rpm 470 Nm @ 5500 rpm 6 Speed Manual __________________________________________________________ EXTRAS: EXTRA A: Fog Lights EXTRA B: Interior Light…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bworx-volkswagen-polo-mk5-12-tsi-street/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bworx-volkswagen-polo-mk5-12-tsi-street.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bworx-volkswagen-polo-mk5-12-tsi-street/asw-bworx-volkswagen-polo-mk5-12-tsi-street.zip",
+          "size": 53000148,
+          "sha256": "c74e3e9f2e3797721ab4f813dce045cdd9a56e5d79284651f227d91d212ba479"
+        }
+      ],
+      "size": 101946465,
+      "inside": [
+        "bworx_vw_polo_mk5_1.2_tsi_street"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "brio-bk-clutch-bk",
       "name": "HONDA BRIO BK CLUTCH BK",
       "kind": "car",
@@ -29042,6 +29069,33 @@
       "size": 727614518,
       "inside": [
         "Cote_d'Azur_GRiD2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "ef26-jeddah",
+      "name": "eF26_Jeddah",
+      "kind": "track",
+      "author": "shin956, Garitt Gibsn, Errol Prefet, eF",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:06:09Z",
+      "line": "",
+      "description": "Drift layout added by eF for the 2026 season round 7, to original track Jeddah Corniche Circuit.\nrFactor2 Original Track by Garitt Gibsn and Errol Prefet\nAC Converted by shin956\nCrowds texture by Kniker97",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ef26-jeddah/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-ef26_jeddah.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ef26-jeddah/asw-ef26_jeddah.rar",
+          "size": 279149725,
+          "sha256": "ba87d80d8d0671ddc44500293bab6b6161a3e4d4358ecdb55fb0d6fa63a8b67e"
+        }
+      ],
+      "size": 582587498,
+      "inside": [
+        "eF26_Jeddah"
       ],
       "needs_csp": true,
       "permission": "Yes",
