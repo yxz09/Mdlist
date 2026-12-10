@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "subaru-wrx-sti-no-hesi-spec",
+      "name": "Subaru WRX STI | No Hesi Spec",
+      "kind": "car",
+      "author": "Hugo, No Hesi, Karg_Z",
+      "version": "1.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:23:10Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted and Unlocked) Update aero.ini Introducing the No Hesi Spec Subaru STI, a finely tuned machine that blends rally heritage with urban agility, meticulously 3D modeled by Karg_Z. This STI has been expertly tuned by Casual_Software using Moza Racing…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/subaru-wrx-sti-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-subaru-wrx-sti-no-hesi-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/subaru-wrx-sti-no-hesi-spec/asw-subaru-wrx-sti-no-hesi-spec.zip",
+          "size": 99926059,
+          "sha256": "7336964c6a27185305b9d7f2add4c6e5d35035f97e630a9ed10d661cf40f8134"
+        }
+      ],
+      "size": 173360612,
+      "inside": [
+        "nohesi_subaru_wrx_sti_gd_kz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-x3m-lci-x-drive-tgn-x-p",
       "name": "BMW X3M LCI X-Drive | TGN x P",
       "kind": "car",
