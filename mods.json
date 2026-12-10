@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "holden-colorado-superute",
+      "name": "Holden Colorado Superute",
+      "kind": "car",
+      "author": "AK RACING",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:04:28Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add new LODs Holden Colorado Superute AK RACING TEAM Model edited by R15KY Physics --- MrSpool, Mellow & Pearce Sound Mod --- Falzon Skin Pack --- Hoodlum & Slyfox Flames --- Hughes ------------------------------------------------------------------ AK…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/holden-colorado-superute/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-holden-colorado-superute.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/holden-colorado-superute/asw-holden-colorado-superute.zip",
+          "size": 150193690,
+          "sha256": "c166b2ec3f58a657b2e1fbc187f32f69dc8d56aaec785f999848be0d864a0e10"
+        }
+      ],
+      "size": 565803918,
+      "inside": [
+        "superutes_colorado_ak"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "citroen-xsara-kit-car-5",
       "name": "Citroen Xsara Kit-Car",
       "kind": "car",
