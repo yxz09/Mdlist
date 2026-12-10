@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "tesla-cybertruck-cyberbeast",
+      "name": "Tesla Cybertruck \"Cyberbeast\"",
+      "kind": "car",
+      "author": "Binary Motors",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:22:03Z",
+      "line": "",
+      "description": "The Tesla Cybertruck is an innovative electric vehicle that marks a significant shift in truck design and functionality. It features a distinctive, angular look with a stainless steel exoskeleton, offering durability and a unique aesthetic. Equipped with a Steer-by-Wire speed…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tesla-cybertruck-cyberbeast/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-tesla-cybertruck-cyberbeast.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tesla-cybertruck-cyberbeast/asw-tesla-cybertruck-cyberbeast.zip",
+          "size": 61638675,
+          "sha256": "0d41e996eb42d5111ede97ce44bfec271368556cd1ff5a3eb389d303686332d2"
+        }
+      ],
+      "size": 102636826,
+      "inside": [
+        "tesla_cybertruck_beast"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-2026-ferrari-sf-26",
       "name": "Ferrari SF-26",
       "kind": "car",
