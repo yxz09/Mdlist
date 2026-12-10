@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-cls63-amg-w219-2008",
+      "name": "Mercedes Benz CLS63 AMG W219 2008",
+      "kind": "car",
+      "author": "Dukaliusworkshop",
+      "version": "1.1.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:57:30Z",
+      "line": "",
+      "description": "v1.1.2 by ACTK (Decrypted) Update dds to BC3/DXT5 Add LODs Add CSP wipers ---------------------------------------------- Features: Launch Control (handbrake+brake+throttle) Realistic cluster VR Headights Ambient Occulion (Exterior and interior) Wipers animation AIRBAG work.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cls63-amg-w219-2008/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-cls63-amg-w219-2008.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-cls63-amg-w219-2008/asw-mercedes-benz-cls63-amg-w219-2008.zip",
+          "size": 178345059,
+          "sha256": "fb5039e827453c4699373099d2dbdfa98443c49ee78a5cad6c45409d9ae24cd1"
+        }
+      ],
+      "size": 432506461,
+      "inside": [
+        "duks_cls_w219"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-f82-m4-prvvy-spec-2020",
       "name": "BMW F82 M4 Prvvy Spec 2020",
       "kind": "car",
@@ -15883,6 +15910,33 @@
       "size": 348917863,
       "inside": [
         "luisz_2026_public"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "ferrari-288-gto-3",
+      "name": "Ferrari 288 GTO",
+      "kind": "car",
+      "author": "finn.bot",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T15:49:34Z",
+      "line": "",
+      "description": "1984 Ferrari 288 GTO EXTRA_A = Pop Up Headlights EXTRA_B = Foglights Credits: Model - Polyphony Digital, finn.bot Convert - finn.bot Config - finn.bot, kdircan Paints - Stroomper Animations - oLandscape Encryption - x4fab",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-288-gto-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-288-gto-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-288-gto-3/asw-ferrari-288-gto-3.zip",
+          "size": 91793993,
+          "sha256": "926982d18d71587b7df76c99da769c0bdf36251771532029a0bf29f40bb2dbc3"
+        }
+      ],
+      "size": 267806032,
+      "inside": [
+        "ft_ferrari_288_gto"
       ],
       "needs_csp": true,
       "permission": "Yes",
