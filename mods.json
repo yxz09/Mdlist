@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "icona-vulcano-v12-hybrid",
+      "name": "Icona Vulcano V12 Hybrid",
+      "kind": "car",
+      "author": "AMR Mods",
+      "version": "v1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:48:59Z",
+      "line": "",
+      "description": "Unveiled at the 2013 Auto Shanghai, the Icona Vulcano is a striking one-off hypercar that marries Italian engineering pedigree with aggressive, flowing aerodynamics. Designed by Samuel Chuffart, the Vulcano's carbon-fiber bodywork hides a powertrain developed by former Scuderia…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/icona-vulcano-v12-hybrid/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-icona-vulcano-v12-hybrid.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/icona-vulcano-v12-hybrid/asw-icona-vulcano-v12-hybrid.zip",
+          "size": 102860861,
+          "sha256": "58d9d83ebd12055cc4faac704375aee79119e36ae5884475dc2d652008055562"
+        }
+      ],
+      "size": 462434087,
+      "inside": [
+        "icona_vulcano"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mclaren-600lt-no-hesi-tuned",
       "name": "McLaren 600LT | No Hesi Tuned",
       "kind": "car",
