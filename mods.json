@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-camry-trd-breezy",
+      "name": "Toyota Camry TRD breezy",
+      "kind": "car",
+      "author": "PedroBLR",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:27:06Z",
+      "line": "",
+      "description": "Make sure you have the latest version of CSP and PerPixelMultiMap with Emissive map Also dont forget to ENABLE extended physics for engine tuning and other physics related stuff.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-camry-trd-breezy/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-camry-trd-breezy.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-camry-trd-breezy/asw-toyota-camry-trd-breezy.7z",
+          "size": 38058783,
+          "sha256": "ad5ce1f626df81f9e315feec1fef1a89d5e2fb43c0f77199c366e542b0f69c6b"
+        }
+      ],
+      "size": 193943317,
+      "inside": [
+        "pb_trd_camry_23_breezy"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-aventador-lp700-4-roadster-s3",
       "name": "Lamborghini Aventador LP700-4 Roadster s3",
       "kind": "car",
