@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-2020-fanum-spec",
+      "name": "BMW M4 2020 | Fanum Spec",
+      "kind": "car",
+      "author": "Prvvy",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:04:23Z",
+      "line": "",
+      "description": "The M4's engine brace, trunk lid and the roof are all made of Carbon Fiber Reinforced Plastic (CFRP) to shed pounds. But the real masterpiece for both is the CFRP driveshaft — a one-piece unit that offers exceptional strength while reducing rotating mass, resulting in a tighter…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-2020-fanum-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-2020-fanum-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-2020-fanum-spec/asw-bmw-m4-2020-fanum-spec.7z",
+          "size": 83610766,
+          "sha256": "43c97b26fe47f3742013076255e4a0d513c4b944ee626787f7baf6171ba76d79"
+        }
+      ],
+      "size": 98772842,
+      "inside": [
+        "prvvy_550_f82m4_fanum"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-9912-gt3-rs-can",
       "name": "Porsche 911 991.2 GT3 RS (CAN)",
       "kind": "car",
@@ -16899,6 +16926,33 @@
       "size": 336630727,
       "inside": [
         "neighbor_crown_vic"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "bmw-m3-g80-tuned-2021-rubisco",
+      "name": "BMW M3 G80 Tuned 2021 Rubisco",
+      "kind": "car",
+      "author": "Rubi",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:50:16Z",
+      "line": "",
+      "description": "The BMW M3 does not need an introduction. It has been setting the benchmark for performance cars since 1986, and although the newer models are a far cry from the lightweight homologation model that was the E30 M3, they are still some of the most praised driver’s cars. With the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-g80-tuned-2021-rubisco/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-g80-tuned-2021-rubisco.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-g80-tuned-2021-rubisco/asw-bmw-m3-g80-tuned-2021-rubisco.7z",
+          "size": 86339218,
+          "sha256": "20c2397bed36fc4b6cfc8cfe6d845f4a5d8c2625a3f243bceb4df55abafa6cc0"
+        }
+      ],
+      "size": 295789109,
+      "inside": [
+        "BMW_M3_G80_2021_Rubisco"
       ],
       "needs_csp": true,
       "permission": "Yes",
