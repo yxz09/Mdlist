@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "hdc-fiat-linea",
+      "name": "Fiat Linea HDC",
+      "kind": "car",
+      "author": "Hard Drivers Club",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:58:59Z",
+      "line": "",
+      "description": "Emeği Geçenler: Muhammed Atik Mami Kprb Yağız Akgün Azadingos byzt https://discord.gg/xZa8JKtGSE",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hdc-fiat-linea/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hdc-fiat-linea.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hdc-fiat-linea/asw-hdc-fiat-linea.rar",
+          "size": 60371896,
+          "sha256": "6dc274d93f7558e2a710dc7f9d306bf761567b82328026c60d080d604acb10cb"
+        }
+      ],
+      "size": 86228397,
+      "inside": [
+        "HDC_fiat_linea"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "esda-kevin-rynaou-rx7",
       "name": "Mazda Veilside RX7 Kevin Rynaou ESDA",
       "kind": "car",
