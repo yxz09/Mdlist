@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "koenigsegg-one-1-priv",
+      "name": "Koenigsegg One:1 Priv",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:35:38Z",
+      "line": "",
+      "description": "The only RHD One:1, Chassis #110, has been fitted with upgraded turbochargers from the factory, pushing power up to 1450hp. This is the version simulated here. Koenigsegg is creating six uniquely developed and designed production cars: the One:1 program. This is one of the most…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/koenigsegg-one-1-priv/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-koenigsegg-one-1-priv.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/koenigsegg-one-1-priv/asw-koenigsegg-one-1-priv.7z",
+          "size": 141197087,
+          "sha256": "c6ff2f415930f1dc24f7a75f75bc0eb47c05d7f0b4eab7b23cd026d33e28fbef"
+        }
+      ],
+      "size": 276869238,
+      "inside": [
+        "koenigsegg_one_priv"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-dtm-race",
       "name": "BMW M4 DTM Race",
       "kind": "car",
