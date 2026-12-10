@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-sileighty-winx",
+      "name": "Nissan Sileighty WinX",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "v4.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:17:03Z",
+      "line": "WINGS OF FIRE!",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-sileighty-winx/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-sileighty-winx.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-sileighty-winx/asw-nissan-sileighty-winx.7z",
+          "size": 57750649,
+          "sha256": "50881d48c35da682948a46a352cb194621912824ab6a9de1cc2b264381aba47b"
+        }
+      ],
+      "size": 164685496,
+      "inside": [
+        "Nissan_Sil80_WinX"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-type-r-fk8-ffz",
       "name": "Honda Civic Type-R (FK8) FFz",
       "kind": "car",
@@ -29606,33 +29632,6 @@
       "size": 1817480338,
       "inside": [
         "gp_1998_fw20"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1",
-      "name": "Sayrx Bugatti Chiron Mansory | Blacked-out Specs V2",
-      "kind": "car",
-      "author": "Sayrx Performance",
-      "version": "5.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:36:03Z",
-      "line": "",
-      "description": "---Information-- ☑ RainFX Support. ☑ Mapping Inside/Out. ☑ Refractive Headlights. ☑ LODs for Low-End PC's. ☑ Working Turn Signals. ☑ Wipers Animation. ☑ PBR Materials In/Out. ☑ Ambient Lighting. ☑ Full CSP Showroom Paint Support. ☑ Brake Disk FX.…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1/asw-sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1.rar",
-          "size": 51942980,
-          "sha256": "98ce90cc9faec1f700e5beff79b6ff87d3bdfc9aa7bce747e50a7aa6cbc1a275"
-        }
-      ],
-      "size": 189947360,
-      "inside": [
-        "sayrx_bugatti_chiron_mansory"
       ],
       "needs_csp": true,
       "permission": "Yes",
