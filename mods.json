@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-ae86-levin-turbo",
+      "name": "Toyota AE86 Levin Turbo",
+      "kind": "car",
+      "author": "SGT_G00GLE",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:13:33Z",
+      "line": "",
+      "description": "Original Convert by Jugee8 Edited by SGT_GOOGLE Features: Extra A - Side lights Extra B - Aero grill Extra C - Interior dome light Credits: Plates - RiZe/C13/Drifty Joe Base model - GT7 Physics - Tbomb tires.ini - RaptorJeezus Sound - KCMIR0 Cluster/some textures - Simt (…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-ae86-levin-turbo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-ae86-levin-turbo.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-ae86-levin-turbo/asw-toyota-ae86-levin-turbo.rar",
+          "size": 241600090,
+          "sha256": "fc0bb1e1faeddbce803d3972484c59ce1b9f8b494ef8e8c9ec70549efaa9c0c4"
+        }
+      ],
+      "size": 241589318,
+      "inside": [
+        "sg_toyota_ae86_levin_turbo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-gt3-7",
       "name": "BMW M4 GT3",
       "kind": "car",
