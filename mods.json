@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "heldun-hawk",
+      "name": "Heldun Hawk",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:05:36Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Moto de carrera de 50 cc fabricada por Heldun, una pequeña marca británica fundada por Helen y Duncan Mitchell que producía motos “peso pluma” con motores de origen alemán e italiano…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/heldun-hawk/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-heldun-hawk.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/heldun-hawk/asw-heldun-hawk.rar",
+          "size": 185778163,
+          "sha256": "3def697125730493cda0b1367e84d825975049353ee83e830ecccb3f9562d466"
+        }
+      ],
+      "size": 331592097,
+      "inside": [
+        "Heldun_Hawk"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "yamaha-ys-1",
       "name": "Yamaha YS-1",
       "kind": "car",
