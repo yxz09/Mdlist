@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-f10-mafia-p",
+      "name": "BMW M5 F10 | Mafia P",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:31:01Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f10-mafia-p/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-f10-mafia-p.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f10-mafia-p/asw-bmw-m5-f10-mafia-p.7z",
+          "size": 149215990,
+          "sha256": "edf3621f89df60a55a3e2ff63af7da714cb152823b371a011e60d35942d8e995"
+        }
+      ],
+      "size": 195756169,
+      "inside": [
+        "prvvy_mafia_550_m5_f10"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m140i-f20-no-hesi-spec",
       "name": "BMW M140i [F20] | No Hesi Spec",
       "kind": "car",
