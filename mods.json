@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-9912-gt3-rs-weissach-package-can",
+      "name": "Porsche 911 991.2 GT3 RS Weissach Package (CAN)",
+      "kind": "car",
+      "author": "Jerry Wei",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:49:29Z",
+      "line": "",
+      "description": "2018 Porsche 911 GT3 RS Weissach Package (US Spec) Model from CSR2/Kunos Converted by Jerry Wei Sound mod by GabeIS300 - AO maps - CSP config - Animations - Rain - CM Paintshop EXTRA A : Left door animation EXTRA B : Right door animation EXTRA C : Frunk animation EXTRA D…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-9912-gt3-rs-weissach-package-can/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-9912-gt3-rs-weissach-package-can.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-9912-gt3-rs-weissach-package-can/asw-porsche-911-9912-gt3-rs-weissach-package-can.7z",
+          "size": 144643314,
+          "sha256": "ba87c6579b4035393a0287f4a4d0d5a5dbdc428ca9e9f3b633087d50e80ab98a"
+        }
+      ],
+      "size": 332901629,
+      "inside": [
+        "jw_porsche_991.2_gt3_rs_w_ca"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-gt63-no-hesi-spec-1",
       "name": "Mercedes-Benz GT63 | No Hesi Spec",
       "kind": "car",
