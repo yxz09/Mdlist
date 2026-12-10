@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m340i-g21-touring-x-drive-23-p-spec",
+      "name": "BMW M340i G21 Touring X-Drive 23' | P Spec",
+      "kind": "car",
+      "author": "MoulagaZzZ, P",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:31:57Z",
+      "line": "",
+      "description": "Features: - Wipers / RainFX - Photo Realistic Cluster - 1:1 Details - RPM Carbon Wheel M - Sport Custom - 4 Tire Sets For Different Feeling Physics - CSP 1.78+ Required. 1.79 Recommended To See All My Amazing Lighting <3. - Real Light Cast Everywhere - Near 1:1 Physics With…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340i-g21-touring-x-drive-23-p-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m340i-g21-touring-x-drive-23-p-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m340i-g21-touring-x-drive-23-p-spec/asw-bmw-m340i-g21-touring-x-drive-23-p-spec.7z",
+          "size": 179919004,
+          "sha256": "9bc8b89ea58f4d355f9a8d6fb1bb8c149b284b58b88f1d0ba957023fc6083c50"
+        }
+      ],
+      "size": 207935485,
+      "inside": [
+        "prvvy_550_bmw_m340i_touring"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f10-mafia-p",
       "name": "BMW M5 F10 | Mafia P",
       "kind": "car",
