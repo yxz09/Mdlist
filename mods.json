@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gr86-no-hesi-realistic-x-adro",
+      "name": "Toyota GR86 | No Hesi Realistic x ADRO",
+      "kind": "car",
+      "author": "Hugo, TimTheSpy, No Hesi",
+      "version": "2.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:41:09Z",
+      "line": "",
+      "description": "v2.0.1 by ACTK (Decrypted and Unlocked) Update drivetrain.ini Precision-engineered to reflect the real-world dynamics of Toyota’s modern-day driver's car, the GR86 with Realistic Physics is built around its low center of gravity and nearly perfect weight distribution. This…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr86-no-hesi-realistic-x-adro/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr86-no-hesi-realistic-x-adro.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr86-no-hesi-realistic-x-adro/asw-toyota-gr86-no-hesi-realistic-x-adro.zip",
+          "size": 94777444,
+          "sha256": "45aebb7d9007ddf41feb2747d453255849c94d43cd0357b05482c74b78e5f8e1"
+        }
+      ],
+      "size": 197817004,
+      "inside": [
+        "nohesi_realistic_toyota_gr86_adro"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-gt-r-nismo-copzilla-onvisu-society",
       "name": "Nissan GT-R NISMO \" COPZILLA \"",
       "kind": "car",
@@ -37639,33 +37666,6 @@
       "size": 1817480338,
       "inside": [
         "gp_1998_fw20"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1",
-      "name": "Sayrx Bugatti Chiron Mansory | Blacked-out Specs V2",
-      "kind": "car",
-      "author": "Sayrx Performance",
-      "version": "5.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:36:03Z",
-      "line": "",
-      "description": "---Information-- ☑ RainFX Support. ☑ Mapping Inside/Out. ☑ Refractive Headlights. ☑ LODs for Low-End PC's. ☑ Working Turn Signals. ☑ Wipers Animation. ☑ PBR Materials In/Out. ☑ Ambient Lighting. ☑ Full CSP Showroom Paint Support. ☑ Brake Disk FX.…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1/asw-sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1.rar",
-          "size": 51942980,
-          "sha256": "98ce90cc9faec1f700e5beff79b6ff87d3bdfc9aa7bce747e50a7aa6cbc1a275"
-        }
-      ],
-      "size": 189947360,
-      "inside": [
-        "sayrx_bugatti_chiron_mansory"
       ],
       "needs_csp": true,
       "permission": "Yes",
