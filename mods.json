@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-spec-r-s15-touring-style-streetdrift",
+      "name": "Nissan SILVIA spec-R ( S15 ) | Touring style Streetdrift",
+      "kind": "car",
+      "author": "101creative, stelianvisu",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:25:37Z",
+      "line": "",
+      "description": "Tapped as the savior of the brand, the seventh-generation Silvia made its debut in January 1999 amidst the S14's struggle in the marketplace. Returning to basics, the S15 came with a more compact body, one more akin to the popular S13. This was Nissan's way of saying that the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-spec-r-s15-touring-style-streetdrift/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-spec-r-s15-touring-style-streetdrift.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-spec-r-s15-touring-style-streetdrift/asw-nissan-silvia-spec-r-s15-touring-style-streetdrift.zip",
+          "size": 102125555,
+          "sha256": "6705def27d9599aa84724e62cb441df0a7fcf4db3053129bd08073d351264924"
+        }
+      ],
+      "size": 148336568,
+      "inside": [
+        "ste_s15_touring_streetdrift"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-r8-lms-evo-2",
       "name": "Audi R8 LMS EVO",
       "kind": "car",
