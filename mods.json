@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "range-rover-sv-no-hesi-spec",
+      "name": "Range Rover SV | No Hesi Spec",
+      "kind": "car",
+      "author": "TimTheSpy, No Hesi, Hugo",
+      "version": "0.36.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:21:17Z",
+      "line": "",
+      "description": "v0.36.1 by ACTK (Decrypted and Unlocked) Update engine.ini (damage) EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. The No Hesi Spec Range Rover SV, 3D modeled by TimTheSpy, flips expectations on what a full-size luxury…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/range-rover-sv-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-range-rover-sv-no-hesi-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/range-rover-sv-no-hesi-spec/asw-range-rover-sv-no-hesi-spec.zip",
+          "size": 95684930,
+          "sha256": "84aceda8aac3095b551fbf87711f69c96b13c448a435884f5026cdd1e0b6ca7e"
+        }
+      ],
+      "size": 197610167,
+      "inside": [
+        "nohesi_range_rover_sv"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-corolla-2025-sprv8",
       "name": "Toyota Corolla 2025 SPRV8",
       "kind": "car",
