@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lexus-is500-no-hesi-spec",
+      "name": "Lexus IS500 | No Hesi Spec",
+      "kind": "car",
+      "author": "TimTheSpy, Hugo, No hesi",
+      "version": "1.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:17:57Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted and Unlocked) Update aero.ini Update engine.ini (damage) Meet the latest marvel in the No Hesi lineup, the IS500 F Sport. Expertly tuned by the adept Casual_Software using precise Moza Racing hardware, this Lexus is not just any sedan—it's a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-is500-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-is500-no-hesi-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-is500-no-hesi-spec/asw-lexus-is500-no-hesi-spec.zip",
+          "size": 264687233,
+          "sha256": "20fa9ac789c9a3124346f141580e74b7d79289edd32f794ca62b404f10ddb72d"
+        }
+      ],
+      "size": 410245977,
+      "inside": [
+        "nohesi_lexus_is500"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-c63-amg-black-series-c204-no-hesi-spec-1",
       "name": "Mercedes-Benz C63 AMG Black Series (C204) | No Hesi Spec",
       "kind": "car",
