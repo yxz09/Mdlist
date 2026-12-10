@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "gol-g3-turbo-distrito-racing",
+      "name": "Volkswagen Gol G3 Turbo Distrito Racing",
+      "kind": "car",
+      "author": "Brendo Trentone",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:54:02Z",
+      "line": "",
+      "description": "VW Gol G3 configurado para Track Day, apelidado de Le Gol. Motor AP 2.0 8v Turbo Suspensão CoilOver Impacto RollCage Bancos Conchas Freios Wilwood Rodas 15 Ordospec Esse humilde Golzinho 4 portas, conta história nas pistas desde quando foi resgatado de um roubo, em 2006, desde…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gol-g3-turbo-distrito-racing/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-gol-g3-turbo-distrito-racing.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gol-g3-turbo-distrito-racing/asw-gol-g3-turbo-distrito-racing.rar",
+          "size": 117519716,
+          "sha256": "b76b59fc469f32e99e2bb23f2090edca9f0722693ebcf116c1ec37e3a5967191"
+        }
+      ],
+      "size": 846784479,
+      "inside": [
+        "trento_gol_g3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "marginal-street-pack-chevrolet-corvette",
       "name": "Chevrolet Corvette Marginal",
       "kind": "car",
