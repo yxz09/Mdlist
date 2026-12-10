@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-e60-no-hesi-tuned",
+      "name": "BMW M5 E60 | No Hesi Tuned",
+      "kind": "car",
+      "author": "No Hesi, Hijacked",
+      "version": "2.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:16:01Z",
+      "line": "",
+      "description": "v2.2.1 by ACTK (Decrypted and Unlocked) Update engine.ini (damage) Introducing the No Hesi Tuned BMW E60, a masterclass in high-revving performance and precision engineering. Tuned by the expert hands of Casual_Software using Moza Racing hardware, this E60 pushes the limits of…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-e60-no-hesi-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-e60-no-hesi-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-e60-no-hesi-tuned/asw-bmw-m5-e60-no-hesi-tuned.zip",
+          "size": 130915756,
+          "sha256": "d6bf22f9674cd50b9cc1e64590dff757cc1c5935123cba2861e61e24e14ef87b"
+        }
+      ],
+      "size": 292660127,
+      "inside": [
+        "nohesi_m5_e60_hjckd"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cml-gaming-bmw-f10-530d",
       "name": "BMW F10 530D CML GAMING",
       "kind": "car",
