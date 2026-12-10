@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-gt3-rs-992-no-hesi-spec-1",
+      "name": "Porsche 911 GT3 RS (992) | No Hesi Spec",
+      "kind": "car",
+      "author": "No Hesi, Hugo",
+      "version": "1.5.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:36:08Z",
+      "line": "",
+      "description": "v1.5.1 by ACTK (Decrypted and Unlocked) Update aero.ini The Porsche 992 GT3 RS, meticulously crafted for the No Hesi Assetto Corsa server, represents the pinnacle of performance and precision in the virtual racing world. As a track-focused variant of the already renowned 911…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-992-no-hesi-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-gt3-rs-992-no-hesi-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-rs-992-no-hesi-spec-1/asw-porsche-911-gt3-rs-992-no-hesi-spec-1.zip",
+          "size": 212625219,
+          "sha256": "c648300c6464c28346cc22896b04b79f9f1188031620b96ab37f38a1ef3e5f76"
+        }
+      ],
+      "size": 275204249,
+      "inside": [
+        "nohesi_porsche_gt3rs"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m340i-topg20-no-hesi-realistic-x-adro-1",
       "name": "BMW M340i TOPG20 | No Hesi Realistic x ADRO",
       "kind": "car",
