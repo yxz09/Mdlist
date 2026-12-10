@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-2020-mafia-p",
+      "name": "BMW M4 2020 | Mafia P",
+      "kind": "car",
+      "author": "Prvvy",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:06:52Z",
+      "line": "",
+      "description": "The M4's engine brace, trunk lid and the roof are all made of Carbon Fiber Reinforced Plastic (CFRP) to shed pounds. But the real masterpiece for both is the CFRP driveshaft — a one-piece unit that offers exceptional strength while reducing rotating mass, resulting in a tighter…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-2020-mafia-p/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-2020-mafia-p.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-2020-mafia-p/asw-bmw-m4-2020-mafia-p.7z",
+          "size": 99974910,
+          "sha256": "d7eec8e4ffd129bc415d45ece66fb89b30b3cfe7389e51246a3e85b408593a41"
+        }
+      ],
+      "size": 116442365,
+      "inside": [
+        "prvvy_mafia_550_m4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-competiton-g82-manual-prvvy-spec",
       "name": "BMW M4 Competiton G82 Manual | Prvvy Spec",
       "kind": "car",
