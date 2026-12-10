@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cml-gaming-bmw-f10-530d",
+      "name": "BMW F10 530D CML GAMING",
+      "kind": "car",
+      "author": "Cml Gaming",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:15:22Z",
+      "line": "",
+      "description": "BMW F10 530D Stage 3 //////////////////////////////////// CML GAMING (Cemal Batıbay) ---------------------------------------- İç ve dış olarak tüm kaplamalarda ao mevcuttur. Emeği geçenler : Zecuttion Gaming (Ahmet Çelebi) M5 F10 Çamurluktan 530d çamurluğa dönüşüm , F10 530D Ön…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cml-gaming-bmw-f10-530d/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cml-gaming-bmw-f10-530d.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cml-gaming-bmw-f10-530d/asw-cml-gaming-bmw-f10-530d.rar",
+          "size": 252304588,
+          "sha256": "9aabb882eabca39dbe5389ab0f508d201132867a65fc666dbb133aa860404f4b"
+        }
+      ],
+      "size": 483917555,
+      "inside": [
+        "cml_gaming_bmw_f10_530d"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dpc-chrysler-300c-35",
       "name": "Chrysler 300C 3.5 DPC",
       "kind": "car",
