@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "06-ygt-53-volkswagen-passat-14-tsi-b8-b85-facelift",
+      "name": "Volkswagen Passat 1.4 TSI (B8) (B8.5 Facelift) - 06 YGT 53",
+      "kind": "car",
+      "author": "Numiez Gang Garage",
+      "version": "v1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:33:21Z",
+      "line": "",
+      "description": "Numiez Gang Garage - Volkswagen Passat 1.4 TSI (B8) (B8.5 Facelift) ------------------------------------- EXTRA A : Gündüz Ledleri - İç Aydınlatma - Sunroof Açılır EXTRA B : Sis Lambaları Açılır. EXTRA C : R-Line Paket / Elegance Paket Dönüşüm EXTRA D : Çakarlar EXTRA E : Beyaz…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/06-ygt-53-volkswagen-passat-14-tsi-b8-b85-facelift/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-06-ygt-53-volkswagen-passat-14-tsi-b8-b85-facelift.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/06-ygt-53-volkswagen-passat-14-tsi-b8-b85-facelift/asw-06-ygt-53-volkswagen-passat-14-tsi-b8-b85-facelift.rar",
+          "size": 221862719,
+          "sha256": "3e7f0cffb829260fa8d4b84944de47f1f8f298bdaff683ea7c3884b3c82f1730"
+        }
+      ],
+      "size": 378493420,
+      "inside": [
+        "06_ygt_53_volkswagen_passat_b8"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mitsubishi-lancer-evolution-ix-ct9a-kogarashi",
       "name": "Mitsubishi Lancer Evolution IX [CT9A] Kogarashi",
       "kind": "car",
