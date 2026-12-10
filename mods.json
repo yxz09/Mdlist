@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-competition-tuned-925hp",
+      "name": "BMW M3 Competition Tuned 925HP",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:54:20Z",
+      "line": "",
+      "description": "------------------------------------------------- -EXTRA A: Engine Start -EXTRA C: 2wd/4wd mod -EXTRA E: Change Ambient lighting colour ------------------------------------------------- BASED MODS BY: Fazani",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-competition-tuned-925hp/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-competition-tuned-925hp.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-competition-tuned-925hp/asw-bmw-m3-competition-tuned-925hp.rar",
+          "size": 128402310,
+          "sha256": "d4ae71ad132b29d1ab75cb0c2a2dbf5493f4cf94ed1d2086fd0fa32bb65fe9d4"
+        }
+      ],
+      "size": 579285557,
+      "inside": [
+        "g80_m3_tuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "hdc-nissan-350z-roadster",
       "name": "Nissan 350Z Roadster HDC",
       "kind": "car",
