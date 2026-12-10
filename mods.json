@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-roma-egcu-spec",
+      "name": "Ferrari Roma | EGCU Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "3.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:37:59Z",
+      "line": "",
+      "description": "Ferrari Roma | EGCU Spec --- Experience the ultimate blend of luxury and performance with the Ferrari Roma, meticulously crafted by Egypt Cut Up (EGCU) for Assetto Corsa. This mod is a true masterpiece, designed to deliver an immersive driving experience with unparalleled…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-roma-egcu-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-roma-egcu-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-roma-egcu-spec/asw-ferrari-roma-egcu-spec.7z",
+          "size": 212513953,
+          "sha256": "e3d152b553de8851dbc9e1d8551bc8b2b85e97b3fab061b420ebef0aa8053ca4"
+        }
+      ],
+      "size": 272597724,
+      "inside": [
+        "ferrari_roma_egcu"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cml-gaming-bmw-e90-2jz",
       "name": "BMW E90 2JZ CML GAMİNG",
       "kind": "car",
