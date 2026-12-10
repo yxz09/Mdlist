@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "megane-trophy2-v6-endurance",
+      "name": "Megane Trophy2 V6 Endurance",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "privateer",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:07:06Z",
+      "line": "",
+      "description": "The endurance spec Megane is lighter and more powerful than the Eurocup version of the car and also features a bigger 100 ltr. fuel tank.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/megane-trophy2-v6-endurance/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-megane-trophy2-v6-endurance.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/megane-trophy2-v6-endurance/asw-megane-trophy2-v6-endurance.zip",
+          "size": 106413722,
+          "sha256": "ebd673d2283e873d94180276c492926a4870aba604ca83eea6175197fe4d6847"
+        }
+      ],
+      "size": 624344015,
+      "inside": [
+        "renault_megane_v6_endurance"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-e36-street-brothers",
       "name": "BMW E36 Street Brothers",
       "kind": "car",
