@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-g90-extremor",
+      "name": "BMW M5-G90 Extremor",
+      "kind": "car",
+      "author": "extremor",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:54:13Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-g90-extremor/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw_m5-g90-extremor.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-g90-extremor/asw-bmw_m5-g90-extremor.7z",
+          "size": 177305211,
+          "sha256": "536a5444c2d5acaff4d196d08c352c08bc8a426d007fa40952180012d28ef0f3"
+        }
+      ],
+      "size": 536854602,
+      "inside": [
+        "bmw_m5_2024_extremor"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bugatti-chiron-sport-midnight",
       "name": "Bugatti Chiron Sport midnight",
       "kind": "car",
