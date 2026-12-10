@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "rks-1999-mitsubishi-lancer-gsr-evolution-vi-cp9a-stage-2",
+      "name": "Mitsubishi Lancer GSR Evolution VI (CP9A) Stage 2 RK's",
+      "kind": "car",
+      "author": "Sam, Joshs Lan Evo Pack",
+      "version": "BETA II",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:05:23Z",
+      "line": "",
+      "description": "1999 Mitsubishi Lancer GSR Evolution VI (CP9A) EXTRA B: Foglights Clutch Bite Point Adjustment: SHIFT + NUMPAD DIVIDE/SHIFT + NUMPAD MULTIPLY NOTE: If AYC indicator is on, the rear ayc differential is NOT WORKING and throwing an error (besides on startup when it flashes to do a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rks-1999-mitsubishi-lancer-gsr-evolution-vi-cp9a-stage-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rks-1999-mitsubishi-lancer-gsr-evolution-vi-cp9a-stage-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rks-1999-mitsubishi-lancer-gsr-evolution-vi-cp9a-stage-2/asw-rks-1999-mitsubishi-lancer-gsr-evolution-vi-cp9a-stage-2.zip",
+          "size": 124536823,
+          "sha256": "304c6eba7dc8e997c9707eeecded623c66cbab39b5c49bcda870cc6ec0e784a8"
+        }
+      ],
+      "size": 234651052,
+      "inside": [
+        "rk_lan_evo_vi_gsr_stg2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-s3-sedan-unmarked-police-no-hesi-tuned",
       "name": "Audi S3 Sedan Unmarked Police | No Hesi Tuned",
       "kind": "car",
@@ -31582,32 +31609,6 @@
       "classified": 2
     },
     {
-      "id": "gt-highlands-powered-by-scalex-digital",
-      "name": "GT Highlands Powered by ScaleX Digital",
-      "kind": "track",
-      "author": "Exodus14913",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T22:35:04Z",
-      "line": "Assetto Corsa track — GT Highland, Malaysia | 23.0 km | 41 pitboxes",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/gt-highlands-powered-by-scalex-digital/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-gt-highlands-powered-by-scalex-digital.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/gt-highlands-powered-by-scalex-digital/asw-gt-highlands-powered-by-scalex-digital.7z",
-          "size": 1799869783,
-          "sha256": "9fe29663fce36f89d9750208f7d2a927344346ec3bbc7b88c318f6b768733d77"
-        }
-      ],
-      "size": 2134125802,
-      "inside": [
-        "exo_gh"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "myoukousan",
       "name": "myoukousan",
       "kind": "track",
@@ -38176,6 +38177,32 @@
         "ford_f100_1956"
       ],
       "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "cupecita-ford-de-casa-2",
+      "name": "Cupecita Ford de Casa",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:39:50Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cupecita-ford-de-casa-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cupecita-ford-de-casa-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cupecita-ford-de-casa-2/asw-cupecita-ford-de-casa-2.rar",
+          "size": 36127952,
+          "sha256": "bad54f758352d187ed9e48f243d7bc5f21a9e533f6086c919fa2f3ddb3827ef2"
+        }
+      ],
+      "size": 78578204,
+      "inside": [
+        "Cupecita_Ford_Casa"
+      ],
+      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
