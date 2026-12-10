@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-g87-2024-p-spec",
+      "name": "BMW M2 G87 2024 | P Spec",
+      "kind": "car",
+      "author": "Prvvy, TGN, MoulagaZzZ",
+      "version": "0.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:23:20Z",
+      "line": "",
+      "description": "Credit to MoulagaZzZ For The Cluster + Rain FX + Wipers + Conversion TGN: Base CSP Config + Engine Bay Detail + Animation Hurtigg#7866 : Custom Stitching + Some Texture Rework Prvvy: Everything Else 30+ Hours MoulagaZzZ Patreon : https://www.patreon.com/mlgzmodsAC",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-g87-2024-p-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-g87-2024-p-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-g87-2024-p-spec/asw-bmw-m2-g87-2024-p-spec.7z",
+          "size": 115848559,
+          "sha256": "2a2bfe9df9dc3101820106e5c51e74e8553d0f43d8425a74e3cea80917f9d2ea"
+        }
+      ],
+      "size": 202978031,
+      "inside": [
+        "p_mlgz_tgn_bmw_m2_g87_tuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "range-rover-sv-no-hesi-spec",
       "name": "Range Rover SV | No Hesi Spec",
       "kind": "car",
