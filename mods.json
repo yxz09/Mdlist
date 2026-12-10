@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "hba-honda-civic-eg6-k20-turbo",
+      "name": "Honda Civic EG6 K20 Turbo HBA",
+      "kind": "car",
+      "author": "RubenSilva",
+      "version": "EG6 V2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:40:32Z",
+      "line": "",
+      "description": "Base Model By Thyago Data Base 6k2 Blast Model 3D engine vindo do SLRR Tampa Valvulas e Admissao Skunk2 modelado por f0x_214 um agradecimento grande a ele porque sem ele não teria obtido as peças pra continuar o projeto",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hba-honda-civic-eg6-k20-turbo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hba-honda-civic-eg6-k20-turbo.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hba-honda-civic-eg6-k20-turbo/asw-hba-honda-civic-eg6-k20-turbo.rar",
+          "size": 204876122,
+          "sha256": "166460226e6ed34ac893a2bf0843207e33a24037616def15b624e48e01abb3fb"
+        }
+      ],
+      "size": 298958322,
+      "inside": [
+        "HBA_Honda_Civic_EG6_K20_Turbo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "golf-mk8-r-2022-ling-x-sxd-spec",
       "name": "Golf MK8 R 2022 | Ling X SXD Spec",
       "kind": "car",
