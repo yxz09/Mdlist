@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-amg-project-one-hypercar-belkot",
+      "name": "Mercedes AMG Project One Hypercar Belkot",
+      "kind": "car",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:15:15Z",
+      "line": "Mercedes-AMG Project One Hypercar 2021",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-project-one-hypercar-belkot/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-amg-project-one-hypercar-belkot.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-project-one-hypercar-belkot/asw-mercedes-amg-project-one-hypercar-belkot.7z",
+          "size": 47745968,
+          "sha256": "4268d201652f445604348c0059a99c55c85d963b329a74d5fc1da64a9b5cd41e"
+        }
+      ],
+      "size": 204031582,
+      "inside": [
+        "mercedes_project_one_belkote"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-991-gt2-rs-shane",
       "name": "Porsche 911 (991) GT2 RS Shane",
       "kind": "car",
@@ -5429,6 +5455,33 @@
       "classified": 2
     },
     {
+      "id": "colors-street-legal-nissan-onevia-origin-agressive-line",
+      "name": "Colors' Street-Legal Nissan Onevia Origin Agressive-Line",
+      "kind": "car",
+      "author": "@edf_colors",
+      "version": "1.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:52:03Z",
+      "line": "",
+      "description": "INSTAGRAM: @edf_colors MOD SHOP FOR CARS AND 3D PARTS: https://vosan.co/user/Colors%20Mod%20Workshop TEAM: @eskukodrift ----------------------------------------------------------------------------------------- Intended to emulate the kind of street legal machines available in…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/colors-street-legal-nissan-onevia-origin-agressive-line/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-colors-street-legal-nissan-onevia-origin-agressive-line.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/colors-street-legal-nissan-onevia-origin-agressive-line/asw-colors-street-legal-nissan-onevia-origin-agressive-line.7z",
+          "size": 45893688,
+          "sha256": "c7c70d6b0547aced8ec5135ef5d8f54c6448f035d8bde92c4d3a59452f9d1108"
+        }
+      ],
+      "size": 83649202,
+      "inside": [
+        "csl_nissan_onevia"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "colors-street-legal-nissan-ps13-d-max-iii",
       "name": "Colors' Street-Legal Nissan PS13 D-Max III",
       "kind": "car",
@@ -5931,33 +5984,6 @@
       "size": 484869862,
       "inside": [
         "Mercedes_Benz_S63_Coupe_2018_Tuned"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "bmw-i8-2014-blaze",
-      "name": "BMW i8 2014 Blaze",
-      "kind": "car",
-      "author": "Blaze",
-      "version": "1.0",
-      "added": "2026-12-09",
-      "published": "2026-12-09T22:38:18Z",
-      "line": "",
-      "description": "Credits: Model & textures: Forza Horizon 4 / few details from CSR2 / reworked by Blaze Sound: Esprit3905 (modified via CSP config) Polish plates: Chris Goleador",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-i8-2014-blaze/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-bmw-i8-2014-blaze.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-i8-2014-blaze/asw-bmw-i8-2014-blaze.7z",
-          "size": 29040932,
-          "sha256": "b500ba6097cbe1d9907266ea41fd18e2c8fad031b09beb25400d94574c201a5c"
-        }
-      ],
-      "size": 62119395,
-      "inside": [
-        "bmw_i8_2014"
       ],
       "needs_csp": true,
       "permission": "Yes",
