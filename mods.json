@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "pib-pro-mx5",
+      "name": "Mazda MX5 PIB PRO",
+      "kind": "car",
+      "author": "PIB",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:55:22Z",
+      "line": "",
+      "description": "Rocket Bunny Bodykit 4 Rotor Engine Wisefab Tein Coilovers Strom wheels _____________________________________ Credits: Base - Forza Wheels - CDT Parts - ACMP HALTECH - @P3D.WS",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pib-pro-mx5/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pib_pro_mx5.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pib-pro-mx5/asw-pib_pro_mx5.7z",
+          "size": 119808458,
+          "sha256": "3b3b642ac92e9b5bf09383d6e9dcd6e0b376fd6bc27c278353db8eb46e03a1dd"
+        }
+      ],
+      "size": 202361507,
+      "inside": [
+        "pib_pro_mx5"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cto-buckshot-x2r",
       "name": "Buckshot X2R",
       "kind": "car",
