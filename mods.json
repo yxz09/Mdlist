@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-prelude-mugen-k20-single-turbo-onvisu-society",
+      "name": "Honda Prelude Mugen K20 Single Turbo | OnVisu! Society",
+      "kind": "car",
+      "author": "OnVisu! Society, Stélian",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:26:53Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add LODs Add data.acd 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Discord Server : https://discord.gg/R5rxSGCcXE Patreon Page : https://www.patreon.com/c/onvisu_society 𝙊𝙣𝙑𝙞𝙨𝙪! 𝙎𝙤𝙘𝙞𝙚𝙩𝙮 - - - 𝙒𝙚 𝙨𝙬𝙞𝙢 𝙩𝙝𝙧𝙤𝙪𝙜𝙝 𝙘𝙝𝙖𝙤𝙨. Base : rwynsz / YuMeX Mugen Parts : Tidy's Mugen…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-prelude-mugen-k20-single-turbo-onvisu-society/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-prelude-mugen-k20-single-turbo-onvisu-society.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-prelude-mugen-k20-single-turbo-onvisu-society/asw-honda-prelude-mugen-k20-single-turbo-onvisu-society.zip",
+          "size": 83584112,
+          "sha256": "624c6b83edb341c64eea228d95f58194cd4a23566794d4bfd1b30ee3ba9da507"
+        }
+      ],
+      "size": 234374471,
+      "inside": [
+        "onvisu_prelude26_k20"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m8-competition-gran-coupe-onvisu-society",
       "name": "BMW M8 Competition Gran Coupé | OnVisu! Society",
       "kind": "car",
