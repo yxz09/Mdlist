@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-x5m-2020-stage-2-tgn",
+      "name": "BMW X5M 2020 Stage 2 | TGN",
+      "kind": "car",
+      "author": "TGN Modding™",
+      "version": "4",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:30:10Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-2020-stage-2-tgn/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-x5m-2020-stage-2-tgn.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-2020-stage-2-tgn/asw-bmw-x5m-2020-stage-2-tgn.7z",
+          "size": 186063129,
+          "sha256": "90f7d7624571b311965ec1819d5a35883c42a3361dd772162cd18d4bde3c3093"
+        }
+      ],
+      "size": 217866820,
+      "inside": [
+        "prvvy_550_x5m_2020"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-g87-2023-no-hesi-spec-1",
       "name": "BMW M2 G87 2023 | No Hesi Spec",
       "kind": "car",
