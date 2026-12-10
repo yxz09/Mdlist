@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-gt63s-amg-peir",
+      "name": "Mercedes-Benz GT63S AMG Peir",
+      "kind": "car",
+      "author": "unknown",
+      "version": "v3.3",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:09:59Z",
+      "line": "",
+      "description": "The Mercedes-AMG GT 4-Door Coupé is an executive car introduced in 2018 by Mercedes-AMG as a five-door variant of the AMG GT two-door sports car.[4][5] Despite the name and style, the car is not based on the flagship sports car, but rather on the E-Class and CLS-Class. The AMG…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63s-amg-peir/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-gt63s-amg-peir.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63s-amg-peir/asw-mercedes-benz-gt63s-amg-peir.7z",
+          "size": 61673895,
+          "sha256": "6d9ec526617de2947745b770ff619d2cdf02e38bc0581979be3785da90503747"
+        }
+      ],
+      "size": 171823548,
+      "inside": [
+        "mercedes_gt63s_amg_peir"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-type-r-fk8-ivospec",
       "name": "Honda Civic Type-R (FK8) IvoSpec",
       "kind": "car",
@@ -588,33 +615,6 @@
         "corvette_z06_track_build"
       ],
       "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "bmw-m1-gr5-march-diablo",
-      "name": "BMW M1 Gr.5 March diablo",
-      "kind": "car",
-      "author": "Unknown",
-      "version": "",
-      "added": "2026-12-10",
-      "published": "2026-12-10T01:55:10Z",
-      "line": "",
-      "description": "The BMW M1 was originally conceived to be a challenger to the supremacy of Porsche in 1970s international sports car racing. However delays with the manufacture and homologation of the car, meant that it was too late on the racing scene to make much of a mark in the history…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m1-gr5-march-diablo/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-bmw-m1-gr5-march-diablo.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m1-gr5-march-diablo/asw-bmw-m1-gr5-march-diablo.7z",
-          "size": 42349979,
-          "sha256": "d8e2c37a63291831fe46eb4ee2266bbdbe512b7802da96d15d89de4cff50f94b"
-        }
-      ],
-      "size": 126141716,
-      "inside": [
-        "rtm_march_bmw_m1_gr5_diablo"
-      ],
-      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
