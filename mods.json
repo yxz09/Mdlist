@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "triumph-tricdent-750-1",
+      "name": "Triumph Trident 750",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:03:11Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at:\nhttps://www.patreon.com/c/Irgam",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/triumph-tricdent-750-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-triumph-tricdent-750-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/triumph-tricdent-750-1/asw-triumph-tricdent-750-1.rar",
+          "size": 151470373,
+          "sha256": "65ad41296f91a7a22194fd7bf3d0144bd58157649aef08cc0adc19d26c5db1c3"
+        }
+      ],
+      "size": 338901619,
+      "inside": [
+        "Triumph_Tridemt_750"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-red-bull-rb22-2026",
       "name": "Red Bull RB22 2026",
       "kind": "car",
