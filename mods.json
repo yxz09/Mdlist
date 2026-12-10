@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-f10-bumper",
+      "name": "BMW M5 F10 Bumper",
+      "kind": "car",
+      "author": "blxxdanwine",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:35:12Z",
+      "line": "",
+      "description": "Желательно использовать CSP 0.2.0 не выше иначе ломается на приборке отображение передач! EXTRA_A (Numpad 7) = Запуск Двигателя EXTRA_B (Numpad 8) = Люк EXTRA_C (Numpad 9) = Свет в салоне EXTRA_D (Numpad 4) = Задние противотаманные фары -------------------Больше…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f10-bumper/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-f10-bumper.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f10-bumper/asw-bmw-m5-f10-bumper.rar",
+          "size": 173827445,
+          "sha256": "994aaf045c681482b039cd242f1fd90dcb081204f590c2de1b31bc2c950cbeae"
+        }
+      ],
+      "size": 312603578,
+      "inside": [
+        "blxx_M5_No_Bumper"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "renault-clio-williams-20-1",
       "name": "Renault Clio Williams 2.0",
       "kind": "car",
