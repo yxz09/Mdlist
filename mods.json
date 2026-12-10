@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dpc-ferrari-812-superfast-brn",
+      "name": "Ferrari 812 Superfast BRN DPC",
+      "kind": "car",
+      "author": "dpcgrouptr, www.instagram.com, https:",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:21:33Z",
+      "line": "",
+      "description": "DPC GROUP [TR] Teknik Özellikler Gintani egzoz Special Software Extralar Extra F : Araç çalışır/stop eder. Farları yaktığınızda uzunlarınız yanmaktadır. Uzunları kontrol etmek için Content Manager'in ayarlar bölümünden sol üstten Assetto Corsayı seçin. Daha sonra…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dpc-ferrari-812-superfast-brn/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dpc-ferrari-812-superfast-brn.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dpc-ferrari-812-superfast-brn/asw-dpc-ferrari-812-superfast-brn.zip",
+          "size": 284944065,
+          "sha256": "b67f31b126ba612874a07eb91c2e5a8bf6c3278a9a5837d52853186a51102916"
+        }
+      ],
+      "size": 321694083,
+      "inside": [
+        "dpc_ferrari_812_superfast_brn"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-challenger-srt-drag-gang-mlz",
       "name": "Dodge Challenger SRT Drag Gang | MLZ",
       "kind": "car",
