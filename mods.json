@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "aston-martin-dbs-tuned-2",
+      "name": "Aston Martin DBS Tuned",
+      "kind": "car",
+      "author": "Hell.Hound.Racing.Clan_HHRC",
+      "version": "V1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:11:16Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Update COCKPIT_HR Add LODs Base Model Original Credits: Turn 10, FH5, Opperslang; https://www.patreon.com/Opperslang INSTAGRAM: https://www.instagram.com/hell.hound.racing.clan_hhrc?igsh=dzczbzV6d3ZhMm05&utm_source=qr DISCORD…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbs-tuned-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aston-martin-dbs-tuned-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbs-tuned-2/asw-aston-martin-dbs-tuned-2.zip",
+          "size": 160935011,
+          "sha256": "ec563e53c585867d0dbc8c66a455e341faa38bb5b54035023242eb4de99f12ee"
+        }
+      ],
+      "size": 330743811,
+      "inside": [
+        "hhrc_aston_martin_dbs"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx-7-4-rotor-time-attack-tuned",
       "name": "Mazda RX-7 4 Rotor Time Attack Tuned",
       "kind": "car",
@@ -25340,6 +25367,33 @@
       "size": 1747340015,
       "inside": [
         "I5"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "edmonton-city-centre-airport",
+      "name": "Edmonton City Centre Airport",
+      "kind": "track",
+      "author": "FerrariFanatic9, SRW",
+      "version": ".3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:37:04Z",
+      "line": "",
+      "description": "The 2.256-mile, 13-turn circuit that incorporates a section of airport runway again will challenge drivers and provide lots of action for spectators. The 90-degree first turn is augmented by a pair of hairpins at the north and south ends of the course. There also are two long…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/edmonton-city-centre-airport/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-edmonton-city-centre-airport.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/edmonton-city-centre-airport/asw-edmonton-city-centre-airport.zip",
+          "size": 115774012,
+          "sha256": "c686ea89cebfbd0e3cc05339035c6d5f35dfe165c73d7f954197428472126384"
+        }
+      ],
+      "size": 238419719,
+      "inside": [
+        "EdmontonCityCentreAirport"
       ],
       "needs_csp": true,
       "permission": "Yes",
