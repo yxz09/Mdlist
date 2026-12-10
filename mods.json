@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "uksm-vw-golf-gti-75-stage-3-rhd",
+      "name": "Volkswagen Golf GTI 7.5 Stage 3 RHD UKSM",
+      "kind": "car",
+      "author": "UK Street Mods",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:49:34Z",
+      "line": "",
+      "description": ">>>> UKSM VW Golf GTI 7.5 Stage 3 RHD <<<< - Paint Shop Options - Full AO Inside & Out - Int & Ext Windows - Relalistic Phyiscs - Relaslistic & Working Cluster - Real Colour Options - Working Lights and Indicators - Realistic Gearing and Performance (511bhp, 613Nm) - Custom…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/uksm-vw-golf-gti-75-stage-3-rhd/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-uksm-vw-golf-gti-75-stage-3-rhd.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/uksm-vw-golf-gti-75-stage-3-rhd/asw-uksm-vw-golf-gti-75-stage-3-rhd.zip",
+          "size": 129048214,
+          "sha256": "d68591c4b4dd98454e3e864ffd61a03961c866e1dc07aa00a12befba21c1afea"
+        }
+      ],
+      "size": 208949301,
+      "inside": [
+        "uksm_volkwagen_golf_gti_75"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "icona-vulcano-v12-hybrid",
       "name": "Icona Vulcano V12 Hybrid",
       "kind": "car",
