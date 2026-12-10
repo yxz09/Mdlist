@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cadillac-ct5-v-blackwing-manual-p-spec",
+      "name": "Cadillac CT5-V BlackWing Manual | P Spec",
+      "kind": "car",
+      "author": "Prvvy, MoulagaZzZ",
+      "version": "0.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:24:11Z",
+      "line": "",
+      "description": "Features: - Wipers / RainFX - Photo Realistic Cluster - 1:1 Details - 4 Tire Sets For Different Feeling Physics - CSP 1.78+ Required. 1.79 Recommended To See All My Amazing Lighting <3. - Real Light Cast Everywhere - 1:1 Physics With Real Car Done By : @Prvvy | Verfied By IRL…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cadillac-ct5-v-blackwing-manual-p-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cadillac-ct5-v-blackwing-manual-p-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cadillac-ct5-v-blackwing-manual-p-spec/asw-cadillac-ct5-v-blackwing-manual-p-spec.7z",
+          "size": 152954686,
+          "sha256": "03767ce361210b7d475788c7af1f3bf081db8d439f4d35d913f7438ca0111da8"
+        }
+      ],
+      "size": 171417669,
+      "inside": [
+        "prvvy_550_ct5v_blackwing"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-g87-2024-p-spec",
       "name": "BMW M2 G87 2024 | P Spec",
       "kind": "car",
@@ -39955,6 +39982,32 @@
       "size": 71125089,
       "inside": [
         "ferrari_250_testarossa_v8"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "esda-fall-open-goria-thun-2026",
+      "name": "ESDA Fall Open Goria Thun 2026",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T14:39:59Z",
+      "line": "Assetto Corsa track — Unknown, Unknown | N/A | 50 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/esda-fall-open-goria-thun-2026/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-esda-fall-open-goria-thun-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/esda-fall-open-goria-thun-2026/asw-esda-fall-open-goria-thun-2026.zip",
+          "size": 117740375,
+          "sha256": "31dd9b421385595bb5dfd987c94f554305ba4de18f8753c15df981667fdf4e6d"
+        }
+      ],
+      "size": 218880923,
+      "inside": [
+        "ESDA Goria Thun Fall Open 2026"
       ],
       "needs_csp": true,
       "permission": "Yes",
