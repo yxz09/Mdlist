@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-gt63-s-e-no-hesi-spec-1",
+      "name": "Mercedes Benz GT63 S E | No Hesi Spec",
+      "kind": "car",
+      "author": "No Hesi, TimTheSpy, Hugo",
+      "version": "1.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:58:21Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK (Decrypted and Unlocked) Update aero.ini The No Hesi Spec Mercedes-Benz GT63 S E, 3D modeled by TimTheSpy, fuses luxury grand touring with ferocious hybrid performance thanks to tuning by Casual_Software using Moza Racing hardware. Its electrified powertrain…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63-s-e-no-hesi-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-gt63-s-e-no-hesi-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63-s-e-no-hesi-spec-1/asw-mercedes-benz-gt63-s-e-no-hesi-spec-1.zip",
+          "size": 112122192,
+          "sha256": "f0010f23ce51a02db13d6a0f607736fe8932f9de695e4e199261e70bfbcc77c6"
+        }
+      ],
+      "size": 224280207,
+      "inside": [
+        "nohesi_mercedes_gt63se"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-a1-clubsport-lkspec-2013-v1-modified-by-vinctoreto",
       "name": "Audi A1 Clubsport LKSpec. 2013 V1 Modified By VincToreto",
       "kind": "car",
