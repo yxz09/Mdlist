@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "4age-turbo-kas1-toyota-ae86-atdt",
+      "name": "Toyota AE86 ATDT 4AGE TURBO Kas1",
+      "kind": "car",
+      "author": "LTR",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:31:24Z",
+      "line": "",
+      "description": "The car's engine is a Billet 4AGE with a single turbo. Wisefab steering geometry. Credits: Base model ATDT Physics: DWG Tyres: DWG Original model by Kunos, edited by Nirantara. Engine Bay by DRiFT MAF!A 4AGE by DRiFT MAF!A A lot of parts from the cars are from ACMP. -->>…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/4age-turbo-kas1-toyota-ae86-atdt/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-4age-turbo-kas1-toyota-ae86-atdt.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/4age-turbo-kas1-toyota-ae86-atdt/asw-4age-turbo-kas1-toyota-ae86-atdt.zip",
+          "size": 129997002,
+          "sha256": "7eb4d1dc8e3906e74bc6c0b420753e768ce9dfbb9aaac84e6c89adc38f1755c1"
+        }
+      ],
+      "size": 287132861,
+      "inside": [
+        "kas_toyota_ae86_4ageturbo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-type-r-fn2-k20-turbo-kas1",
       "name": "Honda Civic Type-R (FN2) K20 Turbo Kas1",
       "kind": "car",
