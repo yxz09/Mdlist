@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "jeep-trackhawk-no-hesi-tuned",
+      "name": "Jeep Trackhawk | No Hesi Tuned",
+      "kind": "car",
+      "author": "Hugo, No Hesi",
+      "version": "2.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:40:05Z",
+      "line": "",
+      "description": "v2.2.1 by ACTK (Decrypted and Unlocked) Update aero.ini The No Hesi Tuned Trackhawk is the ultimate high-performance SUV, tuned by Casual_Software using Moza Racing hardware to deliver an unparalleled mix of power and agility. Designed to dominate both highways and off-the-line…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/jeep-trackhawk-no-hesi-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-jeep-trackhawk-no-hesi-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/jeep-trackhawk-no-hesi-tuned/asw-jeep-trackhawk-no-hesi-tuned.zip",
+          "size": 474572468,
+          "sha256": "96e16b6fb81c628d1032ed4804b5c95ea10ae0674b9e9cc8bd69a9c6341e8a06"
+        }
+      ],
+      "size": 626593830,
+      "inside": [
+        "nohesi_jeep_trackhawk"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-gt3-rs-40-typ-9972-mochaccino-1",
       "name": "Porsche 911 GT3 RS 4.0 (Typ 997.2) \"MOCHACCINO\"",
       "kind": "car",
