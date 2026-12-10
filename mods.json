@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-c63-amg-black-series-c204-no-hesi-realistic-1",
+      "name": "Mercedes-Benz C63 AMG Black Series (C204) | No Hesi Realistic",
+      "kind": "car",
+      "author": "TimTheSpy, Hugo, No Hesi",
+      "version": "2.5.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:44:04Z",
+      "line": "",
+      "description": "v2.5.1 by ACTK (Decrypted and Unlocked) EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. This Black Series does not stay stock for long. The naturally aspirated 6.2L V8 has been supercharged, changing the character of the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63-amg-black-series-c204-no-hesi-realistic-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-c63-amg-black-series-c204-no-hesi-realistic-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63-amg-black-series-c204-no-hesi-realistic-1/asw-mercedes-benz-c63-amg-black-series-c204-no-hesi-realistic-1.zip",
+          "size": 127999214,
+          "sha256": "b5231acd37aa0eac5c47bd4c0ed0a159c4197730383eb2b22cfc78c0a531ec59"
+        }
+      ],
+      "size": 291458032,
+      "inside": [
+        "nohesi_realistic_mercedes_c63_amg_w204_blackseries"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs6-c7-no-hesi-tuned",
       "name": "Audi RS6 C7 | No Hesi Tuned",
       "kind": "car",
