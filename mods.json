@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "infiniti-q50s-no-hesi-spec-1",
+      "name": "Infiniti Q50S | No Hesi Spec",
+      "kind": "car",
+      "author": "Hugo, TimTheSpy, No Hesi",
+      "version": "1.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:06:31Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted and Unlocked) Update aero.ini Update engine.ini (damage) Introducing the No Hesi Spec Q50, reimagined by the digital tuning maestro Casual_Software using elite Moza Racing hardware. This particular model transforms the heavy Infiniti Q50 into a beast…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/infiniti-q50s-no-hesi-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-infiniti-q50s-no-hesi-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/infiniti-q50s-no-hesi-spec-1/asw-infiniti-q50s-no-hesi-spec-1.zip",
+          "size": 67993639,
+          "sha256": "a9572fde9e02b1c7e1e7fec5fc8011c695ba689ff94ab4b251e69689dfcdb401"
+        }
+      ],
+      "size": 136150128,
+      "inside": [
+        "nohesi_infiniti_q50s_vlct"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-challenger-hellcat-redeye-no-hesi-tuned",
       "name": "Dodge Challenger Hellcat Redeye | No Hesi Tuned",
       "kind": "car",
@@ -19125,6 +19152,33 @@
       "classified": 2
     },
     {
+      "id": "aston-martin-dbr13",
+      "name": "Aston Martin DBR1/3",
+      "kind": "car",
+      "author": "Deputy Dawg, Hispanico, SBH, tuning assistance, Stones, Grok",
+      "version": "V1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:47:44Z",
+      "line": "",
+      "description": "The Aston Martin DBR1 is one of the most iconic and successful sports racing cars of the late 1950s. Built by Aston Martin, the DBR1 combined superb handling, a powerful 3.0L RB6 straight-six engine, and lightweight construction to dominate the World Sportscar Championship era.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbr13/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aston-martin-dbr13.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-dbr13/asw-aston-martin-dbr13.zip",
+          "size": 41941456,
+          "sha256": "ee9a8513445fc2c4fe991e9b005f5a7b8bc363b81d106db510e2684d535bafec"
+        }
+      ],
+      "size": 135277515,
+      "inside": [
+        "aston_martin_dbr1_'58"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-rwb",
       "name": "Porsche 911 RWB",
       "kind": "car",
@@ -30567,33 +30621,6 @@
       "size": 755001394,
       "inside": [
         "kiros_monza2011"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "speedvegas-2025-v172",
-      "name": "SpeedVegas 2025 v17.2",
-      "kind": "track",
-      "author": "Gogol, [email protected], Made",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T20:19:17Z",
-      "line": "",
-      "description": "A great Track to have fun, test your cars or to race with three other SimRacingNerds.... :-)",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/speedvegas-2025-v172/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-speedvegas-2025-v172.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/speedvegas-2025-v172/asw-speedvegas-2025-v172.zip",
-          "size": 238403686,
-          "sha256": "0fb1fc0165be71ce96432121019957bcc8c223047e1388e1fc8fd99e57e4c687"
-        }
-      ],
-      "size": 554021267,
-      "inside": [
-        "speedvegas_2025_v17.21"
       ],
       "needs_csp": true,
       "permission": "Yes",
