@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-camry-trd",
+      "name": "Toyota Camry TRD",
+      "kind": "car",
+      "author": "PedroBLR",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:51:03Z",
+      "line": "",
+      "description": "Make sure you have the latest version of CSP and PerPixelMultiMap with Emissive map Also dont forget to ENABLE extended physics for engine tuning and other physics related stuff.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-camry-trd/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-camry-trd.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-camry-trd/asw-toyota-camry-trd.zip",
+          "size": 39115295,
+          "sha256": "f07a0df8adbc4cc3420b3a6c347de6afab1c6f32b42125473c1fa6efc921bfbe"
+        }
+      ],
+      "size": 178772910,
+      "inside": [
+        "pb_trd_camry_23"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "volkswagen-golf-mk4",
       "name": "Volkswagen Golf MK4",
       "kind": "car",
