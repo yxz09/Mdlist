@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chrysler-300-hellcat-p-spec",
+      "name": "Chrysler 300 Hellcat | P Spec",
+      "kind": "car",
+      "author": "P, W",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:47:44Z",
+      "line": "HMMM.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chrysler-300-hellcat-p-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chrysler-300-hellcat-p-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chrysler-300-hellcat-p-spec/asw-chrysler-300-hellcat-p-spec.7z",
+          "size": 108966512,
+          "sha256": "553eda430503962ba99a6fa1491f29b607db8d6c66441cf2328c2e520886c66a"
+        }
+      ],
+      "size": 128012919,
+      "inside": [
+        "pxw_300c_hellcat"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-aventador-svj-p-tuned",
       "name": "Lamborghini Aventador SVJ | P Tuned",
       "kind": "car",
