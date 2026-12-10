@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-aventador-lp700-4-roadster-s3",
+      "name": "Lamborghini Aventador LP700-4 Roadster s3",
+      "kind": "car",
+      "author": "OS, Tidy",
+      "version": "v1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:26:26Z",
+      "line": "",
+      "description": "The Aventador LP 700-4 was the first iteration of the Aventador and was designed by Filippo Perini. The Roadster model was announced for production on 27 December 2012. Equipped with the same V12 engine as the coupé, Lamborghini claimed that it could accelerate from 0–97 km/h…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-lp700-4-roadster-s3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-aventador-lp700-4-roadster-s3.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-lp700-4-roadster-s3/asw-lamborghini-aventador-lp700-4-roadster-s3.7z",
+          "size": 94542677,
+          "sha256": "ead3eb6bde5a229df919e24d2d486f8352343ff9ae9a6b94d312d301e52cae9f"
+        }
+      ],
+      "size": 251367371,
+      "inside": [
+        "os_tidy_lamborghini_aventador_roadster_s3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-aventador-lp700-4-roadster-gonzaga",
       "name": "Lamborghini Aventador LP700-4 Roadster Gonzaga",
       "kind": "car",
