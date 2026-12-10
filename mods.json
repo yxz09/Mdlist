@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "siam-magnette",
+      "name": "SIAM Magnette",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:12:05Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/siam-magnette/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-siam-magnette.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/siam-magnette/asw-siam-magnette.rar",
+          "size": 93973430,
+          "sha256": "fd29b6917d472b89ee39e50725ed01a71e90079b630141c977192955e488f595"
+        }
+      ],
+      "size": 158000841,
+      "inside": [
+        "SIAM_Magnette"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aston-martin-db10",
       "name": "Aston Martin DB10",
       "kind": "car",
