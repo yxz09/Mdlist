@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs6-c8-xzlu1s",
+      "name": "Audi RS6 C8 Xzlu1s",
+      "kind": "car",
+      "author": "LzMods, Chiv4anka",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:41:06Z",
+      "line": "",
+      "description": "Features: Stock engine Custom digital gauge Ambient Occlusion (Exterior and interior) Wipers animation AWD Launch Control(TC0+Brake+Handbrake+Gas) Welcome Lights --- EXTRA (A) - Driver door EXTRA (B) - Passangers doors EXTRA (C) - Open hood EXTRA (D) - Open trunk EXTRA (E)…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-c8-xzlu1s/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs6-c8-xzlu1s.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-c8-xzlu1s/asw-audi-rs6-c8-xzlu1s.zip",
+          "size": 209762014,
+          "sha256": "3709db48d3a7f9d57d273c8dc6679b30634f6b499a7b4078f6b4e0dafc7f6ff5"
+        }
+      ],
+      "size": 623793700,
+      "inside": [
+        "chiv_audi_rs6_c8_xzlu1s"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-competition-2018-2",
       "name": "BMW M2 Competition 2018",
       "kind": "car",
