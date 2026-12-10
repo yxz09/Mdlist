@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-190e-evo-r-2026",
+      "name": "Mercedes 190E EVO R 2026",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:57:27Z",
+      "line": "HWA 190E EVO R 2026",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-190e-evo-r-2026/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-190e-evo-r-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-190e-evo-r-2026/asw-mercedes-190e-evo-r-2026.zip",
+          "size": 94895969,
+          "sha256": "2be399f9737b59ccfeed975557ab4441f4a21f86539b7d564f7b6a7f00d61ee3"
+        }
+      ],
+      "size": 331465000,
+      "inside": [
+        "hwa_190e_evor_26"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-e34-wagon",
       "name": "BMW E34 Wagon",
       "kind": "car",
