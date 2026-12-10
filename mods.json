@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-ae86-tuned-special",
+      "name": "Toyota AE86 Tuned Special",
+      "kind": "car",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:35:25Z",
+      "line": "",
+      "description": "The AE86 generation of the Toyota Sprinter Trueno is a small, lightweight coupe or hatchback introduced by Toyota in 1983. In classic Toyota code, the 'A' represents the engine that came in the car (4A series), 'E' represents the Corolla, '8' represents the fifth generation…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-ae86-tuned-special/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-ae86-tuned-special.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-ae86-tuned-special/asw-toyota-ae86-tuned-special.7z",
+          "size": 64155891,
+          "sha256": "c2b242e5ad7811f4e56b7c2ab1e1b18b0c1d783e65fc7b25a2cba740c18fde94"
+        }
+      ],
+      "size": 135257650,
+      "inside": [
+        "ks_toyota_ae86_tuned_Special"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-350z-prvvy-spec",
       "name": "Nissan 350z | Prvvy Spec",
       "kind": "car",
