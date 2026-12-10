@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-cruze-ii-turismo-carretera-2000",
+      "name": "Chevrolet Cruze II Turismo Carretera 2000",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:57:22Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Fix tyres.ini (.lut missing) Add AO skins Add LODs Add CSP wipers El Turismo Carretera 2000 (código ACTC: TCRR2000) es una categoría argentina de automovilismo de velocidad. Fue creada en el año 2024, como consecuencia de la creación de la Asociación Civil de…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-cruze-ii-turismo-carretera-2000/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-cruze-ii-turismo-carretera-2000.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-cruze-ii-turismo-carretera-2000/asw-chevrolet-cruze-ii-turismo-carretera-2000.zip",
+          "size": 70459663,
+          "sha256": "a477582a18cd8d48dd44baaf8c98a96f80679acb128bab8d8d2b2e6d59e2de66"
+        }
+      ],
+      "size": 129245808,
+      "inside": [
+        "turismo_carretera_2000_cruze"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-type-r-fk8-varis-sunshine",
       "name": "Honda Civic Type R FK8 VARIS Sunshine",
       "kind": "car",
@@ -30999,32 +31026,6 @@
       "size": 266746571,
       "inside": [
         "Iiboshi_touge_wide_VR46kazu"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "cielo-vista",
-      "name": "Cielo Vista",
-      "kind": "track",
-      "author": "TrackBound",
-      "version": "1.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T13:27:26Z",
-      "line": "Best touge SA has to offer",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/cielo-vista/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-cielo-vista.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/cielo-vista/asw-cielo-vista.zip",
-          "size": 756887627,
-          "sha256": "a878f729fe0dce7809df1104ee1fa265f57d06ee9e7c5760549fa2550c513016"
-        }
-      ],
-      "size": 756883749,
-      "inside": [
-        "cielo_vista"
       ],
       "needs_csp": true,
       "permission": "Yes",
