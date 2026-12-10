@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "1992-peugeot-905-evo-1-bis-lm",
+      "name": "Peugeot 905 Evo 1 Bis LM 1992",
+      "kind": "car",
+      "author": "STFWFL,RMS,Peugeot905",
+      "version": "0.8",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:33:02Z",
+      "line": "",
+      "description": "Engine: Peugeot SA35-A2 V10/80° 4v DOHC 3499 cc N/A Credits Team: RMS Conversion: StoffleWaffle Model Scaling and Model Work: StoffleWaffle, Peugeot905, F302 Physics: Peugeot905 Sound: Violaseven DTM Touring Cars, Group C and GT's Near Finalized…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/1992-peugeot-905-evo-1-bis-lm/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-1992-peugeot-905-evo-1-bis-lm.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/1992-peugeot-905-evo-1-bis-lm/asw-1992-peugeot-905-evo-1-bis-lm.7z",
+          "size": 54155426,
+          "sha256": "cf5b7e8041811638a934298a88ea2eab3ddf06006777ca2c9e1c46a552bd2a2a"
+        }
+      ],
+      "size": 274650198,
+      "inside": [
+        "rms_peugeot905_evo_1_bis_lm"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "1992-peugeot-905-evo-1-bis",
       "name": "Peugeot 905 Evo 1 Bis 1992",
       "kind": "car",
