@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs3-sedan-2020-v1-modified-by-vinctoreto",
+      "name": "Audi RS3 Sedan 2020 V1 Modified By VincToreto",
+      "kind": "car",
+      "author": "Magic Oh Dae",
+      "version": "v1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:26:19Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs3-sedan-2020-v1-modified-by-vinctoreto/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs3-sedan-2020-v1-modified-by-vinctoreto.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs3-sedan-2020-v1-modified-by-vinctoreto/asw-audi-rs3-sedan-2020-v1-modified-by-vinctoreto.zip",
+          "size": 194834910,
+          "sha256": "79748cd990e856ec055f0114f535a66857aeded0bfb48e061e86c7484a5bc7f8"
+        }
+      ],
+      "size": 605895129,
+      "inside": [
+        "RS3_By_MiguelCoder_V1_Modified_By_VincToreto"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "acdz-golf-r-2022",
       "name": "VW Golf R 2022 AcDz",
       "kind": "car",
