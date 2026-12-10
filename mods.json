@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "rks-toyota-86-gt-stg-4",
+      "name": "Toyota 86 GT STG 4 RK's",
+      "kind": "car",
+      "author": "RyuKyu316",
+      "version": "0.05",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:02:40Z",
+      "line": "",
+      "description": "EXTRA B: Foglights Clutch Bite Point Adjustment: SHIFT + NUMPAD DIVIDE/SHIFT + NUMPAD MULTIPLY Modifications: (Aim to be tuned car to focus on Wangan & C1) - Carbon Fibre Vented Hood - Carbon FIbre GT Wing - Carbon Fibre front lip & sideskirts - Carbon Fibre Rear Trunk - Carbon…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rks-toyota-86-gt-stg-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rks-toyota-86-gt-stg-4.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rks-toyota-86-gt-stg-4/asw-rks-toyota-86-gt-stg-4.zip",
+          "size": 89635243,
+          "sha256": "cbf642beb4d78431cc90ea1f5545333aefbbbee64daf04622e802aa552180e25"
+        }
+      ],
+      "size": 142228410,
+      "inside": [
+        "rk_toyota_86_gt_15_stg4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rks-toyota-86-gt-stg-2",
       "name": "Toyota 86 GT STG 2 RK's",
       "kind": "car",
