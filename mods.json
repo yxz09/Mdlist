@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-e34-525tds-stage-3",
+      "name": "BMW E34 525Tds Stage 3",
+      "kind": "car",
+      "author": "Gugis",
+      "version": "v1.5",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:38:39Z",
+      "line": "",
+      "description": "BMW E34 525TDS — STAGE 3 🖤💨 No bullshit, no comfort, no money for repairs. Just old BMW diesel and black smoke. M51 2.5 TDS, manual gearbox, RWD, Stage 3. 437 HP and 692 Nm in old E34 body. Turbo screaming, clutch fighting for life and rear tyres asking for mercy. 😈 You press…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-e34-525tds-stage-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-e34-525tds-stage-3.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-e34-525tds-stage-3/asw-bmw-e34-525tds-stage-3.rar",
+          "size": 78238958,
+          "sha256": "8ec84e77829674915e8b2180f76022b423b0edfbeb6d8379691b4f24d35c799a"
+        }
+      ],
+      "size": 279689781,
+      "inside": [
+        "bmw_e34_525tds_stage3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-e46-s1-2",
       "name": "BMW M3 E46 S1",
       "kind": "car",
