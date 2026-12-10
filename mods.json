@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-2025-sprv8",
+      "name": "Honda Civic 2025 SPRV8",
+      "kind": "car",
+      "author": "Interliga Pro Racing",
+      "version": "1.2.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:20:01Z",
+      "line": "",
+      "description": "v1.2.2 by ACTK (Decrypted) Add AO skins Add new LODs Add CSP wipers Add main_geometry.vao-patch SUPER PRO RACING V8 Una nueva categoría lanzada el 8 de octubre de 2025 Completamente fictisia a gusto y trabajo de la organización Denominada la máxima categoría en tracción…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-2025-sprv8/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-2025-sprv8.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-2025-sprv8/asw-honda-civic-2025-sprv8.zip",
+          "size": 44978505,
+          "sha256": "1080e91eff0829403661d871aa03388cb6095c026599e3b18ff0c7e08f703a0c"
+        }
+      ],
+      "size": 107065486,
+      "inside": [
+        "spr_honda_civic"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "iame-justicialista-sport-1",
       "name": "IAME Justicialista Sport",
       "kind": "car",
@@ -22700,6 +22727,33 @@
       "classified": 2
     },
     {
+      "id": "pagani-zonda-cinque-roadster-3",
+      "name": "Pagani Zonda Cinque Roadster",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T18:14:20Z",
+      "line": "",
+      "description": "Extra A - Open front part Extra B - Open rear part Extra C - Left door Extra D - Right door Extra E - Remove roof Extra F - Fog lights front + rear",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-cinque-roadster-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pagani-zonda-cinque-roadster-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-cinque-roadster-3/asw-pagani-zonda-cinque-roadster-3.zip",
+          "size": 105697412,
+          "sha256": "aa46ed2bf29910d9873394b1215fa11bb2c9fc601605cee2ab40c7a48834b4dd"
+        }
+      ],
+      "size": 278222671,
+      "inside": [
+        "pagani_zonda_cinque_roadster"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-cls55-1",
       "name": "Mercedes Benz CLS55",
       "kind": "car",
@@ -38760,33 +38814,6 @@
       "size": 1747340015,
       "inside": [
         "I5"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "edmonton-city-centre-airport",
-      "name": "Edmonton City Centre Airport",
-      "kind": "track",
-      "author": "FerrariFanatic9, SRW",
-      "version": ".3",
-      "added": "2026-12-08",
-      "published": "2026-12-08T17:37:04Z",
-      "line": "",
-      "description": "The 2.256-mile, 13-turn circuit that incorporates a section of airport runway again will challenge drivers and provide lots of action for spectators. The 90-degree first turn is augmented by a pair of hairpins at the north and south ends of the course. There also are two long…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/edmonton-city-centre-airport/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-edmonton-city-centre-airport.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/edmonton-city-centre-airport/asw-edmonton-city-centre-airport.zip",
-          "size": 115774012,
-          "sha256": "c686ea89cebfbd0e3cc05339035c6d5f35dfe165c73d7f954197428472126384"
-        }
-      ],
-      "size": 238419719,
-      "inside": [
-        "EdmontonCityCentreAirport"
       ],
       "needs_csp": true,
       "permission": "Yes",
