@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "hyundai-tiburon-srx-1997",
+      "name": "Hyundai Tiburon SRX 1997",
+      "kind": "car",
+      "author": "S Drift Workshop",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:17:40Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Fix tyres.ini Add COCKPIT_HR Add LODs Add main_geometry.vao-patch Tiburon first began production in late 1996. This generation took several design cues from the \"HCD-II Epoch\" concept that debuted at the 1993 Detroit Auto Show. The name \"Tiburon\", a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hyundai-tiburon-srx-1997/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hyundai-tiburon-srx-1997.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hyundai-tiburon-srx-1997/asw-hyundai-tiburon-srx-1997.zip",
+          "size": 54696009,
+          "sha256": "ded2b13a17ca1d7e577e9388c8a85658c95513ccde8d4ef27e55c7e37ae431a8"
+        }
+      ],
+      "size": 150889313,
+      "inside": [
+        "sdw_hyundai_tiburon_srx"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-nova-ss-supercharged-mrndes",
       "name": "Chevrolet Nova SS-Supercharged MRNDES",
       "kind": "car",
@@ -14731,6 +14758,32 @@
         "lamborghini_aventador_widebody_2011"
       ],
       "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "mercedes-benz-c63s-amg",
+      "name": "Mercedes-Benz C63S AMG",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T17:50:35Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63s-amg/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-c63s-amg.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63s-amg/asw-mercedes-benz-c63s-amg.zip",
+          "size": 222222641,
+          "sha256": "af12e2b4a97247e0fe34acd7448bf4db84efe67b6d68dc56fcf48b99befa23c6"
+        }
+      ],
+      "size": 377118912,
+      "inside": [
+        "mercedes_c63_w205_19"
+      ],
+      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
@@ -34710,32 +34763,6 @@
       "size": 217132030,
       "inside": [
         "alfa_romeu_se048"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "nissan-silvia-s14-origin-labo-1996",
-      "name": "Nissan Silvia S14 Origin Labo 1996",
-      "kind": "car",
-      "author": "unknown",
-      "version": "1.4",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:58:49Z",
-      "line": "GT7 CONVERSION Silvia S14",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-origin-labo-1996/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-nissan-silvia-s14-origin-labo-1996.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-origin-labo-1996/asw-nissan-silvia-s14-origin-labo-1996.7z",
-          "size": 72340393,
-          "sha256": "810f09b43e8c616a8982997248509154cd6571251cf73859eb4bce5cbcd323e4"
-        }
-      ],
-      "size": 347802689,
-      "inside": [
-        "nissan_silvia_s14_origin_1996"
       ],
       "needs_csp": true,
       "permission": "Yes",
