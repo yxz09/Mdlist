@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-cruze-2025-sprv8",
+      "name": "Chevrolet Cruze 2025 SPRV8",
+      "kind": "car",
+      "author": "Interliga Pro Racing",
+      "version": "1.2.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:30:17Z",
+      "line": "",
+      "description": "v1.2.2 by ACTK (Decrypted) Add AO skins Add new LODs Add CSP wipers Add main_geometry.vao-patch SUPER PRO RACING V8 Una nueva categoría lanzada el 8 de octubre de 2025 Completamente fictisia a gusto y trabajo de la organización Denominada la máxima categoría en tracción…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-cruze-2025-sprv8/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-cruze-2025-sprv8.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-cruze-2025-sprv8/asw-chevrolet-cruze-2025-sprv8.zip",
+          "size": 37402195,
+          "sha256": "c63f3b4053c442e113c1f036a3f7c7e5e3b2a8a6d3172c911231fa37b87a2d52"
+        }
+      ],
+      "size": 96528463,
+      "inside": [
+        "spr_chevrolet_cruze"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m6-f13-2016",
       "name": "BMW M6 F13 2016",
       "kind": "car",
@@ -29006,6 +29033,33 @@
       "classified": 2
     },
     {
+      "id": "volkswagen-passat-b8-egcu-spec",
+      "name": "Volkswagen Passat B8 | EGCU SPEC",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "1.0.1",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:06:47Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add new LODs (all lights work) Add CSP wipers //==============================================// Volkswagen Passat B8 [2019] //==============================================// BY: EGCU REQUIRED: CSP 0.2.6+ //--- ENGINE & DRIVE…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-passat-b8-egcu-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-passat-b8-egcu-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-passat-b8-egcu-spec/asw-volkswagen-passat-b8-egcu-spec.zip",
+          "size": 76623889,
+          "sha256": "08e7304bd262dfdb89f563397af8b45c2f4b74dbb408e2fa3a10b4d8b8b58b9c"
+        }
+      ],
+      "size": 180949982,
+      "inside": [
+        "passat_2019_vw_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "holden-colorado-superute-zedit",
       "name": "Holden Colorado Superute zEdit",
       "kind": "car",
@@ -30355,32 +30409,6 @@
       "size": 442848922,
       "inside": [
         "rw_dakar25_ss0"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "roc-canarias",
-      "name": "ROC Canarias",
-      "kind": "track",
-      "author": "unknown",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T05:10:29Z",
-      "line": "Assetto Corsa track — ROC, Spain | N/A | 20 pitboxes",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/roc-canarias/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-roc-canarias.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/roc-canarias/asw-roc-canarias.rar",
-          "size": 118552792,
-          "sha256": "77d993b7d0016b00f339814b753a0e4276bbfed5c38e359d2eca1e2535639e60"
-        }
-      ],
-      "size": 227643398,
-      "inside": [
-        "rw_roc_canarias"
       ],
       "needs_csp": true,
       "permission": "Yes",
