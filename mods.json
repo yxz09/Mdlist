@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-x3m-lci-x-drive-tgn-x-p",
+      "name": "BMW X3M LCI X-Drive | TGN x P",
+      "kind": "car",
+      "author": "TGN, Prvvy",
+      "version": "0.7",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:21:35Z",
+      "line": "",
+      "description": "Credit to iPadmister#2342 For Custom Modeling Front Lip Join Us Here: https://discord.gg/tgn https://discord.gg/prvvy 2022 BMW X3 M F97 LCI X-Drive ( RWD BIASED ) Refresh of midsize Sports Activity Vehicle and Coupe from M GmbH. New engine tune offers 473 hp and 457 lb-ft of…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-x3m-lci-x-drive-tgn-x-p/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-x3m-lci-x-drive-tgn-x-p.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-x3m-lci-x-drive-tgn-x-p/asw-bmw-x3m-lci-x-drive-tgn-x-p.7z",
+          "size": 178709285,
+          "sha256": "3305ed5c020313195a38237b0c834decafa585cdd262f7b7fea102a2e11b6a43"
+        }
+      ],
+      "size": 207679169,
+      "inside": [
+        "prvvy_550_x3m_lci"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-2001-williams-fw23",
       "name": "Williams FW23 F1 2001",
       "kind": "car",
