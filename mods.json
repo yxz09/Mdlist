@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "yamaha-ys-1",
+      "name": "Yamaha YS-1",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:02:22Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Trevor Burgess y la Yamaha 50cc (Isle of Man TT 1967) En la edición de 1967 del Tourist Trophy de la Isla de Man, la categoría de 50cc Ultra-Lightweight TT estuvo dominada por el feroz…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/yamaha-ys-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-yamaha-ys-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/yamaha-ys-1/asw-yamaha-ys-1.rar",
+          "size": 151964869,
+          "sha256": "2da65e6308e29144f51e4296c6bf6ae64669c9853a13c4006578b6cf48a9a804"
+        }
+      ],
+      "size": 272944843,
+      "inside": [
+        "Yamaha_YS1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "suzuki-tr50",
       "name": "Suzuki TR50",
       "kind": "car",
