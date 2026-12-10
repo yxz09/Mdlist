@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "katil-honda-civic-type-ek9",
+      "name": "Honda Civic Type EK9 Katil",
+      "kind": "car",
+      "author": "Emre2JZ",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:50:35Z",
+      "line": "ARACIMIZ EMRE2JZ YAPIMI MOTOR EGZOZ TEYP VARDIR EXTRA",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/katil-honda-civic-type-ek9/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-katil-honda-civic-type-ek9.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/katil-honda-civic-type-ek9/asw-katil-honda-civic-type-ek9.rar",
+          "size": 67313547,
+          "sha256": "fcbf64cc9bcd413e86e2ee23757aed2e2f721deacd2dd07901c5f35e5be10e2a"
+        }
+      ],
+      "size": 316347160,
+      "inside": [
+        "honda_civic_type_r_swapp"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bworx-volkswagen-polo-mk5-12-tsi-street",
       "name": "Volkswagen Polo (MK5) 1.2 TSI Street :) BWORX",
       "kind": "car",
@@ -29069,33 +29095,6 @@
       "size": 727614518,
       "inside": [
         "Cote_d'Azur_GRiD2"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "ef26-jeddah",
-      "name": "eF26_Jeddah",
-      "kind": "track",
-      "author": "shin956, Garitt Gibsn, Errol Prefet, eF",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T23:06:09Z",
-      "line": "",
-      "description": "Drift layout added by eF for the 2026 season round 7, to original track Jeddah Corniche Circuit.\nrFactor2 Original Track by Garitt Gibsn and Errol Prefet\nAC Converted by shin956\nCrowds texture by Kniker97",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/ef26-jeddah/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-ef26_jeddah.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/ef26-jeddah/asw-ef26_jeddah.rar",
-          "size": 279149725,
-          "sha256": "ba87d80d8d0671ddc44500293bab6b6161a3e4d4358ecdb55fb0d6fa63a8b67e"
-        }
-      ],
-      "size": 582587498,
-      "inside": [
-        "eF26_Jeddah"
       ],
       "needs_csp": true,
       "permission": "Yes",
