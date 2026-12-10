@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-panamera-gts",
+      "name": "Porsche Panamera GTS",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:56:58Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-panamera-gts/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-panamera-gts.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-panamera-gts/asw-porsche-panamera-gts.rar",
+          "size": 68110560,
+          "sha256": "3f3d020869a0d48c917b2c0c209bc6364aabe2cfbc7d7ab741f4fb8fc279dac6"
+        }
+      ],
+      "size": 279835636,
+      "inside": [
+        "emae_panamera_gts"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "marginal-street-pack-nissan-s14-uras",
       "name": "Nissan S14 Uras Marginal",
       "kind": "car",
