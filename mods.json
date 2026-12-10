@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-x5m-f85-mafia-p",
+      "name": "BMW X5M F85 | Mafia P",
+      "kind": "car",
+      "author": "TGN Modding™",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:21:54Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-f85-mafia-p/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-x5m-f85-mafia-p.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-x5m-f85-mafia-p/asw-bmw-x5m-f85-mafia-p.7z",
+          "size": 126617533,
+          "sha256": "13e61389ef185e60a3f92aae729e1deaa352d8aae24814b11ff9272fb8c80ca8"
+        }
+      ],
+      "size": 182403107,
+      "inside": [
+        "prvvy_mafia_550_x5m_16"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "uk-cut-up-audi-rs3-sportback-2011",
       "name": "Audi RS3 Sportback 2011 - UK Cut Up",
       "kind": "car",
@@ -44541,33 +44567,6 @@
       "size": 194421763,
       "inside": [
         "pagani_zonda_ps_2009"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "gaz-volga-31105-3",
-      "name": "GAZ VOLGA 31105",
-      "kind": "car",
-      "author": "six111xxx",
-      "version": "2.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:40:52Z",
-      "line": "",
-      "description": "~Made by: S1X Mods AC~ Contact: t.me/six111xxx ----------------------------------------------------------------- EXTRA A - START ENGINE EXTRA B - FOG LIGHT EXTRA C - HIDE NUMBER PLATE EXTRA D - FOOTWELL LIGHTS (CLICK TO CHANGE COLOR)…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/gaz-volga-31105-3/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-gaz-volga-31105-3.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/gaz-volga-31105-3/asw-gaz-volga-31105-3.rar",
-          "size": 66868238,
-          "sha256": "c789e0ed668b82c69d1b8a871e74b0ec7ee02169d22345eceb26e9e7fc416d01"
-        }
-      ],
-      "size": 126502691,
-      "inside": [
-        "31105_s1x"
       ],
       "needs_csp": true,
       "permission": "Yes",
