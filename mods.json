@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-675lt-spider-carbon",
+      "name": "McLaren 675LT Spider Carbon",
+      "kind": "car",
+      "author": "Command03010",
+      "version": "V2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:58:38Z",
+      "line": "",
+      "description": "Model By: Markoss Kass / by Adriaan Car Edited by: Command03010 just did sum thats all👍",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-675lt-spider-carbon/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-675lt-spider-carbon.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-675lt-spider-carbon/asw-mclaren-675lt-spider-carbon.rar",
+          "size": 88287255,
+          "sha256": "5e28390aea3c8a9ef0ba3c747f408dc9a4c0af8567477b7021d7922f1a57b08d"
+        }
+      ],
+      "size": 321515583,
+      "inside": [
+        "as_mclaren_675lt_spider_Carb"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-gto-288",
       "name": "Ferrari GTO 288",
       "kind": "car",
