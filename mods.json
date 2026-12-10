@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-340i-m-sport-f30-p-spec",
+      "name": "BMW 340i M-Sport F30 | P Spec",
+      "kind": "car",
+      "author": "P, Base, TGN",
+      "version": "2.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:11:09Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-340i-m-sport-f30-p-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-340i-m-sport-f30-p-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-340i-m-sport-f30-p-spec/asw-bmw-340i-m-sport-f30-p-spec.7z",
+          "size": 176407498,
+          "sha256": "ec7322f34e5ac0dbdf02e98f3dd616625ac783993cd92d73dc4e62d951452c5e"
+        }
+      ],
+      "size": 194691332,
+      "inside": [
+        "pxw_2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m340i-lci-23-prvvy-spec-1",
       "name": "BMW M340i LCI 23' | Prvvy Spec",
       "kind": "car",
