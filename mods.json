@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-nova-ss-supercharged-mrndes",
+      "name": "Chevrolet Nova SS-Supercharged MRNDES",
+      "kind": "car",
+      "author": "MRN designs",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:17:09Z",
+      "line": "",
+      "description": "Credit for Design/Materials/Tunnig: Mrn Desings. (DECRYPTED MOD) ------------------------------------------------------IMPORTANT IMFORMATION---------------------------------------------------------- -------------------------------THIS MOD IS NOT FOR COMMERCIAL USE OUTSIDE : MRN…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-nova-ss-supercharged-mrndes/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet_nova_ss-supercharged_mrndes.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-nova-ss-supercharged-mrndes/asw-chevrolet_nova_ss-supercharged_mrndes.rar",
+          "size": 319940736,
+          "sha256": "124f1cab0ffd152e3fa6ed22a5153e4958679e9419949ab9315cf1ff1537c32f"
+        }
+      ],
+      "size": 614270830,
+      "inside": [
+        "MRN_Desings_chevy_nova-1969"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "holden-commodore-vy-supercars",
       "name": "Holden Commodore VY Supercars",
       "kind": "car",
@@ -34683,6 +34710,32 @@
       "size": 217132030,
       "inside": [
         "alfa_romeu_se048"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "nissan-silvia-s14-origin-labo-1996",
+      "name": "Nissan Silvia S14 Origin Labo 1996",
+      "kind": "car",
+      "author": "unknown",
+      "version": "1.4",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:58:49Z",
+      "line": "GT7 CONVERSION Silvia S14",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-origin-labo-1996/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s14-origin-labo-1996.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-origin-labo-1996/asw-nissan-silvia-s14-origin-labo-1996.7z",
+          "size": 72340393,
+          "sha256": "810f09b43e8c616a8982997248509154cd6571251cf73859eb4bce5cbcd323e4"
+        }
+      ],
+      "size": 347802689,
+      "inside": [
+        "nissan_silvia_s14_origin_1996"
       ],
       "needs_csp": true,
       "permission": "Yes",
