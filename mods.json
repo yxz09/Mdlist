@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chrysler-viper-gts-r-1",
+      "name": "Chrysler Viper GTS R",
+      "kind": "car",
+      "author": "BE_Modding, GTPlanet",
+      "version": "20240416",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:41:01Z",
+      "line": "",
+      "description": "BE_Modding/RaceForever40 probable fused the 2003 RSS Viper with the old assettogarage Viper. He gave permission to GT Planet modding community to work on it and redistribute it. (see https://www.gtplanet.net/forum/goto/post?id=14236827) Changelog: 20240416 (Jac0) - fixed…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chrysler-viper-gts-r-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chrysler-viper-gts-r-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chrysler-viper-gts-r-1/asw-chrysler-viper-gts-r-1.rar",
+          "size": 101097338,
+          "sha256": "e9303d5b30380e429a9692660e33d0f9cb212ff1222343855899cca6845f2d09"
+        }
+      ],
+      "size": 222403234,
+      "inside": [
+        "bem_chrysler_viper-gts-r"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-2013-mclaren-mp4-28",
       "name": "McLaren MP4-28",
       "kind": "car",
