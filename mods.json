@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "suzuki-sx4-hill-climb-2011-revo",
+      "name": "Suzuki SX4 Hill Climb 2011 Revo",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:43:41Z",
+      "line": "",
+      "description": "The annual Pikes Peak hill-climb has always been one of the most extreme events on the calendar. Steeped in tradition, the first 'Race to the Clouds' was organised on the Pikes Peak Mountain back in 1916. In recent years ever increasing stretches of the 20 km road up the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/suzuki-sx4-hill-climb-2011-revo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-suzuki-sx4-hill-climb-2011-revo.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/suzuki-sx4-hill-climb-2011-revo/asw-suzuki-sx4-hill-climb-2011-revo.7z",
+          "size": 49335248,
+          "sha256": "c65af7de50cb411dc01953a5681a448819634d80976e875172412d9b1359ce68"
+        }
+      ],
+      "size": 101889065,
+      "inside": [
+        "suzuki_sx4_hillclimb_revo"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "maserati-450s-prototype-1956-3",
       "name": "Maserati 450S Prototype 1956",
       "kind": "car",
