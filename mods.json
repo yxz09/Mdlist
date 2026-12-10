@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs6-c7-no-hesi-spec-3",
+      "name": "Audi RS6 C7 | No Hesi Spec",
+      "kind": "car",
+      "author": "No Hesi, Hugo",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:34:45Z",
+      "line": "",
+      "description": "The Audi RS6 C7, meticulously crafted for the No Hesi Assetto Corsa server, is an exhilarating racing machine that combines luxury, power, and precision on the virtual track. Born from the legacy of Audi's renowned RS line, this virtual beast delivers an unrivaled experience…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-c7-no-hesi-spec-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs6-c7-no-hesi-spec-3.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-c7-no-hesi-spec-3/asw-audi-rs6-c7-no-hesi-spec-3.7z",
+          "size": 44569789,
+          "sha256": "fcffaf23718951d6c0a4847cf450bd4ac3ce7bbfbdbf9a98c1ef8303b6aeeaf7"
+        }
+      ],
+      "size": 60790648,
+      "inside": [
+        "nohesi_audi_rs6_c7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mclaren-720s-no-hesi-spec-2",
       "name": "McLaren 720S | No Hesi Spec",
       "kind": "car",
