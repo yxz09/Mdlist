@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "1992-peugeot-905-evo-1-bis",
+      "name": "Peugeot 905 Evo 1 Bis 1992",
+      "kind": "car",
+      "author": "STFWFL,RMS,Peugeot905",
+      "version": "0.8",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:23:03Z",
+      "line": "",
+      "description": "Engine: Peugeot SA35-A2 V10/80° 4v DOHC 3499 cc N/A Credits Team: RMS Conversion: StoffleWaffle Model Scaling and Model Work: StoffleWaffle, Peugeot905, F302 Physics: Peugeot905 Sound: Violaseven DTM Touring Cars, Group C and GT's Near Finalized…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/1992-peugeot-905-evo-1-bis/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-1992-peugeot-905-evo-1-bis.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/1992-peugeot-905-evo-1-bis/asw-1992-peugeot-905-evo-1-bis.7z",
+          "size": 54112864,
+          "sha256": "99783aa3ff9b23ffca00a0ee103b9c1f8e7dabf05fc73e68b3427f5cd343ab46"
+        }
+      ],
+      "size": 280408702,
+      "inside": [
+        "rms_peugeot905_evo_1_bis"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rsg-audi-a3",
       "name": "AUDI A3 [RSG]",
       "kind": "car",
