@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-7-4-rotor-time-attack-tuned",
+      "name": "Mazda RX-7 4 Rotor Time Attack Tuned",
+      "kind": "car",
+      "author": "Hell.Hound.Racing.Clan_HHRC",
+      "version": "V1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:10:34Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Update COCKPIT_HR Add LODs Add data to data.acd Abflug RX-7 - 2.6L PPRE 4-Rotor 580Hp+ Base Model Credits: Touge Workshop NSTAGRAM: https://www.instagram.com/hell.hound.racing.clan_hhrc?igsh=dzczbzV6d3ZhMm05&utm_source=qr…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-4-rotor-time-attack-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-4-rotor-time-attack-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-4-rotor-time-attack-tuned/asw-mazda-rx-7-4-rotor-time-attack-tuned.zip",
+          "size": 127981889,
+          "sha256": "a9a2ed5816dfb93865052883c9887b6adb06c34ee6566479fab0fa08184f4bd8"
+        }
+      ],
+      "size": 191994786,
+      "inside": [
+        "hhrc_mazda_rx7"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s15-drift-2002-1",
       "name": "Nissan Silvia S15 Drift 2002",
       "kind": "car",
@@ -23885,32 +23912,6 @@
       "size": 217450782,
       "inside": [
         "wydes_sportsland"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "eagle-peak-circuit",
-      "name": "Eagle-Peak Circuit",
-      "kind": "track",
-      "author": "luce",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T19:49:52Z",
-      "line": "Eagle-Peak Circuit. Designed in Lapwerks: 25 turns, 5.75 km.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/eagle-peak-circuit/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-eagle-peak-circuit.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/eagle-peak-circuit/asw-eagle-peak-circuit.zip",
-          "size": 17584925,
-          "sha256": "8b9d644139749121a0c22f1de210d000a47f488daf765c6d8cb27157b614aaa8"
-        }
-      ],
-      "size": 54312467,
-      "inside": [
-        "td_eagle_peak_circuit"
       ],
       "needs_csp": true,
       "permission": "Yes",
