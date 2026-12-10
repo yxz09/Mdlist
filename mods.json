@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-corolla-2025-sprv8",
+      "name": "Toyota Corolla 2025 SPRV8",
+      "kind": "car",
+      "author": "Interliga Pro Racing",
+      "version": "1.2.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:20:31Z",
+      "line": "",
+      "description": "v1.2.2 by ACTK (Decrypted) Add AO skins Add new LODs Add CSP wipers Add main_geometry.vao-patch SUPER PRO RACING V8 Una nueva categoría lanzada el 8 de octubre de 2025 Completamente fictisia a gusto y trabajo de la organización Denominada la máxima categoría en tracción…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-corolla-2025-sprv8/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-corolla-2025-sprv8.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-corolla-2025-sprv8/asw-toyota-corolla-2025-sprv8.zip",
+          "size": 41041006,
+          "sha256": "abc5ab4f89d277c9365f645edfbe74b2c3ebb14326fd213d572800c27cb560cd"
+        }
+      ],
+      "size": 122004508,
+      "inside": [
+        "spr_toyota_corolla"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-2025-sprv8",
       "name": "Honda Civic 2025 SPRV8",
       "kind": "car",
@@ -22694,33 +22721,6 @@
       "size": 191099321,
       "inside": [
         "porsche_cayman_718_gt4_rs"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "pagani-zonda-cinque-roadster-3",
-      "name": "Pagani Zonda Cinque Roadster",
-      "kind": "car",
-      "author": "rxnd",
-      "version": "0.3",
-      "added": "2026-12-09",
-      "published": "2026-12-09T18:14:20Z",
-      "line": "",
-      "description": "Extra A - Open front part Extra B - Open rear part Extra C - Left door Extra D - Right door Extra E - Remove roof Extra F - Fog lights front + rear",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-cinque-roadster-3/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-pagani-zonda-cinque-roadster-3.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-cinque-roadster-3/asw-pagani-zonda-cinque-roadster-3.zip",
-          "size": 105697412,
-          "sha256": "aa46ed2bf29910d9873394b1215fa11bb2c9fc601605cee2ab40c7a48834b4dd"
-        }
-      ],
-      "size": 278222671,
-      "inside": [
-        "pagani_zonda_cinque_roadster"
       ],
       "needs_csp": true,
       "permission": "Yes",
