@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "marginal-volkswagen-up-track-spec",
+      "name": "Volkswagen UP Track Spec Marginal",
+      "kind": "car",
+      "author": "Ricieri Design",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:52:35Z",
+      "line": "",
+      "description": "~ MARGINAL GARAGE ~ Volkswagen Up \"TSI\" Model Base - Volkswagen UP Turismo / Daniel Jimenez Modification - Ricieri_Design Engine - B18C N/A Fueltech FT600 The engine is just for the meme, don't take the work there too seriously :) If want to use it in your own server contact…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/marginal-volkswagen-up-track-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-marginal-volkswagen-up-track-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/marginal-volkswagen-up-track-spec/asw-marginal-volkswagen-up-track-spec.zip",
+          "size": 86374963,
+          "sha256": "351b085c8af71ddc47bd3248e3801e74df9000036258a5d01db1744491ac6974"
+        }
+      ],
+      "size": 267743612,
+      "inside": [
+        "mgst_up_trackday"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lexus-gs430",
       "name": "Lexus GS430",
       "kind": "car",
@@ -31763,32 +31790,6 @@
       "classified": 2
     },
     {
-      "id": "chuckwalla-lidar-ccw",
-      "name": "Chuckwalla LiDAR",
-      "kind": "track",
-      "author": "Nukedrop",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T18:21:52Z",
-      "line": "Clockwise layout",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/chuckwalla-lidar-ccw/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-chuckwalla-lidar-ccw.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/chuckwalla-lidar-ccw/asw-chuckwalla-lidar-ccw.zip",
-          "size": 1502921628,
-          "sha256": "2d65515092d929f5dd6b86d40ec0db417699d36bf7080da835d64b324b817dfc"
-        }
-      ],
-      "size": 4783960394,
-      "inside": [
-        "nd_chuckwalla_lidar_2026"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "circuit-of-the-americas-nascar",
       "name": "Circuit of The Americas - Nascar",
       "kind": "track",
@@ -34055,6 +34056,32 @@
       "size": 239911295,
       "inside": [
         "playcity_yerevan"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "mexico-eprix-season5",
+      "name": "Mexico ePrix Season5",
+      "kind": "track",
+      "author": "shin956, Garitt Gibsn, Errol Prefet",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:32:28Z",
+      "line": "Autódromo Hermanos Rodríguez - Formula E Circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mexico-eprix-season5/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-mexico-eprix-season5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mexico-eprix-season5/asw-mexico-eprix-season5.zip",
+          "size": 104832042,
+          "sha256": "5a99feab2691f8504b92882922d16fa8b091a2b0e60f5ff9f7d705a21c40c324"
+        }
+      ],
+      "size": 315022513,
+      "inside": [
+        "mexico_eprix_s5"
       ],
       "needs_csp": true,
       "permission": "Yes",
