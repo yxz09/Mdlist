@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "f1-2013-mclaren-mp4-28",
+      "name": "McLaren MP4-28",
+      "kind": "car",
+      "author": "Cimmerian_Iter",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:40:19Z",
+      "line": "",
+      "description": "2013 McLaren MP4-28 Overview: The McLaren MP4-28 was a Formula One racing car designed by the McLaren team for the 2013 Formula One season. It was driven by Jenson Button, the 2009 World Champion, and Sergio Pérez, a young Mexican driver who joined McLaren after a successful…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/f1-2013-mclaren-mp4-28/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-f1-2013-mclaren-mp4-28.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/f1-2013-mclaren-mp4-28/asw-f1-2013-mclaren-mp4-28.7z",
+          "size": 113574664,
+          "sha256": "c1b97450c7136ba56be530e376eb2488cdcfd77b18591e3a6bd247f0727caf62"
+        }
+      ],
+      "size": 628652265,
+      "inside": [
+        "cim_2013_mclaren"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mitsubishi-lancer-evolution-viii-rs-fudz-stanced",
       "name": "Mitsubishi Lancer Evolution VIII RS Fudz Stanced",
       "kind": "car",
