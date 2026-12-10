@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-720s-no-hesi-spec-2",
+      "name": "McLaren 720S | No Hesi Spec",
+      "kind": "car",
+      "author": "Hijacked, No Hesi, Hugo",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:34:11Z",
+      "line": "",
+      "description": "v2.1.1 by ACTK (Unlocked) Update aero.ini Update engine.ini (damage) Introducing the No Hesi Spec McLaren 720S, a paragon of virtual engineering tuned by the singular Casual_Software using precise Moza Racing hardware. This McLaren redefines what it means to be a dual-threat…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-no-hesi-spec-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-720s-no-hesi-spec-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-no-hesi-spec-2/asw-mclaren-720s-no-hesi-spec-2.zip",
+          "size": 87516909,
+          "sha256": "4a499aa7f41b4a0827fa118df143b9052f7fda7d0d06a9cbaf03e917015289ea"
+        }
+      ],
+      "size": 192093379,
+      "inside": [
+        "nohesi_mclaren_720s"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-focus-2025-sprv8",
       "name": "Ford Focus 2025 SPRV8",
       "kind": "car",
@@ -41557,33 +41584,6 @@
       "size": 2119959602,
       "inside": [
         "eb_bmw_e92_m3_varis"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "mtgt-ktm-x-bow-r",
-      "name": "MTGT KTM X-Bow R",
-      "kind": "car",
-      "author": "munyuturbo",
-      "version": "2025EVO",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:19:43Z",
-      "line": "",
-      "description": "KTM X-Bowのレーシングモディファイ仕様。2.0L直列4気筒ターボ(2.0TFSI)をチューニング。最大出力253ps/7700rpm、最大トルク27.7kgm/6100rpmを発生。超軽量ボディによる運動性能は、扱えれば高い戦闘力を発揮することができる。 Racing-modified version of the “KTM X-Bow” with a tuned 2.0L inline 4-cylinder turbo (2.0TFSI). Maximum output of 253ps/7700rpm and maximum torque…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/mtgt-ktm-x-bow-r/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-mtgt-ktm-x-bow-r.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/mtgt-ktm-x-bow-r/asw-mtgt-ktm-x-bow-r.7z",
-          "size": 75739144,
-          "sha256": "ee13417f79047c745239ce54d5a89151ed88a7e1697cfa904525e3fc4136ae64"
-        }
-      ],
-      "size": 531293516,
-      "inside": [
-        "mtgt_ktm_xbow_r"
       ],
       "needs_csp": true,
       "permission": "Yes",
