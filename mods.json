@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "aston-martin-db10",
+      "name": "Aston Martin DB10",
+      "kind": "car",
+      "author": "OS, Gforce488",
+      "version": "1.00.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:59:55Z",
+      "line": "",
+      "description": "v1.00.1 by ACTK Update dds to BC3/DXT5 Add LODs Credit: Base Model: Playground Games 3D Convert and Animation: OS, Kingstriker Ext Config and Car Paint: G-FORCE488 Car Physics: Subie, G-FORCE488 Special Thanks to DanielDi800bhp for rim and body fix Special Thanks to Ryu for…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-db10/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aston-martin-db10.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aston-martin-db10/asw-aston-martin-db10.zip",
+          "size": 106767485,
+          "sha256": "0dcb6a0965ad9ea0720e1024c1cd4eb944f2498a711c030abb5d315b02a1264e"
+        }
+      ],
+      "size": 245744194,
+      "inside": [
+        "os_aston_martin_db10"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "acdz-golf-75r-stage-3",
       "name": "Golf 7.5r Stage 3+ AcDz",
       "kind": "car",
