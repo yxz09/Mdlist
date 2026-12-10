@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chrysler-300-hellcat-no-hesi-tuned",
+      "name": "Chrysler 300 Hellcat | No Hesi Tuned",
+      "kind": "car",
+      "author": "No Hesi, Hugo",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:43:51Z",
+      "line": "",
+      "description": "v2.1.1 by ACTK (Decrypted and Unlocked) Update aero.ini The No Hesi Tuned Chrysler 300 Hellcat blends full-size comfort with muscle-car fury, meticulously tuned by Casual_Software using Moza Racing hardware to unleash relentless acceleration and planted highway stability. It…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chrysler-300-hellcat-no-hesi-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chrysler-300-hellcat-no-hesi-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chrysler-300-hellcat-no-hesi-tuned/asw-chrysler-300-hellcat-no-hesi-tuned.zip",
+          "size": 460503001,
+          "sha256": "614080dab40e57cd82c9ff7c5e08251250208a454b59961c13272504120cd53b"
+        }
+      ],
+      "size": 579305066,
+      "inside": [
+        "nohesi_chrysler_300_hellcat"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-mustang-gt350-no-hesi-tuned",
       "name": "Ford Mustang GT350 | No Hesi Tuned",
       "kind": "car",
