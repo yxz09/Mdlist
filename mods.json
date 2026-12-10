@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mitsubishi-evo-x-no-hesi-spec-1",
+      "name": "Mitsubishi Evo X | No hesi Spec",
+      "kind": "car",
+      "author": "Hijacked, Plerry",
+      "version": "1.3.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:34:24Z",
+      "line": "v1.3.1 by ACTK (Decrypted and Unlocked) Update aero.ini",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-evo-x-no-hesi-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mitsubishi-evo-x-no-hesi-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-evo-x-no-hesi-spec-1/asw-mitsubishi-evo-x-no-hesi-spec-1.zip",
+          "size": 98460458,
+          "sha256": "f75f75a2c90ca98c20dd21c4fff29fa98038c16a26cf7879a6bdeceb2a984901"
+        }
+      ],
+      "size": 262019985,
+      "inside": [
+        "nohesi_mitsubishi_evo_x_varis_hjckd"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f90-cs-no-hesi-realistic-1",
       "name": "BMW M5 F90 CS | No Hesi Realistic",
       "kind": "car",
