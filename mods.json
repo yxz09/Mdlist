@@ -1,8 +1,35 @@
 {
   "format": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "featured": [],
   "mods": [
+    {
+      "id": "suzuki-tr50",
+      "name": "Suzuki TR50",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:01:42Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Suzuki TR50 (1967) Moto de producción que Suzuki ofrecía a pilotos privados para la categoría de 50cc del Mundial y del TT, en una época en que las fábricas dominaban la clase con máquinas…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/suzuki-tr50/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-suzuki-tr50.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/suzuki-tr50/asw-suzuki-tr50.rar",
+          "size": 135741827,
+          "sha256": "c7fb2d0813f64a5082cf8c07574e3ce27b33a13cbd80eaa4b845d3f13d426b55"
+        }
+      ],
+      "size": 265356007,
+      "inside": [
+        "Suzuki_TR50"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
     {
       "id": "porsche-718-cayman-gt4-2019-pdk-style2",
       "name": "Porsche 718 Cayman GT4 2019 Pdk Style2",
