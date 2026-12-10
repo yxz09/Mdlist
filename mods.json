@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-s3-2008-manual",
+      "name": "Audi S3 2008 Manual",
+      "kind": "car",
+      "author": "BOOSTED UK",
+      "version": "5.35.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:52:50Z",
+      "line": "",
+      "description": "v5.35.1 by ACTK (Decrypted and Unlocked) Update drivetrain.ini Update engine.ini (damage) Add COCKPIT_HR Add new LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-s3-2008-manual/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-s3-2008-manual.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-s3-2008-manual/asw-audi-s3-2008-manual.zip",
+          "size": 151748702,
+          "sha256": "398797ce621e79737669ee21f2474973f62f7720de24a5597d65ae019c16731f"
+        }
+      ],
+      "size": 227404458,
+      "inside": [
+        "boosteduk_ysg_audi_s3_2008"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-silvia-s14-gp-sports-g-four-1",
       "name": "Nissan Silvia S14 GP SPORTS G-FOUR",
       "kind": "car",
