@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-f90-competition-5",
+      "name": "BMW M5 F90 Competition",
+      "kind": "car",
+      "author": "Melkat",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:06:48Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-competition-5/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-f90-competition-5.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-competition-5/asw-bmw-m5-f90-competition-5.rar",
+          "size": 200649013,
+          "sha256": "bb0e0e55ac33775fa047b8acd75437577bfea2e9fb5969606865a3c156e37e6d"
+        }
+      ],
+      "size": 501074297,
+      "inside": [
+        "melkat_bmw_m5_2021"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-chaser-jzx100-street-spec",
       "name": "Toyota Chaser JZX100 Street Spec",
       "kind": "car",
