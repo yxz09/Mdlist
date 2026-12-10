@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-nsx-na1-type-r-trial-1991",
+      "name": "Honda NSX NA1 Type R Trial 1991",
+      "kind": "car",
+      "author": "Jr",
+      "version": "1.0.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:24:39Z",
+      "line": "",
+      "description": "v1.02 by ACTK Add main_geometry.vao-patch Add 8 Basic Paint Color Skins Honda NSX NA1 (First Generation) It went on sale in Japan in 1990 and from November 1990 in Hong Kong and North America under Honda's luxury brand, Acura. The Honda NSX was the first production car to…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-nsx-na1-type-r-trial-1991/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-nsx-na1-type-r-trial-1991.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-nsx-na1-type-r-trial-1991/asw-honda-nsx-na1-type-r-trial-1991.zip",
+          "size": 90818256,
+          "sha256": "8424bb84baa8055a6d66add4d60fce5c3f7d4697462e8831189e00aeb008b4e7"
+        }
+      ],
+      "size": 243335320,
+      "inside": [
+        "jr_honda_nsx_na1_type_r_trial"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-civic-fl5-type-r-adro-no-hesi-realistic-1",
       "name": "Honda Civic FL5 Type R ADRO | No Hesi Realistic",
       "kind": "car",
