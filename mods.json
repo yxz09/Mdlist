@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "trion-nemesis-rr",
+      "name": "Trion Nemesis RR",
+      "kind": "car",
+      "author": "W1sp3rs., Golden",
+      "version": "1.3",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:17:23Z",
+      "line": "",
+      "description": "The Nemesis RR is the ultimate expression of design, innovation, and ability. Featuring a one-of-a-kind drivetrain and incredible driver controls and access to power, it is a breakthrough that sets it above all others. (From Trion official website)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/trion-nemesis-rr/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-trion-nemesis-rr.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/trion-nemesis-rr/asw-trion-nemesis-rr.zip",
+          "size": 89597992,
+          "sha256": "2a1bb8864029e48e523bf65b962f479c76dabe9851410e7453f358cdf418e4d5"
+        }
+      ],
+      "size": 162558854,
+      "inside": [
+        "trion_nemesis_rr"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-corvette-zr1-r",
       "name": "Chevrolet Corvette ZR1-R",
       "kind": "car",
