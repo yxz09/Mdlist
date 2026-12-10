@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m235i-f22-stage-2",
+      "name": "BMW M235i F22 [STAGE 2]",
+      "kind": "car",
+      "author": "PowerSlide",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:41:51Z",
+      "line": "",
+      "description": "Credit for Re-design/re-worked/Tuned: Mrn Desings. Update by PowerSlide EMISSIVE_LIGHTS Main_headlights EXTRA_A EMISSIVE_LIGHTS Bumper_foglights EXTRA_B ANIMATION Android_Auto EXTRA_C ANIMATION Rood EXTRA_D BMW_M235I_F22-2014_Fun_facts: The 2014 BMW M235i is a two-door coupe…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m235i-f22-stage-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m235i-f22-stage-2.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m235i-f22-stage-2/asw-bmw-m235i-f22-stage-2.zip",
+          "size": 105266748,
+          "sha256": "91c0c57d838373fbe411f2fd3696d2235905718f2be9bf07d84298aee0fce42b"
+        }
+      ],
+      "size": 238803046,
+      "inside": [
+        "Bmw_M235I"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-320-turbo-gr5",
       "name": "BMW 320 Turbo GR.5",
       "kind": "car",
