@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gr-supra-varis-storm",
+      "name": "Toyota GR Supra Varis Storm",
+      "kind": "car",
+      "author": "D",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:16:24Z",
+      "line": "",
+      "description": "v1.1 by ACTK Add LODs Add data to data.acd Toyota GR Supra with Varis Supreme wide body, produced by Daiki Naruse Let's say GR Supra is just another unfortunate child of current car manufacturing trend - You know, even Mr. Morizo has to make some compromise for the sake of…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-supra-varis-storm/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr-supra-varis-storm.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr-supra-varis-storm/asw-toyota-gr-supra-varis-storm.7z",
+          "size": 75684779,
+          "sha256": "c10100055974dddeaa2742df45fe4610369aaf29b46e2d7c7cb5b16611b79a97"
+        }
+      ],
+      "size": 418497149,
+      "inside": [
+        "toyota_supra_varis_a90_storm"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-907-lh-goofroof",
       "name": "Porsche 907 LH \"Goofroof\"",
       "kind": "car",
@@ -24058,6 +24085,32 @@
       "size": 582587498,
       "inside": [
         "eF26_Jeddah"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "virag-garage-edition",
+      "name": "Virag Garage Edition",
+      "kind": "track",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:05:03Z",
+      "line": "Assetto Corsa track — 0, Russia | 1.8 km | 13 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/virag-garage-edition/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-virag-garage-edition.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/virag-garage-edition/asw-virag-garage-edition.rar",
+          "size": 54560818,
+          "sha256": "59a9cc35ef1aacb13bccdabacf2f6abdc01cd63311a55a5ddb026d7dc6b467a7"
+        }
+      ],
+      "size": 107292976,
+      "inside": [
+        "viragv01_with_garages"
       ],
       "needs_csp": true,
       "permission": "Yes",
