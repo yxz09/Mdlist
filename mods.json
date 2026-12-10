@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gts25-type-s",
+      "name": "Nissan Skyline GTS25 Type S",
+      "kind": "car",
+      "author": "Visione Strada",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:22:22Z",
+      "line": "",
+      "description": "1991 Nissan Skyline GTS25 Type S (R32) EXTRA B: Fog Lights EXTRA C: Parking Light EXTRA D: Power/Hold Button EXTRA E: First Gear Button LEFT SHIFT + O: Toggle Overdrive ---Credits--- Model: Polyphony Digital, Josh R. AC adaptation: Karolis, Sam S., Josh R., Linus Skins: Sterben…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gts25-type-s/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gts25-type-s.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gts25-type-s/asw-nissan-skyline-gts25-type-s.7z",
+          "size": 59058544,
+          "sha256": "bba0963789571b642a740ccf67a0541e68f51a5f7856a6491ad8870b63a213b1"
+        }
+      ],
+      "size": 421793938,
+      "inside": [
+        "vs_nissan_skyline_gts25a_r32_seriesii"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gts-t-type-m-2",
       "name": "Nissan Skyline GTS-t Type M",
       "kind": "car",
