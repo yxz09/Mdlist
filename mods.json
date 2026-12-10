@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-aventador-lp700-4-roadster",
+      "name": "Lamborghini Aventador LP700-4 Roadster",
+      "kind": "car",
+      "author": "OS, Tidy",
+      "version": "v1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:19:02Z",
+      "line": "",
+      "description": "v1.01 by ACTK Add LODs The Aventador LP 700-4 was the first iteration of the Aventador and was designed by Filippo Perini. The Roadster model was announced for production on 27 December 2012. Equipped with the same V12 engine as the coupé, Lamborghini claimed that it could…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-lp700-4-roadster/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-aventador-lp700-4-roadster.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-aventador-lp700-4-roadster/asw-lamborghini-aventador-lp700-4-roadster.zip",
+          "size": 114458293,
+          "sha256": "f86a0c7ba43ec494ae760fe2b3ef05e179be7978346e69eac0c441a9b4b94fe0"
+        }
+      ],
+      "size": 257567682,
+      "inside": [
+        "os_tidy_lamborghini_aventador_roadster"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-cs-g87",
       "name": "BMW M2 CS G87",
       "kind": "car",
