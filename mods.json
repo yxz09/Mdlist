@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nihon-kotsu",
+      "name": "Nihon Kotsu",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "0.3",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:45:16Z",
+      "line": "Japan Taxi",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nihon-kotsu/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nihon-kotsu.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nihon-kotsu/asw-nihon-kotsu.7z",
+          "size": 31204219,
+          "sha256": "58e8e4b081da2e361f9daa4af7522b7fbbec1bfcc0a59b1762093c58c25d91f1"
+        }
+      ],
+      "size": 133968015,
+      "inside": [
+        "Nihonkotsu_Japan_Taxi"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-vios-cup-race",
       "name": "Toyota Vios Cup Race",
       "kind": "car",
@@ -21238,6 +21264,33 @@
       "classified": 2
     },
     {
+      "id": "fb-backrooms",
+      "name": "FB Backrooms",
+      "kind": "track",
+      "author": "FB Studio",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:09:42Z",
+      "line": "",
+      "description": "Backroom Photo Map\n\nCredits: https://sketchfab.com/3d-models/original-backrooms-e5c6b30995ff442d9852a1dd697aaef1\n\nMap by sl#9866",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-backrooms/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fb-backrooms.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-backrooms/asw-fb-backrooms.rar",
+          "size": 7395000,
+          "sha256": "b35bd5eff186cd2a0eddd9ec1c1f0a401d815738b559329cf476e44393d105b4"
+        }
+      ],
+      "size": 8826352,
+      "inside": [
+        "fb_backroom"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lumphini-park-bangkok",
       "name": "Lumphini Park Bangkok",
       "kind": "track",
@@ -24685,32 +24738,6 @@
         "olenovo_pass"
       ],
       "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "kf1-kranji",
-      "name": "KF1 Kranji",
-      "kind": "track",
-      "author": "Iota Crystalline",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T19:12:17Z",
-      "line": "KF1 Kranji Singapore",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/kf1-kranji/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-kf1-kranji.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/kf1-kranji/asw-kf1-kranji.zip",
-          "size": 80390089,
-          "sha256": "8def190854529ac45754b79bef95949a40148ae38337d7fc20856a217f79ef7b"
-        }
-      ],
-      "size": 113059651,
-      "inside": [
-        "kf1_kranji"
-      ],
-      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
