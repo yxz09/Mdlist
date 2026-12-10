@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "golf-mk8-r-2022-ling-x-sxd-spec",
+      "name": "Golf MK8 R 2022 | Ling X SXD Spec",
+      "kind": "car",
+      "author": "Ling-Ling",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:39:15Z",
+      "line": "",
+      "description": "EXTRA - A = DOOR LF/RF EXTRA - B = DOOR LR/RR - Credit - Base - https://www.patreon.com/KingStriker Textures - https://www.patreon.com/LingsMods Physics - https://www.patreon.com/LingsMods Lights - https://www.patreon.com/LingMods Animations - https://www.patreon.com/LingMods",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/golf-mk8-r-2022-ling-x-sxd-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-golf-mk8-r-2022-ling-x-sxd-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/golf-mk8-r-2022-ling-x-sxd-spec/asw-golf-mk8-r-2022-ling-x-sxd-spec.7z",
+          "size": 198937326,
+          "sha256": "cc62c070dc848800996e5e2eb31c51542b4094f4bd369b9d334f3cd090a09ac8"
+        }
+      ],
+      "size": 288500304,
+      "inside": [
+        "1_ling_x_sxd_golf_r_mk_2022_wb"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-ae86-tuned-special",
       "name": "Toyota AE86 Tuned Special",
       "kind": "car",
