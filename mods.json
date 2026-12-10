@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs5-f5-no-hesi-tuned",
+      "name": "Audi RS5 F5 | No Hesi Tuned",
+      "kind": "car",
+      "author": "Hugo, No Hesi",
+      "version": "2.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:51:49Z",
+      "line": "",
+      "description": "The No Hesi Tuned Audi RS5 F5 is engineered to deliver an exhilarating drive on any road, tuned by Casual_Software using Moza Racing hardware to push performance boundaries with precision and style. It is crafted for drivers who crave a dynamic yet refined experience.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs5-f5-no-hesi-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs5-f5-no-hesi-tuned.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs5-f5-no-hesi-tuned/asw-audi-rs5-f5-no-hesi-tuned.7z",
+          "size": 49271260,
+          "sha256": "90ffdd5812b3164a0270e30d214a2db1668c4858e4f714249c3e7729cca10194"
+        }
+      ],
+      "size": 91282567,
+      "inside": [
+        "nohesi_audi_rs5_f5"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-350z-gatilkuala",
       "name": "Nissan 350Z GatilKuala",
       "kind": "car",
