@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-rs6-c8-tuned-mlz",
+      "name": "Audi RS6 C8 Tuned | MLZ",
+      "kind": "car",
+      "author": "TakumiMLZ",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:19:17Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-c8-tuned-mlz/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-rs6-c8-tuned-mlz.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-rs6-c8-tuned-mlz/asw-audi-rs6-c8-tuned-mlz.rar",
+          "size": 60137128,
+          "sha256": "d244f061129eedf5f2609f598f28d7e595dc3e253150554e874aeb59d1d1b0b7"
+        }
+      ],
+      "size": 89405590,
+      "inside": [
+        "audi_rs6_mlz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-e38-hamann-57l",
       "name": "BMW E38 HAMANN 5.7L",
       "kind": "car",
