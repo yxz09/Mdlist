@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-gt3-7",
+      "name": "BMW M4 GT3",
+      "kind": "car",
+      "author": "TRR",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:12:20Z",
+      "line": "",
+      "description": "The BMW M4 GT3 is a top-of-the-line racing car from BMW Motorsport that has been available since the start of the 2022 season. It is the successor to the BMW M6 GT3 and offers BMW M Motorsport teams and drivers all over the world the opportunity to challenge for victories and…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-gt3-7/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-gt3-7.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-gt3-7/asw-bmw-m4-gt3-7.zip",
+          "size": 260195894,
+          "sha256": "a28fbb23824bbeb1e0c5ac999ac46281611cf866d9c075f71a43fed6f7edd3af"
+        }
+      ],
+      "size": 2344514015,
+      "inside": [
+        "TRR_GT3_bmw_m4_gt3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-integra-dc2r-turbo-sakai-spec",
       "name": "Honda Integra DC2R Turbo (Sakai-Spec)",
       "kind": "car",
