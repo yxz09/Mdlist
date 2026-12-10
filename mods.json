@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "yangwang-u9-2024",
+      "name": "YangWang U9 2024",
+      "kind": "car",
+      "author": "新世纪纯爱战士-御坂17693",
+      "version": "v1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:21:07Z",
+      "line": "",
+      "description": "仰望品牌全系车型搭载了颠覆性技术易四方，易四方是一套以四电机独立驱动为核心的动力系统，每个电机可以独立控制单个车轮，实现单个车轮的驱动、制动、前进和后退，让车辆具备超强的车身姿态调整能力。易四方的电驱总成使用的电机和电控箱体深度集成设计，结构更为紧凑。单电机功率覆盖220kW~240kW，整车马力超1100匹。搭载易四方平台的仰望U8可实现三秒级百公里加速，同时前后电驱总成均配置有差速锁，越野脱困能力得到进一步加强。得益于易四方四轮扭矩的独立控制技术，仰望U8能更好应对极端路面和极端工况，如高速爆胎，紧急避障，冰雪砂石等路面，让驾乘更加安全；与此同时，…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/yangwang-u9-2024/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-yangwang-u9-2024.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/yangwang-u9-2024/asw-yangwang-u9-2024.7z",
+          "size": 39190235,
+          "sha256": "fff91934e0a26a83a65497ed0789146993d9b84117d6fcd0e79d2ae542a04617"
+        }
+      ],
+      "size": 93916107,
+      "inside": [
+        "msk_byd_yangwang_u9"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gts25-type-s-1",
       "name": "Nissan Skyline GTS25 Type S",
       "kind": "car",
