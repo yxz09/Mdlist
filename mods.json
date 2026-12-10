@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-720s-gt3-evo",
+      "name": "McLaren 720S GT3 EVO",
+      "kind": "car",
+      "author": "TRR",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:16:55Z",
+      "line": "",
+      "description": "The McLaren 720S GT3 is a race car built by McLaren Customer Racing. It’s based on the McLaren 720S road car and has a 4.0-liter V-8 engine with around 500 horsepower. The car features a six-speed sequential transmission and adjustable dampers. It’s part of the McLaren Super…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-gt3-evo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-720s-gt3-evo.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-720s-gt3-evo/asw-mclaren-720s-gt3-evo.zip",
+          "size": 296850444,
+          "sha256": "94a19fc6194384fe5141c9bb1759f11b4170d1c878ab93a449d8106d1b39de45"
+        }
+      ],
+      "size": 3121071839,
+      "inside": [
+        "TRR_GT3_mclaren_720s_gt3_evo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-mustang-gt3-3",
       "name": "Ford Mustang GT3",
       "kind": "car",
