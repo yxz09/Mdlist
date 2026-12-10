@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "matchless-g50-496cc",
+      "name": "Matchless G50 496cc",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:27:04Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at:\nhttps://www.patreon.com/c/Irgam",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/matchless-g50-496cc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-matchless-g50-496cc.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/matchless-g50-496cc/asw-matchless-g50-496cc.rar",
+          "size": 147753386,
+          "sha256": "27129ba07a62120288591cd8f9e64c8cba7a6241be5b2a1de7d7742bb9e6af20"
+        }
+      ],
+      "size": 336791486,
+      "inside": [
+        "Matchless_G50"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "guzzi-hispania-65cc-1",
       "name": "Guzzi Hispania 65cc",
       "kind": "car",
