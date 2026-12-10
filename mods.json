@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gr86-no-hesi-x-adro-1",
+      "name": "Toyota GR86 | No Hesi x ADRO",
+      "kind": "car",
+      "author": "TimTheSpy, No Hesi, Hugo",
+      "version": "1.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:10:01Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted and Unlocked) Update aero.ini Embrace the spirit of Japanese performance with the No Hesi Spec Toyota GR86 ADRO, a nimble sports coupe crafted with precision by TimTheSpy. Tuned by Casual_Software using Moza Racing hardware, this GR86 variant boasts…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr86-no-hesi-x-adro-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gr86-no-hesi-x-adro-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gr86-no-hesi-x-adro-1/asw-toyota-gr86-no-hesi-x-adro-1.zip",
+          "size": 91768157,
+          "sha256": "b07ba6e941ddc67f08856655050150ef8c38709b4ceca8cfd776617e9b2aff19"
+        }
+      ],
+      "size": 196898051,
+      "inside": [
+        "nohesi_toyota_gr86_adrowide"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-mk5-widebody-no-hesi-x-adro-1",
       "name": "Toyota Supra MK5 Widebody | No Hesi x ADRO",
       "kind": "car",
