@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gt86-kouki-praia",
+      "name": "Toyota GT86 Kouki Praia",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:22:01Z",
+      "line": "",
+      "description": "Yo Sub Jeon's personal GT86 which competes in AMC International Motor Festival Gymkhana 17' GT86 Stock FA20 (FBOs, 190hp/22kg.m of torque at wheel) Blitz ZZ-R dampers TRD rear sway bar Cusco LSD Aftermarket sway bar link",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gt86-kouki-praia/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gt86-kouki-praia.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gt86-kouki-praia/asw-toyota-gt86-kouki-praia.7z",
+          "size": 50818501,
+          "sha256": "5358f1a4dc770575045cb134707a12bcd061371c6473843dc6755fac5d532269"
+        }
+      ],
+      "size": 181248727,
+      "inside": [
+        "Toyota_GT86_Kouki_Praia"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dks-350z-veilside-nofc",
       "name": "Nissan 350Z Veilside DK Nofc",
       "kind": "car",
@@ -8334,33 +8361,6 @@
       "size": 278695005,
       "inside": [
         "lxds_ps13_gt7_326power(3dstar)_encrypt"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "aiopods-chevrolet-corvette-c6",
-      "name": "AiO.Pods - Chevrolet Corvette C6",
-      "kind": "car",
-      "author": "Podcast Primate",
-      "version": "0.3",
-      "added": "2026-12-09",
-      "published": "2026-12-09T20:14:32Z",
-      "line": "",
-      "description": "Truly All In One Car 5 Physics and Multiple Tire Choices In Setup Menu. Run any Car w/ Any Physics You Want! - VDC - Gravy Garage - Deathwish Garage - Arch - Pod's Mods Engine Tune Options - 300whp - 500whp - 1000whp v1.2 by ACTK (no encrypted version) SSOFFICIALLY Fix ai.ini…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-corvette-c6/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-aiopods-chevrolet-corvette-c6.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-corvette-c6/asw-aiopods-chevrolet-corvette-c6.7z",
-          "size": 38480451,
-          "sha256": "b7bb23ae6928c73d0d811fdc1ee520c213a078bd65d4456eb22911e754965794"
-        }
-      ],
-      "size": 122080688,
-      "inside": [
-        "+Pods.AIO+Chevy Corvette C6 Stage 4"
       ],
       "needs_csp": true,
       "permission": "Yes",
