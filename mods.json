@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-mustang-2024-no-hesi-spec-1",
+      "name": "Ford Mustang 2024 | No Hesi Spec",
+      "kind": "car",
+      "author": "No Hesi",
+      "version": "1.3.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:24:33Z",
+      "line": "",
+      "description": "v1.3.1 by ACTK (Decrypted and Unlocked) Update aero.ini The way Mustang looks, drives and sounds is key to the visceral experience that makes drivers just want to get in and hit the road. With more options to choose from, there is a Mustang to fit any lifestyle. Mustang GT…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-2024-no-hesi-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-mustang-2024-no-hesi-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-2024-no-hesi-spec-1/asw-ford-mustang-2024-no-hesi-spec-1.zip",
+          "size": 96879408,
+          "sha256": "6f160655f09bef4cf256cf7ee02b41e2fe21e4510a2328b66b2e75fdc2ccb7d4"
+        }
+      ],
+      "size": 234343774,
+      "inside": [
+        "nohesi_mustang_2024"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gts-4",
       "name": "Nissan Skyline GTS-4",
       "kind": "car",
