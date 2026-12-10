@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-e34-1",
+      "name": "BMW 5-Series E34",
+      "kind": "car",
+      "author": "six111xxx",
+      "version": "0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:17:25Z",
+      "line": "",
+      "description": "~Made by: S1X Mods AC~ Contact: t.me/six111xxx E46 M3 CSL S54B32HP EXTRA A - FOG LIGHT",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-e34-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-e34-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-e34-1/asw-bmw-e34-1.rar",
+          "size": 80603447,
+          "sha256": "942f77c2cd6380578a527fb1b3f39253724dd78e49c3e98ef49972152f70321c"
+        }
+      ],
+      "size": 249381570,
+      "inside": [
+        "bmw_E34"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-g87-v2-no-hesi-x-adro",
       "name": "BMW M2 G87 V2 | No Hesi x ADRO",
       "kind": "car",
