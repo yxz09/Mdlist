@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "suzuki-jimny-sierra-allgrip-rhd",
+      "name": "Suzuki Jimny Sierra Allgrip RHD",
+      "kind": "car",
+      "author": "ASKHD11",
+      "version": "V1.02",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:22:43Z",
+      "line": "",
+      "description": "The Suzuki Jimny is a series of four-wheel drive off-road mini SUVs, manufactured and marketed by Japanese automaker Suzuki since 1970. Originally belonging to the kei class, Japan's light automobile tax/legal class, the company continues to market a kei-compliant version for…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/suzuki-jimny-sierra-allgrip-rhd/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-suzuki-jimny-sierra-allgrip-rhd.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/suzuki-jimny-sierra-allgrip-rhd/asw-suzuki-jimny-sierra-allgrip-rhd.rar",
+          "size": 52363655,
+          "sha256": "bbb6548f15b6099a2fb57dc4381e2b78a1c2b5e7fb2d0702d663cb3bac8b2d05"
+        }
+      ],
+      "size": 79899063,
+      "inside": [
+        "ask_jimnys_RHD"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "tesla-cybertruck-cyberbeast",
       "name": "Tesla Cybertruck \"Cyberbeast\"",
       "kind": "car",
