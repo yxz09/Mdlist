@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "rsg-audi-a3",
+      "name": "AUDI A3 [RSG]",
+      "kind": "car",
+      "author": "Charles",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:22:39Z",
+      "line": "",
+      "description": "AUDİ A3 35 TFSİ Stage 3+ - Charles ----------------------------------------------------------- EXTRAS: - EXTRA_A = Start Engine / İnterior Lights / Taillight - EXTRA_B = DRL Turns White/Yellow - EXTRA_C = Rim Change RS3 / Assetto Gara - EXTRA_D = Panoramic Sunroof On/Off…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rsg-audi-a3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rsg-audi-a3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rsg-audi-a3/asw-rsg-audi-a3.zip",
+          "size": 288918108,
+          "sha256": "a78857966e09e1c4556f3b8c05fafebef0c241d802463b8dbd25b8aa6c3ca45f"
+        }
+      ],
+      "size": 337004351,
+      "inside": [
+        "eg_audi_a3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dpc-ferrari-812-superfast-brn",
       "name": "Ferrari 812 Superfast BRN DPC",
       "kind": "car",
