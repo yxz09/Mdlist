@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-jgtc-1997-judd",
+      "name": "Toyota Supra JGTC 1997 judd",
+      "kind": "car",
+      "author": "Koldo83",
+      "version": "0.95.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:49:18Z",
+      "line": "",
+      "description": "Toyota Supra JGTC 1997 Engine and Power Engine Code. 3S GTE 171F. Aspiration. Turbocharged. Displacement. 2.0 L. Engine Type. Inline-4. Power. 490 BHP (367 kW) Torque. 473 lb-ft (641 Nm) Gearbox. 6-speed. The real-life racing success of the Castrol TOM'S Toyota Supra has led to…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-jgtc-1997-judd/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-jgtc-1997-judd.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-jgtc-1997-judd/asw-toyota-supra-jgtc-1997-judd.7z",
+          "size": 142089468,
+          "sha256": "435133ea8190c1ee7f12912b871bbb3592819829d95b2ec7057d769927e094d7"
+        }
+      ],
+      "size": 609702858,
+      "inside": [
+        "iku_gt7_toyota_supra_jgtc_1997_judd"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m1-procar-1979",
       "name": "BMW M1 Procar 1979",
       "kind": "car",
