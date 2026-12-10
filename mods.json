@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "xasru-bmw-m8-f93-lci",
+      "name": "BMW M8 F93 LCI",
+      "kind": "car",
+      "author": "KfT.workshop",
+      "version": "0.95",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:25:22Z",
+      "line": "",
+      "description": "BMW M8 F93 2023 lci (by kaftik) --------------------EXTRAS-------------------- EXTRA_A = Engine Start EXTRA_B = M1 EXTRA_C = M2 EXTRA_D = Ambient light EXTRA_E = Swap rims EXTRA_F = Trunk anim EXTRA_G = Hood anim EXTRA_H = Start-Stop system EXTRA_I = Cluster EXTRA_J = Remove…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/xasru-bmw-m8-f93-lci/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-xasru-bmw-m8-f93-lci.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/xasru-bmw-m8-f93-lci/asw-xasru-bmw-m8-f93-lci.7z",
+          "size": 219848922,
+          "sha256": "246df039e9c2c9bd1c41840f068e0f17a0afb9317807dd653b506218c49f2a73"
+        }
+      ],
+      "size": 455529191,
+      "inside": [
+        "kft_bmw_m8_f93_lci_xas_ru"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kas-seat-ibiza-6l-20vt-turbo-gtx3076r",
       "name": "Seat Ibiza 6l - 20vt Turbo GTX3076R Kas",
       "kind": "car",
