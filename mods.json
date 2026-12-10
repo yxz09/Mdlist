@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-gt-12",
+      "name": "Ford GT",
+      "kind": "car",
+      "author": "PedroBLR",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:09:32Z",
+      "line": "",
+      "description": "Make sure you have the latest version of CSP and PerPixelMultiMap with Emissive map Also dont forget to ENABLE extended physics for engine tuning and other physics related stuff.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-gt-12/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-gt-12.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-gt-12/asw-ford-gt-12.zip",
+          "size": 33150408,
+          "sha256": "0fa17478d50771dc6080c560410a8fd19168c7f65d60c3dc97f1d5d76ca3a4b0"
+        }
+      ],
+      "size": 107025137,
+      "inside": [
+        "pb_fordgt_05"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-e92-roma-roma-spec",
       "name": "BMW M3 E92 Roma Roma spec",
       "kind": "car",
@@ -24745,33 +24772,6 @@
       "size": 1036023506,
       "inside": [
         "ss_gabiria"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "ef26-nurburgring",
-      "name": "eF26 Nurburgring",
-      "kind": "track",
-      "author": "eF, From KUNOS",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T06:18:06Z",
-      "line": "",
-      "description": "Drift layout added by eF to the original KUNOS track, for the 2026 season round 6",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/ef26-nurburgring/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-ef26-nurburgring.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/ef26-nurburgring/asw-ef26-nurburgring.zip",
-          "size": 451475183,
-          "sha256": "42abfa3fdbd9b9acade8d0e0b9668d6c45e7bb2d948a70c87fc9b82cca18d12e"
-        }
-      ],
-      "size": 706567982,
-      "inside": [
-        "eF26_Nurburgring"
       ],
       "needs_csp": true,
       "permission": "Yes",
