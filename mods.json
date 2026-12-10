@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-f87-2018-competition-stock-1",
+      "name": "BMW M2 F87 2018 Competition Stock",
+      "kind": "car",
+      "author": "MNBA Modding Group",
+      "version": "1.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:40:05Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted) BMW M2 Competition The BMW M2 Competition was introduced at the 2018 Beijing Auto Show and replaced the standard M2 Coupé as a more powerful variant. Production began first in July 2018, delivered early 2019. The M2 Competition uses the BMW M GmbH S55…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-f87-2018-competition-stock-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-f87-2018-competition-stock-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-f87-2018-competition-stock-1/asw-bmw-m2-f87-2018-competition-stock-1.zip",
+          "size": 614579805,
+          "sha256": "b3e9328d9a876105461ad621109b19e638ab8f73e3edef160756117f7bd668f7"
+        }
+      ],
+      "size": 949584217,
+      "inside": [
+        "mnba_bmw_m2_2018_c_stock"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-f87-2018-competition-stock-manual-1",
       "name": "BMW M2 F87 2018 Competition Stock Manual",
       "kind": "car",
