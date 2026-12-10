@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mitsubishi-3000gt-no-hesi-spec-1",
+      "name": "Mitsubishi 3000GT | No Hesi Spec",
+      "kind": "car",
+      "author": "TimTheSpy, No Hesi, Hugo",
+      "version": "1.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:45:40Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted and Unlocked) Update aero.ini Introducing the No Hesi Spec Mitsubishi 3000GT, a thrilling blend of advanced engineering and exquisite design, 3D modeled by the talented duo TimTheSpy and Karg_Z. This powerhouse was specifically built for the intense…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-3000gt-no-hesi-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mitsubishi-3000gt-no-hesi-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mitsubishi-3000gt-no-hesi-spec-1/asw-mitsubishi-3000gt-no-hesi-spec-1.zip",
+          "size": 68022966,
+          "sha256": "cfe0e0a248aab0d2e967bf7ddac1bb2fb51dba4742772c9d07d90fc74ee2a279"
+        }
+      ],
+      "size": 166559340,
+      "inside": [
+        "nohesi_mitsubishi_3000_gt"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "renault-clio-5-cup-3",
       "name": "Renault Clio 5 Cup",
       "kind": "car",
@@ -12874,33 +12901,6 @@
       "size": 318039965,
       "inside": [
         "honda_s2000_a_spec_++"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "fuwa-fd3s-sexystyle",
-      "name": "Mazda RX-7 Fuwa FD3S",
-      "kind": "car",
-      "author": "Trawa",
-      "version": "v1.3",
-      "added": "2026-12-09",
-      "published": "2026-12-09T20:48:05Z",
-      "line": "",
-      "description": "SexyStyle aero Bridgestone Potenza 235/35R19 13B-REW + GT35R @1.1bar Aftermarket coilovers Cut knuckles + Ackerman adjustment Zenki PS rack Welded factory differential Credits: Base model: Polyphony Digital Convert: Azunyan 3D: Trawa, Shadow Textures: Trawa Sound: TripledSevens…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/fuwa-fd3s-sexystyle/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-fuwa-fd3s-sexystyle.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/fuwa-fd3s-sexystyle/asw-fuwa-fd3s-sexystyle.zip",
-          "size": 194327208,
-          "sha256": "2a483da61e620f8330e9efca6a6581fca2782518bd33990a6c42624998e6c466"
-        }
-      ],
-      "size": 737133407,
-      "inside": [
-        "Fuwa FD3S SexyStyle"
       ],
       "needs_csp": true,
       "permission": "Yes",
