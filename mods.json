@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "infiniti-q60-2019-low-boost-rwd-prvvy-irl",
+      "name": "Infiniti Q60 2019 Low Boost RWD | Prvvy IRL",
+      "kind": "car",
+      "author": "TGN, Prvvy",
+      "version": "v1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:56:52Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/infiniti-q60-2019-low-boost-rwd-prvvy-irl/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-infiniti-q60-2019-low-boost-rwd-prvvy-irl.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/infiniti-q60-2019-low-boost-rwd-prvvy-irl/asw-infiniti-q60-2019-low-boost-rwd-prvvy-irl.7z",
+          "size": 199120129,
+          "sha256": "344a03a192b2b5b4129752a26d3bb4bbbc84b60e65c95d497032c8bd5924e0b1"
+        }
+      ],
+      "size": 292500140,
+      "inside": [
+        "prvvy_550_q60"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rsq8",
       "name": "Audi RSQ8",
       "kind": "car",
