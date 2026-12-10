@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "acdz-golf-75-gti-cs-stage-3",
+      "name": "Golf 7.5 GTI CS Stage 3+ AcDz",
+      "kind": "car",
+      "author": "ramyy_63",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:56:00Z",
+      "line": "",
+      "description": "Golf GTI CS BY ramyy_63. HKS INTERCOOLER RacingLine Intake ackra exhausts Stage 3 ECU map Model by: UKG ramyy_63 NFS Heat Gran Turismo Sport",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/acdz-golf-75-gti-cs-stage-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-acdz-golf-75-gti-cs-stage-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/acdz-golf-75-gti-cs-stage-3/asw-acdz-golf-75-gti-cs-stage-3.zip",
+          "size": 91905363,
+          "sha256": "ca3d502710ea6ff5788c6bbfa41274df1f7a33d7525cfa9468910ca697fcdf2a"
+        }
+      ],
+      "size": 171817163,
+      "inside": [
+        "acdz_ramy_vw_golf_gti_cs"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-competition-tuned-925hp",
       "name": "BMW M3 Competition Tuned 925HP",
       "kind": "car",
