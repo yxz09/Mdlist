@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ajs-7r",
+      "name": "AJS  7R",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:01:50Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at:\nhttps://www.patreon.com/c/Irgam",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ajs-7r/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ajs-7r.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ajs-7r/asw-ajs-7r.rar",
+          "size": 168703600,
+          "sha256": "4d00d0656c3d7862a5ace571cdf5bc566c6c2cde001204fa35292fde6e29bd70"
+        }
+      ],
+      "size": 364102639,
+      "inside": [
+        "AJS_7R_1962"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "straddle-carrier",
       "name": "Straddle Carrier",
       "kind": "car",
