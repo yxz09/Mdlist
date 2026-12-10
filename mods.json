@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-camaro-z28-1",
+      "name": "Chevrolet Camaro Z/28",
+      "kind": "car",
+      "author": "Maid Cafe",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:29:09Z",
+      "line": "",
+      "description": "\"The Z28 is one of the most popular muscle cars ever, thanks to its good looks and high performance.\" The 1969 Z28 was the last of the first-generation Camaros, and is considered one of the greatest of them all. Despite only three years of production... 700,000 were sold…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-z28-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-camaro-z28-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-z28-1/asw-chevrolet-camaro-z28-1.zip",
+          "size": 108387041,
+          "sha256": "9b26ed26db41324122b399322a4fa6866e6d4c70492c1cc2d8ecb1f0b4736b17"
+        }
+      ],
+      "size": 190713633,
+      "inside": [
+        "mby_chevy_camaro_z28"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rks-2000-nissan-skyline-gt-r-series-ii-v-spec-ii-r34-stage-2",
       "name": "2000 Nissan Skyline GT-R Series II V-Spec II (R34) Stage 2 RK's",
       "kind": "car",
