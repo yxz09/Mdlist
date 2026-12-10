@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-7-spirit-r-no-hesi-tuned",
+      "name": "Mazda RX-7 Spirit R | No Hesi Tuned",
+      "kind": "car",
+      "author": "Hugo, No Hesi",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:04:22Z",
+      "line": "",
+      "description": "v2.1.1 by ACTK (Decrypted and Unlocked) Update aero.ini The No Hesi Tuned Mazda RX-7 is a celebration of rotary power and drift precision, tuned by Casual_Software using Moza Racing hardware to deliver instant throttle response and razor-sharp balance. Perfect for carving…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-r-no-hesi-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-spirit-r-no-hesi-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-spirit-r-no-hesi-tuned/asw-mazda-rx-7-spirit-r-no-hesi-tuned.zip",
+          "size": 95982943,
+          "sha256": "c3388798df2357594a4861390d36e681bc3ed24e554d6735a7484694304a9716"
+        }
+      ],
+      "size": 162958027,
+      "inside": [
+        "nohesi_mazda_rx7_fd"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-corvette-c8-z06-no-hesi-spec-1",
       "name": "Chevrolet Corvette C8 Z06 | No Hesi Spec",
       "kind": "car",
@@ -32448,33 +32475,6 @@
       "size": 1098996495,
       "inside": [
         "akr_adelaide500_P64v2"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "2026-d1nz-teretonga-park",
-      "name": "2026 D1NZ Teretonga Park",
-      "kind": "track",
-      "author": "Bohdi Motorsport",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T17:42:56Z",
-      "line": "",
-      "description": "2026 D1NZ Teretonga Park, D1NZ Championship events at Teretonga Park Raceway in Invercargill feature the Pro and Pro-Sport categories taking on the world’s southernmost FIA-approved circuit.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/2026-d1nz-teretonga-park/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-2026-d1nz-teretonga-park.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/2026-d1nz-teretonga-park/asw-2026-d1nz-teretonga-park.zip",
-          "size": 152746697,
-          "sha256": "c82df2ab8941b124f32507ebaaa873f04beae2dd3225cc038289a56eab0ad7d2"
-        }
-      ],
-      "size": 421633707,
-      "inside": [
-        "2026_d1nz_teretonga_park"
       ],
       "needs_csp": true,
       "permission": "Yes",
