@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-viper-gts-3",
+      "name": "Dodge Viper GTS",
+      "kind": "car",
+      "author": "Maid Cafe",
+      "version": "1.02.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:06:22Z",
+      "line": "",
+      "description": "v1.02.1 by ACTK Add new LODs Add CSP wipers on LODs Add data to data.acd Add main_geometry.vao-patch \"With its monstrous levels of power and grip, this venerable machine could arguably be called America's first supercar.\" EXTRA_A - Fog Lights. EXTRA_B - Interior Lamp. Dodge…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-gts-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-viper-gts-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-gts-3/asw-dodge-viper-gts-3.zip",
+          "size": 107661592,
+          "sha256": "b8cd51d79cdc71ac36d8ead35eb9d74142a372964d2eb5e8fc7d5700dd210ae2"
+        }
+      ],
+      "size": 329819809,
+      "inside": [
+        "mby_viper_gts"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rbms-subaru-impreza-wrx-sti-gdb-f",
       "name": "Subaru Impreza WRX STI (GDB-F) RBMS",
       "kind": "car",
@@ -35353,32 +35380,6 @@
         "vn_goldcoastakv888"
       ],
       "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "akr-adelaide-street-circuit-vailo",
-      "name": "AKR Adelaide Street Circuit VAILO",
-      "kind": "track",
-      "author": "Fries, Terra21., AK Racing",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T17:44:47Z",
-      "line": "Adelaide Street Circuit",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/akr-adelaide-street-circuit-vailo/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-akr-adelaide-street-circuit-vailo.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/akr-adelaide-street-circuit-vailo/asw-akr-adelaide-street-circuit-vailo.zip",
-          "size": 380634739,
-          "sha256": "0319aadaf761fff10be10dbf75fca035fa24d74c676a7f20632f129fa6c1de77"
-        }
-      ],
-      "size": 1098996495,
-      "inside": [
-        "akr_adelaide500_P64v2"
-      ],
-      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
