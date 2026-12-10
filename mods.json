@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-963-lmh-2023",
+      "name": "Porsche 963 LMH 2023",
+      "kind": "car",
+      "author": "unknown",
+      "version": "1.0a",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:07:40Z",
+      "line": "Porsche 963 Hypercar Hybrid 2023",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-963-lmh-2023/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-963-lmh-2023.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-963-lmh-2023/asw-porsche-963-lmh-2023.7z",
+          "size": 103238330,
+          "sha256": "4cdf8a6803a84758d39e4ddb601d2fc0c37d7f15851ed2aa91548f2668822df6"
+        }
+      ],
+      "size": 1009507962,
+      "inside": [
+        "Porsche_963_LMH_2023"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "megane-trophy2-v6-endurance",
       "name": "Megane Trophy2 V6 Endurance",
       "kind": "car",
