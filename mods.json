@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-gt-r-nismo-copzilla-onvisu-society",
+      "name": "Nissan GT-R NISMO \" COPZILLA \"",
+      "kind": "car",
+      "author": "OnVisu! Society, Stélian",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:40:33Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add LODs Add data to data.acd Vehicle Integration Artist is Stélian. <3 𝐄𝐗𝐓𝐑𝐀 𝐀 : Sirens 𝐄𝐗𝐓𝐑𝐀 𝐁 : \" PULL OVER \" Japanese rear sign 𝗢𝗡𝗩𝗜𝗦𝗨 𝗦𝗢𝗖𝗜𝗘𝗧𝗬 - 𝗦𝗘𝗥𝗩𝗘 𝗪𝗜𝗧𝗛𝗢𝗨𝗧 𝗙𝗔𝗜𝗟 𝗗𝗜𝗦𝗖𝗢𝗥𝗗 : https://discord.gg/R5rxSGCcXE 𝗣𝗔𝗧𝗥𝗘𝗢𝗡 : https://www.patreon.com/c/onvisu_society…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-nismo-copzilla-onvisu-society/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-gt-r-nismo-copzilla-onvisu-society.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-nismo-copzilla-onvisu-society/asw-nissan-gt-r-nismo-copzilla-onvisu-society.zip",
+          "size": 48583544,
+          "sha256": "6e088e3ef73cb4b92ebf72920671478b5b58a7c054069812ac8e2216c2cffd93"
+        }
+      ],
+      "size": 149229480,
+      "inside": [
+        "onvisu_copzilla"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-296-challenge-2024-1",
       "name": "Ferrari 296 Challenge 2024",
       "kind": "car",
@@ -37645,6 +37672,33 @@
       "classified": 2
     },
     {
+      "id": "sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1",
+      "name": "Sayrx Bugatti Chiron Mansory | Blacked-out Specs V2",
+      "kind": "car",
+      "author": "Sayrx Performance",
+      "version": "5.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:36:03Z",
+      "line": "",
+      "description": "---Information-- ☑ RainFX Support. ☑ Mapping Inside/Out. ☑ Refractive Headlights. ☑ LODs for Low-End PC's. ☑ Working Turn Signals. ☑ Wipers Animation. ☑ PBR Materials In/Out. ☑ Ambient Lighting. ☑ Full CSP Showroom Paint Support. ☑ Brake Disk FX.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1/asw-sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1.rar",
+          "size": 51942980,
+          "sha256": "98ce90cc9faec1f700e5beff79b6ff87d3bdfc9aa7bce747e50a7aa6cbc1a275"
+        }
+      ],
+      "size": 189947360,
+      "inside": [
+        "sayrx_bugatti_chiron_mansory"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cupecita-chevrolet-de-tarducci-2",
       "name": "Cupecita Chevrolet de Tarducci",
       "kind": "car",
@@ -39064,32 +39118,6 @@
       "size": 1646394122,
       "inside": [
         "2026_nascar_mustang"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "chevrolet-camaro-nascar-cup-series",
-      "name": "Chevrolet Camaro NASCAR Cup Series",
-      "kind": "car",
-      "author": "Loganmanex",
-      "version": "1.0.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:56:21Z",
-      "line": "v1.0.1 by ACTK Add COCKPIT_HR Add LODs Add main_geometry.vao-patch",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-nascar-cup-series/screenshot.jpg",
-      "files": [
-        {
-          "name": "2026_nascar_camaro.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-nascar-cup-series/2026_nascar_camaro.zip",
-          "size": 360833983,
-          "sha256": "717593adb7f4846ca77accb8d79178959eca69b549d641ed28eeb32146b61bd3"
-        }
-      ],
-      "size": 1672329558,
-      "inside": [
-        "2026_nascar_camaro"
       ],
       "needs_csp": true,
       "permission": "Yes",
