@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "renault-twingoat-manual",
+      "name": "Renault TwinG.O.A.T Manual",
+      "kind": "car",
+      "author": "Rauh Racing",
+      "version": "0.3.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:19:19Z",
+      "line": "",
+      "description": "v0.3.1 by ACTK Add LODs Welcome to the official RauhRacing TwinG.O.A.T mod for Assetto Corsa. The sim racing community has been asking for this, and we wanted to deliver an experience that feels exactly like sitting in the real driver's seat. This is not your standard city car.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/renault-twingoat-manual/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-renault-twingoat-manual.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/renault-twingoat-manual/asw-renault-twingoat-manual.zip",
+          "size": 464139960,
+          "sha256": "cfe5f8f7ccd90c714d337a9f144652e9d46994f7c96565ea6e8c9ebaf59d7e3c"
+        }
+      ],
+      "size": 1551718539,
+      "inside": [
+        "rauh_racing_renault_twingo_s2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-corvette-c7-drift",
       "name": "Chevrolet Corvette C7 Drift",
       "kind": "car",
