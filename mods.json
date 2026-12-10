@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-huracan-trofeo-evo2-dread",
+      "name": "Lamborghini Huracan Trofeo EVO2 Dread",
+      "kind": "car",
+      "author": "D",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:45:26Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-huracan-trofeo-evo2-dread/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-huracan-trofeo-evo2-dread.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-huracan-trofeo-evo2-dread/asw-lamborghini-huracan-trofeo-evo2-dread.7z",
+          "size": 88762594,
+          "sha256": "6d14e640c333cdf2d068df7b3fd395b12aff087fa14b9554f861de7fa425bb6d"
+        }
+      ],
+      "size": 268624678,
+      "inside": [
+        "lamborghini_huracan_trofeo_evo2_dread"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx-7-high-boost",
       "name": "Mazda RX-7 High Boost",
       "kind": "car",
@@ -24565,6 +24591,33 @@
       "classified": 2
     },
     {
+      "id": "lumphini-park-bangkok",
+      "name": "Lumphini Park Bangkok",
+      "kind": "track",
+      "author": "MxjorZ",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T23:09:22Z",
+      "line": "",
+      "description": "Lumpnini Park Bangkok 16K HDRI\nCredit: Google Earth\n\nBased on real life 360 Street View of Google Earth in the city Bangkok\nThis is Lumphini Park!\nA place that gives you relaxation and relief from the surroundings...\nLive up to this moment and remember it as a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lumphini-park-bangkok/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-lumphini-park-bangkok.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lumphini-park-bangkok/asw-lumphini-park-bangkok.rar",
+          "size": 102056419,
+          "sha256": "f526a906807125298ed69bd40f7253a58f82c482643eee62459733ade154d155"
+        }
+      ],
+      "size": 102155567,
+      "inside": [
+        "mxz_lumphini_park_bangkok"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "scape-beach",
       "name": "Scape Beach",
       "kind": "track",
@@ -29359,32 +29412,6 @@
       "size": 883644330,
       "inside": [
         "nd_bluemax"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "lubbock",
-      "name": "Lubbock",
-      "kind": "track",
-      "author": "Gingy",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T17:17:36Z",
-      "line": "Description",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/lubbock/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-lubbock.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/lubbock/asw-lubbock.zip",
-          "size": 353126939,
-          "sha256": "ae86953461116778be1801ab2f082da62a890543fc015319b01de3297c75d8b8"
-        }
-      ],
-      "size": 600239522,
-      "inside": [
-        "Lubbock"
       ],
       "needs_csp": true,
       "permission": "Yes",
