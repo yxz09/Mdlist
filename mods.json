@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-7-veilside-2002",
+      "name": "Mazda RX-7 Veilside 2002",
+      "kind": "car",
+      "author": "White Panda",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:37:28Z",
+      "line": "",
+      "description": "Update 4.0.2 by ModsPalace: • Added CSP Wipers • Added ksWindscreen • Added LODs ModsPalace Website For More Mods: https://modspalace.carcitysharing.workers.dev ---------------------------------------------- Features: Extra A - NOS Extra B - Active NOS Extra C - Interior dome…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-veilside-2002/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-veilside-2002.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-veilside-2002/asw-mazda-rx-7-veilside-2002.zip",
+          "size": 91876128,
+          "sha256": "31923ee1e594495fe98e19775726592515e9087d08ad93c83d08dcf461ff7f86"
+        }
+      ],
+      "size": 235236432,
+      "inside": [
+        "YuMeX_mazda_rx7_scoot_sports_4r"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-cr110-2",
       "name": "Honda CR110",
       "kind": "car",
