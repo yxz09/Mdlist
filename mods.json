@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-s3-sedan-unmarked-police-no-hesi-tuned",
+      "name": "Audi S3 Sedan Unmarked Police | No Hesi Tuned",
+      "kind": "car",
+      "author": "AC Bluelight, Redlex",
+      "version": "5.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:04:46Z",
+      "line": "",
+      "description": "Audi S3 2019 2.0TFSI After four years, the third-generation Audi A3 was given a facelift for the model year 2017, which also coincided with the 20th anniversary of the A3 name. The facelifted model was first unveiled through a set of official images in April 2016. The new A3…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-s3-sedan-unmarked-police-no-hesi-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-s3-sedan-unmarked-police-no-hesi-tuned.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-s3-sedan-unmarked-police-no-hesi-tuned/asw-audi-s3-sedan-unmarked-police-no-hesi-tuned.7z",
+          "size": 48031366,
+          "sha256": "76686a9b8db942a3e0ac0e4e4609bd3589da076aed5fdaabeef1165149039b77"
+        }
+      ],
+      "size": 120449796,
+      "inside": [
+        "nohesituned_audi_s3_limousine_unmarked_police"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rks-toyota-86-gt-stg-3",
       "name": "Toyota 86 GT STG 3 RK's",
       "kind": "car",
@@ -31555,6 +31582,32 @@
       "classified": 2
     },
     {
+      "id": "gt-highlands-powered-by-scalex-digital",
+      "name": "GT Highlands Powered by ScaleX Digital",
+      "kind": "track",
+      "author": "Exodus14913",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T22:35:04Z",
+      "line": "Assetto Corsa track — GT Highland, Malaysia | 23.0 km | 41 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gt-highlands-powered-by-scalex-digital/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-gt-highlands-powered-by-scalex-digital.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gt-highlands-powered-by-scalex-digital/asw-gt-highlands-powered-by-scalex-digital.7z",
+          "size": 1799869783,
+          "sha256": "9fe29663fce36f89d9750208f7d2a927344346ec3bbc7b88c318f6b768733d77"
+        }
+      ],
+      "size": 2134125802,
+      "inside": [
+        "exo_gh"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "myoukousan",
       "name": "myoukousan",
       "kind": "track",
@@ -37670,33 +37723,6 @@
       "size": 1108651190,
       "inside": [
         "provo_canyon_preconstruction_charleston_workshop"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "grilla-mar-del-plata-2026",
-      "name": "Grilla | Mar del Plata 2026",
-      "kind": "track",
-      "author": "grilla",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T11:03:46Z",
-      "line": "",
-      "description": "Autódromo Ciudad de Mar del Plata. Edición Grilla 2026 con grilla de largada pintada, calle de boxes actualizada y cámaras de repetición. Una realización de https://grilla.site",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/grilla-mar-del-plata-2026/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-grilla-mar-del-plata-2026.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/grilla-mar-del-plata-2026/asw-grilla-mar-del-plata-2026.zip",
-          "size": 234304866,
-          "sha256": "2edd18e598c4f5a2bf67c16d5b74ed109fc6d0b4b84f30dbd18e94319b5abcba"
-        }
-      ],
-      "size": 443735870,
-      "inside": [
-        "grilla_mar_del_plata_2026"
       ],
       "needs_csp": true,
       "permission": "Yes",
