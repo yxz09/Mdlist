@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cml-gaming-honda-civic-fd6-typer",
+      "name": "HONDA CİVİC FD6 TYPER CML GAMİNG",
+      "kind": "car",
+      "author": "Cml Gaming",
+      "version": "0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:11:12Z",
+      "line": "",
+      "description": "HONDA CİVİC FD6 TYPER //////////////////////////////////// CML GAMİNG (Cemal Batıbay) ---------------------------------------- İÇ VE DIŞ AO MEVCUTTUR. --------------------------------- EKSTRALAR : EKSTRA A : Ön , Arka Park ve Plaka Aydınlatmaları Açılır. EKSTRA B : Ön Sisler ve…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cml-gaming-honda-civic-fd6-typer/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cml-gaming-honda-civic-fd6-typer.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cml-gaming-honda-civic-fd6-typer/asw-cml-gaming-honda-civic-fd6-typer.rar",
+          "size": 145397936,
+          "sha256": "37b76542ae59ace4726b61add735fce9436c9e97d2d308753bfeb4311933b5bb"
+        }
+      ],
+      "size": 288303285,
+      "inside": [
+        "cml_gaming_honda_civic_fd6"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f90-competition-5",
       "name": "BMW M5 F90 Competition",
       "kind": "car",
