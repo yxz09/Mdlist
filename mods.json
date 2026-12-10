@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-gt-r-r35-exodus",
+      "name": "Nissan GT-R R35 Exodus",
+      "kind": "car",
+      "author": "EXODUS",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:13:22Z",
+      "line": "GTR",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-r35-exodus/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-gt-r-r35-exodus.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-r35-exodus/asw-nissan-gt-r-r35-exodus.7z",
+          "size": 78467711,
+          "sha256": "04365c06319b700cde0db9e33ac877c15aee4454ee2ddac9611bcf51b20d9fd7"
+        }
+      ],
+      "size": 430888540,
+      "inside": [
+        "nissan_gtr_r35_exodus"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "peugeot-306-kitcar-2",
       "name": "Peugeot 306 KitCar",
       "kind": "car",
@@ -27673,6 +27699,33 @@
       "classified": 2
     },
     {
+      "id": "kartodromo-aldeia-da-serra-by-vinicius-mota",
+      "name": "Kartódromo Aldeia da Serra – by Vinícius Mota",
+      "kind": "track",
+      "author": "Vinícius Mota",
+      "version": "45.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T18:34:50Z",
+      "line": "",
+      "description": "Kartódromo Aldeia da Serra (Barueri - SP) recriado por Vinícius Mota — versão 45, novembro de 2026. Pista reconstruída do zero a partir de fotos, vídeos e telemetria reais: asfalto, zebras, grama, areia, traçado ideal e IA, grid, barreiras de pneus 3D, árvores 3D, telhados…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kartodromo-aldeia-da-serra-by-vinicius-mota/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kartodromo-aldeia-da-serra-by-vinicius-mota.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kartodromo-aldeia-da-serra-by-vinicius-mota/asw-kartodromo-aldeia-da-serra-by-vinicius-mota.zip",
+          "size": 278219649,
+          "sha256": "5bf35d5e07c24cf1bbbe7e49ce15ad12a0ad59c765a9087cb32287e982fbdee4"
+        }
+      ],
+      "size": 633679122,
+      "inside": [
+        "kartodromo_aldeia_da_serra_vm"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "technoring-circuit-v25",
       "name": "Technoring circuit v2.5",
       "kind": "track",
@@ -35208,33 +35261,6 @@
       "size": 349356730,
       "inside": [
         "mercedes_benzz_amg_gtr_2017"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "pagani-zonda-ps-2009",
-      "name": "Pagani Zonda PS 2009",
-      "kind": "car",
-      "author": "Claudio et Nico63",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:41:38Z",
-      "line": "",
-      "description": "Pagani Zonda PS (2009), exemplaire unique dérivé de la Zonda F : carrosserie bleue avec V carbone sur le capot, aileron, écope de toit et ailettes latérales de la Cinque, échappement ovale à 4 sorties en ligne, feux allongés sous les optiques. V12 AMG 7.3 l, mêmes performances…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-ps-2009/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-pagani-zonda-ps-2009.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/pagani-zonda-ps-2009/asw-pagani-zonda-ps-2009.rar",
-          "size": 53435996,
-          "sha256": "64467f16ee5c408157a65d03970c5c15e618a94b271fdbb2b1f7f32b63cd4a4d"
-        }
-      ],
-      "size": 194421763,
-      "inside": [
-        "pagani_zonda_ps_2009"
       ],
       "needs_csp": true,
       "permission": "Yes",
