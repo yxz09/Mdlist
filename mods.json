@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "gilera-giubileo-175-cc",
+      "name": "Gilera Giubileo 175 cc",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:30:35Z",
+      "line": "",
+      "description": "La Gilera 175 Giubileo es una de las joyas más icónicas de la historia del motociclismo argentino. Presentada a nivel global en 1959 para conmemorar los 50 años de la casa de Arcore (Italia) —de allí el nombre Giubileo (Jubileo)—, en la Argentina encontró su verdadero hogar…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/gilera-giubileo-175-cc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-gilera-giubileo-175-cc.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/gilera-giubileo-175-cc/asw-gilera-giubileo-175-cc.rar",
+          "size": 215287596,
+          "sha256": "e769797bc1bd5c9e9dd945d3823879c3c7f94944d4590edf8e7236d9487fe656"
+        }
+      ],
+      "size": 500144161,
+      "inside": [
+        "Gilera_175_Giubileo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "matchless-g50-496cc",
       "name": "Matchless G50 496cc",
       "kind": "car",
