@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-mustang-gt3-3",
+      "name": "Ford Mustang GT3",
+      "kind": "car",
+      "author": "TRR",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:15:12Z",
+      "line": "",
+      "description": "The 2024 Ford Mustang GT3 is a race car developed by Ford Performance for global sports car racing. It’s based on the 2024 Ford Mustang Dark Horse model and is offered to private race teams. The car is powered by a Coyote-based 5.4L naturally aspirated V8 engine developed by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-gt3-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-mustang-gt3-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-gt3-3/asw-ford-mustang-gt3-3.zip",
+          "size": 275564916,
+          "sha256": "90e1b227059ca2a614b93f5ad9c381f2e2ca243865523f0f7aece8ab7c160f32"
+        }
+      ],
+      "size": 1510188349,
+      "inside": [
+        "TRR_GT3_ford_mustang_gt3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-r32-gt-r-v-spec-ii-nakazato-spec",
       "name": "Nissan R32 GT-R V-Spec II (Nakazato Spec)",
       "kind": "car",
