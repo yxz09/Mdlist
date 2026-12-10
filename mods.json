@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "declan-byrne-zenki-nissan-silvia-s14",
+      "name": "Nissan Silvia S14 Declan Byrne Zenki",
+      "kind": "car",
+      "author": "Maskko",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:23:11Z",
+      "line": "",
+      "description": "3D work by (@maskko17) 🔗 - instagram.com/maskko17 Livery work by (@chocoking_hu) 🔗 - instagram.com/chocoking_hu Replicated Car (@s14deco) 🔗 - instagram.com/s14deco⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/declan-byrne-zenki-nissan-silvia-s14/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-declan-byrne-zenki-nissan-silvia-s14.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/declan-byrne-zenki-nissan-silvia-s14/asw-declan-byrne-zenki-nissan-silvia-s14.rar",
+          "size": 167060974,
+          "sha256": "a78311f40d14fd9003684415350db83fa7f0d97c816760c65c6705c567c5fd50"
+        }
+      ],
+      "size": 766813200,
+      "inside": [
+        "declan_byrne_nissan_silvia_s14"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-supra-mk4-1999",
       "name": "Toyota Supra MK4 1999",
       "kind": "car",
