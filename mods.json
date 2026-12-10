@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-challenger-concept",
+      "name": "Dodge Challenger Concept",
+      "kind": "car",
+      "author": "PedroBLR",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:41:41Z",
+      "line": "",
+      "description": "Make sure you have the latest version of CSP and PerPixelMultiMap with Emissive map",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-challenger-concept/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-challenger-concept.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-challenger-concept/asw-dodge-challenger-concept.7z",
+          "size": 28195091,
+          "sha256": "996a6b5e531e0374276bfd82384fd5b49af631f10bc2f531b63e0a1ad856b02c"
+        }
+      ],
+      "size": 149796909,
+      "inside": [
+        "pb_challenger_con_06"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-rs6-c8-xzlu1s",
       "name": "Audi RS6 C8 Xzlu1s",
       "kind": "car",
