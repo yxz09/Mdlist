@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "rbms-toyota-gt86-kouki-s2",
+      "name": "Toyota GT86 Kouki S2 RBMS",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:05:23Z",
+      "line": "",
+      "description": "Yo Sub Jeon's personal GT86 which competes in AMC International Motor Festival Gymkhana 17' GT86 Stock FA20 (FBOs, 190hp/22kg.m of torque at wheel) Blitz ZZ-R dampers TRD rear sway bar Cusco LSD Aftermarket sway bar link",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rbms-toyota-gt86-kouki-s2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rbms-toyota-gt86-kouki-s2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rbms-toyota-gt86-kouki-s2/asw-rbms-toyota-gt86-kouki-s2.7z",
+          "size": 34256095,
+          "sha256": "3a3e009cf95f9daafc1325deb93a37844694309466474801ef7f0d2dc87f976c"
+        }
+      ],
+      "size": 162300104,
+      "inside": [
+        "rbms_gt86_kouki_s2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-falcon-tcmouras",
       "name": "Ford Falcon TC Mouras",
       "kind": "car",
@@ -16788,6 +16815,32 @@
       "classified": 2
     },
     {
+      "id": "nissan-350z-espirits-2007",
+      "name": "Nissan 350z Espirits 2007",
+      "kind": "car",
+      "author": "Rls02",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T08:36:27Z",
+      "line": "release!",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-espirits-2007/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-350z-espirits-2007.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-espirits-2007/asw-nissan-350z-espirits-2007.7z",
+          "size": 43271942,
+          "sha256": "21e08aca7a728ad05a2a013dca3cf4077f9bf809389b04fc9e6b303f83d0f659"
+        }
+      ],
+      "size": 137947121,
+      "inside": [
+        "nissan_fairlady_z33_2007"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "volvo-s90-d5-awd-inscription-polestar",
       "name": "Volvo S90 D5 AWD Inscription Polestar",
       "kind": "car",
@@ -32026,33 +32079,6 @@
       "size": 184593816,
       "inside": [
         "nohesi_realistic_bmw_m2_f87_comp_kyrex"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "zc-nissan-silvia-s14",
-      "name": "Nissan Silvia S14 #ZC",
-      "kind": "car",
-      "author": "MUTINY, Winters",
-      "version": "2.5",
-      "added": "2026-12-08",
-      "published": "2026-12-08T09:19:13Z",
-      "line": "",
-      "description": "Nissan Silvia S14 Aero for MUTINY | Touge and Drifting community - https://discord.gg/hTvVF9TEGG We have Assetto Corsa servers! Custom Shader Patch 0.2.0+ Required! EXTRAS: EXTRA_A = Fog lights EXTRA_B = Corner light EXTRA_D = Interior lights Driver Model Download —…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s14/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-zc-nissan-silvia-s14.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s14/asw-zc-nissan-silvia-s14.7z",
-          "size": 52481576,
-          "sha256": "d3673377e069e1a3e5a1c27fe6923a13259803010b954c2d1e36456c6ed1b975"
-        }
-      ],
-      "size": 181777996,
-      "inside": [
-        "mutiny_zc_nissan_silvia_s14_street"
       ],
       "needs_csp": true,
       "permission": "Yes",
