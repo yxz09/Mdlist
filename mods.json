@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "acdz-ramy-seat-ibiza",
+      "name": "Seat Ibiza AcDz Ramy",
+      "kind": "car",
+      "author": "ramyy_63",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:42:18Z",
+      "line": "Seat ibiza by Adel 31 mod by ramyy_63",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/acdz-ramy-seat-ibiza/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-acdz-ramy-seat-ibiza.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/acdz-ramy-seat-ibiza/asw-acdz-ramy-seat-ibiza.rar",
+          "size": 89631219,
+          "sha256": "bdcccbd3a1bfd8bb023de0482d74d677562763fe0c0b9fcf8775769bedaf904b"
+        }
+      ],
+      "size": 113207516,
+      "inside": [
+        "acdz_ramy_seat_ibiza"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fiat-palio-marcas-gav",
       "name": "Fiat Palio - Marcas - GAV",
       "kind": "car",
@@ -4560,33 +4586,6 @@
       "size": 380882022,
       "inside": [
         "nohesi_realistic_porsche_gt3rs_vlct"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "chevrolet-corvette-zr1-v2-nazari",
-      "name": "Chevrolet Corvette ZR1 v2 | Nazari",
-      "kind": "car",
-      "author": "Beto FR, BZ SimWorks",
-      "version": "2.0",
-      "added": "2026-12-10",
-      "published": "2026-12-10T07:41:58Z",
-      "line": "",
-      "description": "The ZR1 is the high performance variant of the Z06. With a supercharged 6.2 L LS9 V8 has a power output of 638 hp (647 PS; 476 kW) at 6,500 rpm and 604 lb⋅ft (819 N⋅m) of torque at 3,800 rpm. The ZR1 top speed is 205 mph (330 km/h), covering the 0-60mph (0-100 km/h) sprint in…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-zr1-v2-nazari/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-chevrolet-corvette-zr1-v2-nazari.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-zr1-v2-nazari/asw-chevrolet-corvette-zr1-v2-nazari.rar",
-          "size": 158681529,
-          "sha256": "ddfe7bd296ef71009507e3153eac007ee9eebc1b834f4cc95e0b34612ccf41eb"
-        }
-      ],
-      "size": 296560641,
-      "inside": [
-        "bz_corvette_zr1_c6_v2"
       ],
       "needs_csp": true,
       "permission": "Yes",
