@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-sogo",
+      "name": "Toyota Supra Sogo",
+      "kind": "car",
+      "author": "sogo",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:54:49Z",
+      "line": "T",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-sogo/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-sogo.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-sogo/asw-toyota-supra-sogo.7z",
+          "size": 115310100,
+          "sha256": "71831c6b34480109fabe161c6f10572001cd7d991ddc56a3ed5658d626472f25"
+        }
+      ],
+      "size": 535525718,
+      "inside": [
+        "toyota_supra_sogo"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-g90-extremor",
       "name": "BMW M5-G90 Extremor",
       "kind": "car",
@@ -30781,6 +30807,33 @@
       "size": 228533166,
       "inside": [
         "sayrx_bmw_2004_m3_csl"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "nissan-350z-egcu-spec-1",
+      "name": "Nissan 350Z | EGCU Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "3.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:28:10Z",
+      "line": "",
+      "description": "v3.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add LODs Take the wheel of the Nissan 350Z 2008, a timeless icon of Japanese performance engineering, reimagined in Assetto Corsa by Egypt Cut Up (EGCU). This mod elevates the 350Z’s legendary status, blending its sleek…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-egcu-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "nissan_350z_egcu_spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-350z-egcu-spec-1/nissan_350z_egcu_spec.zip",
+          "size": 331128906,
+          "sha256": "a542367736b40dd527aecb54ac613e029bd1fe34c31d1a4f9e8ce89cf9abd8d1"
+        }
+      ],
+      "size": 1314921146,
+      "inside": [
+        "nissan_350z_egcu_spec"
       ],
       "needs_csp": true,
       "permission": "Yes",
