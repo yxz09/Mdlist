@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-challenger-concept-dub-edition",
+      "name": "Dodge Challenger Concept DUB Edition",
+      "kind": "car",
+      "author": "PedroBLR",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:36:45Z",
+      "line": "",
+      "description": "Make sure you have the latest version of CSP and PerPixelMultiMap with Emissive map",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-challenger-concept-dub-edition/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-challenger-concept-dub-edition.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-challenger-concept-dub-edition/asw-dodge-challenger-concept-dub-edition.7z",
+          "size": 23905772,
+          "sha256": "b56cb1c6552d0566ba9335f3831abb993938b4edd8765a2034a746e472f2c360"
+        }
+      ],
+      "size": 133458700,
+      "inside": [
+        "pb_challenger_dub_06"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-gt3-rs-992-no-hesi-spec-1",
       "name": "Porsche 911 GT3 RS (992) | No Hesi Spec",
       "kind": "car",
