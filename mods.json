@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dinfia-graciela-1200wartnurg-312-2",
+      "name": "DINFIA Graciela 1200/Wartburg 312",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:44:36Z",
+      "line": "",
+      "description": "El DINFIA Graciela Wartburg (específicamente el modelo 1200 o 312) es uno de los capítulos más interesantes de nuestra industria automotriz. Aquí tenés los puntos clave: Origen: Fue fabricado en Córdoba por DINFIA (antes IAME) bajo licencia de la empresa alemana oriental VEB…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dinfia-graciela-1200wartnurg-312-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dinfia-graciela-1200wartnurg-312-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dinfia-graciela-1200wartnurg-312-2/asw-dinfia-graciela-1200wartnurg-312-2.rar",
+          "size": 55277798,
+          "sha256": "d094a7c1253cd458c490d741ad7c9b46af8162c24d215861843463eacb12ceef"
+        }
+      ],
+      "size": 269775823,
+      "inside": [
+        "Graciela_Wartburg"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-cayman-gts-981-manual-wheres981-spec",
       "name": "Porsche Cayman GTS 981 Manual | Wheres981 Spec",
       "kind": "car",
