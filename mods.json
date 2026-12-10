@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-7-fc3s-vlct-spec-no-hesi-spec",
+      "name": "Mazda RX-7 FC3S VLCT Spec | No Hesi Spec",
+      "kind": "car",
+      "author": "TimTheSpy, No Hesi, Hugo",
+      "version": "1.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:29:06Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted and Unlocked) Update aero.ini Introducing the No Hesi Spec RX-7 FC, a legendary rotary icon that has finally made its way to No Hesi, meticulously 3D modeled by TimTheSpy and Karg_Z. With deep roots in the famed Wangan Racing scene, this RX-7 has been…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-fc3s-vlct-spec-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-fc3s-vlct-spec-no-hesi-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-fc3s-vlct-spec-no-hesi-spec/asw-mazda-rx-7-fc3s-vlct-spec-no-hesi-spec.zip",
+          "size": 77784790,
+          "sha256": "17e541b77673a41aa684fe89de2ce97ffe567446691858af8a15f32385159906"
+        }
+      ],
+      "size": 184351968,
+      "inside": [
+        "nohesi_mazda_rx7_fc_vlct"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "de-tomaso-p900",
       "name": "De Tomaso P900",
       "kind": "car",
