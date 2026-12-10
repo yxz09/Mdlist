@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-huracan-tecnica-alternates",
+      "name": "Lamborghini Huracan Tecnica Alternates",
+      "kind": "car",
+      "author": "Technica",
+      "version": "V1 Oct 22",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:01:38Z",
+      "line": ".",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-huracan-tecnica-alternates/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-huracan-tecnica-alternates.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-huracan-tecnica-alternates/asw-lamborghini-huracan-tecnica-alternates.7z",
+          "size": 51611440,
+          "sha256": "721a20f955b0588fd3b72d2e3cefe56568dd27b5508d280a9a8620fa6ad082fa"
+        }
+      ],
+      "size": 164498185,
+      "inside": [
+        "Lamborghini_Huracan_Tecnica_Alternate"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "derbi-50-gp",
       "name": "Derbi 50 GP",
       "kind": "car",
@@ -21871,6 +21897,32 @@
       "classified": 2
     },
     {
+      "id": "fb-hdri-5",
+      "name": "FB HDRI 5",
+      "kind": "track",
+      "author": "FB Studio",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:55:35Z",
+      "line": "HDRI Berlin Photoscape",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-5/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-fb-hdri-5.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-hdri-5/asw-fb-hdri-5.7z",
+          "size": 10627763,
+          "sha256": "e53ecd7a974b1a39ad94910121aedf7ec07f7bbfb4e80c1ab2edadef6c118299"
+        }
+      ],
+      "size": 45294814,
+      "inside": [
+        "fb_hdri5"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "fb-hdri-10",
       "name": "FB HDRI 10",
       "kind": "track",
@@ -35114,32 +35166,6 @@
         "nissan_gtr_r34_nismo_z_tune_egcu_spec"
       ],
       "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "hyundai-n-2025-vision-gran-turismo-gr1",
-      "name": "Hyundai N 2025 Vision Gran Turismo GR.1",
-      "kind": "car",
-      "author": "Exzzeria",
-      "version": "1.0.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:32:53Z",
-      "line": "v1.0.1 by ACTK Fix mirrors Add LODs",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/hyundai-n-2025-vision-gran-turismo-gr1/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-hyundai-n-2025-vision-gran-turismo-gr1.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/hyundai-n-2025-vision-gran-turismo-gr1/asw-hyundai-n-2025-vision-gran-turismo-gr1.zip",
-          "size": 79807004,
-          "sha256": "c5568c73780ef04beff7fd0b48dc944c989b64951186736b34999e8b6de8a189"
-        }
-      ],
-      "size": 110926307,
-      "inside": [
-        "ga_vgt_hyundai_n_2025"
-      ],
-      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
