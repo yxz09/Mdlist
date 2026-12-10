@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-challenger-concept-widebody",
+      "name": "Dodge Challenger Concept Widebody",
+      "kind": "car",
+      "author": "PedroBLR",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:42:15Z",
+      "line": "",
+      "description": "Make sure you have the latest version of CSP and PerPixelMultiMap with Emissive map",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-challenger-concept-widebody/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-challenger-concept-widebody.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-challenger-concept-widebody/asw-dodge-challenger-concept-widebody.7z",
+          "size": 23149367,
+          "sha256": "0860307c09f7a9575efbf3d1fa3dadfb445389da8719dd536f60378f08d28758"
+        }
+      ],
+      "size": 142764156,
+      "inside": [
+        "pb_challenger_wide_06"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-challenger-concept",
       "name": "Dodge Challenger Concept",
       "kind": "car",
@@ -26180,6 +26207,32 @@
       "size": 32578400,
       "inside": [
         "orr_outback"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "1-hexa-led-garage",
+      "name": "Hexa LED Garage",
+      "kind": "track",
+      "author": "Jake Grafton, Silvercross",
+      "version": "0.3.4",
+      "added": "2026-12-09",
+      "published": "2026-12-09T01:22:04Z",
+      "line": "Assetto Corsa track — no where, Unknown | N/A | 40 pitboxes",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/1-hexa-led-garage/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-1-hexa-led-garage.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/1-hexa-led-garage/asw-1-hexa-led-garage.rar",
+          "size": 12291641,
+          "sha256": "12208e78164d74c1e48f68dfaddb181666fd45eeba612ef90e2adac0425a095c"
+        }
+      ],
+      "size": 21854370,
+      "inside": [
+        "showrooms_1"
       ],
       "needs_csp": true,
       "permission": "Yes",
