@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "subaru-forester-sf5-road-vf34-e85-332-hp-4eat-at-keep",
+      "name": "Subaru Forester SF5 Road VF34 E85 332 HP - 4EAT AT - Keep",
+      "kind": "car",
+      "author": "Keep",
+      "version": "13.1 Public Roads - 2026-10-08 beta",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:00:49Z",
+      "line": "",
+      "description": "Free road replica by Keep. 4EAT AT: four-speed automatic with torque converter and D/3/2/1 selector. FORESTER plates. Réplique routière gratuite par Keep. VF34 E85, 1,35 bar, 332 HP (~337 ch) à 6078 tr/min / 431 Nm à 4780 tr/min. Masse véhicule 1445 kg + pilote conventionnel 75…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/subaru-forester-sf5-road-vf34-e85-332-hp-4eat-at-keep/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-subaru-forester-sf5-road-vf34-e85-332-hp-4eat-at-keep.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/subaru-forester-sf5-road-vf34-e85-332-hp-4eat-at-keep/asw-subaru-forester-sf5-road-vf34-e85-332-hp-4eat-at-keep.zip",
+          "size": 197310125,
+          "sha256": "503e25c01ea967a6edb0467bd890fc63068c99a5bece40a14acaaa48b32cd2ce"
+        }
+      ],
+      "size": 1501087297,
+      "inside": [
+        "keep_subaru_forester_sf5_road_vf34_4eat"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-mr-s-s-edition-tuned",
       "name": "Toyota MR-S S Edition tuned",
       "kind": "car",
