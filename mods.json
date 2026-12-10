@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dpc-honda-civic-ies-16",
+      "name": "Honda Civic IES 1.6 DPC",
+      "kind": "car",
+      "author": "www.instagram.com, dpcgrouptr, https:",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:43:09Z",
+      "line": "",
+      "description": "DPC GROUP [TR] Model:GTA5 Teknik Özellikler Headers Egzoz Filtre Extralar Extra A : Sunroof açılır/kapanır Extra B : Bagaj açılır/kapanır Extra C : Arka Tampon sökülür Extra D : Spoiler sökülür Extra E : Air aşağı iner Extra F: : Air yukarı çıkar Farları yaktığınızda…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dpc-honda-civic-ies-16/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dpc-honda-civic-ies-16.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dpc-honda-civic-ies-16/asw-dpc-honda-civic-ies-16.rar",
+          "size": 569571152,
+          "sha256": "a7d6a12a7a3f07ace4b53b2491881f3b49518645d3dc821a6054d25d902b2062"
+        }
+      ],
+      "size": 629039056,
+      "inside": [
+        "dpc_honda_civic_ies1.6"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "jeep-trackhawk-no-hesi-tuned",
       "name": "Jeep Trackhawk | No Hesi Tuned",
       "kind": "car",
