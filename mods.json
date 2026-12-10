@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-p1-hc-hyper",
+      "name": "McLaren P1 HC Hyper",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:07:03Z",
+      "line": "",
+      "description": "McLaren P1 HC Hyper 1300hp Motor 200hp Electric Motor PHASE C2 We push the science to its limit! Creating this PHASE demands excellence in aerodynamics, fine-tuning, electrical, and advanced mechanical upgrades. Science engineered to previously unimaginable heights, PHASE C2…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-p1-hc-hyper/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-p1-hc-hyper.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-p1-hc-hyper/asw-mclaren-p1-hc-hyper.7z",
+          "size": 56487045,
+          "sha256": "87b3246e2985dbb07268ca65ed51422c71c0f5775c1c98bfa9bd59c7fd094c39"
+        }
+      ],
+      "size": 125779222,
+      "inside": [
+        "mclaren_p1_hyper"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m8-pnds",
       "name": "BMW M8 PNDS",
       "kind": "car",
