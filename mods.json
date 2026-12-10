@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "hna-bmw-m3-f80-drift-master",
+      "name": "BMW M3 F80 HNA Drift Master",
+      "kind": "car",
+      "author": "Hugo",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:20:58Z",
+      "line": "",
+      "description": "M3 F80 Driftbuild -handbrake animation -shift animation -Extra A Orange blinking lights Physics - Dmvc Base model from : ?",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hna-bmw-m3-f80-drift-master/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hna-bmw-m3-f80-drift-master.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hna-bmw-m3-f80-drift-master/asw-hna-bmw-m3-f80-drift-master.7z",
+          "size": 221019421,
+          "sha256": "8ea7d5713f8871f5cb2838ac4b59c7a65965837fa59eed1b8245d78cfe2004fd"
+        }
+      ],
+      "size": 902978609,
+      "inside": [
+        "bmw_m3_f30_2015AC_Master"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lexus-is300-1jz-vigilante",
       "name": "Lexus IS300 1JZ Vigilante",
       "kind": "car",
@@ -30952,6 +30979,33 @@
       "size": 259045527,
       "inside": [
         "manico_aston_martin_dbs_vantage_69"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "mercedes-amg-s55-w220-onvisu-mafia-spec",
+      "name": "Mercedes-AMG S55 ( W220 ) | OnVisu Mafia Spec",
+      "kind": "car",
+      "author": "OnVisu! Society, Stélian",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:02:37Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Fix driver3d.ini (HIDE_OBJECT) Update steer.ksanim Update driver_base_pos.knh Add COCKPIT_HR Add LODs Add data to data.acd Add CSP wipers Add main_geometry.vao-patch Extra B = Sunroof NOTE : Interior model is dookie. Do not crash out over a virtual car in a car…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-s55-w220-onvisu-mafia-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-amg-s55-w220-onvisu-mafia-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-s55-w220-onvisu-mafia-spec/asw-mercedes-amg-s55-w220-onvisu-mafia-spec.zip",
+          "size": 216417064,
+          "sha256": "c9557315a7edb21aafdf03cebe7371116a060877b8313057a3716d1b1b737167"
+        }
+      ],
+      "size": 275882980,
+      "inside": [
+        "onvisu_s55_w220_mafia"
       ],
       "needs_csp": true,
       "permission": "Yes",
