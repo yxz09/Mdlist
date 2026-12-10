@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s14-m-sports",
+      "name": "Nissan Silvia S14 M-Sports",
+      "kind": "car",
+      "author": "r_gruzk0v",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:15:41Z",
+      "line": "",
+      "description": "1996 Nissan Silvia K's Aero (S14) CSP 1.78+ is required. Credits: 3D Model - Polyphony Digital Convert - Waha Edit - Gruzkov Garage MSPORTS S14 Kit - Adverse World Rays 57 Accelerate 18x8 offset - Touge Encryption: x4fab EXTRA_A = Fog lights EXTRA_B = Corner light EXTRA_D =…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-m-sports/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s14-m-sports.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s14-m-sports/asw-nissan-silvia-s14-m-sports.zip",
+          "size": 69726724,
+          "sha256": "900d196dcc8d55ab1fcc9de32c00f74d322ed35188030784735601263eac5ff0"
+        }
+      ],
+      "size": 118858089,
+      "inside": [
+        "gruzkovgarage_nissan_silvia_s14_MSPORTS"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mkelites-irl-stolen-lamborghini-huracan-vorsteiner-kit-twin-turbo-adjustable-tunes-drift-d",
       "name": "Lamborghini Huracan Vorsteiner Kit - Twin Turbo - Adjustable Tunes (Drift, Drag, Drag Arcade) MkElite's",
       "kind": "car",
@@ -4654,32 +4681,6 @@
       "size": 210506704,
       "inside": [
         "Peugeot_306_vxo"
-      ],
-      "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "mercedes-benz-gt63s-amg-exodus",
-      "name": "Mercedes-Benz GT63S AMG Exodus",
-      "kind": "car",
-      "author": "Unknown",
-      "version": "",
-      "added": "2026-12-10",
-      "published": "2026-12-10T02:12:20Z",
-      "line": "Mercedes-Benz GT63S AMG 2021",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63s-amg-exodus/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-mercedes-benz-gt63s-amg-exodus.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-gt63s-amg-exodus/asw-mercedes-benz-gt63s-amg-exodus.7z",
-          "size": 49490733,
-          "sha256": "7d9a257adbe5e5677516fbe9eacf84fbf62e7b04666ad67ef653ff9785eda82d"
-        }
-      ],
-      "size": 168247389,
-      "inside": [
-        "mercedes_gt_63s_2021"
       ],
       "needs_csp": false,
       "permission": "Yes",
