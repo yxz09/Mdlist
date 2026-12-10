@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-rx-7-veilside-fortune-fd3s",
+      "name": "Mazda RX-7 Veilside Fortune (FD3S)",
+      "kind": "car",
+      "author": "YuMeX",
+      "version": "4.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:58:33Z",
+      "line": "",
+      "description": "Features: Extra A - NOS Extra B - Active NOS Extra C - Interior dome light Extra D - Hide Front Plate Credits: Base model - Gran Turismo 7 Base mod - Jugee8 Veilside kit - Japan Drift Master Lights - Ryu-2hu Plates - RiZe/C13/Drifty Joe Newest CSP recommended 3.5 - Fixed…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-veilside-fortune-fd3s/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-rx-7-veilside-fortune-fd3s.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-veilside-fortune-fd3s/asw-mazda-rx-7-veilside-fortune-fd3s.7z",
+          "size": 70247935,
+          "sha256": "78803969772be35b06f209a6355da55b8f023247653dffb64a91c2f167023e28"
+        }
+      ],
+      "size": 294471742,
+      "inside": [
+        "YuMeX_mazda_rx7_veilside"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "infiniti-q60-2019-low-boost-rwd-prvvy-irl",
       "name": "Infiniti Q60 2019 Low Boost RWD | Prvvy IRL",
       "kind": "car",
@@ -40144,6 +40171,33 @@
       "size": 235174755,
       "inside": [
         "2026-kcrscca-autocross-event-4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "rd41-la-montagne-depart-village-route-des-eucalyptus",
+      "name": "RD41 La Montagne – Départ village, route des Eucalyptus",
+      "kind": "track",
+      "author": "NBMods",
+      "version": "1.0.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:55:32Z",
+      "line": "",
+      "description": "6,9 km de montée sur la vraie Route de la Montagne (RD41), à Saint-Denis de La Réunion : du parking de La Redoute jusqu'au village de La Montagne, par les lacets au-dessus de la ville. Reconstruite d'après le LiDAR HD de l'IGN, les orthophotos et les photos de la route. Piste…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rd41-la-montagne-depart-village-route-des-eucalyptus/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-rd41-la-montagne-depart-village-route-des-eucalyptus.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rd41-la-montagne-depart-village-route-des-eucalyptus/asw-rd41-la-montagne-depart-village-route-des-eucalyptus.zip",
+          "size": 484418223,
+          "sha256": "0f2078f9722f2e701ae1a623229cd2b436cbb715fa3dfd5ff7f9b3ded30ffa65"
+        }
+      ],
+      "size": 860988649,
+      "inside": [
+        "reunion_rd41_la_montagne"
       ],
       "needs_csp": true,
       "permission": "Yes",
