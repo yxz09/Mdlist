@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-challenger-srt-drag-gang-mlz",
+      "name": "Dodge Challenger SRT Drag Gang | MLZ",
+      "kind": "car",
+      "author": "TakumiMLZ",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:20:10Z",
+      "line": "Animation Hood Extra A (ALT + 7) Start the engine Extra B (ALT + 8)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-challenger-srt-drag-gang-mlz/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-challenger-srt-drag-gang-mlz.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-challenger-srt-drag-gang-mlz/asw-dodge-challenger-srt-drag-gang-mlz.rar",
+          "size": 72648843,
+          "sha256": "cb0d2fbb1d393c73edcbd38d11fbc8c7cea30e515d0cca9fc8f6029f798f270a"
+        }
+      ],
+      "size": 89515688,
+      "inside": [
+        "dodge_challenger_drag_gang_mlz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-mx5-nb-rocket-bunny",
       "name": "Mazda MX5 - NB - Rocket Bunny",
       "kind": "car",
