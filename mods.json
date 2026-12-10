@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bar-006-slicks",
+      "name": "BAR 006 Slicks",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:40:48Z",
+      "line": "",
+      "description": "The BAR 006 was a Formula One car that competed in the 2004 Formula One season. The car was driven by Jenson Button and Takuma Sato, and the official test driver was Anthony Davidson. The car scored 11 podiums and a single pole position, with the BAR-Honda team finishing second…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bar-006-slicks/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bar-006-slicks.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bar-006-slicks/asw-bar-006-slicks.zip",
+          "size": 129152028,
+          "sha256": "d6900d2ff2ad815b790442bc474651fb11e0c6a3b2f0448a30b61588473af555"
+        }
+      ],
+      "size": 265207600,
+      "inside": [
+        "bar_006_slicks"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-f87-2018-competition-stock-1",
       "name": "BMW M2 F87 2018 Competition Stock",
       "kind": "car",
@@ -4845,6 +4872,33 @@
       "size": 397779109,
       "inside": [
         "Mercedes_Benz_AMG_GClas_2019_"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "ford-ka-2007-16-8v-kapiroto",
+      "name": "Ford Ka 2007 1.6 8v KApiroto",
+      "kind": "car",
+      "author": "rivers2504, AC Club Racing",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T23:21:45Z",
+      "line": "",
+      "description": "Pre-facelift 3D model by AC Club Racing. Rims, hubcaps and tyres by rivers2504. Physics updated by rivers2504. Suspensions and tyre physics by Fegolinos (Real Driving Experience). Interior by Lking. Brazilian facelift parts by rivers2504. new sound system and gauges by Kier…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-ka-2007-16-8v-kapiroto/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-ka-2007-16-8v-kapiroto.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-ka-2007-16-8v-kapiroto/asw-ford-ka-2007-16-8v-kapiroto.rar",
+          "size": 132832476,
+          "sha256": "cab08d52452f5f2acb4642eb147a24da119485e43e805995735914e551878007"
+        }
+      ],
+      "size": 872174300,
+      "inside": [
+        "rivers_fordka_action_2007_KApiroto"
       ],
       "needs_csp": true,
       "permission": "Yes",
