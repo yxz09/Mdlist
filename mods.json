@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-nsx-aimgain-gt-kuso-spec-manual",
+      "name": "Honda NSX Aimgain GT Kuso Spec (Manual)",
+      "kind": "car",
+      "author": "Furotto",
+      "version": "v1.7",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:10:39Z",
+      "line": "",
+      "description": "well. it is what it is. An NSX with Aimgain GT kit. power is just a fictional wangan spec. only this has a 6 speed H-pattern.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-nsx-aimgain-gt-kuso-spec-manual/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-nsx-aimgain-gt-kuso-spec-manual.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-nsx-aimgain-gt-kuso-spec-manual/asw-honda-nsx-aimgain-gt-kuso-spec-manual.rar",
+          "size": 131267433,
+          "sha256": "605629501d4fca5d337d5bcd520381a72dcecba182cb7464c6182c752044f04c"
+        }
+      ],
+      "size": 421425311,
+      "inside": [
+        "fkst_aimgain_nsx_manual"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-corolla-levin-gt-apex",
       "name": "Toyota Corolla Levin GT-APEX",
       "kind": "car",
