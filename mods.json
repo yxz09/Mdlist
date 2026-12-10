@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-gt3-no-hesi-realistic-x-adro-1",
+      "name": "Porsche 911 GT3 | No Hesi Realistic x ADRO",
+      "kind": "car",
+      "author": "TimTheSpy, No Hesi, Hugo",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:38:50Z",
+      "line": "",
+      "description": "v2.1.1 by ACTK (Decrypted and Unlocked) Introducing the No Hesi x ADRO Porsche 911 GT3, born from Davis’s visionary design at ADRO headquarters and faithfully 3D modeled by TimTheSpy. Tuned by Emfini, this GT3 delivers razor‑sharp precision and blistering acceleration, whether…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-no-hesi-realistic-x-adro-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-gt3-no-hesi-realistic-x-adro-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-gt3-no-hesi-realistic-x-adro-1/asw-porsche-911-gt3-no-hesi-realistic-x-adro-1.zip",
+          "size": 161274334,
+          "sha256": "0e1b99169b1b4f96daededf79d9da21210e53b26f243ef6fa0623b5f55524dd9"
+        }
+      ],
+      "size": 243517464,
+      "inside": [
+        "nohesi_realistic_porsche_992_gt3_adro"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "infiniti-g35-no-hesi-x-slaptrain-1",
       "name": "Infiniti G35 | No Hesi X SlapTrain",
       "kind": "car",
