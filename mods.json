@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "acdz-golf-r-2022",
+      "name": "VW Golf R 2022 AcDz",
+      "kind": "car",
+      "author": "ramyy_63",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:25:27Z",
+      "line": "AcDz Golf R 2022",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/acdz-golf-r-2022/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-acdz-golf-r-2022.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/acdz-golf-r-2022/asw-acdz-golf-r-2022.zip",
+          "size": 185407394,
+          "sha256": "c27faca9e01508e0ac608b1366a8fc5409adda925f5e50ffa1cfba9ca92ee643"
+        }
+      ],
+      "size": 305480847,
+      "inside": [
+        "acdz_ramy_golf_r_2022"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nobuhiko-akiyamas-toyota-altezza-rs200-xe10",
       "name": "Toyota Altezza RS200 (XE10) Nobuhiko Akiyama's",
       "kind": "car",
