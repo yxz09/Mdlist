@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-type-r-fk8-ffz",
+      "name": "Honda Civic Type-R (FK8) FFz",
+      "kind": "car",
+      "author": "FFZ",
+      "version": "1.02",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:16:26Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-fk8-ffz/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-type-r-fk8-ffz.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-type-r-fk8-ffz/asw-honda-civic-type-r-fk8-ffz.7z",
+          "size": 34700868,
+          "sha256": "e66564d8a5d0f19fad4c7e412b43298216c83150b6697f178090ae8bc0138597"
+        }
+      ],
+      "size": 130571034,
+      "inside": [
+        "civic_typeR_fk8_ffz"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ford-gt-2017-nurb-trackday",
       "name": "Ford GT 2017 nurb trackday",
       "kind": "car",
@@ -18501,33 +18527,6 @@
       "classified": 2
     },
     {
-      "id": "dcz-skidland",
-      "name": "DCZ SkidLand",
-      "kind": "track",
-      "author": "DeadEndReece",
-      "version": "0.2",
-      "added": "2026-12-09",
-      "published": "2026-12-09T07:11:18Z",
-      "line": "",
-      "description": "DCZ Skidland is a revamped version of my first ever track called \"Skidland\"\nI wanted to edit the orignal but I decided to revamp it using \"TreCorsa, so this is a revamp/recreation of it!\n\nIt has alot of flow, ready for them smooth tandems, Elivation that makes you feel…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcz-skidland/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-dcz-skidland.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/dcz-skidland/asw-dcz-skidland.zip",
-          "size": 127168400,
-          "sha256": "54fd409775ca91039e4c9b5111e2e4cc27b737810261f3fa3fbce360580aa16d"
-        }
-      ],
-      "size": 213183463,
-      "inside": [
-        "dcz_skidland"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "orr-harleigh",
       "name": "ORR Harleigh",
       "kind": "track",
@@ -29607,6 +29606,33 @@
       "size": 1817480338,
       "inside": [
         "gp_1998_fw20"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1",
+      "name": "Sayrx Bugatti Chiron Mansory | Blacked-out Specs V2",
+      "kind": "car",
+      "author": "Sayrx Performance",
+      "version": "5.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:36:03Z",
+      "line": "",
+      "description": "---Information-- ☑ RainFX Support. ☑ Mapping Inside/Out. ☑ Refractive Headlights. ☑ LODs for Low-End PC's. ☑ Working Turn Signals. ☑ Wipers Animation. ☑ PBR Materials In/Out. ☑ Ambient Lighting. ☑ Full CSP Showroom Paint Support. ☑ Brake Disk FX.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1/asw-sayrx-bugatti-chiron-mansory-blacked-out-specs-v2-1.rar",
+          "size": 51942980,
+          "sha256": "98ce90cc9faec1f700e5beff79b6ff87d3bdfc9aa7bce747e50a7aa6cbc1a275"
+        }
+      ],
+      "size": 189947360,
+      "inside": [
+        "sayrx_bugatti_chiron_mansory"
       ],
       "needs_csp": true,
       "permission": "Yes",
