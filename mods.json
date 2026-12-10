@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-ranger-superute",
+      "name": "Ford Ranger Superute",
+      "kind": "car",
+      "author": "AK RACING",
+      "version": "v1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:05:40Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add new LODs Ford Ranger Superute Model edited by R15KY Physics --- MrSpool, Mellow & Pearce Sound Mod --- Falzon Skin Pack --- Hoodlum & Slyfox Flames --- Hughes ------------------------------------------------------------------ AK RACING DISCORD…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-ranger-superute/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-ranger-superute.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-ranger-superute/asw-ford-ranger-superute.zip",
+          "size": 103866683,
+          "sha256": "5b87209b480ecab672ae935a5e6d26f7c342ed37b46ce7db4efee95cd2459569"
+        }
+      ],
+      "size": 913713856,
+      "inside": [
+        "superutes_ranger_ak"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-bt50-superute",
       "name": "Mazda BT50 Superute",
       "kind": "car",
