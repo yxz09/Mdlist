@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-f80-manual-p-spec",
+      "name": "BMW M3 F80 Manual | P Spec",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "0.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:52:35Z",
+      "line": "BMW M3 Competition Manual Package Model and Animations Done By Hussain <3.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-f80-manual-p-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-f80-manual-p-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-f80-manual-p-spec/asw-bmw-m3-f80-manual-p-spec.7z",
+          "size": 122959702,
+          "sha256": "13aebfd2c203a7be9dc59de48bc2e40ff59ccc1a3621aa6631737ad3fc1d08c3"
+        }
+      ],
+      "size": 234424718,
+      "inside": [
+        "prvvy_550_f80_manual"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rks-stage-3-2006-mitsubishi-lancer-evolution-ix-mr-gsr-ct9a",
       "name": "Mitsubishi Lancer Evolution IX MR GSR (CT9A) RK's Stage 3",
       "kind": "car",
@@ -33254,6 +33280,35 @@
       "size": 555740055,
       "inside": [
         "circuito_porto"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "circuito-de-madrid-short",
+      "name": "Circuito de Madrid short",
+      "kind": "track",
+      "author": "meeeeek",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T20:09:15Z",
+      "line": "Madrid Street Circuit 20 turns, 3.22 km.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/circuito-de-madrid-short/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-circuito-de-madrid-short.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/circuito-de-madrid-short/asw-circuito-de-madrid-short.zip",
+          "size": 34693161,
+          "sha256": "62e6fdbeff00876e45d1028f09b5ce171ac1f79eeee5dc805a92ac2fe08a06c1"
+        }
+      ],
+      "size": 67625020,
+      "inside": [
+        "madrid_street_circuit",
+        "madrid_street_circuit_reverse",
+        "madrid_street_circuit_short",
+        "madrid_street_circuit_short_reverse"
       ],
       "needs_csp": true,
       "permission": "Yes",
