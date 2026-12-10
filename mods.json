@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mors-z",
+      "name": "Mors Z",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "v1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:55:37Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mors-z/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mors-z.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mors-z/asw-mors-z.rar",
+          "size": 36370173,
+          "sha256": "f856695d9250ab7cceb1ed392a38f310024ecdc44a7f6c332b54a1bbcebe2329"
+        }
+      ],
+      "size": 92627927,
+      "inside": [
+        "Mors_Z_1902"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mitsubishi-lancer-evolution-ix-voltex",
       "name": "Mitsubishi Lancer Evolution IX Voltex",
       "kind": "car",
