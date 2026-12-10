@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "acdz-golf-75r-stage-3",
+      "name": "Golf 7.5r Stage 3+ AcDz",
+      "kind": "car",
+      "author": "ramyy_63",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:59:01Z",
+      "line": "",
+      "description": "The Golf R 4MOTION DSG is part of Volkswagen's Golf 7 model range. The 2 litre engine is a turbocharged, double overhead camshaft, 4 cylinder that produces 306 bhp (310 PS/228 kW) of power at 5500-6500 rpm, and maximum torque of 400 N·m (295 lb·ft/40.8 kgm) at 2000-5400 rpm.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/acdz-golf-75r-stage-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-acdz-golf-75r-stage-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/acdz-golf-75r-stage-3/asw-acdz-golf-75r-stage-3.zip",
+          "size": 145549344,
+          "sha256": "e7e3ad80f4f86ba803cdf03abcdc0b9688278946d49e982df748a9b3cf7925e7"
+        }
+      ],
+      "size": 336146703,
+      "inside": [
+        "acdz_ramy_vw_golf_75r"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gr-corolla-morizo-edition-street-te37-2022",
       "name": "Toyota GR Corolla MORIZO Edition Street TE37 2022",
       "kind": "car",
