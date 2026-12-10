@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "kaido-racer-mazda-rx7-kaido-racer",
+      "name": "Mazda RX7 KAIDO RACER",
+      "kind": "car",
+      "author": "Kaido",
+      "version": "v1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:42:37Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kaido-racer-mazda-rx7-kaido-racer/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-kaido-racer-mazda-rx7-kaido-racer.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kaido-racer-mazda-rx7-kaido-racer/asw-kaido-racer-mazda-rx7-kaido-racer.7z",
+          "size": 34176729,
+          "sha256": "88296d6cc6c9ad54c0d70ddf80ba594ff184542d6ddc7fc4f50f0e2f338e7af1"
+        }
+      ],
+      "size": 231197476,
+      "inside": [
+        "mazda_rx7_kaido_racer"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m235i-f22-stage-2",
       "name": "BMW M235i F22 [STAGE 2]",
       "kind": "car",
