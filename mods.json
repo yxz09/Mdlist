@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mazda-efini-rx-7-keisuke-spec-ii",
+      "name": "Mazda éfini RX-7 (Keisuke Spec II)",
+      "kind": "car",
+      "author": "SGT_G00GLE",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:07:39Z",
+      "line": "",
+      "description": "Features: Extra A - Flip headlights Extra B - Bumper lights Extra C - Interior dome light Credits: Physics edit - Dingo Physics base - Raptor Jeezus Engine data - RiZe Original Base - Jugee8 Base model - Gran Turismo 7 Zenki Bumper - Gran Turismo 6 Zenki Bumper…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-efini-rx-7-keisuke-spec-ii/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mazda-efini-rx-7-keisuke-spec-ii.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-efini-rx-7-keisuke-spec-ii/asw-mazda-efini-rx-7-keisuke-spec-ii.7z",
+          "size": 44555735,
+          "sha256": "d4dd9da35d6d261ce914b114ac2e3dd9c4d972ec471cf7091dc864d73cdea05c"
+        }
+      ],
+      "size": 158817630,
+      "inside": [
+        "sg_mazda_rx7_keisuke_spec_ii"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "pagani-zonda-cinque-roadster-manual-1",
       "name": "Pagani Zonda Cinque Roadster - Manual",
       "kind": "car",
@@ -34780,33 +34807,6 @@
       "classified": 2
     },
     {
-      "id": "bergrennen-wittlich-pichterberg",
-      "name": "Bergrennen Wittlich – Pichterberg",
-      "kind": "track",
-      "author": "Max",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T15:02:02Z",
-      "line": "",
-      "description": "Bergrennen Wittlich am Pichterberg – K 54 / L 34 zwischen Wittlich und Minderlittgen, Streckenführung nach dem Originalplan des Automobil-Club Wittlich: 3.044 m Wertungsstrecke, 158 m Höhenunterschied",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/bergrennen-wittlich-pichterberg/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-bergrennen-wittlich-pichterberg.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/bergrennen-wittlich-pichterberg/asw-bergrennen-wittlich-pichterberg.rar",
-          "size": 316387978,
-          "sha256": "8a090501818510bab2e2b659632ed731f97030f779603729b54a5c5ad8bc9552"
-        }
-      ],
-      "size": 796854934,
-      "inside": [
-        "pichterberg_ac"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "dmvc-hope-racetrack-2022",
       "name": "DMVC Hope RaceTrack 2022",
       "kind": "track",
@@ -40566,6 +40566,33 @@
       "size": 823141832,
       "inside": [
         "Goodnight_Lab_Q_D1_Toyota_JZX90_zEdit"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "plymouth-roadrunner-1970-doms-fast-and-furious",
+      "name": "Plymouth Roadrunner 1970 Dom's Fast and Furious",
+      "kind": "car",
+      "author": "Vintage",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T08:45:17Z",
+      "line": "",
+      "description": "Plymouth Roadrunner Dom's Fast and Furious Tokyo Drift EXTRA OPTION A =DOOR EXTRA OPTION B = HOOD EXTRA OPTION C = TRUNK",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/plymouth-roadrunner-1970-doms-fast-and-furious/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-plymouth-roadrunner-1970-doms-fast-and-furious.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/plymouth-roadrunner-1970-doms-fast-and-furious/asw-plymouth-roadrunner-1970-doms-fast-and-furious.7z",
+          "size": 117548658,
+          "sha256": "78891c6b97d546c98952b464d9505619f87e7d1e7fa749ffa43618be01f14400"
+        }
+      ],
+      "size": 438595148,
+      "inside": [
+        "Plymouth_Roadronner_1970"
       ],
       "needs_csp": true,
       "permission": "Yes",
