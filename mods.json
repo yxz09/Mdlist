@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-supra-mk5-adro-no-hesi-x-adro-1",
+      "name": "Toyota Supra MK5 ADRO | No Hesi x ADRO",
+      "kind": "car",
+      "author": "Hugo, TimTheSpy, No Hesi",
+      "version": "1.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:51:12Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK (Decrypted and Unlocked) Update aero.ini Update engine (damage) Unveiling the No Hesi x ADRO Toyota GR Supra MK5, originally penned by Davis at ADRO and expertly 3D modeled by TimTheSpy. Tuned by Casual_Software using Moza Racing hardware, this Supra MK5 blends…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mk5-adro-no-hesi-x-adro-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-supra-mk5-adro-no-hesi-x-adro-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-supra-mk5-adro-no-hesi-x-adro-1/asw-toyota-supra-mk5-adro-no-hesi-x-adro-1.zip",
+          "size": 142089086,
+          "sha256": "ccaea86e6b3192775215d9640a9e576948656b275b38c743ac04a59cf8e9854f"
+        }
+      ],
+      "size": 243665828,
+      "inside": [
+        "nohesi_toyota_supra_mk5_adro"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chrysler-valiant-iii-tc70-2",
       "name": "Chrysler Valiant III (TC70)",
       "kind": "car",
