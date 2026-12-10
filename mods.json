@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-e36-street-brothers",
+      "name": "BMW E36 Street Brothers",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.05",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:06:32Z",
+      "line": "BMW E36 SB.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-e36-street-brothers/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-e36-street-brothers.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-e36-street-brothers/asw-bmw-e36-street-brothers.7z",
+          "size": 73160969,
+          "sha256": "3416145a2dc2295a341b89d0bb599a802c4d4c0b536eec672ec69010f35fa5cb"
+        }
+      ],
+      "size": 522167821,
+      "inside": [
+        "BMW_E36_Street_Brothers"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gr86-premium-metal-gear-1",
       "name": "Toyota GR86 Premium Metal Gear",
       "kind": "car",
@@ -27547,33 +27573,6 @@
       "size": 64137359,
       "inside": [
         "fernando_s_dream_track"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "zheleznitsa-business-park-sofia",
-      "name": "Zheleznitsa - Business Park Sofia",
-      "kind": "track",
-      "author": "Claude",
-      "version": "1.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T13:46:00Z",
-      "line": "",
-      "description": "Real road 181 from the Lukoil station at Business Park Sofia (Mladost 4) through Bistritsa to Zheleznitsa. 14.0 km, climbs 422 m.",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/zheleznitsa-business-park-sofia/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-zheleznitsa-business-park-sofia.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/zheleznitsa-business-park-sofia/asw-zheleznitsa-business-park-sofia.zip",
-          "size": 72735553,
-          "sha256": "61c8a700e8cc4cc3558ca7594320c01811fd3db96f4cda37a9fd6cde376fdd1a"
-        }
-      ],
-      "size": 167599799,
-      "inside": [
-        "bp_zheleznitsa"
       ],
       "needs_csp": true,
       "permission": "Yes",
