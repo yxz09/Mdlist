@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-956-kurzheck-84",
+      "name": "Porsche 956 Kurzheck '84",
+      "kind": "car",
+      "author": "STFWFL",
+      "version": "1.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:44:40Z",
+      "line": "",
+      "description": "Original work : Virtua_LM First shitty AC port: TonyBarracuda Further work: StoffelWaffle The Porsche 956 also appeared with two different rear wing designs. The cars were fitted with a larger, high downforce rear wing for most events. For the Circuit de la Sarthe at Le Mans…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-956-kurzheck-84/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-956-kurzheck-84.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-956-kurzheck-84/asw-porsche-956-kurzheck-84.7z",
+          "size": 104043335,
+          "sha256": "adadd2336a1d782aa2b1f7869d6173940f7f887e0f2bf1c30efff6763daa2d99"
+        }
+      ],
+      "size": 1031213188,
+      "inside": [
+        "sf_porsche_956_kh_late"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "seat-ibiza-cupra-pd",
       "name": "Seat Ibiza Cupra PD",
       "kind": "car",
