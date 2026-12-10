@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "audi-a1-clubsport-lkspec-2013-v1-modified-by-vinctoreto",
+      "name": "Audi A1 Clubsport LKSpec. 2013 V1 Modified By VincToreto",
+      "kind": "car",
+      "author": "EL Kay",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:56:55Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/audi-a1-clubsport-lkspec-2013-v1-modified-by-vinctoreto/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-audi-a1-clubsport-lkspec-2013-v1-modified-by-vinctoreto.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/audi-a1-clubsport-lkspec-2013-v1-modified-by-vinctoreto/asw-audi-a1-clubsport-lkspec-2013-v1-modified-by-vinctoreto.zip",
+          "size": 159254918,
+          "sha256": "7b73e5a3b71ee695db4903cf352b73c1a3b64ae72a2294c70a5fe0fd1fa69b99"
+        }
+      ],
+      "size": 442486624,
+      "inside": [
+        "lks_audi_a1_clubsport_V1_Modified_By_VincToreto"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-comp-stage-2-20-p-spec",
       "name": "BMW M2 Comp Stage 2 20' | P Spec",
       "kind": "car",
