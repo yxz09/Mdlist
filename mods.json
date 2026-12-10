@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "uk-cut-up-vauxhall-astra-vxr-2005-tuned",
+      "name": "Vauxhall Astra VXR 2005 Tuned - UK Cut Up",
+      "kind": "car",
+      "author": "UK Cut Up",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:59:36Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/uk-cut-up-vauxhall-astra-vxr-2005-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-uk-cut-up-vauxhall-astra-vxr-2005-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/uk-cut-up-vauxhall-astra-vxr-2005-tuned/asw-uk-cut-up-vauxhall-astra-vxr-2005-tuned.zip",
+          "size": 77696803,
+          "sha256": "d851ad9ade5a0587b10c12f45bb0c9ff36912a3b6f834d629980fbcb09f23853"
+        }
+      ],
+      "size": 178678834,
+      "inside": [
+        "ukcu_vauxhall_astra_vxr_2005_tuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "hdc-fiat-linea",
       "name": "Fiat Linea HDC",
       "kind": "car",
