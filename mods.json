@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-c63-amg-w204-prvvy-spec-1",
+      "name": "Mercedes-Benz C63 AMG W204 | Prvvy Spec",
+      "kind": "car",
+      "author": "TGN Modding™, Prvvy",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:10:02Z",
+      "line": "",
+      "description": "C63 AMG Sedan And C63 AMG Estate The high-performance Mercedes-Benz C63 AMG sedan is now more attractive than ever thanks to restyling for the 2012MY. The C63 AMG sedan is complemented by numerous enhancements help maximize performance while significantly reducing fuel…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63-amg-w204-prvvy-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-c63-amg-w204-prvvy-spec-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63-amg-w204-prvvy-spec-1/asw-mercedes-benz-c63-amg-w204-prvvy-spec-1.7z",
+          "size": 127739853,
+          "sha256": "8df7642d8e9b4b10e5cbbd07d54afd1dd8257dee1f88b8677c864b51da930508"
+        }
+      ],
+      "size": 196866106,
+      "inside": [
+        "prvvy_550_w204_c63"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "liberty-walk-silhouette-r35-gtr-thibino-2026",
       "name": "Nissan R35 GTR Liberty Walk Silhouette T.Hibino 2026",
       "kind": "car",
