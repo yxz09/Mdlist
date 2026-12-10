@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "lexus-lfa-police",
+      "name": "Lexus LFA Police",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:34:00Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-lfa-police/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-lfa-police.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-lfa-police/asw-lexus-lfa-police.7z",
+          "size": 56329710,
+          "sha256": "e23b44453201cefa67d48c679ad06f1c0e3b13a5559c3a60eab344ced22ab32d"
+        }
+      ],
+      "size": 292439520,
+      "inside": [
+        "lexus_lfa_police"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-sport-quattro-lyan",
       "name": "Audi Sport Quattro Lyan",
       "kind": "car",
@@ -31793,6 +31819,33 @@
       "classified": 2
     },
     {
+      "id": "ferrari-812-superfast-v12-aperta-2022",
+      "name": "Ferrari 812 Superfast V12 Aperta 2022",
+      "kind": "car",
+      "author": "Unkownt",
+      "version": "1.2.2",
+      "added": "2026-12-08",
+      "published": "2026-12-08T10:31:54Z",
+      "line": "",
+      "description": "The 2022 Ferrari 812 Competizione Aperta is a limited-edition, open-top V12 flagship limited to 599 units worldwide. Built as the Targa-style drop-top companion to the 812 Competizione coupe, it pairs track-focused engineering with a naturally aspirated V12",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-812-superfast-v12-aperta-2022/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-812-superfast-v12-aperta-2022.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-812-superfast-v12-aperta-2022/asw-ferrari-812-superfast-v12-aperta-2022.7z",
+          "size": 216088128,
+          "sha256": "02192f2cd4b362b920da933962a2f26afaca434b1bfffc60bd10533e65c98ab2"
+        }
+      ],
+      "size": 361684434,
+      "inside": [
+        "Ferrari_812_Competizione_Aperta_2022"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-revuelto-zacoe",
       "name": "Lamborghini Revuelto ZACOE",
       "kind": "car",
@@ -36145,33 +36198,6 @@
       "size": 346295603,
       "inside": [
         "zesty_toyota_supra_mk4_shuto_street"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "ferrari-499p-lmh-2023",
-      "name": "Ferrari 499P LMH 2023",
-      "kind": "car",
-      "author": "AC Forum SK Team",
-      "version": "1.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:21:26Z",
-      "line": "",
-      "description": "v1.1 by ACTK Fix collider.kn5 Update COCKPIT_HR in 3d model Add news LODs Add main_geometry.vao-patch The car is designed and built by Scuderia Ferrari, in collaboration with Dallara and AF Corse, and is based of the Dallara chassis. This car is eligible for use in the Le Mans…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-499p-lmh-2023/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-ferrari-499p-lmh-2023.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-499p-lmh-2023/asw-ferrari-499p-lmh-2023.7z",
-          "size": 118459704,
-          "sha256": "3486723663defea5595c5af9086538493ded8592b2d2a81774ab414873da77bc"
-        }
-      ],
-      "size": 553466120,
-      "inside": [
-        "ac_friends_ferrari_499p_lmh"
       ],
       "needs_csp": true,
       "permission": "Yes",
