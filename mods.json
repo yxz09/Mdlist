@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-mustang-gt350-no-hesi-tuned",
+      "name": "Ford Mustang GT350 | No Hesi Tuned",
+      "kind": "car",
+      "author": "Hugo, No Hesi",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:42:06Z",
+      "line": "",
+      "description": "v2.1.1 by ACTK (Decrypted and Unlocked) Update aero.ini The No Hesi Tuned Ford Mustang GT350 brings raw American muscle to the forefront, tuned by Casual_Software using Moza Racing hardware to deliver an electrifying mix of power and precision. Engineered for blistering…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-gt350-no-hesi-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-mustang-gt350-no-hesi-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-mustang-gt350-no-hesi-tuned/asw-ford-mustang-gt350-no-hesi-tuned.zip",
+          "size": 187427747,
+          "sha256": "ffcb128bd1e71ae980a256739f7c47be08ca6b2f65da3453c1ccdff83cbdb381"
+        }
+      ],
+      "size": 274041565,
+      "inside": [
+        "nohesi_ford_mustang_gt350"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gr-supra-a90-no-hesi-tuned-1",
       "name": "Toyota GR Supra A90 | No Hesi Tuned",
       "kind": "car",
