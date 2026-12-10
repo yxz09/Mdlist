@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gt4586-trd-r",
+      "name": "Toyota GT4586 TRD R",
+      "kind": "car",
+      "author": "RR, Akimoto Utsumi",
+      "version": "1.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T03:13:55Z",
+      "line": "",
+      "description": "Original mod by Brucektrain aka. Bruce Kelt Edited by Akimoto Utsumi (V1.0) Reworked by RR (V1.9) Texture Rework: RR Tuning & Adjustments: RR Physics: RR Sound: AMA Fmod (https://www.racedepartment.com/downloads/ferrari-458-armytrix-exhaust-soundmod.32654/)",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gt4586-trd-r/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gt4586-trd-r.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gt4586-trd-r/asw-toyota-gt4586-trd-r.7z",
+          "size": 74278529,
+          "sha256": "90e9756f2380fe82e525b74719b2ec32d1ad65228430a8316b72b767bf344b08"
+        }
+      ],
+      "size": 441225003,
+      "inside": [
+        "au_toyota_gt86_trd_458"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gt86-trd-tuned",
       "name": "Toyota GT86 TRD Tuned",
       "kind": "car",
@@ -12625,6 +12652,32 @@
       "size": 316939808,
       "inside": [
         "mercedes_e63s_w213"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "bmw-m5-f90-cs-1",
+      "name": "BMW M5 F90 CS",
+      "kind": "car",
+      "author": "rxnd",
+      "version": "1.7",
+      "added": "2026-12-09",
+      "published": "2026-12-09T19:03:32Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-cs-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-f90-cs-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f90-cs-1/asw-bmw-m5-f90-cs-1.zip",
+          "size": 159491765,
+          "sha256": "82f56dab71233590bd8bc07caf4871c13ff8d7e0230627786c197a2c05f15be9"
+        }
+      ],
+      "size": 474135632,
+      "inside": [
+        "bmw_m5_f90_cs"
       ],
       "needs_csp": true,
       "permission": "Yes",
