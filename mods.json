@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "1992-peugeot-905-evo-1-bis-lm-qualifyingspare",
+      "name": "Peugeot 905 Evo 1 Bis LM 1992 (Qualifying/Spare)",
+      "kind": "car",
+      "author": "STFWFL,RMS,Peugeot905",
+      "version": "0.8",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:51:13Z",
+      "line": "",
+      "description": "Engine: Peugeot SA35-A2 V10/80° 4v DOHC 3499 cc N/A Credits Team: RMS Conversion: StoffleWaffle Model Scaling and Model Work: StoffleWaffle, Peugeot905, F302 Physics: Peugeot905 Sound: Violaseven DTM Touring Cars, Group C and GT's Near Finalized…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/1992-peugeot-905-evo-1-bis-lm-qualifyingspare/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-1992-peugeot-905-evo-1-bis-lm-qualifyingspare.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/1992-peugeot-905-evo-1-bis-lm-qualifyingspare/asw-1992-peugeot-905-evo-1-bis-lm-qualifyingspare.7z",
+          "size": 54069181,
+          "sha256": "523f94b2449239546a2440f6fc9de5245bfbd7ce97665bd29304bbd43f9db68f"
+        }
+      ],
+      "size": 280333395,
+      "inside": [
+        "rms_peugeot905_evo_1_bis_lm_spare"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "1992-peugeot-905-evo-1-bis-open-eyes",
       "name": "Peugeot 905 Evo 1 Bis  open eyes 1992",
       "kind": "car",
