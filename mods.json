@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "range-rover-sva",
+      "name": "Range Rover SVA",
+      "kind": "car",
+      "author": "LaJiao",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:37:31Z",
+      "line": "",
+      "description": "The 2022 Land Rover Range Rover is available with a 5.0-liter supercharged V8 engine, notably in the Range Rover Sport SVR model, producing 575 horsepower. This engine provides strong performance and a \"menacing exterior design\" according to Car and Driver. The Range Rover…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/range-rover-sva/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-range-rover-sva.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/range-rover-sva/asw-range-rover-sva.7z",
+          "size": 126154344,
+          "sha256": "48975c442e1ae8e19fb060f9b50010ae4a6225292cbe41ca4ff93a3e2d794a89"
+        }
+      ],
+      "size": 552227322,
+      "inside": [
+        "lansheng"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "dodge-challenger-concept-dub-edition",
       "name": "Dodge Challenger Concept DUB Edition",
       "kind": "car",
