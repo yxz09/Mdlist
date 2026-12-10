@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "liberty-walk-silhouette-r35-gtr-thibino-2026",
+      "name": "Nissan R35 GTR Liberty Walk Silhouette T.Hibino 2026",
+      "kind": "car",
+      "author": "USIA FrostyS",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:09:02Z",
+      "line": "",
+      "description": "Tetsuya Hibino's 4 Rotor Liberty Walk Silhouette GTR 2026 Private Car made by USIA FrostyS Credits: Body Kit : CSR2/Denny Interior: HDT, Suzuya Wheels : undrglw Headlights: mushrooms (Polyphony), Valenti edit LB Steering Wheel: Suzuya & @hashiradamon Tires: Phani - Assetto…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/liberty-walk-silhouette-r35-gtr-thibino-2026/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-liberty-walk-silhouette-r35-gtr-thibino-2026.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/liberty-walk-silhouette-r35-gtr-thibino-2026/asw-liberty-walk-silhouette-r35-gtr-thibino-2026.rar",
+          "size": 169842926,
+          "sha256": "c1c474b9a90bde2914fe9bcec2248bf0384d892340c44102ca9cbdcb4ffc13c9"
+        }
+      ],
+      "size": 934713522,
+      "inside": [
+        "nissan_gtr_r35_lbwk_hibino_2026_public"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevrolet-corvette-z06-2006-avs",
       "name": "Chevrolet Corvette Z06 2006 AVS",
       "kind": "car",
