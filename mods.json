@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "chevrolet-corvette-c8-z06-3lz-coupe-2023-eu-tuned-s2",
+      "name": "Chevrolet Corvette C8 Z06 3LZ Coupe 2023 (EU) tuned s2",
+      "kind": "car",
+      "author": "NSG, Jerry Wei, Fullmetal, VR Driving, Binary Motors",
+      "version": "1.61",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:50:54Z",
+      "line": "",
+      "description": "The Chevrolet Corvette (C8) is the eighth generation of the Corvette sports car manufactured by American automobile manufacturer Chevrolet. Following several experimental CERV prototype vehicles championed by the \"Father of the Corvette\", Zora Arkus-Duntov, it is the first…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c8-z06-3lz-coupe-2023-eu-tuned-s2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chevrolet-corvette-c8-z06-3lz-coupe-2023-eu-tuned-s2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-corvette-c8-z06-3lz-coupe-2023-eu-tuned-s2/asw-chevrolet-corvette-c8-z06-3lz-coupe-2023-eu-tuned-s2.7z",
+          "size": 95024440,
+          "sha256": "65eb534f976fa10b7453f846ae4af749f17c90ad93e5ecbbaeb8f9617f6925ef"
+        }
+      ],
+      "size": 1095037931,
+      "inside": [
+        "jw_chevrolet_c8_zo6_eu_tuned_s2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "volkswagen-hpa-ft742-twin-turbo-golf-r-stage2",
       "name": "Volkswagen HPA FT742 Twin Turbo Golf R stage2",
       "kind": "car",
