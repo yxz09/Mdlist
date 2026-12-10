@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "emre2jz-honda-s2k",
+      "name": "HONDA S2K EMRE2JZ",
+      "kind": "car",
+      "author": "Emre2JZ",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:25:42Z",
+      "line": "",
+      "description": "ARACIMIZ EMRE2JZ YAPIMIDIR ORGİNAL TOPLANDI EXTRA A : AMERİKAN PARK EXTRA B: TENTE ACIP KAPATIYOR",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/emre2jz-honda-s2k/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-emre2jz-honda-s2k.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/emre2jz-honda-s2k/asw-emre2jz-honda-s2k.rar",
+          "size": 155346493,
+          "sha256": "56c100a1df1e5bf718c9883d54d2364e98409d2f951e8e740d216825b62ef710"
+        }
+      ],
+      "size": 214636692,
+      "inside": [
+        "hondas2k"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "acdz-ramy-audi-s3-sportback-2020",
       "name": "Audi S3 Sportback 2020 AcDz Ramy",
       "kind": "car",
