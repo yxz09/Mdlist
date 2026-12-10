@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lexus-is300-1jz-vigilante",
+      "name": "Lexus IS300 1JZ Vigilante",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:19:17Z",
+      "line": "",
+      "description": "Commissioned by Good Luck League 03' IS300 Specs 1JZ-GTE boost up (295whp, bone stock) Apexi Power FC ECU 4.1 diff 225/40R18 tyres Rolled front fenders Coilovers Rear sway bar delete Vertex Endurance aero kit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lexus-is300-1jz-vigilante/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lexus-is300-1jz-vigilante.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lexus-is300-1jz-vigilante/asw-lexus-is300-1jz-vigilante.7z",
+          "size": 144987561,
+          "sha256": "bd1963d14a8c9642ae769f140df6a7a286fad0b00c8c8a5c941ccc6d7bde46ee"
+        }
+      ],
+      "size": 492615130,
+      "inside": [
+        "lexus_is300_1jz_vigilante"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-sileighty-winx",
       "name": "Nissan Sileighty WinX",
       "kind": "car",
