@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "alfa-romeo-giulia-gtam-tuned-s1",
+      "name": "Alfa Romeo Giulia GTAm tuned s1",
+      "kind": "car",
+      "author": "Opperslang",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:45:42Z",
+      "line": "",
+      "description": "EXTRA A = DRL EXTRA B = Open left door EXTRA C = Open hood EXTRA D = Open right door EXTRA E = Open rear doors EXTRA F = Open trunk The Alfa Romeo Giulia GTAm is a car that is more about the past than it is about the future. It's a gas-burning, fender-flared winged beast of a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeo-giulia-gtam-tuned-s1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-alfa-romeo-giulia-gtam-tuned-s1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/alfa-romeo-giulia-gtam-tuned-s1/asw-alfa-romeo-giulia-gtam-tuned-s1.7z",
+          "size": 52674424,
+          "sha256": "cce35d1dbe9aa4a78e662a8979b580233dcacc88a9a70adff4b9b153e1879c30"
+        }
+      ],
+      "size": 395458739,
+      "inside": [
+        "slang_alfa_giulia_gtam_tuned_s1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nihon-kotsu",
       "name": "Nihon Kotsu",
       "kind": "car",
@@ -21233,33 +21260,6 @@
         "Made in Japan Drift Only"
       ],
       "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "fb-backrooms",
-      "name": "FB Backrooms",
-      "kind": "track",
-      "author": "FB Studio",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T23:09:42Z",
-      "line": "",
-      "description": "Backroom Photo Map\n\nCredits: https://sketchfab.com/3d-models/original-backrooms-e5c6b30995ff442d9852a1dd697aaef1\n\nMap by sl#9866",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/fb-backrooms/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-fb-backrooms.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/fb-backrooms/asw-fb-backrooms.rar",
-          "size": 7395000,
-          "sha256": "b35bd5eff186cd2a0eddd9ec1c1f0a401d815738b559329cf476e44393d105b4"
-        }
-      ],
-      "size": 8826352,
-      "inside": [
-        "fb_backroom"
-      ],
-      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
