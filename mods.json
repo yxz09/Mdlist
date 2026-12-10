@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-e46-no-hesi-realistic",
+      "name": "BMW M3 E46 | No Hesi Realistic",
+      "kind": "car",
+      "author": "Hugo, No Hesi",
+      "version": "2.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:33:09Z",
+      "line": "",
+      "description": "v2.0.1 by ACTK (Decrypted and Unlocked) Update drivetrain.ini The legendary S54 inline-six, naturally balanced chassis, and hydraulic steering make the E46 M3 a benchmark for analog performance - and our Realistic Physics version brings that legacy to life. You’ll feel the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e46-no-hesi-realistic/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-e46-no-hesi-realistic.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e46-no-hesi-realistic/asw-bmw-m3-e46-no-hesi-realistic.zip",
+          "size": 196193192,
+          "sha256": "40b5d15af415f5743c980514cf8e0db33a086b9ab176a800b844608357b3803a"
+        }
+      ],
+      "size": 340653880,
+      "inside": [
+        "nohesi_realistic_bmw_m3_e46"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-e63-s-amg-no-hesi-spec",
       "name": "Mercedes-Benz E63 S AMG | No Hesi Spec",
       "kind": "car",
