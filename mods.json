@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "hyundai-tiburon-tgx-tuned",
+      "name": "Hyundai TIburon TGX Tuned",
+      "kind": "car",
+      "author": "S Drift Workshop",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:54:22Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Fix tyres.ini (.lut missing) Add COCKPIT_HR Add LODs Tiburon first began production in late 1996. This generation took several design cues from the \"HCD-II Epoch\" concept that debuted at the 1993 Detroit Auto Show. The name \"Tiburon\", a slight…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/hyundai-tiburon-tgx-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-hyundai-tiburon-tgx-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/hyundai-tiburon-tgx-tuned/asw-hyundai-tiburon-tgx-tuned.zip",
+          "size": 86773600,
+          "sha256": "ed58e1f739c630d4c661fc681bfafbc34433c730e21c81a9077cb455e44fe5d9"
+        }
+      ],
+      "size": 210970206,
+      "inside": [
+        "sdw_hyundai_tiburon_tuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "audi-s3-2008-manual",
       "name": "Audi S3 2008 Manual",
       "kind": "car",
@@ -31311,6 +31338,33 @@
       "size": 161000264,
       "inside": [
         "wixitown"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "autocross-consuegra",
+      "name": "Autocross Consuegra",
+      "kind": "track",
+      "author": "unknown",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T16:41:41Z",
+      "line": "",
+      "description": "Creado por Xpectro99 Circuito de autocross de Consuegra (Toledo), lugar famoso por sus molinos de viento, en plena Castilla La-Mancha (España), la tierra de Don Quijote. Trazado de tierra compactada de 1,19 km y 12 m de ancho, en sentido horario, con 10 boxes y parrilla para 10…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/autocross-consuegra/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-autocross-consuegra.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/autocross-consuegra/asw-autocross-consuegra.zip",
+          "size": 119027113,
+          "sha256": "73d8e76d7d446bc1683508201489691569008e74371cac9c30808793d0d69b12"
+        }
+      ],
+      "size": 222864681,
+      "inside": [
+        "autocross_consuegra"
       ],
       "needs_csp": true,
       "permission": "Yes",
