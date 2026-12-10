@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-s2000-spoon-super-taikyu-2000-1",
+      "name": "Honda S2000 SPOON Super Taikyu 2000",
+      "kind": "car",
+      "author": "101 Creative",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:11:41Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Fix collider.kn5 Add new LODs (all lights work) In 1999, Spoon created an S2000 race car and entered it in a nine-hour endurance race at Tsukuba Circuit. The car finished 1st in class and 2nd overall. The next year, with driver Tetsu Ikuzawa, Spoon entered the 24…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-s2000-spoon-super-taikyu-2000-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-s2000-spoon-super-taikyu-2000-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-s2000-spoon-super-taikyu-2000-1/asw-honda-s2000-spoon-super-taikyu-2000-1.zip",
+          "size": 68121587,
+          "sha256": "4b38b13b0cbaa4578f2d4fdddcfdd3eb3275defbe1cb6b47c41163a68c0b9456"
+        }
+      ],
+      "size": 147646142,
+      "inside": [
+        "s2000_spoon_st_2000"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aston-martin-dbs-tuned-2",
       "name": "Aston Martin DBS Tuned",
       "kind": "car",
@@ -25367,33 +25394,6 @@
       "size": 1747340015,
       "inside": [
         "I5"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "edmonton-city-centre-airport",
-      "name": "Edmonton City Centre Airport",
-      "kind": "track",
-      "author": "FerrariFanatic9, SRW",
-      "version": ".3",
-      "added": "2026-12-08",
-      "published": "2026-12-08T17:37:04Z",
-      "line": "",
-      "description": "The 2.256-mile, 13-turn circuit that incorporates a section of airport runway again will challenge drivers and provide lots of action for spectators. The 90-degree first turn is augmented by a pair of hairpins at the north and south ends of the course. There also are two long…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/edmonton-city-centre-airport/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-edmonton-city-centre-airport.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/edmonton-city-centre-airport/asw-edmonton-city-centre-airport.zip",
-          "size": 115774012,
-          "sha256": "c686ea89cebfbd0e3cc05339035c6d5f35dfe165c73d7f954197428472126384"
-        }
-      ],
-      "size": 238419719,
-      "inside": [
-        "EdmontonCityCentreAirport"
       ],
       "needs_csp": true,
       "permission": "Yes",
