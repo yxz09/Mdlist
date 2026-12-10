@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-sf90xx-2024-stradale-kepswell",
+      "name": "Ferrari SF90XX 2024 Stradale Kepswell",
+      "kind": "car",
+      "author": "Kepswell",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:19:11Z",
+      "line": "2024 Ferrari SF90XX Stradale",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-sf90xx-2024-stradale-kepswell/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-sf90xx-2024-stradale-kepswell.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-sf90xx-2024-stradale-kepswell/asw-ferrari-sf90xx-2024-stradale-kepswell.7z",
+          "size": 58304782,
+          "sha256": "9fd113b4afd13e99ca868829e0b650859e929ddfa371fd522de9f9537cb5ccde"
+        }
+      ],
+      "size": 204168225,
+      "inside": [
+        "ferrari_sf90xx_stradale_kepswell"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "shelby-cobra-427-66",
       "name": "Shelby Cobra 427 '66",
       "kind": "car",
@@ -26551,32 +26577,6 @@
       "size": 373382226,
       "inside": [
         "ascc_chicago_pier"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "kunming-madness-kartdrome",
-      "name": "Kunming Madness Kartdrome",
-      "kind": "track",
-      "author": "Unknown",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T20:17:39Z",
-      "line": "Assetto Corsa track — Kunming, China | 1.5 km | 20 pitboxes",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/kunming-madness-kartdrome/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-kunming-madness-kartdrome.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/kunming-madness-kartdrome/asw-kunming-madness-kartdrome.rar",
-          "size": 105580803,
-          "sha256": "aebbd8495ab2888802c99f642c0b46fd80715e2a3c3d4062e5dd6642efd287ec"
-        }
-      ],
-      "size": 164043762,
-      "inside": [
-        "kunming_madness_kartdrome"
       ],
       "needs_csp": true,
       "permission": "Yes",
