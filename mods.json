@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ford-gt-2017-nurb-trackday",
+      "name": "Ford GT 2017 nurb trackday",
+      "kind": "car",
+      "author": "ACR",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:16:06Z",
+      "line": "",
+      "description": "v1.1 by ACTK Update COCKPIT_HR in 3d model Add LODs Second generation The 2017 Ford GT on display at the 2015 Frankfurt Motor Show Overview ManufacturerFord Motor Company ProductionDecember 2016 – present (250 units annually) Model years2017–present AssemblyCanada: Markham…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ford-gt-2017-nurb-trackday/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ford-gt-2017-nurb-trackday.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ford-gt-2017-nurb-trackday/asw-ford-gt-2017-nurb-trackday.7z",
+          "size": 84127851,
+          "sha256": "d9d073eef01e13f251fcbc7fb0b1cdaa8cd88f9b5a1649872e942ddba71cc66f"
+        }
+      ],
+      "size": 324157020,
+      "inside": [
+        "acr_ford_gt_2017_nurb_trackday"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "citroen-saxo-vts-fase-1-kit-car",
       "name": "Citroen Saxo VTS (Fase 1) Kit-Car",
       "kind": "car",
@@ -18441,6 +18468,33 @@
       "size": 596595036,
       "inside": [
         "rt_mont_tremblant"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "dcz-skidland",
+      "name": "DCZ SkidLand",
+      "kind": "track",
+      "author": "DeadEndReece",
+      "version": "0.2",
+      "added": "2026-12-09",
+      "published": "2026-12-09T07:11:18Z",
+      "line": "",
+      "description": "DCZ Skidland is a revamped version of my first ever track called \"Skidland\"\nI wanted to edit the orignal but I decided to revamp it using \"TreCorsa, so this is a revamp/recreation of it!\n\nIt has alot of flow, ready for them smooth tandems, Elivation that makes you feel…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dcz-skidland/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-dcz-skidland.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dcz-skidland/asw-dcz-skidland.zip",
+          "size": 127168400,
+          "sha256": "54fd409775ca91039e4c9b5111e2e4cc27b737810261f3fa3fbce360580aa16d"
+        }
+      ],
+      "size": 213183463,
+      "inside": [
+        "dcz_skidland"
       ],
       "needs_csp": true,
       "permission": "Yes",
