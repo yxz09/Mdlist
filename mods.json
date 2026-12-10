@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "tcc-ford-mondeo-btcc",
+      "name": "Ford Mondeo BTCC TCC",
+      "kind": "car",
+      "author": "Cyril Cherry",
+      "version": "1.5",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:27:34Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tcc-ford-mondeo-btcc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-tcc-ford-mondeo-btcc.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tcc-ford-mondeo-btcc/asw-tcc-ford-mondeo-btcc.zip",
+          "size": 119905775,
+          "sha256": "6578c11dbf385e35ac6f51d0e86019dc49fbf0195f4e24ce108d41a3f012227d"
+        }
+      ],
+      "size": 325598993,
+      "inside": [
+        "tcc_ford_mondeo_btcc"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lamborghini-urus-no-hesi-chris-realistic",
       "name": "Lamborghini Urus | No Hesi Chris Realistic",
       "kind": "car",
