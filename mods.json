@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-vios-cup-race",
+      "name": "Toyota Vios Cup Race",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:44:53Z",
+      "line": "v1.1",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-vios-cup-race/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-vios-cup-race.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-vios-cup-race/asw-toyota-vios-cup-race.7z",
+          "size": 103346188,
+          "sha256": "9128bd2df821def12c67e870203bccb7bdf3c2f96e8ce34875210186545666df"
+        }
+      ],
+      "size": 340602254,
+      "inside": [
+        "Toyota_Vios_Cup_Race"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "renault-clio-5-cup-tuned",
       "name": "Renault Clio 5 Cup Tuned",
       "kind": "car",
@@ -24659,6 +24685,32 @@
         "olenovo_pass"
       ],
       "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "kf1-kranji",
+      "name": "KF1 Kranji",
+      "kind": "track",
+      "author": "Iota Crystalline",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T19:12:17Z",
+      "line": "KF1 Kranji Singapore",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/kf1-kranji/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-kf1-kranji.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/kf1-kranji/asw-kf1-kranji.zip",
+          "size": 80390089,
+          "sha256": "8def190854529ac45754b79bef95949a40148ae38337d7fc20856a217f79ef7b"
+        }
+      ],
+      "size": 113059651,
+      "inside": [
+        "kf1_kranji"
+      ],
+      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
