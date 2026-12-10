@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gts-t-type-m",
+      "name": "Nissan Skyline GTS-t Type M",
+      "kind": "car",
+      "author": "Visione Strada",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:20:32Z",
+      "line": "",
+      "description": "1991 Nissan Skyline GTS-t Type M (R32) EXTRA B: Fog Lights EXTRA C: Parking Light EXTRA D: Power/Hold Button LEFT SHIFT + O: Toggle Overdrive ---Credits--- Model: Polyphony Digital, Josh R. AC adaptation: Karolis, Sam S., Josh R., Linus Skins: Sterben Sound: TripledSevens…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gts-t-type-m/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gts-t-type-m.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gts-t-type-m/asw-nissan-skyline-gts-t-type-m.7z",
+          "size": 58803317,
+          "sha256": "bef0a8c57f706d1b2723a993fe322c1ccfe6438d7caca7f1f5e1e48fe0007cc5"
+        }
+      ],
+      "size": 432221226,
+      "inside": [
+        "vs_nissan_skyline_gtstma_r32_seriesii"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-f90-competition-enly",
       "name": "BMW M5 F90 Competition Enly",
       "kind": "car",
