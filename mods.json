@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dodge-dart-hemi-super-stock",
+      "name": "Dodge Dart HEMI Super Stock",
+      "kind": "car",
+      "author": "PedroBLR",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:14:52Z",
+      "line": "",
+      "description": "Make sure you have the latest version of CSP and PerPixelMultiMap with Emissive map",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-dart-hemi-super-stock/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-dart-hemi-super-stock.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-dart-hemi-super-stock/asw-dodge-dart-hemi-super-stock.zip",
+          "size": 43478557,
+          "sha256": "1ba27eb8662521f1fb98694fd2566230208a2d50ce3771486d2ece332d7644fa"
+        }
+      ],
+      "size": 145491512,
+      "inside": [
+        "pb_dart_ss_68"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "f1-mclaren-mcl40-2026",
       "name": "McLaren MCL40 2026",
       "kind": "car",
@@ -33090,33 +33117,6 @@
       "size": 32448942,
       "inside": [
         "bst_stage"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "nfs-edge-garage",
-      "name": "NFS Edge Garage",
-      "kind": "track",
-      "author": "Puchy",
-      "version": "",
-      "added": "2026-12-08",
-      "published": "2026-12-08T17:25:20Z",
-      "line": "",
-      "description": "3d model: https://sketchfab.com/3d-models/nfs-edge-mobile-garage-ce33af5164ad426bb31db454377c118b Lighting by BielM",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/nfs-edge-garage/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-nfs-edge-garage.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/nfs-edge-garage/asw-nfs-edge-garage.rar",
-          "size": 7613062,
-          "sha256": "56f48733d2c2130f71ab621219d2037149a815853f5a234464d3b74ce3e5c97a"
-        }
-      ],
-      "size": 9416699,
-      "inside": [
-        "puchy_warehouse"
       ],
       "needs_csp": true,
       "permission": "Yes",
