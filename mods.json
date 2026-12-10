@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-competition-2018-2",
+      "name": "BMW M2 Competition 2018",
+      "kind": "car",
+      "author": "Armgarage",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:40:14Z",
+      "line": "",
+      "description": "The 2018 BMW M2 Competition (F87) is one of the most celebrated modern M cars, widely praised for replacing the standard M2’s N55 engine with a de-tuned S55 twin-turbocharged straight-six engine sourced directly from the M3 and M4.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-competition-2018-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-competition-2018-2.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-competition-2018-2/asw-bmw-m2-competition-2018-2.7z",
+          "size": 68734828,
+          "sha256": "03172baadb8707056bd91644da59b5716c88ce6a95c5a75a08f5295052ebd191"
+        }
+      ],
+      "size": 283060085,
+      "inside": [
+        "bmw_m2_competition_2018"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "renault-4cv",
       "name": "Renault 4CV",
       "kind": "car",
@@ -38092,33 +38119,6 @@
       "size": 162560210,
       "inside": [
         "scirocco_r_vw_egcu_spec"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "zc-nissan-silvia-s13",
-      "name": "#ZC Nissan Silvia S13",
-      "kind": "car",
-      "author": "MUTINY, Winters",
-      "version": "2.5",
-      "added": "2026-12-08",
-      "published": "2026-12-08T08:54:32Z",
-      "line": "",
-      "description": "Nissan Silvia S13 for MUTINY | Touge and Drifting community - https://discord.gg/hTvVF9TEGG We have Assetto Corsa servers! Custom Shader Patch 0.2.0+ Required! NOTES: - Set steering degrees (steer lock) to 1116° - Enable \"More physically accurate gyro implementation\" in…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s13/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-zc-nissan-silvia-s13.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/zc-nissan-silvia-s13/asw-zc-nissan-silvia-s13.7z",
-          "size": 103325032,
-          "sha256": "6213dc2e00d86f3bff2b48aa3236dc6937e33f94ccc76bd543e74c26b372a54f"
-        }
-      ],
-      "size": 430022393,
-      "inside": [
-        "mutiny_zc_nissan_ps13_street"
       ],
       "needs_csp": true,
       "permission": "Yes",
