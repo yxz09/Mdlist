@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "chrysler-valiant-iii-tc70-2",
+      "name": "Chrysler Valiant III (TC70)",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "3",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:48:25Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chrysler-valiant-iii-tc70-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-chrysler-valiant-iii-tc70-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chrysler-valiant-iii-tc70-2/asw-chrysler-valiant-iii-tc70-2.rar",
+          "size": 118085512,
+          "sha256": "814f8f2e328b2b431b1e5e87946e8f23269eed0d0af68ab497a98789b6106bba"
+        }
+      ],
+      "size": 329411994,
+      "inside": [
+        "Chrysler_ValiantIII"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "panhard-dyna-z-3",
       "name": "Panhard Dyna Z",
       "kind": "car",
