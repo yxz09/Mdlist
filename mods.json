@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-296-challenge-2024-1",
+      "name": "Ferrari 296 Challenge 2024",
+      "kind": "car",
+      "author": "Physics, sound, skin, ACR",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:40:04Z",
+      "line": "",
+      "description": "La Ferrari 296 Challenge è la nuova auto da corsa che il costruttore di Maranello ha sviluppato per il suo trofeo monomarca. Si tratta dell'erede di una famiglia che ha come capostipite la Ferrari 348 Challenge ed ha continuato a evolversi fino ad arrivare alla Ferrari 488…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-296-challenge-2024-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-296-challenge-2024-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-296-challenge-2024-1/asw-ferrari-296-challenge-2024-1.7z",
+          "size": 253702439,
+          "sha256": "1d53f8a835e04388ecae2fad0c728f940563b1a65711a30f9963eb3e90273a7c"
+        }
+      ],
+      "size": 1081195224,
+      "inside": [
+        "296_challenge_2024"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-la-ferrari-corsa",
       "name": "Ferrari La Ferrari Corsa",
       "kind": "car",
@@ -39037,6 +39064,32 @@
       "size": 1646394122,
       "inside": [
         "2026_nascar_mustang"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "chevrolet-camaro-nascar-cup-series",
+      "name": "Chevrolet Camaro NASCAR Cup Series",
+      "kind": "car",
+      "author": "Loganmanex",
+      "version": "1.0.1",
+      "added": "2026-12-08",
+      "published": "2026-12-08T09:56:21Z",
+      "line": "v1.0.1 by ACTK Add COCKPIT_HR Add LODs Add main_geometry.vao-patch",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-nascar-cup-series/screenshot.jpg",
+      "files": [
+        {
+          "name": "2026_nascar_camaro.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/chevrolet-camaro-nascar-cup-series/2026_nascar_camaro.zip",
+          "size": 360833983,
+          "sha256": "717593adb7f4846ca77accb8d79178959eca69b549d641ed28eeb32146b61bd3"
+        }
+      ],
+      "size": 1672329558,
+      "inside": [
+        "2026_nascar_camaro"
       ],
       "needs_csp": true,
       "permission": "Yes",
