@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-e46-gt-2000",
+      "name": "BMW M3 E46 GT 2000",
+      "kind": "car",
+      "author": "RMS Team, Conversion, Fullnoise",
+      "version": "v0.95.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:57:22Z",
+      "line": "",
+      "description": "v0.95.2 by ACTK Update ext_config.ini Add AO skins Add new LODs Add data to data.acd The BMW E46 M3 GT that competed from 2000 to 2004 in ALMS and Grand-Am. Winning 10 of 12 races, including six 1-2 M3 finishes, 2004 was the most dominant North American racing season for the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e46-gt-2000/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-e46-gt-2000.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e46-gt-2000/asw-bmw-m3-e46-gt-2000.zip",
+          "size": 62737477,
+          "sha256": "62ec4e1226fd676e83ebcf8ffe7fdb4895fca4669b95b67f5d446c2f0c317ee5"
+        }
+      ],
+      "size": 171170554,
+      "inside": [
+        "rms_bmw_m3e46_gt"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-acty-sdx-1",
       "name": "Honda Acty SDX",
       "kind": "car",
@@ -23950,33 +23977,6 @@
       "size": 337679123,
       "inside": [
         "no_o4rs_4real"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "mazda-rx-7-fd3s-manhattan",
-      "name": "Mazda RX-7 [FD3S] Manhattan",
-      "kind": "car",
-      "author": "HSRC, Zubon",
-      "version": "1.10.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T10:50:20Z",
-      "line": "",
-      "description": "v1.10.1 by ACTK (Decrypted) Add LODs Базовая FD HSRC. - Машина была основана на коплектации RZ, которая и без того лишена многих комфортных опций, по этому было решено лишней раз её не облегчать. - Двигатель: Mazda 13B-REW (R2 1.3) значительно форсирован на стандартных…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-fd3s-manhattan/screenshot.jpg",
-      "files": [
-        {
-          "name": "hsrc_mazda_rx7_mh.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/mazda-rx-7-fd3s-manhattan/hsrc_mazda_rx7_mh.zip",
-          "size": 66045459,
-          "sha256": "c8609e8e7c3c58f306fd789a1979de3423ce213dd26dc8d591afb5c48d176829"
-        }
-      ],
-      "size": 246618203,
-      "inside": [
-        "hsrc_mazda_rx7_mh"
       ],
       "needs_csp": true,
       "permission": "Yes",
