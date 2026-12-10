@@ -4,6 +4,58 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-991-gt2-rs-shane",
+      "name": "Porsche 911 (991) GT2 RS Shane",
+      "kind": "car",
+      "author": "Shane",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:14:50Z",
+      "line": "Tsk.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-991-gt2-rs-shane/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-991-gt2-rs-shane.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-991-gt2-rs-shane/asw-porsche-911-991-gt2-rs-shane.7z",
+          "size": 190633730,
+          "sha256": "c2bee1ab653ab0ee60b55cd20d11f975f183e4febbf6802a0624597de4da72c7"
+        }
+      ],
+      "size": 711363018,
+      "inside": [
+        "porsche_911_gt2_rs_shane"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "honda-civic-kanjo-bomex",
+      "name": "Honda Civic kanjo Bomex",
+      "kind": "car",
+      "author": "Bomex",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:14:00Z",
+      "line": "v1.1",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-kanjo-bomex/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-kanjo-bomex.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-kanjo-bomex/asw-honda-civic-kanjo-bomex.7z",
+          "size": 114322618,
+          "sha256": "c0b85ba10fb1bcf07012c92900e980ad052ae4e27ce07935100411d923b00fdb"
+        }
+      ],
+      "size": 523646760,
+      "inside": [
+        "honda_civic_kanjo_bomex"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-gt-r-r35-exodus",
       "name": "Nissan GT-R R35 Exodus",
       "kind": "car",
@@ -5879,6 +5931,33 @@
       "size": 484869862,
       "inside": [
         "Mercedes_Benz_S63_Coupe_2018_Tuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "bmw-i8-2014-blaze",
+      "name": "BMW i8 2014 Blaze",
+      "kind": "car",
+      "author": "Blaze",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T22:38:18Z",
+      "line": "",
+      "description": "Credits: Model & textures: Forza Horizon 4 / few details from CSR2 / reworked by Blaze Sound: Esprit3905 (modified via CSP config) Polish plates: Chris Goleador",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-i8-2014-blaze/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-i8-2014-blaze.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-i8-2014-blaze/asw-bmw-i8-2014-blaze.7z",
+          "size": 29040932,
+          "sha256": "b500ba6097cbe1d9907266ea41fd18e2c8fad031b09beb25400d94574c201a5c"
+        }
+      ],
+      "size": 62119395,
+      "inside": [
+        "bmw_i8_2014"
       ],
       "needs_csp": true,
       "permission": "Yes",
@@ -27666,33 +27745,6 @@
       "size": 1960647058,
       "inside": [
         "neon_oasis"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "kartodromo-aldeia-da-serra-by-vinicius-mota",
-      "name": "Kartódromo Aldeia da Serra – by Vinícius Mota",
-      "kind": "track",
-      "author": "Vinícius Mota",
-      "version": "45.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T18:34:50Z",
-      "line": "",
-      "description": "Kartódromo Aldeia da Serra (Barueri - SP) recriado por Vinícius Mota — versão 45, novembro de 2026. Pista reconstruída do zero a partir de fotos, vídeos e telemetria reais: asfalto, zebras, grama, areia, traçado ideal e IA, grid, barreiras de pneus 3D, árvores 3D, telhados…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/kartodromo-aldeia-da-serra-by-vinicius-mota/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-kartodromo-aldeia-da-serra-by-vinicius-mota.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/kartodromo-aldeia-da-serra-by-vinicius-mota/asw-kartodromo-aldeia-da-serra-by-vinicius-mota.zip",
-          "size": 278219649,
-          "sha256": "5bf35d5e07c24cf1bbbe7e49ce15ad12a0ad59c765a9087cb32287e982fbdee4"
-        }
-      ],
-      "size": 633679122,
-      "inside": [
-        "kartodromo_aldeia_da_serra_vm"
       ],
       "needs_csp": true,
       "permission": "Yes",
