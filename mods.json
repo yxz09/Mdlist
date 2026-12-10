@@ -4,6 +4,35 @@
   "featured": [],
   "mods": [
     {
+      "id": "citroen-c3-aircross-xtr-dakar-t1",
+      "name": "Citroën C3 Aircross XTR Dakar T1+",
+      "kind": "car",
+      "author": "unknown",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:10:27Z",
+      "line": "",
+      "description": "Cars with a stylish or adventurous look made their debut in latinamerica in 2016, shattering the opinions of those who dismissed them as a passing fad. Competition was so fierce back then that new models continue to appear over the years, with brands entering the segment for…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/citroen-c3-aircross-xtr-dakar-t1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-citroen-c3-aircross-2016.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/citroen-c3-aircross-xtr-dakar-t1/asw-pack-citroen-c3-aircross-2016.zip",
+          "size": 494814064,
+          "sha256": "da87eb5de3fb7e59f4d913e570679a581cbaa716cd4bb3101d1ba656569bb98e"
+        }
+      ],
+      "size": 1727922093,
+      "inside": [
+        "tj_citroen_c3_aircross_2016",
+        "tj_citroen_c3_aircross_2016_XTR_Concept",
+        "tj_citroen_c3_aircross_XTR_Dakar_T1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-pista-488-hypekiddo",
       "name": "Ferrari Pista 488 HypeKiddo",
       "kind": "car",
