@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-r32-gt-r-v-spec-ii-nakazato-spec",
+      "name": "Nissan R32 GT-R V-Spec II (Nakazato Spec)",
+      "kind": "car",
+      "author": "SGT_G00GLE",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:14:04Z",
+      "line": "",
+      "description": "Ver 1.1 Update: Added accurate boost gauge and fixed boost data Credits: Original Convert - Jugee8 Base model - Gran Turismo 7 Seat/Front Lip - Racing Master Sound - KCMIRO Suspension - Ini-F Plates - RiZe/C13/Drifty Joe Nismo Speedometer - Renko Work Meister S13P - Losstunes…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-r32-gt-r-v-spec-ii-nakazato-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-r32-gt-r-v-spec-ii-nakazato-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-r32-gt-r-v-spec-ii-nakazato-spec/asw-nissan-r32-gt-r-v-spec-ii-nakazato-spec.7z",
+          "size": 70906515,
+          "sha256": "2786256640a037de6004807b3f7bc83fc2985c843c23bed1a12deb27c2510f80"
+        }
+      ],
+      "size": 167063964,
+      "inside": [
+        "sg_nissan_skyline_r32_gtr_vspecii_nakazato_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-ae86-levin-turbo",
       "name": "Toyota AE86 Levin Turbo",
       "kind": "car",
