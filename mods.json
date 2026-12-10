@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-amg-gt-r",
+      "name": "2017 Mercedes-Benz AMG GT R",
+      "kind": "car",
+      "author": "myttsside",
+      "version": "v1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:13:05Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Add LODs Born on the racetrack, built for the road. The 2017 Mercedes-AMG GT R combines aggressive aerodynamics, precise handling, and brutal V8 performance in one uncompromising package. Powered by a 4.0-liter twin-turbocharged V8 producing 585 HP, the GT R…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-amg-gt-r/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-amg-gt-r.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-amg-gt-r/asw-mercedes-benz-amg-gt-r.zip",
+          "size": 167944467,
+          "sha256": "635d3b8065e5eed9f0bd8215f32ab19220e090d1607cb8d0a75df0a8d021afa5"
+        }
+      ],
+      "size": 402953047,
+      "inside": [
+        "myttsside_mb_gt_r_17"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "subaru-forester-sf5-road-240-ch-e85-4eat-at-keep",
       "name": "Subaru Forester SF5 Road 240 ch E85 - 4EAT AT - Keep",
       "kind": "car",
