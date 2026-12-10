@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cml-gaming-renault-megane-4",
+      "name": "CML GAMİNG  RENAULT MEGANE 4",
+      "kind": "car",
+      "author": "Cml Gaming",
+      "version": "0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:19:51Z",
+      "line": "",
+      "description": "RENAULT MEGANE 4 //////////////////////////////////// CML GAMİNG (Cemal Batıbay) ---------------------------------------- İÇ VE DIŞ AO MEVCUTTUR. --------------------------------- EKSTRALAR : EKSTRA A : Ön , arka ve plaka park aydınlatmaları açılır. EKSTRA B : Ön , arka sisler…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cml-gaming-renault-megane-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cml-gaming-renault-megane-4.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cml-gaming-renault-megane-4/asw-cml-gaming-renault-megane-4.rar",
+          "size": 229412868,
+          "sha256": "47b8d0230a0e35f7d27f791391e02771bbbda6db3b93da7d23bdef684c7c7654"
+        }
+      ],
+      "size": 454377917,
+      "inside": [
+        "cml_gaming_renault_megane_4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "acdz-dacia-sandero-stepway-15-dci",
       "name": "Dacia Sandero Stepway 1.5 dCi AcDz",
       "kind": "car",
