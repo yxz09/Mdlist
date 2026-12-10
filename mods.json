@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-e63s-amg-w213-2021-1",
+      "name": "Mercedes-Benz E63S AMG (W213) 2021",
+      "kind": "car",
+      "author": "Melkat",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:21:18Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-e63s-amg-w213-2021-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-e63s-amg-w213-2021-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-e63s-amg-w213-2021-1/asw-mercedes-benz-e63s-amg-w213-2021-1.rar",
+          "size": 424103827,
+          "sha256": "7168bd812ae7cc2ebb4f8a66748789aa1aa7d227e9941f35e120c6fbaeca1574"
+        }
+      ],
+      "size": 2417399426,
+      "inside": [
+        "melkat_e63s_w213_estate_facelift"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gr-supra-a90-hycade-no-hesi-spec-1",
       "name": "Toyota GR Supra A90 Hycade | No Hesi Spec",
       "kind": "car",
