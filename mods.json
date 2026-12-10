@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-cr110-1",
+      "name": "Honda CR110",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:29:21Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Honda CR110 \"Naked\" (1962) La joya para los corredores privados A diferencia de las inalcanzables máquinas oficiales de Gran Premio como la RC116, la Honda CR110 nació con un propósito muy…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-cr110-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-cr110-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-cr110-1/asw-honda-cr110-1.rar",
+          "size": 124274663,
+          "sha256": "e1e8b8daa4b57d25cafb8a87a11fa89cbf6009415b483d6d11417521f8a18a77"
+        }
+      ],
+      "size": 278796979,
+      "inside": [
+        "Honda_CR110_Naked"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-camry-trd-breezy",
       "name": "Toyota Camry TRD breezy",
       "kind": "car",
