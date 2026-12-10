@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gts-t-type-m-1",
+      "name": "Nissan Skyline GTS-t Type M",
+      "kind": "car",
+      "author": "Visione Strada",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:21:13Z",
+      "line": "",
+      "description": "1989 Nissan Skyline GTS-t Type M (R32) Clutch Bite Point Adjustment: SHIFT + NUMPAD DIVIDE/SHIFT + NUMPAD MULTIPLY ---Credits--- Model: Polyphony Digital, Josh R. AC adaptation: Karolis, Sam S., Josh R., Linus Skins: Sterben Sound: TripledSevens Physics/Physics Scripting: Arch…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gts-t-type-m-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gts-t-type-m-1.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gts-t-type-m-1/asw-nissan-skyline-gts-t-type-m-1.7z",
+          "size": 59268173,
+          "sha256": "17174a500e395973f9255c50d75317307aa07190c581ef55a4393f922c72dbe2"
+        }
+      ],
+      "size": 447851834,
+      "inside": [
+        "vs_nissan_skyline_gtstm_r32_seriesi"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gts-t-type-m",
       "name": "Nissan Skyline GTS-t Type M",
       "kind": "car",
