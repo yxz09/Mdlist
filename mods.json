@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "citroen-berlingo-2003-16-vts",
+      "name": "Citroen Berlingo 2003 1.6 VTS",
+      "kind": "car",
+      "author": "MNBA Modding Group, Miguel Silva",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:27:47Z",
+      "line": "",
+      "description": "A revised version, featuring a new instrument cluster, as seen in the Peugeot 206, redesigned interior and front end, was released in September 2002 (Berlingo I / Partner I). During 2004, there was a minor facelift, including changes to the grille and light clusters. After the…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/citroen-berlingo-2003-16-vts/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-citroen-berlingo-2003-16-vts.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/citroen-berlingo-2003-16-vts/asw-citroen-berlingo-2003-16-vts.7z",
+          "size": 100369268,
+          "sha256": "870262ec7a74340621084659cbc09bc944610d6517aa8e9d9df2398c2768f36a"
+        }
+      ],
+      "size": 204404520,
+      "inside": [
+        "ms_citroen_berlingo_2003_vts"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gr-gt",
       "name": "Toyota GR GT",
       "kind": "car",
