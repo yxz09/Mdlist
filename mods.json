@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-907-lh-goofroof",
+      "name": "Porsche 907 LH \"Goofroof\"",
+      "kind": "car",
+      "author": "GodzillaRocks",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:15:50Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK Fix windows Fix driver3d.ini (HIDE_OBJECT) Update lights.ini Add Turn Lights Add COCKPIT_HR Add LODs Add ksWindscreen Add main_geometry.vao-patch",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-907-lh-goofroof/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-907-lh-goofroof.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-907-lh-goofroof/asw-porsche-907-lh-goofroof.zip",
+          "size": 122903082,
+          "sha256": "9b1fbe726a1d2a8804e430ba6d2b214fe4909e3e4351475a199bb20972e798f2"
+        }
+      ],
+      "size": 194803476,
+      "inside": [
+        "porsche_907_lh_goofroof"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-amg-project-one-hypercar-belkot",
       "name": "Mercedes AMG Project One Hypercar Belkot",
       "kind": "car",
@@ -5422,33 +5449,6 @@
       "size": 85981519,
       "inside": [
         "csl_nissan_180sx"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "colors-street-legal-nissan-onevia-origin-agressive-line",
-      "name": "Colors' Street-Legal Nissan Onevia Origin Agressive-Line",
-      "kind": "car",
-      "author": "@edf_colors",
-      "version": "1.1",
-      "added": "2026-12-09",
-      "published": "2026-12-09T22:52:03Z",
-      "line": "",
-      "description": "INSTAGRAM: @edf_colors MOD SHOP FOR CARS AND 3D PARTS: https://vosan.co/user/Colors%20Mod%20Workshop TEAM: @eskukodrift ----------------------------------------------------------------------------------------- Intended to emulate the kind of street legal machines available in…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/colors-street-legal-nissan-onevia-origin-agressive-line/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-colors-street-legal-nissan-onevia-origin-agressive-line.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/colors-street-legal-nissan-onevia-origin-agressive-line/asw-colors-street-legal-nissan-onevia-origin-agressive-line.7z",
-          "size": 45893688,
-          "sha256": "c7c70d6b0547aced8ec5135ef5d8f54c6448f035d8bde92c4d3a59452f9d1108"
-        }
-      ],
-      "size": 83649202,
-      "inside": [
-        "csl_nissan_onevia"
       ],
       "needs_csp": true,
       "permission": "Yes",
