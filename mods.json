@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m8-pnds",
+      "name": "BMW M8 PNDS",
+      "kind": "car",
+      "author": "Ponds",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:06:37Z",
+      "line": "",
+      "description": "The BMW 8 Series returned in 2018 after almost 20 years. Developed to replace the 6 Series, the 8 Series is sportier, more modern, and enables BMW to compete against the Mercedes-Benz S-Class Coupe.. But since this is BMW we’re talking about, it’s not just a matter of competing…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m8-pnds/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m8-pnds.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m8-pnds/asw-bmw-m8-pnds.7z",
+          "size": 47957843,
+          "sha256": "98e8e8d79b576ee5b94b34d4ff9fd10829db998b18645d464a16139147e6be34"
+        }
+      ],
+      "size": 80283524,
+      "inside": [
+        "bmw_m8_ponds"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-cs-g80",
       "name": "BMW M3 CS G80",
       "kind": "car",
@@ -30096,32 +30123,6 @@
       "size": 149012409,
       "inside": [
         "lake_como"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "interlagos-1999",
-      "name": "Interlagos 1999",
-      "kind": "track",
-      "author": "F1-S-R, ASR, AC, MMG, shin956",
-      "version": "1.0",
-      "added": "2026-12-08",
-      "published": "2026-12-08T12:24:01Z",
-      "line": "1999 Brazilian Grand Prix",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/interlagos-1999/screenshot.webp",
-      "files": [
-        {
-          "name": "asw-interlagos-1999.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/interlagos-1999/asw-interlagos-1999.zip",
-          "size": 59927328,
-          "sha256": "cf09afd9c8bd6ed04d28998d4452745c3bf2eeb2e6b51ceeffd21e8f206408fa"
-        }
-      ],
-      "size": 160877826,
-      "inside": [
-        "interlagos_1999"
       ],
       "needs_csp": true,
       "permission": "Yes",
