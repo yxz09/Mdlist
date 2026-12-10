@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bdp-bmw-e36-v8-by-marko-mladenovic-v12",
+      "name": "BMW E36 V8 by Marko Mladenovic V1.2 - BDP",
+      "kind": "car",
+      "author": "Dominik",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:12:50Z",
+      "line": "",
+      "description": "BMW E36 V8 by Marko Mladenovic. Balkan drift pack 3dmodel: Dominik Dejanovic Physics: Sinke Livery: Sinke Moder contact: Instagram: @domii.62 Facebook: Dominik Dejanovic Discord: domi9941 CDA discord server https://discord.gg/V4uKByXPJ3",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bdp-bmw-e36-v8-by-marko-mladenovic-v12/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bdp-bmw-e36-v8-by-marko-mladenovic-v12.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bdp-bmw-e36-v8-by-marko-mladenovic-v12/asw-bdp-bmw-e36-v8-by-marko-mladenovic-v12.7z",
+          "size": 69638460,
+          "sha256": "65114026eaf8d4f2e880dc6acfe7587397ac8544baed4b70b0811c082f34480c"
+        }
+      ],
+      "size": 345829322,
+      "inside": [
+        "bdp_bmw_e36_marko_v1.2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "honda-nsx-aimgain-gt-kuso-spec-manual",
       "name": "Honda NSX Aimgain GT Kuso Spec (Manual)",
       "kind": "car",
