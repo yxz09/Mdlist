@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-cayman-gts-981-manual-wheres981-spec",
+      "name": "Porsche Cayman GTS 981 Manual | Wheres981 Spec",
+      "kind": "car",
+      "author": "TGN Modding™",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:31:22Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-cayman-gts-981-manual-wheres981-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-cayman-gts-981-manual-wheres981-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-cayman-gts-981-manual-wheres981-spec/asw-porsche-cayman-gts-981-manual-wheres981-spec.7z",
+          "size": 76694486,
+          "sha256": "2ac52e746d57a319b0c60695832952baee90aa2d69ada00b1c5ee5efa861708d"
+        }
+      ],
+      "size": 209543564,
+      "inside": [
+        "prvvy_550_porsche_981"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-f80-manual-gun-shot-tune-p-x-mas-spec",
       "name": "BMW M3 F80 Manual Gun-Shot Tune | P X-Mas Spec",
       "kind": "car",
