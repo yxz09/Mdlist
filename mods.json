@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-competition-kyrex-no-hesi-spec",
+      "name": "BMW M2 Competition Kyrex | No Hesi Spec",
+      "kind": "car",
+      "author": "Hugo, No Hesi",
+      "version": "1.3.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:28:49Z",
+      "line": "",
+      "description": "v1.3.1 by ACTK (Decrypted and Unlocked) Update aero.ini Update engine.ini (damage) This M2 Competition owned by Kyrex and operating within the No Hesi Servers is an automotive masterpiece that combines raw power with precision engineering. This high-performance sports car is a…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-competition-kyrex-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-competition-kyrex-no-hesi-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-competition-kyrex-no-hesi-spec/asw-bmw-m2-competition-kyrex-no-hesi-spec.zip",
+          "size": 117408193,
+          "sha256": "ca31d12560b18be9133c89f427afae7d59cb8a65a536aed7d5e85db602f07be1"
+        }
+      ],
+      "size": 240830647,
+      "inside": [
+        "nohesi_bmw_m2_f87_comp_kyrex"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-e63-s-amg-no-hesi-realistic-1",
       "name": "Mercedes-Benz E63 S AMG | No Hesi Realistic",
       "kind": "car",
