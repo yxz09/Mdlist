@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "rbms-subaru-impreza-wrx-sti-gdb-f",
+      "name": "Subaru Impreza WRX STI (GDB-F) RBMS",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:05:49Z",
+      "line": "Street spec 06' STI (EJ207 powered) with bigger turbo features 350whp",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rbms-subaru-impreza-wrx-sti-gdb-f/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rbms-subaru-impreza-wrx-sti-gdb-f.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rbms-subaru-impreza-wrx-sti-gdb-f/asw-rbms-subaru-impreza-wrx-sti-gdb-f.7z",
+          "size": 31827896,
+          "sha256": "410971a47817699df0f4c1b6f0a12fe1eb27bd904ac7e886696bc35a743dc0ac"
+        }
+      ],
+      "size": 92450188,
+      "inside": [
+        "rbms_subaru_imprezasti_gdbf"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rks-1999-mitsubishi-lancer-gsr-evolution-vi-cp9a-stage-2",
       "name": "Mitsubishi Lancer GSR Evolution VI (CP9A) Stage 2 RK's",
       "kind": "car",
@@ -35357,6 +35383,32 @@
       "classified": 2
     },
     {
+      "id": "akr-adelaide-street-circuit-vailo",
+      "name": "AKR Adelaide Street Circuit VAILO",
+      "kind": "track",
+      "author": "Fries, Terra21., AK Racing",
+      "version": "",
+      "added": "2026-12-08",
+      "published": "2026-12-08T17:44:47Z",
+      "line": "Adelaide Street Circuit",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/akr-adelaide-street-circuit-vailo/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-akr-adelaide-street-circuit-vailo.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/akr-adelaide-street-circuit-vailo/asw-akr-adelaide-street-circuit-vailo.zip",
+          "size": 380634739,
+          "sha256": "0319aadaf761fff10be10dbf75fca035fa24d74c676a7f20632f129fa6c1de77"
+        }
+      ],
+      "size": 1098996495,
+      "inside": [
+        "akr_adelaide500_P64v2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "2026-d1nz-teretonga-park",
       "name": "2026 D1NZ Teretonga Park",
       "kind": "track",
@@ -38177,32 +38229,6 @@
         "ford_f100_1956"
       ],
       "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "cupecita-ford-de-casa-2",
-      "name": "Cupecita Ford de Casa",
-      "kind": "car",
-      "author": "Irgam",
-      "version": "3",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:39:50Z",
-      "line": ".",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/cupecita-ford-de-casa-2/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-cupecita-ford-de-casa-2.rar",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/cupecita-ford-de-casa-2/asw-cupecita-ford-de-casa-2.rar",
-          "size": 36127952,
-          "sha256": "bad54f758352d187ed9e48f243d7bc5f21a9e533f6086c919fa2f3ddb3827ef2"
-        }
-      ],
-      "size": 78578204,
-      "inside": [
-        "Cupecita_Ford_Casa"
-      ],
-      "needs_csp": false,
       "permission": "Yes",
       "classified": 2
     },
