@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "maserati-450s-prototype-1956-3",
+      "name": "Maserati 450S Prototype 1956",
+      "kind": "car",
+      "author": "Velo, Tim Leighton",
+      "version": "1.4",
+      "added": "2026-12-10",
+      "published": "2026-12-10T02:43:17Z",
+      "line": "",
+      "description": "The 450S made its first appearance at the 1957 Argentinian 1000 km race where it was driven by the Grand Prix drivers Juan Manuel Fangio and Stirling Moss. In the early stages of the race there was no one who could keep up with the storming 450S. The all new and complicated…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/maserati-450s-prototype-1956-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-maserati-450s-prototype-1956-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/maserati-450s-prototype-1956-3/asw-maserati-450s-prototype-1956-3.zip",
+          "size": 136515311,
+          "sha256": "2bf30e42102a11aed9b5d636556009a8a4ce423fc90cd933823d33be33eec76a"
+        }
+      ],
+      "size": 619399174,
+      "inside": [
+        "maserati_450s_prototype"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "kaido-racer-mazda-rx7-kaido-racer",
       "name": "Mazda RX7 KAIDO RACER",
       "kind": "car",
