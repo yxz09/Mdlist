@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "acdz-dacia-sandero-stepway-15-dci",
+      "name": "Dacia Sandero Stepway 1.5 dCi AcDz",
+      "kind": "car",
+      "author": "ramyy_63",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:18:33Z",
+      "line": "",
+      "description": "Dacia Sandero Stepway Algeria Spec Stage 1 110hp Mod By ramyy_63 (AcDz) Model by Fixyy Refraction Lights Full Ao Pbr Materials",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/acdz-dacia-sandero-stepway-15-dci/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-acdz-dacia-sandero-stepway-15-dci.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/acdz-dacia-sandero-stepway-15-dci/asw-acdz-dacia-sandero-stepway-15-dci.zip",
+          "size": 109439424,
+          "sha256": "970fd17992bdb2cf8465f168b1785a53837fdb0e8b7f8dafd95864eb6ae02688"
+        }
+      ],
+      "size": 185573553,
+      "inside": [
+        "acdz_ramy_dacia_stepway"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m2-competition-tuned-no-hesi-x-adro-2",
       "name": "BMW M2 Competition Tuned | No Hesi x ADRO",
       "kind": "car",
