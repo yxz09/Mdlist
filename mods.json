@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "excelsior-serie-19-1",
+      "name": "Excelsior Serie 19",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:56:04Z",
+      "line": "",
+      "description": "Excelsior Series 19 (1919 - 974 cc) En 1919, la Excelsior Series 19 (producida por la Excelsior Motor Manufacturing & Supply Co. de Chicago, propiedad de Ignaz Schwinn) era una de las tres grandes potencias del motociclismo estadounidense junto a Indian y Harley-Davidson.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/excelsior-serie-19-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-excelsior-serie-19-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/excelsior-serie-19-1/asw-excelsior-serie-19-1.rar",
+          "size": 84946537,
+          "sha256": "adb749cb41096aa3dc3ec1c16fc8a34aa4467b8806b4511e5b043f4b7a7881c6"
+        }
+      ],
+      "size": 165366393,
+      "inside": [
+        "Excelsior_Serie19_1919"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chrysler-valiant-iv-tc70-1",
       "name": "Chrysler Valiant IV (TC70)",
       "kind": "car",
