@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-f80-manual-gun-shot-tune-p-x-mas-spec",
+      "name": "BMW M3 F80 Manual Gun-Shot Tune | P X-Mas Spec",
+      "kind": "car",
+      "author": "Hussain, P",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T13:30:26Z",
+      "line": "",
+      "description": "BMW M3 Competition Manual Package Gun Shot Tune EXTRA A : Show/Hide Flag EXTRA B : Show/Hide Christmas Tree EXTRA C : Show/Hide Candy Cane Style RGB Flowing Headlights + Taillights EXTRA D : Show/Hide Christmas Lights",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-f80-manual-gun-shot-tune-p-x-mas-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m3-f80-manual-gun-shot-tune-p-x-mas-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-f80-manual-gun-shot-tune-p-x-mas-spec/asw-bmw-m3-f80-manual-gun-shot-tune-p-x-mas-spec.7z",
+          "size": 138732635,
+          "sha256": "f42cfb1052a38f394a90f2a27170c7230ba9efc2f298db6f543f0de9d9723eb9"
+        }
+      ],
+      "size": 197281960,
+      "inside": [
+        "pxh_1"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mazda-rx-7-fc3s-vlct-spec-no-hesi-spec",
       "name": "Mazda RX-7 FC3S VLCT Spec | No Hesi Spec",
       "kind": "car",
