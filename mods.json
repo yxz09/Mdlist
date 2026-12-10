@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-e38-hamann-57l",
+      "name": "BMW E38 HAMANN 5.7L",
+      "kind": "car",
+      "author": "fakee",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:18:42Z",
+      "line": "",
+      "description": "____/BMW E38 HAMANN 5.7L\\____ Author: fakee Working functionality of clicks on: (Hood, trunk, sunroof, all doors, lf door glass) ____/EXTRA\\____ EXTRA_A - Hide Plates EXTRA_B - Front/Rear Fog Light EXTRA_C - Interior Light EXTRA_D - Hide Front/Rear Bumper EXTRA_E - Show…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-e38-hamann-57l/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-e38-hamann-57l.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-e38-hamann-57l/asw-bmw-e38-hamann-57l.7z",
+          "size": 71793835,
+          "sha256": "a0002e21d98f1f5aad8eb95c0dbaa5d662983d7aced66920b78c43c695d08014"
+        }
+      ],
+      "size": 247114212,
+      "inside": [
+        "bmw_e38_hamann_fakee"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "lexus-is500-no-hesi-spec",
       "name": "Lexus IS500 | No Hesi Spec",
       "kind": "car",
