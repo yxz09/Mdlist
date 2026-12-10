@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "tcc-renault-19-btcc",
+      "name": "Renault 19 BTCC TCC",
+      "kind": "car",
+      "author": "Cyril Cherry",
+      "version": "1.5",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:51:29Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/tcc-renault-19-btcc/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-tcc-renault-19-btcc.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/tcc-renault-19-btcc/asw-tcc-renault-19-btcc.zip",
+          "size": 105720650,
+          "sha256": "40935b2b60379b98b854c1a5dd96a2f8a36cc30b3bcd268268dac08d7877c391"
+        }
+      ],
+      "size": 293251986,
+      "inside": [
+        "tcc_renault_19_btcc"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-f80-m3-competition-2018-ling-x-sxd",
       "name": "BMW F80 M3 Competition 2018 | LING X SXD",
       "kind": "car",
