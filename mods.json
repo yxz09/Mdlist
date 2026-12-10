@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "citroen-xsara-kit-car-5",
+      "name": "Citroen Xsara Kit-Car",
+      "kind": "car",
+      "author": "VerdesGarage, Koldo83, AssettoCorsaMods",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:03:28Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Update dds to BC3/DXT5 Add new LODs Si te gustan mis trabajos y quieres donar algo para un cafe, se agradece! Link paypal: paypal.me/assettocorsamods Link instragram https://www.instagram.com/assettocorsamods Link discord Nacho&Factor…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/citroen-xsara-kit-car-5/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-citroen-xsara-kit-car-5.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/citroen-xsara-kit-car-5/asw-citroen-xsara-kit-car-5.zip",
+          "size": 106780333,
+          "sha256": "7c38c10290596008afc15a3e50301962c59ad38a943f09d779c931640e94f327"
+        }
+      ],
+      "size": 697695783,
+      "inside": [
+        "acme_vg_iku_citroen_xsara_kitcar_98"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-90802-k-flunder-1",
       "name": "Porsche 908/02 K Flunder",
       "kind": "car",
