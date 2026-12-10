@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-f82-m4-prvvy-spec-2020",
+      "name": "BMW F82 M4 Prvvy Spec 2020",
+      "kind": "car",
+      "author": "Prvvy",
+      "version": "1.0.2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:56:41Z",
+      "line": "",
+      "description": "v1.0.2 by ACTK (Decrypted) Update dds to BC3/DXT5 Add LODs ---------------------------------------------- The M4's engine brace, trunk lid and the roof are all made of Carbon Fiber Reinforced Plastic (CFRP) to shed pounds. But the real masterpiece for both is the CFRP…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-f82-m4-prvvy-spec-2020/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-f82-m4-prvvy-spec-2020.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-f82-m4-prvvy-spec-2020/asw-bmw-f82-m4-prvvy-spec-2020.zip",
+          "size": 304799232,
+          "sha256": "5a14da75464eafd9c71c3f4bbb1565f17b8bd925a32575a6df80c76f0bd363b0"
+        }
+      ],
+      "size": 1441835454,
+      "inside": [
+        "prvvy_bmw_f82m4_swim_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-f10-530i-2016-1",
       "name": "BMW F10 530i 2016",
       "kind": "car",
