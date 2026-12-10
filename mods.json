@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "ferrari-512-bblm",
+      "name": "Ferrari 512 BBLM",
+      "kind": "car",
+      "author": "F302",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:50:16Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-512-bblm/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-ferrari-512-bblm.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-512-bblm/asw-ferrari-512-bblm.zip",
+          "size": 88023090,
+          "sha256": "6b1f41b770866e85bb341ac39faa2514d675bf21e9c66f99e68d935113ffac72"
+        }
+      ],
+      "size": 218336268,
+      "inside": [
+        "f302_ferrari_512_bblm"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "uksm-vw-golf-gti-75-stage-3-rhd",
       "name": "Volkswagen Golf GTI 7.5 Stage 3 RHD UKSM",
       "kind": "car",
@@ -12901,6 +12927,33 @@
       "size": 186102004,
       "inside": [
         "legion_ferrari_312pb"
+      ],
+      "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "lmp1-o-porsche-919-hybrid-2017",
+      "name": "Porsche 919 Hybrid LMP1 2017",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-09",
+      "published": "2026-12-09T20:52:54Z",
+      "line": "",
+      "description": "The WEC regulations lay down strict requirements relating to efficiency, safety and sustainability in motorsports. In short: vehicles that are designed for the future. These requirements have inspired Porsche's engineers to carry on what Porsche has been doing for over 60…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lmp1-o-porsche-919-hybrid-2017/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-lmp1-o-porsche-919-hybrid-2017.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lmp1-o-porsche-919-hybrid-2017/asw-pack-lmp1-o-porsche-919-hybrid-2017.zip",
+          "size": 119129264,
+          "sha256": "4fd1000953241cb2a1596a86cdf43651c9cc7d6205bc78a822324aa15966a138"
+        }
+      ],
+      "size": 356505449,
+      "inside": [
+        "gtp_porsche_919_2017"
       ],
       "needs_csp": false,
       "permission": "Yes",
