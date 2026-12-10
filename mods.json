@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "cml-gaming-bmw-e90-2jz",
+      "name": "BMW E90 2JZ CML GAMİNG",
+      "kind": "car",
+      "author": "CML GAMİNG",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:36:28Z",
+      "line": "",
+      "description": "BMW E90 LCİ - 2JZ //////////////////////////////////// CML GAMİNG (Cemal Batıbay) ----------------------------- İÇ VE DIŞ AO MEVCUTTUR. ---------------------------------- EKSTRALAR : EKSTRA A : Ön ve Arka Park Aydınlatmaları Açılır. EKSTRA B : Ön Sisler Açılır . EKSTRA C : Ayak…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cml-gaming-bmw-e90-2jz/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cml-gaming-bmw-e90-2jz.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cml-gaming-bmw-e90-2jz/asw-cml-gaming-bmw-e90-2jz.rar",
+          "size": 168281089,
+          "sha256": "ada5316f058287fed90a2f04f501dc62b1b995fc6740cd67f39f28316f99fc35"
+        }
+      ],
+      "size": 382278902,
+      "inside": [
+        "cml_gaming_bmw_e90_2jz"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mercedes-benz-cls63-amg-2016-mafia-p",
       "name": "Mercedes-Benz CLS63 AMG 2016 | Mafia P",
       "kind": "car",
