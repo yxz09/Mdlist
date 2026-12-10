@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m4-competiton-g82-manual-prvvy-spec",
+      "name": "BMW M4 Competiton G82 Manual | Prvvy Spec",
+      "kind": "car",
+      "author": "Base Model, TGN",
+      "version": "v3.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:04:55Z",
+      "line": "",
+      "description": "2022 M4 Coupe New generation of M3 and M4. 473 hp core models and 503 hp Competition models. MSRP starting at $69,900 for the M3 and $71,800 for the M4 plus $995 Destination. M xDrive to be available on Competition models starting summer 2021. Market launch set for March 2021.…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-competiton-g82-manual-prvvy-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m4-competiton-g82-manual-prvvy-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m4-competiton-g82-manual-prvvy-spec/asw-bmw-m4-competiton-g82-manual-prvvy-spec.7z",
+          "size": 72661899,
+          "sha256": "57fa78cc57aeb00254ff5b58948db7602baa24b31aaa95fe6c9df7a060e66431"
+        }
+      ],
+      "size": 88601492,
+      "inside": [
+        "tgn_bmw_m4_g82_tuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m4-2020-fanum-spec",
       "name": "BMW M4 2020 | Fanum Spec",
       "kind": "car",
@@ -16926,33 +16953,6 @@
       "size": 336630727,
       "inside": [
         "neighbor_crown_vic"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "bmw-m3-g80-tuned-2021-rubisco",
-      "name": "BMW M3 G80 Tuned 2021 Rubisco",
-      "kind": "car",
-      "author": "Rubi",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T22:50:16Z",
-      "line": "",
-      "description": "The BMW M3 does not need an introduction. It has been setting the benchmark for performance cars since 1986, and although the newer models are a far cry from the lightweight homologation model that was the E30 M3, they are still some of the most praised driver’s cars. With the…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-g80-tuned-2021-rubisco/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-bmw-m3-g80-tuned-2021-rubisco.7z",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-g80-tuned-2021-rubisco/asw-bmw-m3-g80-tuned-2021-rubisco.7z",
-          "size": 86339218,
-          "sha256": "20c2397bed36fc4b6cfc8cfe6d845f4a5d8c2625a3f243bceb4df55abafa6cc0"
-        }
-      ],
-      "size": 295789109,
-      "inside": [
-        "BMW_M3_G80_2021_Rubisco"
       ],
       "needs_csp": true,
       "permission": "Yes",
