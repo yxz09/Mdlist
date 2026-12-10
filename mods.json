@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "infiniti-q50-red-sport-2020-prvvy-550hp",
+      "name": "Infiniti Q50 Red Sport 2020 | Prvvy 550hp",
+      "kind": "car",
+      "author": "Prvvy",
+      "version": "0.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:45:41Z",
+      "line": "",
+      "description": "Features: - Wipers / RainFX - Photo Realistic Cluster - Custom Model Made By The Team - 1:1 Details - RPM Carbon Wheel - Custom HoneyComb Head Lights - 4 Tire Sets For Different Feeling Physics - CSP 1.78+ Required. 1.79 Recommended To See All My Amazing Lighting <3. - Real…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/infiniti-q50-red-sport-2020-prvvy-550hp/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-infiniti-q50-red-sport-2020-prvvy-550hp.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/infiniti-q50-red-sport-2020-prvvy-550hp/asw-infiniti-q50-red-sport-2020-prvvy-550hp.7z",
+          "size": 148253526,
+          "sha256": "632d908f16846bed14b1af445075ef14626d0ba743c055b80e6bcd5e702395d6"
+        }
+      ],
+      "size": 181095168,
+      "inside": [
+        "prvvy_550_q50_redsport"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-g80-competiton-xdrive",
       "name": "BMW M3 G80 Compétiton Xdrive",
       "kind": "car",
