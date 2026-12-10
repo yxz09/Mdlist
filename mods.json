@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-civic-fl5-type-r-no-hesi-x-adro-1",
+      "name": "Honda Civic FL5 Type R | No Hesi x ADRO",
+      "kind": "car",
+      "author": "TimTheSpy, No Hesi, Hugo",
+      "version": "1.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:02:44Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK (Decrypted and Unlocked) Update aero.ini The No Hesi x ADRO Honda Civic FL5 Type R pairs modern touring-car intent with aggressive ADRO design, brought to life through meticulous 3D modeling by TimTheSpy. Tuned by Casual_Software using Moza Racing hardware, this…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-fl5-type-r-no-hesi-x-adro-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-civic-fl5-type-r-no-hesi-x-adro-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-civic-fl5-type-r-no-hesi-x-adro-1/asw-honda-civic-fl5-type-r-no-hesi-x-adro-1.zip",
+          "size": 74510175,
+          "sha256": "602620723b80c9e51307a431286d08d97d8e495d336d3a32176acf7ad70968e4"
+        }
+      ],
+      "size": 227520397,
+      "inside": [
+        "nohesi_honda_civic_fl5_typer_adro"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ajs-7r",
       "name": "AJS  7R",
       "kind": "car",
@@ -19574,6 +19601,32 @@
       "size": 774619634,
       "inside": [
         "onvisu_valvetronic_gt"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "dodge-viper-acr-2016-black-zetto",
+      "name": "Dodge Viper ACR 2016 Black Zetto",
+      "kind": "car",
+      "author": "Zett0",
+      "version": "1.0",
+      "added": "2026-12-09",
+      "published": "2026-12-09T12:12:56Z",
+      "line": "Dodge Viper ACR 2016 Black Zetto Trackday Tuned.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-acr-2016-black-zetto/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dodge-viper-acr-2016-black-zetto.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dodge-viper-acr-2016-black-zetto/asw-dodge-viper-acr-2016-black-zetto.7z",
+          "size": 37456540,
+          "sha256": "7c15c7e1793d5489e94f45c9a493b7c4c5675ea7b54804497a0a5200e94ac646"
+        }
+      ],
+      "size": 152721218,
+      "inside": [
+        "dodge_viper_ACR_2016"
       ],
       "needs_csp": true,
       "permission": "Yes",
