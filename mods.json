@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m2-g87-2023-csl-no-hesi-spec-1",
+      "name": "BMW M2 G87 2023 CSL | No Hesi Spec",
+      "kind": "car",
+      "author": "No Hesi",
+      "version": "1.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:27:58Z",
+      "line": "",
+      "description": "v1.2.1 by ACTK (Decrypted and Unlocked) Update aero.ini The new M2 will be powered by a specifically-tuned version of BMW’s ‘S58’ 3.0-litre, twin-turbo, in-line six-cylinder engine, as used in the current M3 and M4, and out-going M2 CS. The all-alloy, 2998cc unit features…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-g87-2023-csl-no-hesi-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m2-g87-2023-csl-no-hesi-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m2-g87-2023-csl-no-hesi-spec-1/asw-bmw-m2-g87-2023-csl-no-hesi-spec-1.zip",
+          "size": 225349131,
+          "sha256": "640fa3bb23d72b1b21a6237bbeb0d0fc2d27f56fceccd97b6a696115c3df4ad9"
+        }
+      ],
+      "size": 431640587,
+      "inside": [
+        "nohesi_m2_csl"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-e60-m5-no-hesi-realistic-1",
       "name": "BMW E60 M5 | No Hesi Realistic",
       "kind": "car",
