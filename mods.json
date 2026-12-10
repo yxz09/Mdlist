@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "wanderer-2ps-1914-2",
+      "name": "Wanderer 2ps 1914",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "2",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:59:03Z",
+      "line": "",
+      "description": "Wanderer 2 PS de 1914 (fabricada por la prestigiosa compañía alemana en Chemnitz) representa la transición perfecta entre el origen ciclista de la marca y la sofisticación de la ingeniería industrial de principios del siglo XX. Orígenes y Mecánica: Este modelo contaba con un…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/wanderer-2ps-1914-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-wanderer-2ps-1914-2.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/wanderer-2ps-1914-2/asw-wanderer-2ps-1914-2.rar",
+          "size": 34578011,
+          "sha256": "a2c1f918b296f636f70a4dd6f428e574c89855ba82c044a17b8d913a0c0d12fa"
+        }
+      ],
+      "size": 102736103,
+      "inside": [
+        "Wanderer_1914_2ps"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "excelsior-serie-19-1",
       "name": "Excelsior Serie 19",
       "kind": "car",
