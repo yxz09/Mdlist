@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-956-kuzrheck-82",
+      "name": "Porsche 956 Kurzheck '82",
+      "kind": "car",
+      "author": "STFWFL",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:22:51Z",
+      "line": "",
+      "description": "Original work : Virtua_LM First shitty AC port: TonyBarracuda Further work: StoffelWaffle The Porsche 956 also appeared with two different rear wing designs. The cars were fitted with a larger, high downforce rear wing for most events. For the Circuit de la Sarthe at Le Mans…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-956-kuzrheck-82/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-956-kuzrheck-82.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-956-kuzrheck-82/asw-porsche-956-kuzrheck-82.7z",
+          "size": 60219385,
+          "sha256": "7393f40ce6d1a66865d7c463d5f20f31d85f41473995ecd24da9d41e0efe6a5b"
+        }
+      ],
+      "size": 482756130,
+      "inside": [
+        "sf_porsche_956_kh"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-skyline-gts25-type-s",
       "name": "Nissan Skyline GTS25 Type S",
       "kind": "car",
