@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m5-f10-wayfs",
+      "name": "BMW M5 F10 Wayfs",
+      "kind": "car",
+      "author": "Amgeshnik",
+      "version": "2.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:13:29Z",
+      "line": "v2.0.1 by ACTK Add LODs Add data to data.acd",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f10-wayfs/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m5-f10-wayfs.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m5-f10-wayfs/asw-bmw-m5-f10-wayfs.zip",
+          "size": 174291327,
+          "sha256": "fab68fae71e07342d602b73f6d2f44c084dfabe39c99a40f0817a474330c528d"
+        }
+      ],
+      "size": 311682064,
+      "inside": [
+        "bmw_m5f10_wayfs"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-e36-318is-sml",
       "name": "BMW E36 318IS SML!",
       "kind": "car",
