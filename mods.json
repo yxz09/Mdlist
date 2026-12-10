@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gts-4",
+      "name": "Nissan Skyline GTS-4",
+      "kind": "car",
+      "author": "Visione Strada",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:23:59Z",
+      "line": "",
+      "description": "1989 Nissan Skyline GTS-4 (R32) Clutch Bite Point Adjustment: SHIFT + NUMPAD DIVIDE/SHIFT + NUMPAD MULTIPLY ---Credits--- Model: Polyphony Digital, Josh R. AC adaptation: Karolis, Sam S., Josh R., Linus Skins: Sterben Sound: TripledSevens Physics/Physics Scripting: Arch, Sam S.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gts-4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gts-4.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gts-4/asw-nissan-skyline-gts-4.7z",
+          "size": 59408939,
+          "sha256": "08ebd6e73adc65182bc86dd35130bed594e4c2b2433b6a798f3bfede9d6e75f7"
+        }
+      ],
+      "size": 453103687,
+      "inside": [
+        "vs_nissan_skyline_gts4_r32_seriesi"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-956-kuzrheck-82",
       "name": "Porsche 956 Kurzheck '82",
       "kind": "car",
