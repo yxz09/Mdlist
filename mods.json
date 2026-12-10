@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-silvia-s15-lfn-emmanuelle-amandio",
+      "name": "Nissan Silvia S15 LFN Emmanuelle Amandio",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:39:50Z",
+      "line": "Exterior : Revin Livery : Rio Dzaki",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-lfn-emmanuelle-amandio/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-silvia-s15-lfn-emmanuelle-amandio.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-silvia-s15-lfn-emmanuelle-amandio/asw-nissan-silvia-s15-lfn-emmanuelle-amandio.7z",
+          "size": 111980415,
+          "sha256": "0a616623608c8a041cdd3cfb632aa83aac0e31afac821a30523521bcaf1f39b3"
+        }
+      ],
+      "size": 642536598,
+      "inside": [
+        "nissan_silvia_s15_lfn_amandio"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m3-e90-2012-dct-prvvy-spec",
       "name": "BMW M3 E90 2012 DCT | Prvvy Spec",
       "kind": "car",
