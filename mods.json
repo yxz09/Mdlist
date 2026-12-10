@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "uk-cut-up-volkswagen-golf-r-mk75-tuned-manual",
+      "name": "Volkswagen Golf R MK7.5 Tuned Manual - UK Cut Up",
+      "kind": "car",
+      "author": "UK Cut Up",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:47:58Z",
+      "line": "",
+      "description": "UKCU VW Golf R 7.5 To enable LC with changeable maps go to settings > controls > Keybind MGU-K Increase / Decrease Delivery For PNG / Transparent Previews please go to Settings > Content Manager > Content > Car Skins > Tick \"Use png instead of jpg if png exists\". You will need…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/uk-cut-up-volkswagen-golf-r-mk75-tuned-manual/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-uk-cut-up-volkswagen-golf-r-mk75-tuned-manual.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/uk-cut-up-volkswagen-golf-r-mk75-tuned-manual/asw-uk-cut-up-volkswagen-golf-r-mk75-tuned-manual.zip",
+          "size": 144379387,
+          "sha256": "661a689f8be02ed90367e8ba64f1371ba28eef2c9a803756d0e3cd3f6b344d6c"
+        }
+      ],
+      "size": 256848697,
+      "inside": [
+        "ukcu_vw_golf_mk7.5_tuned_manual"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-g90-25-p-x-mlgz",
       "name": "BMW M5 G90 25' | P x MLGz",
       "kind": "car",
