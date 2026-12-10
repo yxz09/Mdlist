@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "rks-stage-3-2006-mitsubishi-lancer-evolution-ix-mr-gsr-ct9a",
+      "name": "Mitsubishi Lancer Evolution IX MR GSR (CT9A) RK's Stage 3",
+      "kind": "car",
+      "author": "RyuKyu316",
+      "version": "0.05",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:51:57Z",
+      "line": "",
+      "description": "2006 Mitsubishi Lancer Evolution IX MR GSR (CT9A) My preferred setup: https://acstuff.club/s/lp1 EXTRA B: Foglights EXTRA C: ACD Mode Change (or you can press the physical acd button) EXTRA D: Underglow EXTRA E: Parking Lights Clutch Bite Point Adjustment: SHIFT + NUMPAD…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rks-stage-3-2006-mitsubishi-lancer-evolution-ix-mr-gsr-ct9a/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rks-stage-3-2006-mitsubishi-lancer-evolution-ix-mr-gsr-ct9a.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rks-stage-3-2006-mitsubishi-lancer-evolution-ix-mr-gsr-ct9a/asw-rks-stage-3-2006-mitsubishi-lancer-evolution-ix-mr-gsr-ct9a.zip",
+          "size": 137003697,
+          "sha256": "ff65efe8212a623041264ec7ac0336889ce43db81c952327be53dd1c4a3c5f2e"
+        }
+      ],
+      "size": 200966048,
+      "inside": [
+        "rk_mitsubishi_lancer_evo_ix_gsr_stg3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "chevy-monzette-24-16v-turbo",
       "name": "Chevrolet Monzette 2.4 16v Turbo",
       "kind": "car",
