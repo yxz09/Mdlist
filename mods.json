@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "volkswagen-golf-mk4",
+      "name": "Volkswagen Golf MK4",
+      "kind": "car",
+      "author": "Redlex",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:50:42Z",
+      "line": "",
+      "description": "Mod for Assetto Corsa - Golf 4 PD130 Step into the world of virtual racing with this incredible mod of the Volkswagen Golf 4 PD130, upgraded to a jaw-dropping 465 horsepower! Mod Features: Engine: 1.9 TDI PD130 heavily tuned with a high-performance turbo, advanced mapping, and…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-mk4/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-volkswagen-golf-mk4.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/volkswagen-golf-mk4/asw-volkswagen-golf-mk4.rar",
+          "size": 66209583,
+          "sha256": "9707ae6ae975b0bf0427e353a5249e9ae42442b9fa7248f11f26be07eba7372b"
+        }
+      ],
+      "size": 98201971,
+      "inside": [
+        "rd_golf_mk4"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-512-bblm",
       "name": "Ferrari 512 BBLM",
       "kind": "car",
@@ -12927,33 +12954,6 @@
       "size": 186102004,
       "inside": [
         "legion_ferrari_312pb"
-      ],
-      "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "lmp1-o-porsche-919-hybrid-2017",
-      "name": "Porsche 919 Hybrid LMP1 2017",
-      "kind": "car",
-      "author": "Unknown",
-      "version": "",
-      "added": "2026-12-09",
-      "published": "2026-12-09T20:52:54Z",
-      "line": "",
-      "description": "The WEC regulations lay down strict requirements relating to efficiency, safety and sustainability in motorsports. In short: vehicles that are designed for the future. These requirements have inspired Porsche's engineers to carry on what Porsche has been doing for over 60…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/lmp1-o-porsche-919-hybrid-2017/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-pack-lmp1-o-porsche-919-hybrid-2017.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/lmp1-o-porsche-919-hybrid-2017/asw-pack-lmp1-o-porsche-919-hybrid-2017.zip",
-          "size": 119129264,
-          "sha256": "4fd1000953241cb2a1596a86cdf43651c9cc7d6205bc78a822324aa15966a138"
-        }
-      ],
-      "size": 356505449,
-      "inside": [
-        "gtp_porsche_919_2017"
       ],
       "needs_csp": false,
       "permission": "Yes",
