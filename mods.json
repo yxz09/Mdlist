@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-911-turbo-s-p-spec",
+      "name": "Porsche 911 Turbo S | P Spec",
+      "kind": "car",
+      "author": "P, W",
+      "version": "0.9",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:35:31Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-turbo-s-p-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-911-turbo-s-p-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-911-turbo-s-p-spec/asw-porsche-911-turbo-s-p-spec.7z",
+          "size": 199560881,
+          "sha256": "141fc08857c7d89089a0c78d3a332c43d878702dc059c15b69003ffddefe7550"
+        }
+      ],
+      "size": 317074668,
+      "inside": [
+        "p_550_turbo_s"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "nissan-r35-sg-tuned",
       "name": "Nissan R35 SG Tuned",
       "kind": "car",
