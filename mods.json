@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "porsche-90802-k-flunder-1",
+      "name": "Porsche 908/02 K Flunder",
+      "kind": "car",
+      "author": "Legion",
+      "version": "20241107.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:00:04Z",
+      "line": "v20241107.1 by ACTK Add LODs Add data to data.acd",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/porsche-90802-k-flunder-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-porsche-90802-k-flunder-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/porsche-90802-k-flunder-1/asw-porsche-90802-k-flunder-1.zip",
+          "size": 75700641,
+          "sha256": "5649a074222a2bae308b6c5a7bbe206d11b0b9b836eb4edf4b192a55cdc77c96"
+        }
+      ],
+      "size": 152488451,
+      "inside": [
+        "porsche_908_02_flunder"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bsa-650-lightning",
       "name": "BSA 650 lightning",
       "kind": "car",
