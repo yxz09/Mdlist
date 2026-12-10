@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mclaren-f1-gtr-lt-1",
+      "name": "McLaren F1 GTR LT",
+      "kind": "car",
+      "author": "F302",
+      "version": "1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T07:06:29Z",
+      "line": "",
+      "description": "Mit der Übernahme der BPR Global GT Series durch die FIA in 1997 und der damit einhergehenden Transformation in die FIA-GT-Meisterschaft, wurde die Konkurrenz des F1 GTR wieder größer. Zudem machte Mercedes-Benz mit ihrem CLK GTR in den Tests auf sich aufmerksam. Um also…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mclaren-f1-gtr-lt-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mclaren-f1-gtr-lt-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mclaren-f1-gtr-lt-1/asw-mclaren-f1-gtr-lt-1.zip",
+          "size": 47981594,
+          "sha256": "614d8ec471aeca0383910d479f9fb4bd8ffb171e10954940d07d1b6c7de1d8fd"
+        }
+      ],
+      "size": 213348360,
+      "inside": [
+        "f302_mclaren_f1_gtr_97"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "mv-agusta-125-bialbero",
       "name": "MV Agusta 125 Bialbero",
       "kind": "car",
@@ -20845,33 +20872,6 @@
       "classified": 2
     },
     {
-      "id": "ferrari-512s-2",
-      "name": "Ferrari 512S",
-      "kind": "car",
-      "author": "Legion",
-      "version": "20200416",
-      "added": "2026-12-09",
-      "published": "2026-12-09T12:15:36Z",
-      "line": "",
-      "description": "1970 Ferrari 512 S 550hp@8000 840kg 120l 1970 Le Mans top speed 331 kph (Porsche)",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/ferrari-512s-2/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-ferrari-512s-2.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/ferrari-512s-2/asw-ferrari-512s-2.zip",
-          "size": 116982144,
-          "sha256": "541a47bb46b8436fc56e6a718415da5a46f3b557ed9962b9424409cf5e915ebb"
-        }
-      ],
-      "size": 467908252,
-      "inside": [
-        "legion_ferrari_512s"
-      ],
-      "needs_csp": false,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
       "id": "porsche-valvetronic-gt",
       "name": "Porsche Valvetronic GT",
       "kind": "car",
@@ -35590,6 +35590,33 @@
         "nowon_jump_indoor_kart"
       ],
       "needs_csp": false,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "playcity-fast",
+      "name": "PlayCity Fast",
+      "kind": "track",
+      "author": "Aleksei",
+      "version": "1.3",
+      "added": "2026-12-08",
+      "published": "2026-12-08T12:33:51Z",
+      "line": "",
+      "description": "PlayCity karting, Avan, Yerevan (Armenia): outdoor floodlit asphalt kart track at 35 Hrachya Acharyan St. Layout: PlayCity Grand Prix (clockwise), length 944 m. Requires Custom Shaders Patch.",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/playcity-fast/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-playcity-fast.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/playcity-fast/asw-playcity-fast.zip",
+          "size": 125514600,
+          "sha256": "cb9add932c51b0f96551b231cda9877df8f2823dde9fa776ca834264d45918b7"
+        }
+      ],
+      "size": 239911295,
+      "inside": [
+        "playcity_yerevan"
+      ],
+      "needs_csp": true,
       "permission": "Yes",
       "classified": 2
     },
