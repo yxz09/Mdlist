@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-gt-r-gt3-1",
+      "name": "Nissan GT-R GT3",
+      "kind": "car",
+      "author": "TRR",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:46:15Z",
+      "line": "",
+      "description": "The 2018 Nissan GT-R GT3 is a high-performance race car developed by Nissan. It’s based on the Nissan GT-R road car, but it’s significantly lighter and designed to compete in the GT3 racing series. The GT-R GT3 is powered by a 3.8-liter twin-turbo V6 engine, which delivers over…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-gt3-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-gt-r-gt3-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-gt-r-gt3-1/asw-nissan-gt-r-gt3-1.zip",
+          "size": 73617742,
+          "sha256": "ec83b8b18b48a2f871b6ad98a4a6e409dde4a07abd5fb1941342fec02acea3b2"
+        }
+      ],
+      "size": 562402851,
+      "inside": [
+        "TRR_GT3_nissan_gtr_gt3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "infiniti-q50-red-sport-2020-prvvy-550hp",
       "name": "Infiniti Q50 Red Sport 2020 | Prvvy 550hp",
       "kind": "car",
