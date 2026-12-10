@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-e36-318is-sml",
+      "name": "BMW E36 318IS SML!",
+      "kind": "car",
+      "author": "36twk",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:12:13Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Add LODs Add ksWindscreen Add CSP wipers M44B18 ITB SPAWIK SKRENCIK UNIBALE ITD SMILECREW TO POTENGA",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-e36-318is-sml/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-e36-318is-sml.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-e36-318is-sml/asw-bmw-e36-318is-sml.zip",
+          "size": 122275891,
+          "sha256": "e5e51f05defbadf41739f290712eb16f31bb38c35d9b404400b735849480298c"
+        }
+      ],
+      "size": 165347394,
+      "inside": [
+        "36twk_bmw_318is_e36"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-340i-m-sport-f30-p-spec",
       "name": "BMW 340i M-Sport F30 | P Spec",
       "kind": "car",
