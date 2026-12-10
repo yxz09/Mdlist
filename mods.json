@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-c63-amg-black-series-c204-no-hesi-spec-1",
+      "name": "Mercedes-Benz C63 AMG Black Series (C204) | No Hesi Spec",
+      "kind": "car",
+      "author": "TimTheSpy, Hugo, No Hesi",
+      "version": "2.2.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T10:16:51Z",
+      "line": "",
+      "description": "v2.2.1 by ACTK (Decrypted and Unlocked) EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. The No Hesi Spec Mercedes-Benz C63 AMG Black Series, 3D modeled by TimTheSpy, is a brutal interpretation of AMG’s most uncompromising…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63-amg-black-series-c204-no-hesi-spec-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-c63-amg-black-series-c204-no-hesi-spec-1.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-c63-amg-black-series-c204-no-hesi-spec-1/asw-mercedes-benz-c63-amg-black-series-c204-no-hesi-spec-1.zip",
+          "size": 127977859,
+          "sha256": "4f4918d7157d346f9075d571c382784ea7c0570e29d8413dec8ed5937b334f80"
+        }
+      ],
+      "size": 291349351,
+      "inside": [
+        "nohesi_mercedes_c63_amg_w204_blackseries"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bmw-m5-e60-no-hesi-tuned",
       "name": "BMW M5 E60 | No Hesi Tuned",
       "kind": "car",
