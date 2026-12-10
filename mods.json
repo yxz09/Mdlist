@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "honda-integra-type-r-sojo-attack",
+      "name": "Honda Integra Type-R Sojo Attack",
+      "kind": "car",
+      "author": "Sojo",
+      "version": "1.3",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:21:21Z",
+      "line": "v1.3",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/honda-integra-type-r-sojo-attack/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-honda-integra-type-r-sojo-attack.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/honda-integra-type-r-sojo-attack/asw-honda-integra-type-r-sojo-attack.7z",
+          "size": 49489812,
+          "sha256": "63bb789a4ef3b628ef2d287078b6f593f37292fd1d13bedd0ff4dc0d7364c16d"
+        }
+      ],
+      "size": 353055652,
+      "inside": [
+        "honda_integra_sojo_attack"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "hna-bmw-m3-f80-drift-master",
       "name": "BMW M3 F80 HNA Drift Master",
       "kind": "car",
@@ -11600,6 +11626,33 @@
       "size": 189468696,
       "inside": [
         "BMW_535I _E34"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "aiopods-chevrolet-chevette",
+      "name": "Chevrolet Chevette - AiO.Pods",
+      "kind": "car",
+      "author": "Podcast Primate",
+      "version": "0.3",
+      "added": "2026-12-09",
+      "published": "2026-12-09T16:55:46Z",
+      "line": "",
+      "description": "Truly All In One Car 5 Physics and Multiple Tire Choices In Setup Menu. Run any Car w/ Any Physics You Want! - VDC - Gravy Garage - Deathwish Garage - Arch - Pod's Mods Engine Tune Options - 300whp - 500whp - 1000whp SSOFFICIALLY",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-chevette/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-aiopods-chevrolet-chevette.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/aiopods-chevrolet-chevette/asw-aiopods-chevrolet-chevette.7z",
+          "size": 35483406,
+          "sha256": "f298a3917d26558b35d94bbd43f15e1bf2912facb1ba2619749fd9eeb4b76ef9"
+        }
+      ],
+      "size": 100165121,
+      "inside": [
+        "+Pods.AIO+Chevy Chevette Stage 4"
       ],
       "needs_csp": true,
       "permission": "Yes",
@@ -30979,33 +31032,6 @@
       "size": 259045527,
       "inside": [
         "manico_aston_martin_dbs_vantage_69"
-      ],
-      "needs_csp": true,
-      "permission": "Yes",
-      "classified": 2
-    },
-    {
-      "id": "mercedes-amg-s55-w220-onvisu-mafia-spec",
-      "name": "Mercedes-AMG S55 ( W220 ) | OnVisu Mafia Spec",
-      "kind": "car",
-      "author": "OnVisu! Society, Stélian",
-      "version": "1.0.1",
-      "added": "2026-12-08",
-      "published": "2026-12-08T10:02:37Z",
-      "line": "",
-      "description": "v1.0.1 by ACTK Fix driver3d.ini (HIDE_OBJECT) Update steer.ksanim Update driver_base_pos.knh Add COCKPIT_HR Add LODs Add data to data.acd Add CSP wipers Add main_geometry.vao-patch Extra B = Sunroof NOTE : Interior model is dookie. Do not crash out over a virtual car in a car…",
-      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-s55-w220-onvisu-mafia-spec/screenshot.jpg",
-      "files": [
-        {
-          "name": "asw-mercedes-amg-s55-w220-onvisu-mafia-spec.zip",
-          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-amg-s55-w220-onvisu-mafia-spec/asw-mercedes-amg-s55-w220-onvisu-mafia-spec.zip",
-          "size": 216417064,
-          "sha256": "c9557315a7edb21aafdf03cebe7371116a060877b8313057a3716d1b1b737167"
-        }
-      ],
-      "size": 275882980,
-      "inside": [
-        "onvisu_s55_w220_mafia"
       ],
       "needs_csp": true,
       "permission": "Yes",
