@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "rks-toyota-86-gt-stg-3",
+      "name": "Toyota 86 GT STG 3 RK's",
+      "kind": "car",
+      "author": "RyuKyu316",
+      "version": "0.05",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:04:22Z",
+      "line": "",
+      "description": "EXTRA B: Foglights Clutch Bite Point Adjustment: SHIFT + NUMPAD DIVIDE/SHIFT + NUMPAD MULTIPLY Modifications: (Aim to be tuned car to focus on Wangan & C1) - Carbon Fibre Vented Hood - Carbon FIbre GT Wing - Carbon Fibre front lip & sideskirts - Carbon Fibre Rear Trunk - Carbon…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/rks-toyota-86-gt-stg-3/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-rks-toyota-86-gt-stg-3.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/rks-toyota-86-gt-stg-3/asw-rks-toyota-86-gt-stg-3.zip",
+          "size": 89619308,
+          "sha256": "2c16a952fbe48c394ae7068aedd2712caaa64accab3097087ece8129087c97d7"
+        }
+      ],
+      "size": 142216072,
+      "inside": [
+        "rk_toyota_86_gt_15_stg3"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "rks-toyota-86-gt-stg-4",
       "name": "Toyota 86 GT STG 4 RK's",
       "kind": "car",
@@ -37643,6 +37670,33 @@
       "size": 1108651190,
       "inside": [
         "provo_canyon_preconstruction_charleston_workshop"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
+      "id": "grilla-mar-del-plata-2026",
+      "name": "Grilla | Mar del Plata 2026",
+      "kind": "track",
+      "author": "grilla",
+      "version": "1.0",
+      "added": "2026-12-08",
+      "published": "2026-12-08T11:03:46Z",
+      "line": "",
+      "description": "Autódromo Ciudad de Mar del Plata. Edición Grilla 2026 con grilla de largada pintada, calle de boxes actualizada y cámaras de repetición. Una realización de https://grilla.site",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/grilla-mar-del-plata-2026/screenshot.webp",
+      "files": [
+        {
+          "name": "asw-grilla-mar-del-plata-2026.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/grilla-mar-del-plata-2026/asw-grilla-mar-del-plata-2026.zip",
+          "size": 234304866,
+          "sha256": "2edd18e598c4f5a2bf67c16d5b74ed109fc6d0b4b84f30dbd18e94319b5abcba"
+        }
+      ],
+      "size": 443735870,
+      "inside": [
+        "grilla_mar_del_plata_2026"
       ],
       "needs_csp": true,
       "permission": "Yes",
