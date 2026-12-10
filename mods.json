@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "citroen-saxo-vts-fase-1-kit-car",
+      "name": "Citroen Saxo VTS (Fase 1) Kit-Car",
+      "kind": "car",
+      "author": "Assetto Rally Andalucía",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:15:16Z",
+      "line": "",
+      "description": "v1.0.1 by ACTK (Decrypted) Fix tyres.ini (.lut missing) Update dds to BC3/DXT5 Add internal banner Add COCKPIT_HR Add LODs Add main_geometry.vao-patch MODIFICACIONES ESTETICAS DISPONIBLES DESDE EL ARCHIVO ext_config.ini : - COPILOTO - PARRILLA DE FAROS (FARADA) Y CUNETEROS COMO…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/citroen-saxo-vts-fase-1-kit-car/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-citroen-saxo-vts-fase-1-kit-car.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/citroen-saxo-vts-fase-1-kit-car/asw-citroen-saxo-vts-fase-1-kit-car.zip",
+          "size": 125657851,
+          "sha256": "f3c0487177edf61f57562805c05ea0bd22c8d183c91efd53d9948350ba390237"
+        }
+      ],
+      "size": 865407133,
+      "inside": [
+        "acra_citroen_saxo_vts_fase1_kitcar"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "aston-martin-db10-rauf",
       "name": "Aston Martin DB10 rauf",
       "kind": "car",
