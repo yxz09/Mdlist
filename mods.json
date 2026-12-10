@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "dpc-bmw-f33-430i-cabrio-m-sport",
+      "name": "BMW F33 430i Cabrio M sport DPC",
+      "kind": "car",
+      "author": "www.instagram.com, https:, dpcgrouptr",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T06:55:48Z",
+      "line": "",
+      "description": "DPC GROUP [TR] Model:HUM3D Teknik Özellikler Stage 1 Egzoz Downpipe Extralar Extra A : Hardtop açılır/kapanır Extra C : Sis Farları Extra F: : Sineklik açılır/kapanır Farları yaktığınızda uzunlarınız yanmaktadır. Uzunları kontrol etmek için Content Manager'in ayarlar bölümünden…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/dpc-bmw-f33-430i-cabrio-m-sport/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-dpc-bmw-f33-430i-cabrio-m-sport.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/dpc-bmw-f33-430i-cabrio-m-sport/asw-dpc-bmw-f33-430i-cabrio-m-sport.rar",
+          "size": 499895070,
+          "sha256": "26d0ff41d8a03ebc3947bd1721d6504ee8b43aee1c6c4120552bd73bef4e2bc5"
+        }
+      ],
+      "size": 614845679,
+      "inside": [
+        "dpc_bmw_430i_f33"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "cml-gaming-volkswagen-jetta-tsi-facelift",
       "name": "VOLKSWAGEN JETTA  TSI  FACELİFT CML GAMİNG",
       "kind": "car",
