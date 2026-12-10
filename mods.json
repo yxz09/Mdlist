@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m140i-f20-no-hesi-realistic",
+      "name": "BMW M140i [F20] | No Hesi Realistic",
+      "kind": "car",
+      "author": "TimTheSpy, Hugo, No Hesi",
+      "version": "0.86.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T12:33:19Z",
+      "line": "",
+      "description": "v0.86.1 by ACTK (Decrypted and Unlocked) EXTENDED PHYSICS must be enabled in single-player mode. This is required for the car to handle properly. The M140i has a reputation for a reason. Compact wheelbase, rear-wheel drive, and BMW’s B58 inline-six make it feel lively in…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m140i-f20-no-hesi-realistic/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m140i-f20-no-hesi-realistic.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m140i-f20-no-hesi-realistic/asw-bmw-m140i-f20-no-hesi-realistic.zip",
+          "size": 145629543,
+          "sha256": "207324c6106868b6f34536f2275618c2de99f0cd9e15ea67b5e8241edcda45d3"
+        }
+      ],
+      "size": 282155949,
+      "inside": [
+        "nohesi_realistic_bmw_m140"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "wow-nissan-240sx-auto-collect-storm",
       "name": "Nissan 240sx Auto-Collect Storm WOW",
       "kind": "car",
