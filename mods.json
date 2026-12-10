@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "cis-porsche-panamera-asco",
+      "name": "Porsche Panamera ASCO CIS",
+      "kind": "car",
+      "author": "Unknown",
+      "version": "",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:57:43Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/cis-porsche-panamera-asco/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-cis-porsche-panamera-asco.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/cis-porsche-panamera-asco/asw-cis-porsche-panamera-asco.zip",
+          "size": 93537235,
+          "sha256": "db232304404b4f147eaa948f3f62a3994108ca567bfa3775e51160e1b7162823"
+        }
+      ],
+      "size": 201672508,
+      "inside": [
+        "cis_panamera_ASCO"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-panamera-gts",
       "name": "Porsche Panamera GTS",
       "kind": "car",
