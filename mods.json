@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "toyota-gt86-trd-tuned",
+      "name": "Toyota GT86 TRD Tuned",
+      "kind": "car",
+      "author": "Akimoto Utsumi, RR",
+      "version": "1.4 WIP",
+      "added": "2026-12-10",
+      "published": "2026-12-10T03:13:12Z",
+      "line": "",
+      "description": "Original mod by Brucektrain aka. Bruce Kelt Edited by Akimoto Utsumi (V1.0) Reworked by RR (V1.4) (WIP) Texture Rework: RR Tuning & Adjustments: RR Physics: RR Sound: Unknown",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/toyota-gt86-trd-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-toyota-gt86-trd-tuned.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/toyota-gt86-trd-tuned/asw-toyota-gt86-trd-tuned.7z",
+          "size": 59339337,
+          "sha256": "b5097afb420b8a51d0e7049f6e399b8a0eda790d56f09e7b3ff3d2421c65d9bd"
+        }
+      ],
+      "size": 262836266,
+      "inside": [
+        "au_toyota_gt86_trd_tuned"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "renault-fluence-turismo-carretera-2000",
       "name": "Renault Fluence Turismo Carretera 2000",
       "kind": "car",
