@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "nissan-skyline-gt-r-r34-v-spec-no-hesi-tuned",
+      "name": "Nissan Skyline GT-R R34 V-Spec | No Hesi Tuned",
+      "kind": "car",
+      "author": "No Hesi, Hijacked",
+      "version": "2.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:11:31Z",
+      "line": "",
+      "description": "v2.1.1 (Decrypted and Unlocked) Update aero.ini The No Hesi Tuned Nissan Skyline GT-R R34 V-Spec brings the legendary JDM icon back to its glory, tuned by Casual_Software using Moza Racing hardware to deliver rock-solid high-speed stability and razor-sharp responsiveness on…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r-r34-v-spec-no-hesi-tuned/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-nissan-skyline-gt-r-r34-v-spec-no-hesi-tuned.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/nissan-skyline-gt-r-r34-v-spec-no-hesi-tuned/asw-nissan-skyline-gt-r-r34-v-spec-no-hesi-tuned.zip",
+          "size": 296569722,
+          "sha256": "913001b7c34b06f2a6a91b1470c9612f238fbe465303dd96bc7f5de6b53649d4"
+        }
+      ],
+      "size": 471728067,
+      "inside": [
+        "nohesi_skyline_r34"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "toyota-gr86-no-hesi-x-adro-1",
       "name": "Toyota GR86 | No Hesi x ADRO",
       "kind": "car",
