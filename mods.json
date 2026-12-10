@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "holden-commodore-vy-supercars",
+      "name": "Holden Commodore VY Supercars",
+      "kind": "car",
+      "author": "AK RACING",
+      "version": "v1.75.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T04:15:13Z",
+      "line": "",
+      "description": "v1.75.1 by ACTK (Decrypted) Add new LODs VY COMMODORE AK RACING TEAM V1.75 Base Model --- AssettoMods Model edited by R15KY Physics --- Nick Mellow Data specs --- Mellow, Hughes, Snooks Sound Mod --- Created by Matthias Falzon Skin Pack --- Hoodlum/Slyfox Flames --- Created by…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/holden-commodore-vy-supercars/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-holden-commodore-vy-supercars.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/holden-commodore-vy-supercars/asw-holden-commodore-vy-supercars.zip",
+          "size": 81130004,
+          "sha256": "84ed281ba8431f33e315d5dc7fbc54f85fd5e6099fe86dc7068559233240a9dc"
+        }
+      ],
+      "size": 568451735,
+      "inside": [
+        "supercars_classics_vy_ak"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "holden-commodore-vx-supercars",
       "name": "Holden Commodore VX Supercars",
       "kind": "car",
