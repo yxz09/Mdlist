@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "itom-50-astor-competizione",
+      "name": "ITOM  50 Astor Competizione",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T00:55:50Z",
+      "line": "",
+      "description": "All motorcycle updates and improvements can be found at: https://www.patreon.com/c/Irgam Itom 50 Astor Competizione El modelo emblemático de carreras que llenó las grillas del Mundial de 50cc y del TT de la Isla de Man en 1967 fue la Itom 50 Astor Competizione (también conocida…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/itom-50-astor-competizione/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-itom-50-astor-competizione.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/itom-50-astor-competizione/asw-itom-50-astor-competizione.rar",
+          "size": 145507647,
+          "sha256": "36b99fd1ba453ea8202f4b22440d3fb5f6242c4f0b4345d72537ebdedc53f277"
+        }
+      ],
+      "size": 327944149,
+      "inside": [
+        "ITom_50_Astor"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "itom-50-astor-super-sport",
       "name": "ITOM  50 Astor Super Sport",
       "kind": "car",
