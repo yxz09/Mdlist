@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "mercedes-benz-e63-s-amg-no-hesi-spec",
+      "name": "Mercedes-Benz E63 S AMG | No Hesi Spec",
+      "kind": "car",
+      "author": "Hugo, TimTheSpy, No Hesi",
+      "version": "1.1.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:32:01Z",
+      "line": "",
+      "description": "v1.1.1 by ACTK (Decrypted and Unlocked) Update aero.ini Update engine.ini (damage) The No Hesi Spec Mercedes-Benz E63 W213, 3D modeled by TimTheSpy, blends luxury and ferocity in perfect harmony. Tuned by Casual_Software using Moza Racing hardware, this twin-turbo V8 powerhouse…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-e63-s-amg-no-hesi-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-mercedes-benz-e63-s-amg-no-hesi-spec.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/mercedes-benz-e63-s-amg-no-hesi-spec/asw-mercedes-benz-e63-s-amg-no-hesi-spec.zip",
+          "size": 114584646,
+          "sha256": "be06b5544ab7f2e922f314bae4fd6fa5f7e494299665f3faa3cde4d2a0a1b297"
+        }
+      ],
+      "size": 295530411,
+      "inside": [
+        "nohesi_mercedes_e63_w213"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-599xx-evo-revin",
       "name": "Ferrari 599XX EVO Revin",
       "kind": "car",
