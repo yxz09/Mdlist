@@ -4,6 +4,35 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m3-e46-s1-2",
+      "name": "BMW M3 E46 S1",
+      "kind": "car",
+      "author": "mushrooms.",
+      "version": "1.00",
+      "added": "2026-12-10",
+      "published": "2026-12-10T11:37:47Z",
+      "line": "",
+      "description": "S54 3.2L Naturally aspirated CSL front and trunk kit Volk ZE40 Brembo brakes Credits: M3 E46 base and rims - gts iancw - CSL kit Eri & x4fab - encryption Trappu-chan - for imola red and velvet blue paint UolterUait - paints & PBR SCIBSOUND - for the sounds Trawa & Rusty & crash…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e46-s1-2/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-pack-bmw-m3-e46-8.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m3-e46-s1-2/asw-pack-bmw-m3-e46-8.zip",
+          "size": 491948989,
+          "sha256": "fd5ec0a59c9bc15a250bb91f7343adc734b6ebe4679217f5223c24685ec529ec"
+        }
+      ],
+      "size": 734608531,
+      "inside": [
+        "mh_bmw_m3_e46",
+        "mh_bmw_m3_e46_s1",
+        "mh_bmw_m3_e46_s2"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "porsche-911-turbo-s-p-spec",
       "name": "Porsche 911 Turbo S | P Spec",
       "kind": "car",
