@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "lamborghini-revuelto-egcu-spec",
+      "name": "Lamborghini Revuelto | EGCU+ Spec",
+      "kind": "car",
+      "author": "EGCU",
+      "version": "1.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T08:14:43Z",
+      "line": "",
+      "description": "Features: Custom Sound Mod: (Nazari Studios) 🔊 Authentic Lamborghini V12 soundtrack, meticulously sampled from real-world recordings—roaring naturally aspirated growls blended with electric motor whine for a futuristic, spine-tingling harmony. Aero-Active Body Design: 🛠️ Fully…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-revuelto-egcu-spec/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-lamborghini-revuelto-egcu-spec.7z",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/lamborghini-revuelto-egcu-spec/asw-lamborghini-revuelto-egcu-spec.7z",
+          "size": 416774275,
+          "sha256": "f357140c4cd989cb44416bfdd597fd73167872a0822351c7f17833a243f5bffe"
+        }
+      ],
+      "size": 450507847,
+      "inside": [
+        "lamborghini_revuelto_egcu_spec"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "bdp-bmw-e36-v8-by-marko-mladenovic-v12",
       "name": "BMW E36 V8 by Marko Mladenovic V1.2 - BDP",
       "kind": "car",
