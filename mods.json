@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "abarth-124-rgt-2018",
+      "name": "Abarth 124 RGT 2018",
+      "kind": "car",
+      "author": "Kronos Simracing",
+      "version": "1.0.1",
+      "added": "2026-12-10",
+      "published": "2026-12-10T01:50:44Z",
+      "line": "v1.0.1 by ACTK (Decrypted) Add COCKPIT_HR Add LODs",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/abarth-124-rgt-2018/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-abarth-124-rgt-2018.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/abarth-124-rgt-2018/asw-abarth-124-rgt-2018.zip",
+          "size": 75574478,
+          "sha256": "416f052b1d5509a8698fde093a7dc4bf1e31a305237e498ec23216051bc36ced"
+        }
+      ],
+      "size": 137816988,
+      "inside": [
+        "rfc_abarth_124_rgt_final"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "ferrari-488-challenge-evo-ace-stage1",
       "name": "Ferrari 488 Challenge Evo ACE stage1",
       "kind": "car",
