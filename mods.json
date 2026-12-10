@@ -4,6 +4,33 @@
   "featured": [],
   "mods": [
     {
+      "id": "bmw-m140i-2019-lezed",
+      "name": "BMW M140i 2019 LeZed",
+      "kind": "car",
+      "author": "leZed",
+      "version": "2.0",
+      "added": "2026-12-10",
+      "published": "2026-12-10T09:42:10Z",
+      "line": "",
+      "description": "Prvvy Edit Release Notes: - Custom Headlights ( Thanks To Uable For Modeling Bay Optic Eye Peice ) - Custom GTS Inspired Tailights By Prvvy w/ Animation - Sturt Bars Behind Grille - Carbon Grille - Tints - Andriod Auto - Stars - Custom Carbon Wheel - HRE Wheels - DRL Mirrors…",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/bmw-m140i-2019-lezed/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-bmw-m140i-2019-lezed.zip",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/bmw-m140i-2019-lezed/asw-bmw-m140i-2019-lezed.zip",
+          "size": 87944269,
+          "sha256": "acd003034b9e48394135476514db87cfe4e2faccd5997f3d317905c385a09cbf"
+        }
+      ],
+      "size": 201208377,
+      "inside": [
+        "bmw_m140i_2019_LeZed"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "volkswagen-polo-gti-2014-beta-stage-2-by-amed",
       "name": "Volkswagen Polo GTI 2014 BETA STAGE 2 BY AMED",
       "kind": "car",
