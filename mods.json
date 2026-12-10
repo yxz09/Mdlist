@@ -4,6 +4,32 @@
   "featured": [],
   "mods": [
     {
+      "id": "guzzi-hispania-65cc-1",
+      "name": "Guzzi Hispania 65cc",
+      "kind": "car",
+      "author": "Irgam",
+      "version": "3",
+      "added": "2026-12-10",
+      "published": "2026-12-10T05:24:29Z",
+      "line": "",
+      "picture": "https://github.com/yxz09/Mdlist/releases/download/guzzi-hispania-65cc-1/screenshot.jpg",
+      "files": [
+        {
+          "name": "asw-guzzi-hispania-65cc-1.rar",
+          "url": "https://github.com/yxz09/Mdlist/releases/download/guzzi-hispania-65cc-1/asw-guzzi-hispania-65cc-1.rar",
+          "size": 66654359,
+          "sha256": "f1df1fea3caf3240e5b692feb67c345d269df88d1a4c78db703953676d6bfcac"
+        }
+      ],
+      "size": 169427502,
+      "inside": [
+        "Guzzi_Hispania"
+      ],
+      "needs_csp": true,
+      "permission": "Yes",
+      "classified": 2
+    },
+    {
       "id": "declan-byrne-zenki-nissan-silvia-s14",
       "name": "Nissan Silvia S14 Declan Byrne Zenki",
       "kind": "car",
